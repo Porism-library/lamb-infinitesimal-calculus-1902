@@ -1,0 +1,147 @@
+entry: ch2
+decisions:
+  - pdf_page: 84
+    where: "Art. 31, last sentence, 'the manner in which'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The mark after 'manner' is a small speck lying wholly below the baseline, with no head on the baseline like the book's commas (cf. 'fraction,' two lines up); the sense wants no comma. Kept 'manner in which'."
+  - pdf_page: 86
+    where: "Art. 32, last paragraph, 'Art. 11'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "new rule (conventions.md, References): the target is in ch1, another entry, which is still a stub here, so an xref would not resolve. Plain text plus the XREF comment already present is the rule for references into other entries."
+  - pdf_page: 87
+    where: "Art. 32, 'as already stated (Art. 11)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; kept as plain text with its XREF comment, per the new References rule."
+  - pdf_page: 88
+    where: "Art. 33, 'see Fig. 7, p. 14'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Figure and page in ch1; plain text with XREF comment, per the References rule. (One finding for Fig. 7 and one for p. 14, settled together.)"
+  - pdf_page: 91
+    where: "Art. 35, 1°, 'Art. 29, 1°'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; plain text with XREF comment, per the References rule."
+  - pdf_page: 92
+    where: "Art. 35, 2°, 'If the angles be expressed in circular measure'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The line at the top of printed p. 72 is indented after a display that ends in a full stop, like 'The student should refer…' below it: a new paragraph. Split the p."
+  - pdf_page: 92
+    where: "Art. 35, 2° and 4°, 'Art. 29, 2°', 'p. 34' (twice), 'Fig. 19'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "All four point into ch1; plain text with XREF comments, per the References rule."
+  - pdf_page: 93
+    where: "Art. 35, 5°, first row of the display ending at (12)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "'\\cdotke' (an undefined macro) corrected to '\\cdot ke^{kx}'; the page shows '. ke^{kx}'."
+  - pdf_page: 93
+    where: "Art. 35, display (16)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "'\\cdote', '\\cdota' corrected to '\\cdot e^{x\\log a}', '\\cdot a^x' as printed."
+  - pdf_page: 93
+    where: "Art. 35, 5°, 'Art. 29, 3°' and 'Art. 22 (2)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "References into ch1; plain text with XREF comments, per the References rule."
+  - pdf_page: 94
+    where: "Art. 36, 2°, 'As in Art. 13'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; plain text with XREF comment."
+  - pdf_page: 95
+    where: "Art. 37, 'Cf. Fig. 24, p. 47' and 2° 'As in Art. 13'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "References into ch1; plain text with XREF comments."
+  - pdf_page: 96
+    where: "Art. 38, after display (1), 'As in Art. 13'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; plain text with XREF comment."
+  - pdf_page: 97
+    where: "Art. 38, Ex. 2, display (8)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "'\\cdotmu' corrected to '\\cdot mu^{m-1}'; the page shows '. mu^{m-1} du/dx'."
+  - pdf_page: 98
+    where: "Art. 38, displays (19) and (20)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "new rule (conventions.md, Displays): the page prints '(19),' and '(20),'. A comma after the number of a row that is not the last row now ends that mrow; added to both rows."
+  - pdf_page: 100
+    where: "Art. 39, display (1)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed 'y = F(u) ……(1),'; comma added at the end of the row, per the new Displays rule."
+  - pdf_page: 104
+    where: "Art. 40, 2°, 'Art. 19 (4)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; plain text with XREF comment."
+  - pdf_page: 105
+    where: "Art. 41, opening paragraph, 'Art. 20'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; plain text with XREF comment."
+  - pdf_page: 109
+    where: "Art. 42, 1°, 'Fig. 24, p. 47'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Figure and page in ch1; plain text with XREF comment."
+  - pdf_page: 110
+    where: "Art. 42, Ex. 3, display (17)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed 'y = ½ log (1 + x)/(1 − x) ……(17),'; comma added at the end of the numbered row, per the Displays rule."
+  - pdf_page: 110
+    where: "Art. 42, 2°, 'as in Art. 22'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Reference into ch1; plain text with XREF comment."
+  - pdf_page: 114
+    where: "Art. 44, 2° and 3°, 'Fig. 21', 'Art. 19', 'Fig. 22'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "References into ch1; plain text with XREF comments."
+  - pdf_page: 115
+    where: "Examples XI, 7, denominator of B/…"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "The glyph is broken type with the size and place of a lower-case italic s, and the exercise needs s: from v² = A + B/s the acceleration v dv/ds = −B/2s² varies inversely as the square of the distance s, the chapter's letter for distance (Exx. 4, 5, 8). \\square replaced by s, and the comment now records the damaged type and the reading."
+  - pdf_page: 118
+    where: "Art. 46, display (6)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed '… = 0 ……(6),' before 'or'; comma added at the end of the row, per the Displays rule."
+summary: "Fixed the four \\cdot run-ons that broke displays (35)(12), (16) and (38)(8), five missing commas after numbered display rows, the paragraph break at the top of PDF 92, and the damaged denominator in Ex. XI 7 (read as s). The references into ch1 were rejected, since ch1 is still a stub and its ids can't be linked yet. Two new rules went into conventions.md: references into other entries, and punctuation after equation numbers."
