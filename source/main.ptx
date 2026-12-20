@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Horace Lamb, An Elementary Course of Infinitesimal Calculus, Cambridge, Cambridge University Press, 1902. -->
+<!-- Catalog record: books/lamb-infinitesimal-calculus-1902.yml.  Scan: internet-archive cu31924031219375. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-lamb-infinitesimal-calculus-1902">
+        <title>An Elementary Course of Infinitesimal Calculus</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Horace Lamb</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface to the second edition, printed pages v-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Continuity, printed pages 5-8 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Derived functions, printed pages 64-99 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Applications of the derived function, printed pages 100-143 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Derivatives of higher orders, printed pages 144-164 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Integration, printed pages 165-207 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Definite integrals, printed pages 208-240 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Geometrical applications, printed pages 241-287 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Physical applications, printed pages 288-331 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. Special curves, printed pages 332-393 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Curvature, printed pages 394-455 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Differential equations of the first order, printed pages 456-489 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. Differential equations of the second order, printed pages 490-540 -->
+        <xi:include href="entries/ch12.ptx"/>
+        <!-- Original: XIII. Differentiation and integration of infinite series, printed pages 541-571 -->
+        <xi:include href="entries/ch13.ptx"/>
+        <!-- Original: XIV. Taylor's theorem, printed pages 572-615 -->
+        <xi:include href="entries/ch14.ptx"/>
+
+        <backmatter>
+            <!-- Original: Appendix. Numerical tables, printed pages 616-618 -->
+            <xi:include href="entries/appendix.ptx"/>
+            <!-- Original: Index, printed pages 619-623 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
