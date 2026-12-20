@@ -2,7 +2,2906 @@
 <!-- Original: X. Curvature -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Curvature</title>
-    <p>
-        Not yet transcribed (printed pages 394-455).
-    </p>
+    <!-- page 394 (PDF 414) -->
+    <!-- Printed heading: CHAPTER X. / CURVATURE. -->
+
+    <!-- Original: Art. 150 -->
+    <section xml:id="ch10-art-150">
+        <title>Measure of Curvature</title>
+        <p>
+            As regards the applications of the Calculus to the theory of plane curves we have so far been concerned chiefly with the direction of the tangent at various points. We have not considered specially the manner in which this direction varies from point to point.
+        </p>
+        <p>
+            The subject of curvature, to which we now proceed, can be treated from several independent stand-points, and although all the methods lead to identically the same formulæ, it is important for the student to observe that they are in their foundations logically distinct.
+        </p>
+        <p>
+            In the first of these methods<!-- Original: footnote * -->,<fn xml:id="ch10-fn-394">Other methods are explained in Arts. <xref ref="ch10-art-153" text="custom">153</xref>, <xref ref="ch10-art-154" text="custom">154</xref>.</fn> we begin by defining the <sq>total</sq> or <sq>integral</sq> curvature of an arc of a curve as the angle (<m>\delta\psi</m>) through which the tangent turns as the point of contact travels from one end of the arc to the other.
+        </p>
+        <p>
+            The <sq>mean curvature</sq> of the arc is defined as the ratio of the total curvature to the length (<m>\delta s</m>) of the arc; it is therefore equal to
+            <md>
+                <mrow>\frac{\delta\psi}{\delta s}.</mrow>
+            </md>
+        </p>
+        <p>
+            The <sq>curvature at a point</sq> <m>P</m> of a curve is defined as the mean curvature of an infinitely small arc terminated by that
+            <!-- page 395 (PDF 415) -->
+            point. In conformity with the previous notation it is denoted by
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-150-1" number="yes">\frac{d\psi}{ds}.</mrow>
+            </md>
+        </p>
+        <p>
+            In a circle of radius <m>R</m> we have <m>\delta s = R\delta\psi</m>, and therefore
+            <md>
+                <mrow>\frac{d\psi}{ds} = \frac{1}{R},</mrow>
+            </md>
+            <ie/> the curvature of a circle is measured by the reciprocal of its radius. Hence, if <m>\rho</m> be the radius of the circle which has the same curvature as the given curve at the point <m>P</m>, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-150-2" number="yes">\rho = \frac{ds}{d\psi}.</mrow>
+            </md>
+        </p>
+        <p>
+            A circle of this radius, having the same tangent at <m>P</m>, and its concavity turned the same way, as in the given curve, is called the <sq>circle of curvature,</sq> its radius is called the <sq>radius of curvature,</sq> and its centre the <sq>centre of curvature.</sq>
+        </p>
+        <p>
+            The length intercepted by this circle on a straight line drawn through <m>P</m> in any specified direction is called the <sq>chord of curvature</sq> in that direction. If <m>\theta</m> be the angle which the direction makes with the normal, the length (<m>q</m>) of the chord is given by
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-150-3" number="yes">q = 2\rho\cos\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\xi</m>, <m>\eta</m> be the rectangular coordinates of the centre of curvature, we have by orthogonal projections
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-150-4" number="yes">\xi = x - \rho\sin\psi, \quad \eta = y + \rho\cos\psi,</mrow>
+            </md>
+            provided the zero of <m>\psi</m> be when the tangent is parallel to the axis of <m>x</m>.
+        </p>
+        <p>
+            The centre of curvature is the intersection of two consecutive normals to the given curve. For if <m>PC</m>, <m>P'C</m> be the normals at two consecutive points, including an angle <m>\delta\psi</m>, and if <m>\delta s</m> be the arc <m>PP'</m>, then drawing the chord <m>PP'</m> we have (see <xref ref="ch10-fig-114" text="custom">Fig. 114</xref>)
+            <md>
+                <mrow>\frac{CP}{PP'} = \frac{\sin CP'P}{\sin\delta\psi},</mrow>
+            </md>
+            or
+            <md>
+                <mrow>CP = \sin CP'P \cdot \frac{PP'}{\delta s} \cdot \frac{\delta\psi}{\sin\delta\psi} \cdot \frac{\delta s}{\delta\psi}.</mrow>
+            </md>
+            <!-- page 396 (PDF 416) -->
+            When <m>P'</m> is taken infinitely near to <m>P</m>, the limiting value of each factor on the right hand, except the last, is unity. Hence, ultimately, <m>CP = ds/d\psi = \rho</m>.
+        </p>
+        <!-- Original: Fig. 114 -->
+        <figure xml:id="ch10-fig-114">
+            <caption/>
+            <image source="ch10-figure-114" width="40%">
+                <description>
+                    <p>Two straight lines drawn from a point C at the upper left down to a curve arc at the lower right, meeting it at P and, a little further along, at P'. The small angle between the lines at C is marked δψ. The chord PP' is drawn beside the arc PP'.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In modern geometry a curve is regarded as generated in a two-fold way, first as the locus of a point, and secondly as the envelope of a straight line (see Art. <xref ref="ch10-art-158" text="custom">158</xref>). Considering any continuous succession of these associated elements, the straight line is at any instant rotating about the point, and the point is travelling along the straight line; and the curvature <m>d\psi/ds</m> expresses the relation between these two motions.
+        </p>
+        <p>
+            If at any point the curvature is zero, the rotation of the tangent is momentarily arrested, and we have what is called a <sq>stationary tangent.</sq> The simplest instance of this is at a point of inflexion (Art. 68<!-- XREF: ch4, Art. 68 (point of inflexion) -->), where the direction of the rotation of the tangent is reversed after the stoppage.
+        </p>
+        <p>
+            If at any point the radius of curvature (<m>ds/d\psi</m>) vanishes, the motion of the point along the line is momentarily arrested, and we have a <sq>stationary point.</sq> The simplest instance of this is at a <sq>cusp</sq> such as we have met with in Figs. 75, 79, 84, 88<!-- XREF: ch9, Figs. 75, 79, 84, 88 -->, etc. The direction of motion of the point is in such cases reversed after the stoppage. In the examples of Art. 133<!-- XREF: ch9, Art. 133 --> a cusp was regarded as due to the evanescence of a loop: this shews in another way why the radius of curvature should vanish there.
+        </p>
+        <p>
+            The consideration of curvature is of importance in numerous dynamical and physical problems. For example, in Dynamics, if the force acting on a moving particle be resolved into two
+            <!-- page 397 (PDF 417) -->
+            components, along the tangent and normal to the path, respectively, the former component affects the velocity, and the latter the direction of motion. If from a fixed origin we draw a vector <m>OV</m> to represent the velocity at any instant, the polar coordinates of <m>V</m> may be taken to be <m>v</m>, <m>\psi</m>, where <m>v = ds/dt</m>. Hence the radial and transverse velocities of <m>V</m> will (see Art. 110 (8)<!-- XREF: ch7, Art. 110, equation (8) -->) be
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-150-5" number="yes">\frac{dv}{dt} \text{ and } v\frac{d\psi}{dt},</mrow>
+            </md>
+            respectively. These are the rates of change of the velocity estimated in the direction of the tangent and normal to the path of the particle. Since
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch10-eq-150-6" number="yes">v\frac{d\psi}{dt} = v\frac{d\psi}{ds}\frac{ds}{dt} = \frac{v^2}{\rho},</mrow>
+            </md>
+            the latter component is equal to the product of the curvature into the square of the velocity.
+        </p>
+    </section>
+
+    <!-- Original: Art. 151 -->
+    <section xml:id="ch10-art-151">
+        <title>Intrinsic Equation of a Curve</title>
+        <p>
+            The formula
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-151-1" number="yes">\rho = \frac{ds}{d\psi}</mrow>
+            </md>
+            is of course most immediately applicable when the relation between <m>s</m> and <m>\psi</m> for the curve in question is given in the form
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-151-2" number="yes">s = f(\psi).</mrow>
+            </md>
+            This is called the <sq>intrinsic</sq> equation of the curve, for the reason that its form does not depend materially on space-elements extraneous to the curve. The only arbitrary elements are the origin of <m>s</m> and the origin of <m>\psi</m>, and a change in either of these origins merely adds a constant to the corresponding variable.
+        </p>
+        <!-- Original: Art. 151, Ex. 1 -->
+        <example xml:id="ch10-ex-151-1">
+            <p>
+                In the catenary we have
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch10-eq-151-3" number="yes">s = a\tan\psi,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch10-eq-151-4" number="yes">\rho = a\sec^2\psi = y\sec\psi,</mrow>
+                </md>
+                the notation being as in Art. 134<!-- XREF: ch9, Art. 134 (the catenary) -->. On reference to the figure there given it appears that the radius of curvature is equal to the normal <m>PG</m>.
+            </p>
+        </example>
+        <!-- page 398 (PDF 418) -->
+        <!-- Original: Art. 151, Ex. 2 -->
+        <example xml:id="ch10-ex-151-2">
+            <p>
+                In the cycloid (Art. 136<!-- XREF: ch9, Art. 136 (the cycloid) -->) we have
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch10-eq-151-5" number="yes">s = 4a\sin\psi,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch10-eq-151-6" number="yes">\rho = 4a\cos\psi.</mrow>
+                </md>
+                Hence in Fig. 84, p. 347<!-- XREF: page 347 (PDF 367), ch9, Fig. 84 (cycloid) -->, we have <m>\rho = 2PI</m>, or the radius of curvature is double the normal.
+            </p>
+        </example>
+        <!-- Original: Art. 151, Ex. 3 -->
+        <example xml:id="ch10-ex-151-3">
+            <p>
+                Again, in the epicycloid we have (Art. 137 (11)<!-- XREF: ch9, Art. 137, equation (11) -->)
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch10-eq-151-7" number="yes">s = \frac{4(a+b)b}{a}\sin\frac{a}{a+2b}\psi,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch10-eq-151-8" number="yes">\rho = \frac{4(a+b)b}{a+2b}\cos\frac{a}{a+2b}\psi = \frac{4(a+b)b}{a+2b}\cos\tfrac{1}{2}\phi.</mrow>
+                </md>
+                Hence, on reference to Fig. 86, p. 351<!-- XREF: page 351 (PDF 371), ch9, Fig. 86 (epicycloid) -->, it appears that
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch10-eq-151-9" number="yes">\rho = \frac{2(a+b)}{a+2b}PI,</mrow>
+                </md>
+                where <m>PI</m> is the length of the normal between the tracing point and the fixed circle.
+            </p>
+        </example>
+        <p>
+            If the intrinsic equation be not known, we may employ one or other of the formulæ of Art. <xref ref="ch10-art-152" text="custom">152</xref>; or we may, in particular cases, have recourse to special artifices.
+        </p>
+        <!-- Original: Art. 151, Ex. 4 -->
+        <example xml:id="ch10-ex-151-4">
+            <p>
+                In the parabola <m>y^2 = 4ax</m> we have, by Art. 53 (9)<!-- XREF: ch3, Art. 53, equation (9) -->,
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch10-eq-151-10" number="yes">y = 2a\cot\psi,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\sin\psi = \frac{dy}{ds} = -\frac{2a}{\sin^2\psi}\frac{d\psi}{ds},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch10-eq-151-11" number="yes">\rho = -\frac{2a}{\sin^3\psi},</mrow>
+                </md>
+                the negative sign representing the fact that <m>\psi</m> diminishes as <m>s</m> increases.
+            </p>
+        </example>
+        <!-- Original: Art. 151, Ex. 5 -->
+        <example xml:id="ch10-ex-151-5">
+            <p>
+                If the ellipse
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch10-eq-151-12" number="yes">x = a\cos\phi, \quad y = b\sin\phi</mrow>
+                </md>
+                be supposed derived by homogeneous strain (or by orthogonal projection) from the circle
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch10-eq-151-13" number="yes">x = a\cos\phi, \quad y = a\sin\phi,</mrow>
+                </md>
+                <!-- page 399 (PDF 419) -->
+                we have
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch10-eq-151-14" number="yes">\frac{ds}{d\phi} = \beta,</mrow>
+                </md>
+                where <m>\beta</m> is the semi-conjugate diameter. For the element of arc is altered from <m>a\delta\phi</m> to <m>\delta s</m>, and the parallel radius from <m>a</m> to <m>\beta</m>. Also since <m>\frac{1}{2}\beta^2\delta\psi</m> and <m>\frac{1}{2}a^2\delta\phi</m> represent corresponding elements of area, we have
+                <md>
+                    <mrow>\beta^2\delta\psi = \frac{b}{a} \times a^2\delta\phi,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch10-eq-151-15" number="yes">\frac{d\phi}{d\psi} = \frac{\beta^2}{ab}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch10-eq-151-16" number="yes">\rho = \frac{ds}{d\psi} = \frac{ds}{d\phi}\frac{d\phi}{d\psi} = \frac{\beta^3}{ab}.</mrow>
+                </md>
+            </p>
+            <p>
+                If <m>p</m> be the perpendicular from the centre on the tangent-line, we have <m>p\beta = ab</m>, so that our result may also be written
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch10-eq-151-17" number="yes">\rho = \frac{\beta^2}{p}, \quad\text{or}\quad \rho = \frac{a^2b^2}{p^3}.</mrow>
+                </md>
+            </p>
+            <p>
+                Since
+                <md>
+                    <mrow>p^2 = a^2\cos^2\psi + b^2\sin^2\psi = a^2(1 - e^2\sin^2\psi),</mrow>
+                </md>
+                the last form is equivalent to
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch10-eq-151-18" number="yes">\rho = a\frac{1 - e^2}{(1 - e^2\sin^2\psi)^{\frac{3}{2}}}.</mrow>
+                </md>
+            </p>
+            <p>
+                This formula leads to an important result in Geodesy. The figure of the Earth being taken to be an ellipsoid of revolution, the expression for the radius of curvature in terms of the latitude <m>\psi</m>, is, if we neglect <m>e^4</m>,
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch10-eq-151-19" number="yes">\frac{ds}{d\psi} = a(1 - e^2 + \tfrac{3}{2}e^2\sin^2\psi) = a(1 - \tfrac{1}{2}\epsilon - \tfrac{3}{2}\epsilon\cos 2\psi),</mrow>
+                </md>
+                where <m>\epsilon = (a - b)/a = \frac{1}{2}e^2</m>; that is, <m>\epsilon</m> denotes the <sq>ellipticity</sq> of the meridian. Integrating <xref ref="ch10-eq-151-19" text="custom">(19)</xref> we find, for the length of an arc of the meridian, from the equator to latitude <m>\psi</m>,
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch10-eq-151-20" number="yes">s = a(1 - \tfrac{1}{2}\epsilon)\psi - \tfrac{3}{4}a\epsilon\sin 2\psi.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 151, Ex. 6 -->
+        <example xml:id="ch10-ex-151-6">
+            <p>
+                In the equiangular spiral (Art. 140<!-- XREF: ch9, Art. 140 (the spirals) -->), we have
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch10-eq-151-21" number="yes">\psi = \theta + \alpha,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>d\psi/ds = d\theta/ds = (\sin\alpha)/r,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch10-eq-151-22" number="yes">\rho = \frac{r}{\sin\alpha}.</mrow>
+                </md>
+                Hence the radius of curvature subtends a right angle at the origin.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 400 (PDF 420) -->
+    <!-- Original: Art. 152 -->
+    <section xml:id="ch10-art-152">
+        <title>Formulæ for the Radius of Curvature</title>
+        <p>
+            The expression <m>d\psi/ds</m> for the curvature is easily translated into a variety of other forms.
+        </p>
+        <p xml:id="ch10-art-152-1">
+            1<degree/>. In rectangular Cartesian coordinates, we have
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-152-1" number="yes">\tan\psi = \frac{dy}{dx},</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\sec^2\psi\frac{d\psi}{ds} = \frac{d}{ds}\left(\frac{dy}{dx}\right) = \frac{d^2y}{dx^2}\frac{dx}{ds} = \cos\psi\frac{d^2y}{dx^2},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-152-2" number="yes">\frac{1}{\rho} = \frac{\dfrac{d^2y}{dx^2}}{\left\{1 + \left(\dfrac{dy}{dx}\right)^2\right\}^{\frac{3}{2}}}.</mrow>
+            </md>
+        </p>
+        <p>
+            This form shews, again, that the curvature vanishes at a point of inflexion.
+        </p>
+        <!-- Original: Art. 152, Ex. 1 -->
+        <example xml:id="ch10-ex-152-1">
+            <p>
+                In the catenary
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch10-eq-152-3" number="yes">y = a\cosh x/a</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\frac{dy}{dx} = \sinh\frac{x}{a}, \quad \frac{d^2y}{dx^2} = \frac{1}{a}\cosh\frac{x}{a}, \quad 1 + \left(\frac{dy}{dx}\right)^2 = \cosh^2\frac{x}{a},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch10-eq-152-4" number="yes">\rho = a\cosh^2 x/a = y^2/a.</mrow>
+                </md>
+                Since <m>y = a\sec\psi</m>, this agrees with <xref ref="ch10-ex-151-1" text="custom">Art. 151, Ex. 1</xref>.
+            </p>
+        </example>
+        <p>
+            When <m>dy/dx</m> is a small quantity the formula <xref ref="ch10-eq-152-2" text="custom">(2)</xref> gives, approximately,
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-152-5" number="yes">\frac{1}{\rho} = \frac{d^2y}{dx^2},</mrow>
+            </md>
+            the proportional error being of the <em>second</em> order.
+        </p>
+        <p>
+            The form <xref ref="ch10-eq-152-5" text="custom">(5)</xref> is an obvious transcript of <m>d\psi/ds</m>, since when <m>\psi</m> is small we may write <m>dy/dx</m> (<m>= \tan\psi</m>) for <m>\psi</m>, and <m>d/dx</m> for <m>d/ds</m>.
+        </p>
+        <p>
+            The approximate formula <xref ref="ch10-eq-152-5" text="custom">(5)</xref> has many important practical applications, <eg/> to the theory of flexure of bars (see Art. 130<!-- XREF: ch8, Art. 130 (flexure of bars) -->). If the axis of <m>x</m> be parallel to the length, and if <m>y</m> be the lateral
+            <!-- page 401 (PDF 421) -->
+            deflection at any point, the <sq>bending moment,</sq> or <sq>flexural couple,</sq> is
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch10-eq-152-6" number="yes">EAk^2\frac{d^2y}{dx^2}.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch10-art-152-2">
+            2<degree/>. It was proved in Art. 147<!-- XREF: ch9, Art. 147 (pedal curves) --> that the projection (<m>t</m>) of the radius on the tangent is given by
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch10-eq-152-7" number="yes">t = \frac{dp}{d\psi}.</mrow>
+            </md>
+            If <m>OU</m>, <m>OU'</m> be the perpendiculars from the origin on two consecutive normals <m>PC</m>, <m>P'C</m>, and if <m>OU'</m> meet <m>PC</m> in <m>N</m>, we have, ultimately,
+            <md>
+                <mrow>OU' - OU = U'N = CN\delta\psi, \quad\text{or}\quad \delta t = CN\delta\psi.</mrow>
+            </md>
+            The limiting value of <m>CU</m> or <m>CN</m> is therefore <m>dt/d\psi</m>, whence
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch10-eq-152-8" number="yes">\rho = CP = OZ + CU = p + \frac{dt}{d\psi} = p + \frac{d^2p}{d\psi^2}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 115 -->
+        <figure xml:id="ch10-fig-115">
+            <caption/>
+            <image source="ch10-figure-115" width="60%">
+                <description>
+                    <p>A point O, from which perpendiculars OU and OU' are drawn to two lines PC and P'C that meet at C, upper left; P and P' lie close together on a curve at the right. OU' crosses PC at N. A perpendicular OZ is drawn from O to the tangent at P, meeting it at Z, so that OUPZ is a rectangle.</p>
+                </description>
+            </image>
+        </figure>
+        <p xml:id="ch10-art-152-3">
+            3<degree/>. With the notation of Arts. 110, 147<!-- XREF: ch7, Art. 110; ch9, Art. 147 --> we have
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch10-eq-152-9" number="yes">\frac{t}{r} = \cos\phi = \frac{dr}{ds}.</mrow>
+            </md>
+            Since
+            <md>
+                <mrow>\frac{ds}{d\psi} = \frac{ds}{dr}\frac{dr}{dp}\frac{dp}{d\psi} = t\frac{ds}{dr}\frac{dr}{dp},</mrow>
+            </md>
+            <!-- page 402 (PDF 422) -->
+            this gives
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch10-eq-152-10" number="yes">\rho = r\frac{dr}{dp},</mrow>
+            </md>
+            a form which is very convenient of application when the tangential-polar equation (Art. 143<!-- XREF: ch9, Art. 143 (tangential-polar equations) -->) is given.
+        </p>
+        <!-- Original: Art. 152, Ex. 2 -->
+        <example xml:id="ch10-ex-152-2">
+            <p>
+                In the parabola
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch10-eq-152-11" number="yes">r = p^2/a</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch10-eq-152-12" number="yes">\rho = r\frac{dr}{dp} = \frac{2p^3}{a^2} = \frac{2r^{\frac{3}{2}}}{a^{\frac{1}{2}}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 152, Ex. 3 -->
+        <example xml:id="ch10-ex-152-3">
+            <p>
+                In the central conics we have (Art. 143, Ex. 4<!-- XREF: ch9, Art. 143, Ex. 4 -->)
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch10-eq-152-13" number="yes">\frac{a^2b^2}{p^2} = b^2 \pm a^2 \mp r^2,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch10-eq-152-14" number="yes">\rho = \pm\frac{a^2b^2}{p^3}.</mrow>
+                </md>
+                Cf. <xref ref="ch10-ex-151-5" text="custom">Art. 151, Ex. 5</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 153 -->
+    <section xml:id="ch10-art-153">
+        <title>Newton's Method</title>
+        <p>
+            In another method of treating curvature, employed by Newton<!-- Original: footnote * --><fn xml:id="ch10-fn-402"><pubtitle>Principia</pubtitle>, lib. i., prop. vi., cor. 3.</fn>, a circle is described touching the given curve at <m>P</m>, and passing through a neighbouring point <m>Q</m> on it, and we investigate the limiting value of the radius of this circle when <m>Q</m> is taken infinitely near to <m>P</m>.
+        </p>
+        <!-- Original: Fig. 116 -->
+        <figure xml:id="ch10-fig-116">
+            <caption/>
+            <image source="ch10-figure-116" width="45%">
+                <description>
+                    <p>A circle with centre C touches a horizontal tangent line at P, its lowest point, where it also touches a curve; the diameter through P is drawn. The curve rises on the right and meets the circle again at Q. A vertical line through Q meets the tangent at T below and the circle again at Q' above.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 403 (PDF 423) -->
+        <p>
+            We can easily shew that in the limit the circle becomes identical with the <sq>circle of curvature</sq> at <m>P</m>, as defined in Art. <xref ref="ch10-art-150" text="custom">150</xref>. For if <m>C</m> be the centre, then, since <m>CP = CQ</m>, there will be some point (<m>P'</m>) on the curve, between <m>P</m> and <m>Q</m>, such that its distance from <m>C</m> is a maximum or minimum, and therefore<!-- Original: footnote * --><fn xml:id="ch10-fn-403">See Art. 55, Ex. 2.<!-- XREF: ch3, Art. 55, Ex. 2 --></fn> such that <m>CP'</m> is normal to the curve. In the limit <m>P'</m> approaches <m>P</m> indefinitely, and <m>C</m>, being the intersection of consecutive normals, will coincide with the <sq>centre of curvature</sq> (Art. <xref ref="ch10-art-150" text="custom">150</xref>).
+        </p>
+        <p>
+            Newton's method leads to a very simple formula for the radius of curvature. Let <m>Q'QT</m> be drawn perpendicular to the tangent at <m>P</m>, meeting the circle again in <m>Q'</m>, and the tangent in <m>T</m>. Since
+            <md>
+                <mrow>TP^2 = TQ \cdot TQ',</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-153-1" number="yes">2\rho = \lim TQ' = \lim\frac{TP^2}{TQ}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>Q'QT</m> be drawn at a definite inclination to the normal at <m>P</m>, instead of parallel to this normal, the limiting value of the same fraction gives the chord of curvature in the corresponding direction. It occasionally happens that the chord of curvature in some particular direction can be found with special facility; the radius of curvature can then be inferred by the <xref ref="ch10-eq-150-3" text="custom">formula (3) of Art. 150</xref>.
+        </p>
+        <!-- Original: Art. 153, Ex. 1 -->
+        <example xml:id="ch10-ex-153-1">
+            <p>
+                In the parabola, let <m>QR</m> be a chord drawn parallel to the tangent at <m>P</m>, to meet the diameter through <m>P</m> in <m>V</m>; see <xref ref="ch10-fig-117" text="custom">Fig. 117</xref>. We have, then, from the geometry of the curve,
+                <md>
+                    <mrow>QV^2 = 4SP \cdot PV,</mrow>
+                </md>
+                where <m>S</m> is the focus. Hence, for the chord of curvature (<m>q</m>) parallel to the axis,
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch10-eq-153-2" number="yes">q = \lim\frac{QV^2}{PV} = 4SP.</mrow>
+                </md>
+            </p>
+            <p>
+                If <m>\theta</m> be the angle which the normal at <m>P</m> makes with the axis, we have <m>\cos\theta = SZ/SP</m>, where <m>SZ</m> is the perpendicular from the focus on the tangent at <m>P</m>. Hence
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch10-eq-153-3" number="yes">\rho = \tfrac{1}{2}q\sec\theta = 2\frac{SP^2}{SZ} = 2\frac{SP^{\frac{3}{2}}}{SA^{\frac{1}{2}}},</mrow>
+                </md>
+                since <m>SZ^2 = SA \cdot SP</m>, <m>A</m> being the vertex.
+            </p>
+        </example>
+        <!-- page 404 (PDF 424) -->
+        <!-- Original: Fig. 117 -->
+        <figure xml:id="ch10-fig-117">
+            <caption/>
+            <image source="ch10-figure-117" width="45%">
+                <description>
+                    <p>A parabola opening to the right. From a point P on its upper half a horizontal diameter runs to the right. A chord QR, parallel to the tangent at P, joins Q on the upper branch to R on the lower and crosses the diameter at V.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Art. 153, Ex. 2 -->
+        <example xml:id="ch10-ex-153-2">
+            <p>
+                In the ellipse (or hyperbola), if <m>QR</m>, drawn parallel to the tangent at either extremity of the diameter <m>PCP'</m>, meet this diameter in <m>V</m>, we have
+                <md>
+                    <mrow>QV^2 : PV \cdot VP' = CD^2 : CP^2,</mrow>
+                </md>
+                where <m>CD</m> is the semi-diameter conjugate to <m>CP</m>. Hence, for the chord of curvature (<m>q</m>) through the centre,
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch10-eq-153-4" number="yes">q = \lim\frac{QV^2}{PV} = \lim\frac{CD^2}{CP^2} \cdot VP' = 2\frac{CD^2}{CP}.</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 118 -->
+            <figure xml:id="ch10-fig-118">
+                <caption/>
+                <image source="ch10-figure-118" width="70%">
+                    <description>
+                        <p>An ellipse with centre C. A diameter PCP' runs from P on the right to P' on the lower left. A chord QR parallel to the tangent at P crosses this diameter at V, near P. The semi-diameter CD, parallel to QR, runs from C up to D on the upper left of the ellipse.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- page 405 (PDF 425) -->
+            <p>
+                If <m>CZ</m> be the perpendicular from the centre on the tangent at <m>P</m>, and <m>\theta</m> the angle which <m>CP</m> makes with the normal, we have <m>\cos\theta = CZ/CP</m>, and therefore
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch10-eq-153-5" number="yes">\rho = \tfrac{1}{2}q\sec\theta = \frac{CD^2}{CZ},</mrow>
+                </md>
+                in agreement with <xref ref="ch10-eq-151-17" text="custom">Art. 151 (17)</xref>.
+            </p>
+            <p>
+                Again, if <m>\theta'</m> be the inclination of either focal distance to the normal at <m>P</m>, it is known that <m>\cos\theta' = CZ/CA</m>, where <m>A</m> is an extremity of the major axis. The chord of curvature (<m>q'</m>) through either focus is therefore given by
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch10-eq-153-6" number="yes">q' = 2\rho\cos\theta' = 2\frac{CD^2}{CA}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 153, Ex. 3 -->
+        <example xml:id="ch10-ex-153-3">
+            <p>
+                To find the radius of curvature (<m>\rho_0</m>) at the vertex of the cycloid
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch10-eq-153-7" number="yes">x = a(\theta + \sin\theta), \quad y = a(1 - \cos\theta).</mrow>
+                </md>
+                We have
+                <md>
+                    <mrow>\frac{x^2}{2y} = a(\theta + \sin\theta)^2 \div 4\sin^2\tfrac{1}{2}\theta = a\left(1 + \frac{\sin\theta}{\theta}\right)^2 \div \left(\frac{\sin\frac{1}{2}\theta}{\frac{1}{2}\theta}\right)^2,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch10-eq-153-8" number="yes">\rho_0 = \lim\nolimits_{\theta=0}\frac{x^2}{2y} = 4a.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            Newton's method, combined with the result of Art. 66, 2<degree/><!-- XREF: ch4, Art. 66, 2<degree/> -->, leads to a general formula for the chord of curvature parallel to the axis of <m>y</m>, and thence to the Cartesian expression for the radius of curvature. Denoting the chord in question by <m>q</m>, we have, in Fig. 43, p. 155<!-- XREF: page 155 (PDF 175), ch4, Fig. 43 -->,
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch10-eq-153-9" number="yes">\frac{1}{q} = \lim\frac{QV}{PV^2} = \lim\frac{QV}{AH^2} \cdot \cos^2\psi = \tfrac{1}{2}\phi''(a)\cos^2\psi,</mrow>
+            </md>
+            where <m>\psi</m> is the inclination of the tangent at <m>P</m> to the axis of <m>x</m>. Since
+            <md>
+                <mrow>q = 2\rho\cos\psi, \quad \tan\psi = \phi'(a),</mrow>
+            </md>
+            it follows that
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch10-eq-153-10" number="yes">\frac{1}{\rho} = \phi''(a)\cos^3\psi = \frac{\phi''(a)}{[1 + \{\phi'(a)\}^2]^{\frac{3}{2}}}.</mrow>
+            </md>
+            This is identical, except as to notation, with the <xref ref="ch10-eq-152-2" text="custom">formula (2) of Art. 152</xref>.
+        </p>
+    </section>
+
+    <!-- page 406 (PDF 426) -->
+    <!-- Original: Art. 154 -->
+    <section xml:id="ch10-art-154">
+        <title>Osculating Circle</title>
+        <p>
+            A slightly different way of treating the matter is based on the notion of the <sq>osculating circle.</sq> If <m>Q</m> and <m>R</m> be two neighbouring points of the curve, one on each side of <m>P</m>, we consider the limiting value of the radius of the circle <m>PQR</m>, when <m>Q</m> and <m>R</m> are taken infinitely close to <m>P</m>.
+        </p>
+        <p>
+            We can shew that if the curvature of the given curve be continuous at <m>P</m>, this circle coincides in the limit with the <sq>circle of curvature.</sq> For if <m>C</m> be the centre of the circle <m>PQR</m>, there will be a point <m>P'</m>, between <m>P</m> and <m>Q</m>, such that <m>CP'</m> is normal to the given curve, and a point <m>P''</m>, between <m>P</m> and <m>R</m>, such that <m>CP''</m> is normal to the curve. Let <m>P'C</m> and <m>P''C</m> meet the normal at <m>P</m> in the points <m>C'</m> and <m>C''</m>, respectively. Under the condition stated, <m>C'</m> and <m>C''</m> will ultimately coincide with the centre of curvature at <m>P</m>, and, since <m>CC' \lt C'C''</m>, <m>C</m> will <em>à fortiori</em> ultimately coincide with the same point.
+        </p>
+        <!-- Original: Fig. 119 -->
+        <figure xml:id="ch10-fig-119">
+            <caption/>
+            <image source="ch10-figure-119" width="60%">
+                <description>
+                    <p>A curve on the right, concave to the left, with points marked from top to bottom Q, P', P, P'', R. Lines drawn from P', P and P'' run up to the left. The line from P is the normal at P; the lines from P' and P'' cross each other at C and cut the normal at C' and C'' respectively.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Since, before the limit, the circle <m>PQR</m> crosses the given curve three times in the neighbourhood of <m>P</m>, it appears that the osculating circle will in general cross the curve at the point of contact. See <xref ref="ch10-fig-123" text="custom">Fig. 123, p. 422</xref>.
+        </p>
+        <!-- page 407 (PDF 427) -->
+        <!-- Original: Art. 154, Ex. (unnumbered) -->
+        <example xml:id="ch10-ex-154">
+            <p>
+                If in <xref ref="ch10-fig-117" text="custom">Fig. 117, p. 404</xref>, the circle <m>PQR</m> meet <m>PV</m> in <m>W</m>, we have <m>QV \cdot VR = PV \cdot VW</m>, and therefore <m>VW = 4SP</m>. Hence the chord of curvature parallel to the axis of the parabola is <m>4SP</m>.
+            </p>
+            <p>
+                A similar argument may be used to find the chord of curvature through the centre, in the case of the ellipse (<xref ref="ch10-fig-118" text="custom">Fig. 118, p. 404</xref>).
+            </p>
+        </example>
+        <p>
+            If in Fig. 42, p. 153<!-- XREF: page 153 (PDF 173), ch4, Fig. 42 -->, <m>QV</m> meet the circle through <m>P</m>, <m>Q</m>, <m>P'</m> again in <m>W</m>, we have
+            <md>
+                <mrow>VW = PV^2/QV,</mrow>
+            </md>
+            and therefore, for the chord of curvature of the curve <m>y = \phi(x)</m>, parallel to the axis of <m>y</m>,
+            <md>
+                <mrow>\frac{1}{q} = \lim\frac{QV}{PV^2} = \lim\frac{QV}{AH^2}\cos^2\psi = \tfrac{1}{2}\phi''(a)\cos^2\psi,</mrow>
+            </md>
+            as in <xref ref="ch10-eq-153-9" text="custom">Art. 153 (9)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Examples XLIV -->
+    <exercises xml:id="ch10-examples-xliv">
+        <title>Examples XLIV</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch10-xliv-1">
+            <p>
+                Prove that the circle is the only curve whose curvature is constant.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch10-xliv-2">
+            <p>
+                Prove that the intrinsic equation of an equiangular spiral is of the form
+                <md>
+                    <mrow>s = ae^{\psi\cot\alpha}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch10-xliv-3">
+            <p>
+                Prove that the intrinsic equation of the tractrix may be written
+                <md>
+                    <mrow>s = a\log\operatorname{cosec}\psi.</mrow>
+                </md>
+            </p>
+            <p>
+                Prove that in the tractrix the curvature varies as the normal.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch10-xliv-4">
+            <p>
+                By differentiation of the formulæ
+                <md>
+                    <mrow>\frac{dx}{ds} = \cos\psi, \quad \frac{dy}{ds} = \sin\psi,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{1}{\rho} = -\frac{d^2x}{ds^2} \Big/ \frac{dy}{ds} = \frac{d^2y}{ds^2} \Big/ \frac{dx}{ds},</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\frac{1}{\rho^2} = \left(\frac{d^2x}{ds^2}\right)^2 + \left(\frac{d^2y}{ds^2}\right)^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 408 (PDF 428) -->
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch10-xliv-5">
+            <p>
+                If a curve be defined by the equations
+                <md>
+                    <mrow>x = F(t), \quad y = f(t),</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{1}{\rho} = \frac{x'y'' - y'x''}{(x'^2 + y'^2)^{\frac{3}{2}}},</mrow>
+                </md>
+                where the accents denote differentiations with respect to <m>t</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch10-xliv-6">
+            <p>
+                Apply the preceding formula to the cases of the ellipse
+                <md>
+                    <mrow>x = a\cos\phi, \qquad y = b\sin\phi,</mrow>
+                </md>
+                and the hyperbola
+                <md>
+                    <mrow>x = a\cosh u, \qquad y = b\sinh u.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch10-xliv-7">
+            <p>
+                Prove that the curve whose intrinsic equation is
+                <md>
+                    <mrow>s = k\sin\psi</mrow>
+                </md>
+                is a cycloid. (Use the method of Art. 134 (3).<!-- XREF: ch9, Art. 134, equation (3) -->)
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch10-xliv-8">
+            <p>
+                Given that in the <sq>catenary of equal strength</sq>
+                <md>
+                    <mrow>\rho = k\sec\psi,</mrow>
+                </md>
+                where <m>\psi</m> is the inclination to the horizontal, prove that if the origin be at the lowest point
+                <md>
+                    <mrow>x = k\psi, \quad y = k\log\sec\psi,</mrow>
+                </md>
+                the axes of <m>x</m> and <m>y</m> being horizontal and vertical.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch10-xliv-9">
+            <p>
+                Given that the intrinsic equation of a curve is
+                <md>
+                    <mrow>s = k\sin^2\psi,</mrow>
+                </md>
+                deduce the Cartesian equation
+                <md>
+                    <mrow>x^{\frac{2}{3}} + y^{\frac{2}{3}} = (\tfrac{2}{3}k)^{\frac{2}{3}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch10-xliv-10">
+            <p>
+                If the coordinates <m>x</m>, <m>y</m> of a point on a curve be given functions of <m>t</m>, prove that
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = \frac{d^2s}{dt^2}\cos\psi - \frac{1}{\rho}\left(\frac{ds}{dt}\right)^2\sin\psi,</mrow>
+                    <mrow>\frac{d^2y}{dt^2} = \frac{d^2s}{dt^2}\sin\psi + \frac{1}{\rho}\left(\frac{ds}{dt}\right)^2\cos\psi,</mrow>
+                </md>
+                and give the kinematical interpretation of these results.
+            </p>
+            <p>
+                Hence shew that
+                <md>
+                    <mrow>\frac{1}{\rho^2} = \left\{\left(\frac{d^2x}{dt^2}\right)^2 + \left(\frac{d^2y}{dt^2}\right)^2 - \left(\frac{d^2s}{dt^2}\right)^2\right\} \div \left(\frac{ds}{dt}\right).</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 409 (PDF 429) -->
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch10-xliv-11">
+            <p>
+                Shew how to express the coordinates <m>x</m>, <m>y</m> of a point on a curve whose Cartesian equation is given in terms of the inclination (<m>\psi</m>) of the tangent, and prove that
+                <md>
+                    <mrow>\rho = \sqrt{\left\{\left(\frac{dx}{d\psi}\right)^2 + \left(\frac{dy}{d\psi}\right)^2\right\}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch10-xliv-12">
+            <p>
+                Prove that, in the astroid
+                <md>
+                    <mrow>x = a\cos^3\theta, \quad y = a\sin^3\theta,</mrow>
+                    <mrow>\psi = \pi - \theta,</mrow>
+                </md>
+                and thence shew that
+                <md>
+                    <mrow>\rho = 3a\sin\theta\cos\theta.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch10-xliv-13">
+            <p>
+                Prove from the Cartesian formula of <xref ref="ch10-eq-152-2" text="custom">Art. 152 (2)</xref> that in the rectangular hyperbola <m>xy = k^2</m>
+                <md>
+                    <mrow>\rho = \frac{(x^2 + y^2)^{\frac{3}{2}}}{2k^2}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch10-xliv-14">
+            <p>
+                Also that, in the ellipse
+                <md>
+                    <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1,</mrow>
+                    <mrow>\rho = \frac{(a^2 - e^2x^2)^{\frac{3}{2}}}{ab}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch10-xliv-15">
+            <p>
+                Also that, in the hyperbola
+                <md>
+                    <mrow>\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1,</mrow>
+                    <mrow>\rho = \frac{(e^2x^2 - a^2)^{\frac{3}{2}}}{ab}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch10-xliv-16">
+            <p>
+                Also that, in the parabola <m>y^2 = 4ax</m>,
+                <md>
+                    <mrow>\rho = \frac{2(a + x)^{\frac{3}{2}}}{a^{\frac{1}{2}}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch10-xliv-17">
+            <p>
+                Also that, in the semi-cubical parabola <m>ay^2 = x^3</m>,
+                <md>
+                    <mrow>\rho = \frac{(4a + 9x)^{\frac{3}{2}}x^{\frac{1}{2}}}{6a}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch10-xliv-18">
+            <p>
+                Also that, in the cubical parabola <m>a^2y = x^3</m>,
+                <md>
+                    <mrow>\rho = \frac{a^2}{6x}\left(1 + 9\frac{x^4}{a^4}\right)^{\frac{3}{2}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 410 (PDF 430) -->
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch10-xliv-19">
+            <p>
+                Also that, in the astroid
+                <md>
+                    <mrow>x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}},</mrow>
+                    <mrow>\rho = -3(axy)^{\frac{1}{3}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch10-xliv-20">
+            <p>
+                Shew by differentiating the expression
+                <md>
+                    <mrow>(x - \xi)^2 + (y - \eta)^2</mrow>
+                </md>
+                for the square of the distance of a variable point (<m>x</m>, <m>y</m>) of a curve from a fixed point (<m>\xi</m>, <m>\eta</m>) that when this distance is stationary the point (<m>x</m>, <m>y</m>) must be at the foot of a normal from (<m>\xi</m>, <m>\eta</m>) to the curve.
+            </p>
+            <p>
+                Also that the distance is then a minimum or maximum according as the point (<m>\xi</m>, <m>\eta</m>) is nearer to or further from the curve than the centre of curvature.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch10-xliv-21">
+            <p>
+                The curvature at any point of an ellipse is
+                <md>
+                    <mrow>\frac{a\cos\frac{1}{2}\phi}{rr'},</mrow>
+                </md>
+                when <m>r</m>, <m>r'</m> are the focal distances, and <m>\phi</m> is the angle between them.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch10-xliv-22">
+            <p>
+                In the rectangular hyperbola <m>r^2\cos 2\theta = a^2</m>,
+                <md>
+                    <mrow>\rho = r^3/a^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch10-xliv-23">
+            <p>
+                In the lemniscate <m>r^2 = a^2\cos 2\theta</m>,
+                <md>
+                    <mrow>\rho = a^2/3r.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch10-xliv-24">
+            <p>
+                In the curve <m>r^m = a^m\cos m\theta</m>,
+                <md>
+                    <mrow>\rho = \frac{r^2}{(m + 1)p} = \frac{a^m}{(m + 1)r^{m-1}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch10-xliv-25">
+            <p>
+                Apply the formula <m>\rho = r\,dr/dp</m> to find the radius of curvature at any point of an epicycloid. (See Ex. 25, p. 376.<!-- XREF: page 376 (PDF 396), ch9, Examples XLII, Ex. 25 -->)
+            </p>
+            <p>
+                Examine the case of the involute of a circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch10-xliv-26">
+            <p>
+                If the equation of a curve be given in the form <m>r = f(p)</m>, the chord of curvature through the pole is
+                <md>
+                    <mrow>2p\frac{dr}{dp}.</mrow>
+                </md>
+            </p>
+            <p>
+                Prove that the chord of curvature through the pole of a cardioid is <m>1\frac{1}{3}</m> times the radius vector.
+            </p>
+        </exercise>
+        <!-- page 411 (PDF 431) -->
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch10-xliv-27">
+            <p>
+                Prove that the chord of curvature, through the pole, at any point of the curve <m>r^m = a^m\cos m\theta</m> is <m>2r/(m + 1)</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 28 -->
+        <exercise xml:id="ch10-xliv-28">
+            <p>
+                Prove that the curvature of the pedal of a curve <m>r = f(p)</m> with respect to the origin is
+                <md>
+                    <mrow>\frac{2}{r} - \frac{p}{r^3}\rho,</mrow>
+                </md>
+                where <m>r</m>, <m>p</m>, <m>\rho</m> refer to the original curve.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 29 -->
+        <exercise xml:id="ch10-xliv-29">
+            <p>
+                Prove that the curvature at any point of the pedal of an ellipse of semi-axes <m>a</m>, <m>b</m> with respect to the centre is equal to
+                <md>
+                    <mrow>\frac{3}{r} - \frac{a^2 + b^2}{r^3},</mrow>
+                </md>
+                where <m>r</m> is the radius vector of the corresponding point of the ellipse.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 30 -->
+        <exercise xml:id="ch10-xliv-30">
+            <p>
+                Prove the formula
+                <md>
+                    <mrow>\frac{1}{\rho} = \left\{\frac{1}{r} - \frac{1}{r}\left(\frac{dr}{ds}\right)^2 - \frac{d^2r}{ds^2}\right\} \div \left\{1 - \left(\frac{dr}{ds}\right)^2\right\}^{\frac{1}{2}};</mrow>
+                </md>
+                and apply it to deduce the conclusions of <xref ref="ch10-xliv-20" text="custom">Ex. 20</xref>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 31 -->
+        <exercise xml:id="ch10-xliv-31">
+            <p>
+                Prove that in polar coordinates the condition for a stationary tangent is
+                <md>
+                    <mrow>\frac{d^2u}{d\theta^2} + u = 0,</mrow>
+                </md>
+                where <m>u = 1/r</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 32 -->
+        <exercise xml:id="ch10-xliv-32">
+            <p>
+                From the formula
+                <md>
+                    <mrow>\psi = \theta + \phi = \theta + \cot^{-1}\frac{1}{r}\frac{dr}{d\theta}</mrow>
+                </md>
+                deduce the formula for curvature in polar coordinates:
+                <md>
+                    <mrow>\frac{1}{\rho} = \left\{r^2 - r\frac{d^2r}{d\theta^2} + 2\left(\frac{dr}{d\theta}\right)^2\right\} \div \left\{r^2 + \left(\frac{dr}{d\theta}\right)^2\right\}^{\frac{3}{2}}</mrow>
+                    <mrow>= \left(\frac{d^2u}{d\theta^2} + u\right) \div \left\{1 + \left(\frac{1}{u}\frac{du}{d\theta}\right)^2\right\}^{\frac{3}{2}},</mrow>
+                </md>
+                where <m>u = 1/r</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 33 -->
+        <exercise xml:id="ch10-xliv-33">
+            <p>
+                With the same notation, prove that the chord of curvature through the origin is
+                <md>
+                    <mrow>2\left\{1 + \left(\frac{1}{u}\frac{du}{d\theta}\right)^2\right\} \div \left(\frac{d^2u}{d\theta^2} + u\right).</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 412 (PDF 432) -->
+        <!-- Original: Ex. 34 -->
+        <exercise xml:id="ch10-xliv-34">
+            <p>
+                The radius of curvature of the curve
+                <md>
+                    <mrow>ay^2 = (x - \alpha)(x - \beta)^2</mrow>
+                </md>
+                at the point (<m>\alpha</m>, <m>0</m>) is <m>(\alpha - \beta)^2/2a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 35 -->
+        <exercise xml:id="ch10-xliv-35">
+            <p>
+                Prove by Newton's method that the radius of curvature at the vertex of the catenary
+                <md>
+                    <mrow>y = a\cosh x/a</mrow>
+                </md>
+                is equal to <m>a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 36 -->
+        <exercise xml:id="ch10-xliv-36">
+            <p>
+                The radius of curvature of the curve
+                <md>
+                    <mrow>y^2 = a^2(a + x)/x</mrow>
+                </md>
+                at the point (<m>-a</m>, <m>0</m>) is <m>\frac{1}{2}a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 37 -->
+        <exercise xml:id="ch10-xliv-37">
+            <p>
+                The radius of curvature of the <sq>witch</sq>
+                <md>
+                    <mrow>y^2 = a^2(a - x)/x</mrow>
+                </md>
+                at its vertex is <m>\frac{1}{2}a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 38 -->
+        <exercise xml:id="ch10-xliv-38">
+            <p>
+                The radii of curvature of the trochoid
+                <md>
+                    <mrow>x = a\theta + k\sin\theta, \quad y = a - k\cos\theta</mrow>
+                </md>
+                at the points where it is nearest to and furthest from the base are
+                <md>
+                    <mrow>(a \pm k)^2/k.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 39 -->
+        <exercise xml:id="ch10-xliv-39">
+            <p>
+                Prove that in the meridian-curve (<m>r^2 = a^2\cos\theta</m>) of the <sq>solid of greatest attraction</sq> (see Ex. 18, p. 375<!-- XREF: page 375 (PDF 395), ch9, Examples XLII, Ex. 18 -->) the radii of curvature at the extremities of the axis are <m>\infty</m> and <m>\frac{2}{3}a</m>, respectively.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 40 -->
+        <exercise xml:id="ch10-xliv-40">
+            <p>
+                Prove that by Newton's method the radius of curvature at either vertex of the lemniscate <m>r^2 = a^2\cos 2\theta</m> is <m>\frac{1}{3}a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 41 -->
+        <exercise xml:id="ch10-xliv-41">
+            <p>
+                Apply Newton's method to shew that the radii of curvature of the epicyclic
+                <md>
+                    <mrow>x = a_1\cos n_1t + a_2\cos n_2t, \quad y = a_1\sin n_1t + a_2\sin n_2t,</mrow>
+                </md>
+                at the points nearest to and furthest from the centre, are
+                <md>
+                    <mrow>\frac{(n_1a_1 \pm n_2a_2)^2}{n_1{}^2a_1 \pm n_2{}^2a_2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Infer the condition that an epicyclic, at the points of nearest approach to the centre, should be concave to the centre (as in the case of the orbit of the Moon relative to the Sun).
+            </p>
+        </exercise>
+        <!-- page 413 (PDF 433) -->
+        <!-- Original: Ex. 42 -->
+        <exercise xml:id="ch10-xliv-42">
+            <p>
+                If a curve be referred to polar coordinates <m>r</m>, <m>\theta</m>, and if the pole be on the curve, and the initial line be the tangent at the pole, prove that the diameter of curvature at the pole <m>= \lim r/\theta</m>.
+            </p>
+            <p>
+                Find the radius of curvature at the pole of the curve
+                <md>
+                    <mrow>r = a\cos m\theta.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 43 -->
+        <exercise xml:id="ch10-xliv-43">
+            <p>
+                If <m>P</m> be a point of a curve where the curvature, but not the direction of the tangent, is discontinuous, and if <m>Q</m>, <m>R</m> be neighbouring points on opposite sides of <m>P</m>, prove that the curvature of the circle <m>PQR</m> is ultimately equal to
+                <md>
+                    <mrow>\frac{m_1}{\rho_1} + \frac{m_2}{\rho_2},</mrow>
+                </md>
+                where <m>\rho_1</m>, <m>\rho_2</m> are the radii of curvature of the given curve on the two sides of <m>P</m>, and <m>m_1</m>, <m>m_2</m> are the limiting values of the ratios <m>PQ/QR</m> and <m>PR/QR</m>, respectively.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 44 -->
+        <exercise xml:id="ch10-xliv-44">
+            <p>
+                The acute angle which a chord <m>PQ</m> of a curve makes with the tangent at <m>P</m>, when <m>Q</m> is taken infinitely close to <m>P</m>, is ultimately equal to <m>\frac{1}{2}\delta s/\rho</m>, where <m>\delta s</m> is the arc <m>PQ</m> and <m>\rho</m> is the radius of curvature at <m>P</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 45 -->
+        <exercise xml:id="ch10-xliv-45">
+            <p>
+                Prove that if the tangents at the extremities of an infinitely small arc <m>PQ</m> meet in <m>T</m>, then <m>TP</m> and <m>TQ</m> are ultimately in a ratio of equality.
+            </p>
+            <p>
+                Why does it not follow that the line joining <m>T</m> to the middle point of <m>PQ</m> will be ultimately perpendicular to <m>PQ</m>?
+            </p>
+        </exercise>
+        <!-- Original: Ex. 46 -->
+        <exercise xml:id="ch10-xliv-46">
+            <p>
+                Assuming that the radius of the circumcircle of a triangle <m>ABC</m> is equal to <m>\frac{1}{2}a/\sin A</m>, shew that it follows from <xref ref="ch10-xliv-44" text="custom">Ex. 44</xref> that the osculating circle coincides with the circle of curvature.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 47 -->
+        <exercise xml:id="ch10-xliv-47">
+            <p>
+                Prove that when the resultant force on a particle is in the direction of motion the tangent to the path is <sq>stationary.</sq>
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 155 -->
+    <section xml:id="ch10-art-155">
+        <title>Envelopes</title>
+        <p>
+            Suppose that we have a singly-infinite system, or family, of curves differing from one another only in the value assigned to some constant which enters into their specification. Two distinct curves of the system will in general intersect; and we consider here, more particularly, the limiting positions of the intersections when the change in
+            <!-- page 414 (PDF 434) -->
+            the constant (or <sq>parameter,</sq> of the system, as it is sometimes called), as we pass from one curve to the other, is infinitely small. On each curve we have then, in general, one or more points of <sq>ultimate intersection</sq> with the consecutive curve of the system. The locus of these points of ultimate intersection is called the <sq>envelope</sq> of the system.
+        </p>
+        <!-- Original: Art. 155, Ex. 1 -->
+        <example xml:id="ch10-ex-155-1">
+            <p>
+                A system of circles of given radius, having their centres on a given straight line. The parameter here is the coordinate of the centre.
+            </p>
+            <p>
+                If <m>C</m>, <m>C'</m> be the centres of two circles of the system, the line joining their intersections bisects <m>CC'</m> at right angles. Hence the points of ultimate intersection of any circle with the consecutive circle are the extremities of the diameter which is perpendicular to the line of centres. The envelope therefore consists of two straight lines parallel to the line of centres, at a distance equal to the given radius.
+            </p>
+            <!-- Original: Fig. 120 -->
+            <figure xml:id="ch10-fig-120">
+                <caption/>
+                <image source="ch10-figure-120" width="45%">
+                    <description>
+                        <p>A row of many equal, overlapping circles whose centres lie on a horizontal dashed line. Two horizontal straight lines, one above and one below, touch every circle: they are the envelope.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <!-- Original: Art. 155, Ex. 2 -->
+        <example xml:id="ch10-ex-155-2">
+            <p>
+                A straight line including, with the coordinate axes, a triangle of constant area (<m>k^2</m>).
+            </p>
+            <p>
+                If <m>AB</m>, <m>A'B'</m> be two positions of the line, intersecting in <m>P</m>, the triangles <m>APA'</m>, <m>BPB'</m> will be equal, whence
+                <md>
+                    <mrow>PA \cdot PA' = PB \cdot PB'.</mrow>
+                </md>
+                Hence, ultimately, when <m>AA'</m> is infinitely small, <m>P</m> will be the middle point of <m>AB</m>. If <m>x</m>, <m>y</m> be the coordinates of <m>P</m>, and <m>\omega</m> the inclination of the axes, we have, then, <m>OA = 2x</m>, <m>OB = 2y</m>, and therefore
+                <md>
+                    <mrow>2xy\sin\omega = k^2.</mrow>
+                </md>
+                The envelope is therefore a hyperbola having the coordinate axes as asymptotes. <xref ref="ch10-fig-121" text="custom">Fig. 121</xref> illustrates the case of <m>\omega = \frac{1}{2}\pi</m>.
+            </p>
+            <!-- page 415 (PDF 435) -->
+            <!-- Original: Fig. 121 -->
+            <figure xml:id="ch10-fig-121">
+                <caption/>
+                <image source="ch10-figure-121" width="65%">
+                    <description>
+                        <p>Rectangular axes OX and OY. Several straight lines join points of OY to points of OX, each cutting off a triangle of the same area with the axes; two of them are AB and A'B', which cross at P. The lines envelope a hyperbola-like curve with the axes as asymptotes.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+    </section>
+
+    <!-- Original: Art. 156 -->
+    <section xml:id="ch10-art-156">
+        <title>General Method of finding Envelopes</title>
+        <p>
+            The equation of any curve of the system being
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-156-1" number="yes">\phi(x, y, \alpha) = 0,</mrow>
+            </md>
+            where <m>\alpha</m> is the parameter, then at the intersection with another curve
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-156-2" number="yes">\phi(x, y, \alpha') = 0,</mrow>
+            </md>
+            we have, evidently,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-156-3" number="yes">\frac{\phi(x, y, \alpha') - \phi(x, y, \alpha)}{\alpha' - \alpha} = 0.</mrow>
+            </md>
+            When the variation <m>\alpha' - \alpha</m> of the parameter is infinitely small, this last equation takes the form
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-156-4" number="yes">\frac{\partial}{\partial\alpha}\phi(x, y, \alpha) = 0,</mrow>
+            </md>
+            where <m>\partial/\partial\alpha</m> is the symbol of partial differentiation with respect to <m>\alpha</m>. See Art. 45<!-- XREF: ch2, Art. 45 (partial derivatives) -->.
+        </p>
+        <p>
+            The coordinates of the point, or points, of ultimate intersection are determined by <xref ref="ch10-eq-156-1" text="custom">(1)</xref> and <xref ref="ch10-eq-156-4" text="custom">(4)</xref> as simultaneous equations, and the locus of the ultimate intersections is to be found by elimination of <m>\alpha</m> between these equations.
+        </p>
+        <!-- page 416 (PDF 436) -->
+        <!-- Original: Art. 156, Ex. 1 -->
+        <example xml:id="ch10-ex-156-1">
+            <p>
+                The circles considered in <xref ref="ch10-ex-155-1" text="custom">Art. 155, Ex. 1</xref> may be represented by
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch10-eq-156-5" number="yes">(x - \alpha)^2 + y^2 = a^2.</mrow>
+                </md>
+                Differentiating with respect to <m>\alpha</m>, we find
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch10-eq-156-6" number="yes">x - \alpha = 0.</mrow>
+                </md>
+                Eliminating <m>\alpha</m> between <xref ref="ch10-eq-156-5" text="custom">(5)</xref> and <xref ref="ch10-eq-156-6" text="custom">(6)</xref> we get
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch10-eq-156-7" number="yes">y = \pm a,</mrow>
+                </md>
+                the envelope required.
+            </p>
+        </example>
+        <!-- Original: Art. 156, Ex. 2 -->
+        <example xml:id="ch10-ex-156-2">
+            <p>
+                If a particle be projected from the origin at an elevation <m>\theta</m>, with the velocity <sq>due to</sq> a height <m>h</m>, the equation of the parabolic path is
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch10-eq-156-8" number="yes">y = x\tan\theta - \tfrac{1}{4}\frac{x^2}{h}\sec^2\theta,</mrow>
+                </md>
+                where the axes of <m>x</m>, <m>y</m> are respectively horizontal and vertical. Writing <m>\alpha</m> for <m>\tan\theta</m>, we get
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch10-eq-156-9" number="yes">y = \alpha x - \tfrac{1}{4}\frac{x^2}{h}(1 + \alpha^2).</mrow>
+                </md>
+            </p>
+            <p>
+                To find the envelope of the paths for different elevations, and therefore for different values of <m>\alpha</m>, we differentiate <xref ref="ch10-eq-156-9" text="custom">(9)</xref> with respect to <m>\alpha</m>, and find
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch10-eq-156-10" number="yes">x - \tfrac{1}{2}\frac{\alpha x^2}{h} = 0.</mrow>
+                </md>
+                This is satisfied either by <m>x = 0</m>, or by <m>\alpha x = 2h</m>. The former makes <m>y = 0</m>, and shews that the origin is part of the locus, as is otherwise obvious. The alternative result leads, on elimination of <m>\alpha</m>, to
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch10-eq-156-11" number="yes">x^2 = 4h(h - y),</mrow>
+                </md>
+                a parabola having its axis vertical, its focus at the origin, and its vertex at an altitude <m>h</m><!-- Original: footnote * --><fn xml:id="ch10-fn-416">This problem is interesting historically as being the first instance in which the envelope of a family of <em>curved</em> lines was obtained (Bernoulli). The general method of finding envelopes appears to be due to Leibnitz.</fn>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 157 -->
+    <section xml:id="ch10-art-157">
+        <title>Algebraical Method</title>
+        <p>
+            If in the equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-157-1" number="yes">\phi(x, y, \alpha) = 0,</mrow>
+            </md>
+            <m>\phi</m> be a rational integral function of <m>\alpha</m>, the rule of the preceding Art. may be investigated otherwise as follows.
+        </p>
+        <!-- page 417 (PDF 437) -->
+        <p>
+            If we assign any particular values to <m>x</m>, <m>y</m>, the equation determines <m>\alpha</m>, that is, it determines what curves of the system pass through the given point (<m>x</m>, <m>y</m>). If the equation be of the <m>n</m>th degree in <m>\alpha</m>, the number of these curves (real or imaginary) will be <m>n</m>, and these <m>n</m> curves will in general be distinct. But if the point in question be at the intersection of two consecutive curves, two of the values of <m>\alpha</m> will be coincident. Now it was shewn in Art. 49<!-- XREF: ch3, Art. 49 --> that the condition for a double root of the equation in <m>\alpha</m> is
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-157-2" number="yes">\frac{\partial}{\partial\alpha}\phi(x, y, \alpha) = 0.</mrow>
+            </md>
+            The ultimate intersections are therefore determined as before by <xref ref="ch10-eq-157-1" text="custom">(1)</xref> and <xref ref="ch10-eq-157-2" text="custom">(2)</xref> as simultaneous equations, and the envelope by elimination of <m>\alpha</m> between them.
+        </p>
+        <p>
+            If the equation <xref ref="ch10-eq-157-1" text="custom">(1)</xref> be of the <em>first</em> degree in <m>\alpha</m>, only one curve of the system passes through any assigned point, and there is of course no envelope.
+        </p>
+        <p>
+            Examples of this are furnished by the parallel lines
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-157-3" number="yes">lx + my = \alpha,</mrow>
+            </md>
+            and by the concentric circles
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-157-4" number="yes">x^2 + y^2 = \alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            If <xref ref="ch10-eq-157-1" text="custom">(1)</xref> be a <em>quadratic</em> in <m>\alpha</m>, say
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-157-5" number="yes">P\alpha^2 + 2Q\alpha + R = 0,</mrow>
+            </md>
+            where <m>P</m>, <m>Q</m>, <m>R</m> are given functions of <m>x</m> and <m>y</m>, the condition for equal roots is
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch10-eq-157-6" number="yes">PR = Q^2.</mrow>
+            </md>
+            This is therefore the equation of the envelope.
+        </p>
+        <!-- Original: Art. 157, Ex. 1 -->
+        <example xml:id="ch10-ex-157-1">
+            <p>
+                If the straight line
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch10-eq-157-7" number="yes">\frac{x}{\alpha} + \frac{y}{\beta} = 1</mrow>
+                </md>
+                include with the coordinate axes a triangle of constant area <m>k^2</m>, we have
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch10-eq-157-8" number="yes">\alpha\beta\sin\omega = 2k^2,</mrow>
+                </md>
+                <!-- page 418 (PDF 438) -->
+                where <m>\omega</m> is the inclination of the axes. Hence, eliminating <m>\beta</m>, the equation of the variable line is found to be
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch10-eq-157-9" number="yes">\alpha^2y\sin\omega - 2\alpha k^2 + 2k^2x = 0.</mrow>
+                </md>
+                Expressing that this quadratic in <m>\alpha</m> has equal roots, we find for the envelope
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch10-eq-157-10" number="yes">2xy\sin\omega = k^2,</mrow>
+                </md>
+                as in <xref ref="ch10-ex-155-2" text="custom">Art. 155, Ex. 2</xref>.
+            </p>
+        </example>
+        <!-- Original: Art. 157, Ex. 2 -->
+        <example xml:id="ch10-ex-157-2">
+            <p>
+                One leg of a right angle passes through a fixed point, and the vertex describes a fixed straight line; to find the envelope of the other leg.
+            </p>
+            <p>
+                If the fixed straight line be the axis of <m>y</m>, and the fixed point be at (<m>a</m>, <m>0</m>), the equation of the second leg is easily seen to be
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch10-eq-157-11" number="yes">y = mx + \frac{a}{m},</mrow>
+                </md>
+                where <m>m</m> is the tangent of the inclination to the axis of <m>x</m>. Writing the equation in the form
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch10-eq-157-12" number="yes">m^2x - my + a = 0,</mrow>
+                </md>
+                we see that the envelope is the parabola
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch10-eq-157-13" number="yes">y^2 = 4ax.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 158 -->
+    <section xml:id="ch10-art-158">
+        <title>Contact-Property of Envelopes</title>
+        <p>
+            The examples already given will have prepared the student for the following theorem:
+        </p>
+        <!-- Original: unnumbered theorem, printed as a paragraph without heading, p. 418 -->
+        <theorem xml:id="ch10-thm-158">
+            <statement>
+                <p>
+                    The envelope of a system of curves touches (in general) at each of its points the corresponding curve of the system.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The equations
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-158-1" number="yes">\phi(x, y, \alpha) = 0,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-158-2" number="yes">\frac{\partial}{\partial\alpha}\phi(x, y, \alpha) = 0,</mrow>
+            </md>
+            determine <m>x</m>, <m>y</m> as functions of <m>\alpha</m>, say
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-158-3" number="yes">x = F(\alpha), \quad y = f(\alpha),</mrow>
+            </md>
+            and the latter pair of equations define the envelope. If we substitute from <xref ref="ch10-eq-158-3" text="custom">(3)</xref> on the left-hand side of <xref ref="ch10-eq-158-1" text="custom">(1)</xref> we obtain a
+            <!-- page 419 (PDF 439) -->
+            function of <m>\alpha</m> which must vanish identically, and the result of differentiating this function with respect to <m>\alpha</m> must also be zero. Hence, by the rule of Art. 62, 1<degree/><!-- XREF: ch3, Art. 62, 1° -->, we must have
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-158-4" number="yes">\frac{\partial\phi}{\partial x}\frac{dx}{d\alpha} + \frac{\partial\phi}{\partial y}\frac{dy}{d\alpha} + \frac{\partial\phi}{\partial\alpha}\frac{d\alpha}{d\alpha} = 0,</mrow>
+            </md>
+            which reduces, in virtue of <xref ref="ch10-eq-158-2" text="custom">(2)</xref>, to
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-158-5" number="yes">\frac{\partial\phi}{\partial x}\frac{dx}{d\alpha} + \frac{\partial\phi}{\partial y}\frac{dy}{d\alpha} = 0,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch10-eq-158-6" number="yes">\frac{\dfrac{dy}{d\alpha}}{\dfrac{dx}{d\alpha}} = -\frac{\dfrac{\partial\phi}{\partial x}}{\dfrac{\partial\phi}{\partial y}}.</mrow>
+            </md>
+            Now, by Art. 54<!-- XREF: ch3, Art. 54 -->, the left-hand side of this equality is the value of <m>dy/dx</m> for the envelope; and the right-hand side is, by Art. 62 (10)<!-- XREF: ch3, Art. 62, equation (10) -->, the value of <m>dy/dx</m> for the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref>. Hence at the point of ultimate intersection the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref> and the envelope have a common tangent line.
+        </p>
+        <p>
+            The geometrical basis of the theorem may be indicated as follows:
+        </p>
+        <p>
+            Let the figure represent portions of two curves of the system, corresponding to values <m>\alpha_0</m>, <m>\alpha_1</m> of the parameter <m>\alpha</m>, and intersecting in <m>P</m>. Let <m>P_0</m> and <m>P_1</m> be the corresponding points on the envelope; viz. <m>P_0</m> is the limiting position of <m>P</m> when, <m>\alpha_0</m> being fixed, <m>\alpha_1</m> is taken infinitely nearly equal to <m>\alpha_0</m>;
+            <!-- page 420 (PDF 440) -->
+            and <m>P_1</m> is the limiting position of <m>P</m> when, <m>\alpha_1</m> being fixed, <m>\alpha_0</m> is taken infinitely nearly equal to <m>\alpha_1</m>. Since these variations of <m>\alpha</m> are in opposite senses, and since the coordinates of <m>P</m> are as a rule symmetric functions of <m>\alpha_0</m>, <m>\alpha_1</m>, the corresponding displacements of <m>P</m>, viz. <m>PP_0</m> and <m>PP_1</m>, will in general, when <m>|\alpha_1 - \alpha_0|</m> is very small, be in nearly opposite directions, and <m>P_0PP_1</m> will be a very obtuse-angled triangle. Hence, ultimately, when <m>|\alpha_1 - \alpha_0|</m> is infinitely small, the chords <m>P_0P_1</m> and <m>P_0P</m> will coincide in direction; <ie/> the tangent to the envelope is identical with the tangent to the variable curve.
+        </p>
+        <!-- page 419 (PDF 439): Fig. 122 stands between "parameter α," and "and intersecting in P." -->
+        <!-- Original: Fig. 122 -->
+        <figure xml:id="ch10-fig-122">
+            <caption/>
+            <image source="ch10-figure-122" width="55%">
+                <description>
+                    <p>Two curves, labelled α₀ and α₁ at their left ends, both rising to the right and crossing at P. A point P₀ is marked on the curve α₀ to the left of P, and a point P₁ on the curve α₁ to the right of P.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The foregoing investigations break down in certain cases. As regards the analytical proof, it is plain that no inference can be drawn from <xref ref="ch10-eq-158-5" text="custom">(5)</xref> whenever at the point in question we have
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch10-eq-158-7" number="yes">\frac{\partial\phi}{\partial x} = 0, \quad \frac{\partial\phi}{\partial y} = 0,</mrow>
+            </md>
+            simultaneously; <ie/> when the value of <m>dy/dx</m> for the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref> is not uniquely determinate. This peculiarity occurs at a <sq>singular point,</sq> whether it be of the nature of a node, a cusp, or an isolated point (see Art. 133<!-- XREF: ch9, Art. 133 -->). It appears that the locus of the singular points of the given family, when such a locus exists, is included in the result of eliminating <m>\alpha</m> between <xref ref="ch10-eq-158-1" text="custom">(1)</xref> and <xref ref="ch10-eq-158-2" text="custom">(2)</xref>, but this locus does not in general <sq>touch</sq> the given curves, in any proper sense of the word. The full investigation of this matter is beyond our limits<!-- Original: footnote * --><fn xml:id="ch10-fn-420">It is usually given in books on Differential Equations, under the head of <sq>Singular Solutions.</sq></fn>, but a simple example may be given. Consider the family
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch10-eq-158-8" number="yes">a(y - \alpha)^2 = x^2(x + b).</mrow>
+            </md>
+            It appears from Art. 133<!-- XREF: ch9, Art. 133 --> that there is a node, a cusp, or an isolated point at (<m>0</m>, <m>\alpha</m>), according as <m>b</m> is positive, zero, or negative. The process for finding the envelope gives <m>y - \alpha = 0</m> and therefore
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch10-eq-158-9" number="yes">x^2(x + b) = 0.</mrow>
+            </md>
+            The line <m>x = 0</m> gives the locus of the singular points, and does not touch the original curves; the line <m>x = -b</m> on the other hand does so (unless <m>b = 0</m>).
+        </p>
+        <p>
+            In the geometrical view of the matter it was assumed that there is no other intersection of the curves <m>\alpha_0</m>, <m>\alpha_1</m> in the immediate neighbourhood of <m>P</m>. In the case of a node we have usually <em>two</em>
+            <!-- page 421 (PDF 441) -->
+            adjacent intersections, whose <m>x</m>-coordinates (for instance) are of the forms <m>f(\alpha_0, \alpha_1)</m> and <m>f(\alpha_1, \alpha_0)</m>, respectively; but <m>f(\alpha_0, \alpha_1)</m> is not a symmetric function of <m>\alpha_0</m>, <m>\alpha_1</m>. The argument does not therefore apply to the node-locus. Again, in the case of a cusp the displacement of the point <m>P</m> in <xref ref="ch10-fig-122" text="custom">Fig. 122</xref>, due to an infinitesimal variation of <m>\alpha_0</m> or <m>\alpha_1</m>, is found not to be of the first order; and the points <m>P_0</m>, <m>P_1</m> are as a rule on the <em>same</em> side of <m>P</m>. In the neighbourhood of an isolated point there is no real intersection of consecutive curves.
+        </p>
+    </section>
+
+    <!-- Original: Art. 159 -->
+    <section xml:id="ch10-art-159">
+        <title>Evolutes</title>
+        <p>
+            The <sq>evolute</sq> of a curve is the locus of its centre of curvature. Since the centre of curvature is (Art. <xref ref="ch10-art-150" text="custom">150</xref>) the intersection of two consecutive normals, the evolute is also the envelope of the normals to the given curve. Hence the normals to the original curve are tangents to the evolute<!-- Original: footnote * --><fn xml:id="ch10-fn-421">It being evident that the exceptional cases noted at the end of Art. <xref ref="ch10-art-158" text="custom">158</xref> cannot present themselves in the envelope of a straight line.</fn>.
+        </p>
+        <!-- Original: Art. 159, Ex. 1 -->
+        <example xml:id="ch10-ex-159-1">
+            <p>
+                In the parabola
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch10-eq-159-1" number="yes">y^2 = 4ax,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch10-eq-159-2" number="yes">x = a\cot^2\psi, \quad y = 2a\cot\psi,</mrow>
+                </md>
+                and (by <xref ref="ch10-ex-151-4" text="custom">Art. 151, Ex. 4</xref>)
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch10-eq-159-3" number="yes">\rho = -2a/\sin^3\psi.</mrow>
+                </md>
+                The coordinates of the centre of curvature are therefore
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch10-eq-159-4" number="yes">\left.\begin{array}{l} \xi = x - \rho\sin\psi = 3x + 2a, \\ \eta = y + \rho\cos\psi = -y^3/4a^2 \end{array}\right\}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\eta^2 = y^6/16a^4 = 4x^3/a = \tfrac{4}{27}(\xi - 2a)^3/a.</mrow>
+                </md>
+                The evolute is therefore the semi-cubical parabola
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch10-eq-159-5" number="yes">ay^2 = \tfrac{4}{27}(x - 2a)^3.</mrow>
+                </md>
+            </p>
+            <p>
+                Otherwise: it is shewn in books on Conics that the equation of the normal is of the form
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch10-eq-159-6" number="yes">y = m(x - 2a) - am^3.</mrow>
+                </md>
+                To find the envelope of this we differentiate partially with respect to <m>m</m>, and obtain
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch10-eq-159-7" number="yes">x - 2a = 3am^2, \quad y = 2am^3.</mrow>
+                </md>
+                The elimination of <m>m</m> leads again to the result <xref ref="ch10-eq-159-5" text="custom">(5)</xref>.
+            </p>
+            <p>
+                The curve is shewn in <xref ref="ch10-fig-123" text="custom">Fig. 123</xref>.
+            </p>
+        </example>
+        <!-- page 422 (PDF 442) -->
+        <!-- Original: Fig. 123 -->
+        <figure xml:id="ch10-fig-123">
+            <caption/>
+            <image source="ch10-figure-123" width="65%">
+                <description>
+                    <p>A parabola with vertex A, focus S and axis AX, opening to the right. Its evolute, a semi-cubical parabola, has its cusp on the axis to the right of S, with one branch above and one below the axis. The normal at a point P of the upper half of the parabola touches the lower branch of the evolute at C. A dashed circle, the circle of curvature at P, touches the parabola at P and crosses it there.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Art. 159, Ex. 2 -->
+        <example xml:id="ch10-ex-159-2">
+            <p>
+                The normal at any point of the ellipse
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch10-eq-159-8" number="yes">x = a\cos\phi, \quad y = b\sin\phi</mrow>
+                </md>
+                is
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch10-eq-159-9" number="yes">\frac{ax}{\cos\phi} - \frac{by}{\sin\phi} = a^2 - b^2.</mrow>
+                </md>
+                Differentiating with respect to <m>\phi</m> we find
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch10-eq-159-10" number="yes">\frac{ax}{\cos^3\phi} = -\frac{by}{\sin^3\phi}, \quad = \lambda, \text{ say}.</mrow>
+                </md>
+                Substituting in <xref ref="ch10-eq-159-9" text="custom">(9)</xref>, we have
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch10-eq-159-11" number="yes">\lambda = a^2 - b^2.</mrow>
+                </md>
+                Hence the coordinates of the centre of curvature are
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch10-eq-159-12" number="yes">x = \frac{a^2 - b^2}{a}\cos^3\phi, \quad y = -\frac{a^2 - b^2}{b}\sin^3\phi;</mrow>
+                </md>
+                and the evolute is
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch10-eq-159-13" number="yes">(ax)^{\frac{2}{3}} + (by)^{\frac{2}{3}} = (a^2 - b^2)^{\frac{2}{3}}.</mrow>
+                </md>
+                <!-- page 423 (PDF 443) -->
+                This curve, which may be obtained by homogeneous strain from the astroid, is shewn in <xref ref="ch10-fig-124" text="custom">Fig. 124</xref>.
+            </p>
+            <!-- Original: Fig. 124 -->
+            <figure xml:id="ch10-fig-124">
+                <caption/>
+                <image source="ch10-figure-124" width="70%">
+                    <description>
+                        <p>An ellipse with centre O, major axis A'A and minor axis BB'. Inside it lies the evolute, a four-cusped curve like a stretched astroid, with cusps E and E' on the major axis and F and F' on the minor axis. The normal at a point P of the ellipse touches the evolute at C, between E and F.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                The centres of curvature at the points <m>A</m>, <m>B</m>, <m>A'</m>, <m>B'</m> are <m>E</m>, <m>F</m>, <m>E'</m>, <m>F'</m>, respectively.
+            </p>
+        </example>
+        <!-- Original: Art. 159, Ex. 3 -->
+        <example xml:id="ch10-ex-159-3">
+            <p>
+                To find the evolute of a cycloid.
+            </p>
+            <p>
+                At any point <m>P</m> on the cycloid <m>APB</m> (<xref ref="ch10-fig-125" text="custom">Fig. 125</xref>), we have, by <xref ref="ch10-ex-151-2" text="custom">Art. 151, Ex. 2</xref>,
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch10-eq-159-14" number="yes">\rho = 2PI.</mrow>
+                </md>
+                Let the axis <m>AB</m> be produced to <m>D'</m>, so that <m>BD' = AB</m>; and produce <m>TI</m> to meet a parallel to <m>BI</m>, drawn through <m>D'</m>, in <m>I'</m>. If a circle be described on <m>II'</m> as diameter, and <m>PI</m> be produced to meet the circumference in <m>P'</m>, we have <m>P'I = PI</m>, so that <m>P'</m> is the centre of curvature of the cycloid at <m>P</m>. And since the arc <m>P'I'</m> is equal to the arc <m>TP</m>, and therefore to <m>BI</m> or <m>D'I'</m>, the locus of <m>P'</m> is evidently the cycloid generated by the circle <m>IP'I'</m>, supposed to roll on the under side of <m>D'I'</m>, the tracing point starting from <m>D'</m>. That is, the evolute is a cycloid equal to the original cycloid, and having a cusp at <m>D'</m>.
+            </p>
+            <p>
+                It appears, further, from Art. 136 (4)<!-- XREF: ch9, Art. 136, equation (4) -->, that the cycloidal arc <m>P'D</m> is equal to <m>2IP'</m>, or <m>P'P</m>. Hence
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch10-eq-159-15" number="yes">\text{arc } D'P' + P'P = \text{const.}</mrow>
+                </md>
+                <!-- page 424 (PDF 444) -->
+                The lower cycloid in <xref ref="ch10-fig-125" text="custom">Fig. 125</xref> is therefore an <sq>involute</sq> (Art. <xref ref="ch10-art-161" text="custom">161</xref>) of the upper one<!-- Original: footnote * --><fn xml:id="ch10-fn-424">This example is interesting historically in connection with the theory of the cycloidal pendulum. The results are due to Huyghens (1673).</fn>.
+            </p>
+            <!-- Original: Fig. 125 -->
+            <figure xml:id="ch10-fig-125">
+                <caption/>
+                <image source="ch10-figure-125" width="60%">
+                    <description>
+                        <p>A tall rectangle whose left side runs from D' at the top through B to A at the bottom; a horizontal line BD crosses it half-way up, D on the right side. A vertical line runs down the middle from I' at the top through I on BD to T at the bottom. Two equal circles touch at I on BD, one above with top point I' on the top side D'I', one below with lowest point T on the bottom side AT. The lower cycloid runs from A up to D through a point P on the lower circle; the upper cycloid, its evolute, runs from the cusp D' down to D through a point P' on the upper circle. The straight line P'IP passes through I.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <p>
+            It may be noted that whenever a curve is defined by a relation between <m>p</m> and <m>\psi</m>, say
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch10-eq-159-16" number="yes">p = f(\psi),</mrow>
+            </md>
+            the evolute is given by
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch10-eq-159-17" number="yes">p = f'(\psi),</mrow>
+            </md>
+            provided that in <xref ref="ch10-eq-159-17" text="custom">(17)</xref> the origin of <m>\psi</m> be supposed moved forwards through a right angle. This is seen at once on reference to <xref ref="ch10-fig-115" text="custom">Fig. 115, p. 401</xref>, since <m>OU</m>, the perpendicular from the origin on the tangent to the evolute, is equal to <m>PZ</m>, or <m>dp/d\psi</m>, when the symbols refer to the original curve.
+        </p>
+        <!-- page 425 (PDF 445) -->
+        <!-- Original: Art. 159, Ex. 4 -->
+        <example xml:id="ch10-ex-159-4">
+            <p>
+                To find the evolute of an epi- or hypo-cycloid.
+            </p>
+            <p>
+                If in Fig. 86, p. 351<!-- XREF: page 351 (PDF 371), ch9, Fig. 86 (epicycloid) -->, a perpendicular <m>p</m> be drawn from <m>O</m> to <m>TP</m>, the tangent to the epicycloid at <m>P</m>, we have
+                <md>
+                    <mrow>p = OT\cos PIO = (a + 2b)\cos\tfrac{1}{2}\phi,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch10-eq-159-18" number="yes">p = (a + 2b)\cos\frac{a}{a + 2b}\psi.</mrow>
+                </md>
+                If the origin of <m>\psi</m> correspond to a cusp instead of to a vertex, the cosine of the angle must be replaced by the sine.
+            </p>
+            <p>
+                Hence, for the evolute, we have
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch10-eq-159-19" number="yes">p = -a\sin\frac{a}{a + 2b}\psi,</mrow>
+                </md>
+                which can be brought to the same form as <xref ref="ch10-eq-159-18" text="custom">(18)</xref> by an adjustment of the origin of <m>\psi</m>. The evolute is therefore a similar epicycloid in which the dimensions are reduced in the ratio <m>a/(a + 2b)</m>.
+            </p>
+            <p>
+                For a hypocycloid we have merely to change the sign of <m>b</m><!-- Original: footnote * --><fn xml:id="ch10-fn-425">It appears on examination that the equation <m>p = c\cos m\psi</m>, or <m>p = c\sin m\psi</m>, represents an epi- or a hypo-cycloid according as <m>m \lessgtr 1</m>, provided we include the pericycloids among the epicycloids, in accordance with the definition of Art. 137<!-- XREF: ch9, Art. 137 -->. The pedal of an epi- or a hypo-cycloid with respect to its centre is therefore an epicyclic of the special type referred to in Art. 139, Ex. 2<!-- XREF: ch9, Art. 139, Ex. 2 -->. Thus Fig. 97<!-- XREF: ch9, Fig. 97 --> represents the pedal of a four-cusped epicycloid, and Fig. 99<!-- XREF: ch9, Fig. 99 --> that of a four-cusped hypocycloid.</fn>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 160 -->
+    <section xml:id="ch10-art-160">
+        <title>Arc of an Evolute</title>
+        <!-- Original: unnumbered theorem, printed as a paragraph without heading, p. 425 -->
+        <theorem xml:id="ch10-thm-160">
+            <statement>
+                <p>
+                    The difference of the radii of curvature at any two points of a curve is equal to the arc between the corresponding points of the evolute.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove this, let the normals at two neighbouring points <m>P_0</m>, <m>P_1</m> of the curve meet in <m>C</m>; and let <m>C_0</m>, <m>C_1</m> be the corresponding centres of curvature. As in Art. <xref ref="ch10-art-158" text="custom">158</xref>, <m>C_1CC_0</m> is in general an obtuse-angled triangle; and when <m>P_0</m>, <m>P_1</m> are taken infinitely close to one another, <m>C_1C + CC_0</m> is ultimately in a ratio of equality to <m>C_1C_0</m>. Also, since the triangle <m>P_1CP_0</m> has the angles at <m>P_0</m> and <m>P_1</m> infinitely nearly equal to right angles, the difference between <m>CP_1</m> and <m>CP_0</m> is ultimately
+            <!-- page 426 (PDF 446) -->
+            of the <em>second order</em> of small quantities. Hence, neglecting this difference, we have
+            <md>
+                <mrow>C_1P_1 - C_0P_0 = C_1C + CC_0 = C_1C_0.</mrow>
+            </md>
+            It follows that if <m>\rho</m> be the radius of curvature of the original curve, and <m>\sigma</m> the arc of the evolute, we have <m>\delta\rho = \delta\sigma</m>, ultimately, or
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-160-1" number="yes">\frac{d\rho}{d\sigma} = 1.</mrow>
+            </md>
+            Hence, integrating,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-160-2" number="yes">\rho = \sigma + C,</mrow>
+            </md>
+            where <m>C</m> is an arbitrary constant depending on the origin of measurement of <m>\sigma</m>.
+        </p>
+        <!-- Original: Fig. 126 (on p. 426, between "neglecting" and "this difference") -->
+        <figure xml:id="ch10-fig-126">
+            <caption/>
+            <image source="ch10-figure-126" width="60%">
+                <description>
+                    <p>An arc of a curve on the right with two neighbouring points P₀ and P₁. The normal at P₀ runs horizontally to the left through C₀; the normal at P₁ runs up to the left through C₁. The two normals cross at C, between C₁ and C₀.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Otherwise: by differentiation of the equations
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-160-3" number="yes">\xi = x - \rho\sin\psi, \quad \eta = y + \rho\cos\psi</mrow>
+            </md>
+            of Art. <xref ref="ch10-eq-150-4" text="custom">150</xref>, we find, since
+            <md>
+                <mrow>dx/ds = \cos\psi, \quad dy/ds = \sin\psi, \quad d\psi/ds = 1/\rho,</mrow>
+            </md>
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-160-4" number="yes">\frac{d\xi}{ds} = -\frac{d\rho}{ds}\sin\psi, \quad \frac{d\eta}{ds} = \frac{d\rho}{ds}\cos\psi.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-160-5" number="yes">\frac{d\eta}{d\xi} = -\cot\psi,</mrow>
+            </md>
+            which shews that the tangent to the evolute is normal to the original curve, and
+            <md>
+                <!-- Original: (5) [sic: the page numbers this line (5) as well] -->
+                <mrow xml:id="ch10-eq-160-5b" number="yes">\frac{d\sigma}{ds} = \sqrt{\left\{\left(\frac{d\xi}{ds}\right)^2 + \left(\frac{d\eta}{ds}\right)^2\right\}} = \frac{d\rho}{ds},</mrow>
+            </md>
+            which gives on integration the result <xref ref="ch10-eq-160-2" text="custom">(2)</xref>.
+        </p>
+        <!-- page 427 (PDF 447) -->
+        <p>
+            For the case of the cycloid, this property has been already obtained in <xref ref="ch10-eq-159-15" text="custom">Art. 159 (15)</xref>.
+        </p>
+        <!-- Original: Art. 160, Ex. (unnumbered) -->
+        <example xml:id="ch10-ex-160">
+            <p>
+                The radii of curvature of an ellipse of semi-axes <m>a</m>, <m>b</m>, at the extremities of these axes, are <m>b^2/a</m> and <m>a^2/b</m>, respectively. Hence the length of any one of the four portions into which the evolute is divided (see <xref ref="ch10-fig-124" text="custom">Fig. 124</xref>) by its cusps is
+                <md>
+                    <mrow>a^2/b - b^2/a \quad\text{or}\quad (a^3 - b^3)/ab.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 161 -->
+    <section xml:id="ch10-art-161">
+        <title>Involutes, and Parallel Curves</title>
+        <p>
+            If a curve <m>A</m> be the evolute of a curve <m>B</m>, then <m>B</m> is said to be an <sq>involute</sq> of <m>A</m>.
+        </p>
+        <p>
+            We say <em>an</em> involute because any given curve has an infinity of involutes. To obtain an involute we take any fixed point <m>O</m> on the curve, and along the tangent at a variable point <m>P</m> measure off a length <m>PQ</m> in the direction <em>from</em> <m>O</m>, so that
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-161-1" number="yes">\text{arc } OP + PQ = \text{const.}</mrow>
+            </md>
+            It is easily shewn, by an inversion of the argument of Art. <xref ref="ch10-art-160" text="custom">160</xref>, that the tangents to the given curve are normals to the locus of <m>Q</m>, so that this locus fulfils the above definition of an involute. And, by varying the <sq>constant,</sq> we obtain a series of involutes of the same curve.
+        </p>
+        <p>
+            As a concrete example we may imagine a string to be wound on a material arc of the given shape, being attached to a fixed point on it. The curve traced out by <em>any</em> point on the free portion of the string will be an involute. This is in fact the origin of the term.
+        </p>
+        <!-- Original: Art. 161, Ex. 1 -->
+        <example xml:id="ch10-ex-161-1">
+            <p>
+                The tractrix is an involute of the catenary; see Art. 134<!-- XREF: ch9, Art. 134 (catenary and tractrix) -->.
+            </p>
+        </example>
+        <!-- Original: Art. 161, Ex. 2 -->
+        <example xml:id="ch10-ex-161-2">
+            <p>
+                In an involute of a circle of radius <m>a</m> we have, evidently,
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch10-eq-161-2" number="yes">\frac{ds}{d\psi} = \rho = a\psi,</mrow>
+                </md>
+                if the origin of <m>\psi</m> be properly chosen. Hence, integrating,
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch10-eq-161-3" number="yes">s = \tfrac{1}{2}a\psi^2,</mrow>
+                </md>
+                no additive constant being required, if <m>s</m> be measured from the cusp (<m>\psi = 0</m>).
+            </p>
+            <!-- page 428 (PDF 448) -->
+            <p>
+                In this particular case (of the circle) it is evident that all the involutes are identically equal. It is therefore customary to speak of <em>the</em> involute of a circle. The curve is shewn in <xref ref="ch10-fig-127" text="custom">Fig. 127</xref>.
+            </p>
+            <!-- Original: Fig. 127 -->
+            <figure xml:id="ch10-fig-127">
+                <caption/>
+                <image source="ch10-figure-127" width="65%">
+                    <description>
+                        <p>A small circle, and the involute of the circle starting from a cusp on its right-hand side: two symmetric branches leave the cusp, one going up and one going down, and spiral outwards round the circle, crossing each other on the far left. A tangent to the circle is drawn from its upper left to a point of the upper branch.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <p>
+            If a constant length be measured along the normal to a given curve, from the curve, the locus of the point thus determined is called a <sq>parallel</sq> to the given curve.
+        </p>
+        <p>
+            If <m>CP</m>, <m>CP'</m> be two consecutive normals to the given curve, and <m>Q</m>, <m>Q'</m> the corresponding points of a parallel curve, we have
+            <md>
+                <mrow>PQ = P'Q'.</mrow>
+            </md>
+            Since the difference between <m>CP</m> and <m>CP'</m> is of the second
+            <!-- page 429 (PDF 449) -->
+            order of small quantities, it follows that the same holds of the difference between <m>CQ</m> and <m>CQ'</m>, and thence that the angles at <m>Q</m> and <m>Q'</m> in the triangle <m>CQQ'</m> are ultimately right angles. Hence <m>CQ</m>, <m>CQ'</m> are normals to the parallel curve.
+        </p>
+        <!-- Original: Fig. 128 (on p. 428, between "to the given" and "curve, and Q, Q'") -->
+        <figure xml:id="ch10-fig-128">
+            <caption/>
+            <image source="ch10-figure-128" width="50%">
+                <description>
+                    <p>Two straight lines from a point C on the left, CPQ nearly horizontal and CP'Q' slightly above it. Short arcs join P to P' and Q to Q', pieces of the given curve and of a parallel curve.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Hence two parallel curves have the same normals, and therefore the same evolute; in other words, parallel curves are involutes of the same curve.
+        </p>
+        <p>
+            Conversely, it is evident that the various involutes of any curve form a system of parallel curves.
+        </p>
+    </section>
+
+    <!-- Original: Examples XLV -->
+    <exercises xml:id="ch10-examples-xlv">
+        <title>Examples XLV</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch10-xlv-1">
+            <p>
+                The envelope of the parabolas
+                <md>
+                    <mrow>y^2 = 4\alpha(x - \alpha),</mrow>
+                </md>
+                where <m>\alpha</m> is the parameter, is a pair of straight lines.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch10-xlv-2">
+            <p>
+                The envelope of the parabolas
+                <md>
+                    <mrow>ay^2 = \alpha^2(x - \alpha),</mrow>
+                </md>
+                where <m>\alpha</m> is the parameter, is the curve
+                <md>
+                    <mrow>ay^2 = \tfrac{4}{27}x^3.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch10-xlv-3">
+            <p>
+                Circles are described on the radii vectores of a curve as diameters; prove geometrically that their envelope is the pedal of the given curve with respect to the origin.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch10-xlv-4">
+            <p>
+                Find the envelope of the circles described on the focal radii of a conic as diameters.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch10-xlv-5">
+            <p>
+                Chords of a circle are drawn through a fixed point on the circumference; prove that the envelope of the circles described on these chords as diameters is a cardioid.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch10-xlv-6">
+            <p>
+                The envelope of the circles described on the central radii of a rectangular hyperbola as diameters is a lemniscate of Bernoulli.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch10-xlv-7">
+            <p>
+                Prove that the envelope of the curves
+                <md>
+                    <mrow>P\cos\alpha + Q\sin\alpha = R,</mrow>
+                </md>
+                where <m>P</m>, <m>Q</m>, <m>R</m> are given functions of <m>x</m>, <m>y</m>, and <m>\alpha</m> is a variable parameter, is
+                <md>
+                    <mrow>P^2 + Q^2 = R^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 430 (PDF 450) -->
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch10-xlv-8">
+            <p>
+                Find the envelope of the circles
+                <md>
+                    <mrow>x^2 + y^2 - 2ax\cos\alpha - 2ay\sin\alpha = c^2,</mrow>
+                </md>
+                and interpret the result.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch10-xlv-9">
+            <p>
+                A system of ellipses of constant area have the same centre and their axes coincident in direction; prove that the envelope consists of two conjugate rectangular hyperbolas.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch10-xlv-10">
+            <p>
+                A straight line moves so that the product of the perpendiculars on it from the fixed points (<m>\pm c</m>, <m>0</m>) is constant (<m>= b^2</m>); prove that the envelope is the ellipse
+                <md>
+                    <mrow>\frac{x^2}{b^2 + c^2} + \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                or the hyperbola
+                <md>
+                    <mrow>\frac{x^2}{c^2 - b^2} - \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                according as the two perpendiculars are on the same or on opposite sides of the variable line.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch10-xlv-11">
+            <p>
+                Circles are described on the double ordinates of the parabola <m>y^2 = 4ax</m> as diameters; prove that the envelope is the parabola
+                <md>
+                    <mrow>y^2 = 4a(x + a).</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch10-xlv-12">
+            <p>
+                Circles are described on the double ordinates of the ellipse
+                <md>
+                    <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</mrow>
+                </md>
+                as diameters: prove that the envelope is the ellipse
+                <md>
+                    <mrow>\frac{x^2}{a^2 + b^2} + \frac{y^2}{b^2} = 1.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch10-xlv-13">
+            <p>
+                A straight line moves so that the sum of the squares of the perpendiculars on it from the fixed points (<m>\pm c</m>, <m>0</m>) is constant (<m>= 2k^2</m>); prove that the envelope is the conic
+                <md>
+                    <mrow>\frac{x^2}{k^2 - c^2} + \frac{y^2}{k^2} = 1,</mrow>
+                </md>
+                and examine the various cases.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch10-xlv-14">
+            <p>
+                A straight line moves so that the difference of the squares of the perpendiculars on it from two fixed points is constant; prove that the envelope is a parabola.
+            </p>
+        </exercise>
+        <!-- page 431 (PDF 451) -->
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch10-xlv-15">
+            <p>
+                Find the envelope of the ellipses
+                <md>
+                    <mrow>x = a\sin(\theta - \alpha), \quad y = b\cos\theta,</mrow>
+                </md>
+                where <m>\alpha</m> is the parameter.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch10-xlv-16">
+            <p>
+                The envelope of the catenaries
+                <md>
+                    <mrow>y = c\cosh x/c,</mrow>
+                </md>
+                where <m>c</m> is the variable parameter, consists of two straight lines.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch10-xlv-17">
+            <p>
+                The envelope of the ellipses
+                <md>
+                    <mrow>\frac{x^2}{\alpha^2} + \frac{y^2}{\beta^2} = 1,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>\alpha + \beta = k,</mrow>
+                </md>
+                is the <sq>astroid</sq>
+                <md>
+                    <mrow>x^{\frac{2}{3}} + y^{\frac{2}{3}} = k^{\frac{2}{3}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch10-xlv-18">
+            <p>
+                The envelope of the straight line which makes on the coordinate axes intercepts whose sum is <m>k</m> is the parabola
+                <md>
+                    <mrow>\sqrt{x} + \sqrt{y} = \sqrt{k}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch10-xlv-19">
+            <p>
+                From any point on the ellipse
+                <md>
+                    <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</mrow>
+                </md>
+                perpendiculars are drawn to the coordinate axes; prove that the envelope of the straight line joining the feet of these perpendiculars is the curve
+                <md>
+                    <mrow>\left(\frac{x}{a}\right)^{\frac{2}{3}} + \left(\frac{y}{b}\right)^{\frac{2}{3}} = 1.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch10-xlv-20">
+            <p>
+                Find the locus of ultimate intersections of the curves
+                <md>
+                    <mrow>ay^2 = x(x + \alpha)^2,</mrow>
+                </md>
+                where <m>\alpha</m> is the parameter; and examine the result.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch10-xlv-21">
+            <p>
+                If a circle of constant radius has its centre on a given curve, the envelope of the circle consists of two parallel curves.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch10-xlv-22">
+            <p>
+                If a circle of given radius touch a given curve, its envelope consists of two parallel curves.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch10-xlv-23">
+            <p>
+                If the equation of a curve be given in the form
+                <md>
+                    <mrow>r^2 = f(p),</mrow>
+                </md>
+                that of any parallel curve is of the form
+                <md>
+                    <mrow>r^2 = f(p - c) + 2cp - c^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 432 (PDF 452) -->
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch10-xlv-24">
+            <p>
+                Prove that the problem of negative pedals (Art. 147<!-- XREF: ch9, Art. 147 (pedal curves) -->) is equivalent to finding the envelope of the straight line
+                <md>
+                    <mrow>x\cos\psi + y\sin\psi = p,</mrow>
+                </md>
+                where <m>p</m> is a given function of the parameter <m>\psi</m>.
+            </p>
+            <p>
+                Verify that this leads to the formulæ (12) of Art. 147<!-- XREF: ch9, Art. 147, equations (12) -->.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch10-xlv-25">
+            <p>
+                Shew that the negative pedal of the parabola
+                <md>
+                    <mrow>y^2 = 4ax</mrow>
+                </md>
+                with respect to the vertex is the curve
+                <md>
+                    <mrow>ay^2 = \tfrac{1}{27}(x - 4a)^3.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch10-xlv-26">
+            <p>
+                Prove by the method of envelopes that the negative pedal of a circle is an ellipse or hyperbola according as the pole is inside or outside the circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch10-xlv-27">
+            <p>
+                Prove geometrically that the radius of curvature at any point of an equiangular spiral subtends a right angle at the pole.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 28 -->
+        <exercise xml:id="ch10-xlv-28">
+            <p>
+                The evolute of an equiangular spiral is an equiangular spiral of the same angle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 29 -->
+        <exercise xml:id="ch10-xlv-29">
+            <p>
+                The coordinates of the centre of curvature at any point of the curve
+                <md>
+                    <mrow>ay^2 = x^3</mrow>
+                </md>
+                are
+                <md>
+                    <mrow>\xi = -x - \tfrac{9}{2}\frac{x^2}{a}, \quad \eta = 4y + \tfrac{4}{3}\frac{ay}{x}.</mrow>
+                </md>
+            </p>
+            <p>
+                Shew that near the origin the evolute has the form of the parabola
+                <md>
+                    <mrow>y^2 = -\tfrac{16}{9}ax.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 30 -->
+        <exercise xml:id="ch10-xlv-30">
+            <p>
+                Shew that if a curve has a point of inflexion the evolute has an asymptote.
+            </p>
+            <p>
+                Shew that the part of the evolute of the curve
+                <md>
+                    <mrow>a^2y = x^3</mrow>
+                </md>
+                which corresponds to the part of the curve near the origin may be represented approximately by the hyperbola
+                <md>
+                    <mrow>xy = \tfrac{1}{12}a^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 31 -->
+        <exercise xml:id="ch10-xlv-31">
+            <p>
+                The evolute of the hyperbola
+                <md>
+                    <mrow>x = a\cosh u, \quad y = b\sinh u</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>(ax)^{\frac{2}{3}} - (by)^{\frac{2}{3}} = (a^2 + b^2)^{\frac{2}{3}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 433 (PDF 453) -->
+        <!-- Original: Ex. 32 -->
+        <exercise xml:id="ch10-xlv-32">
+            <p>
+                If rays emanating from a point <m>O</m> be reflected at any given curve, the reflected rays are all normal to a curve which is similar to the pedal of the given curve with respect to <m>O</m>, but of double the dimensions.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 33 -->
+        <exercise xml:id="ch10-xlv-33">
+            <p>
+                Hence shew that the caustic by reflection at a circle will be the evolute of a limaçon; and that in the particular case where the luminous point is on the circumference of the given circle the caustic is a cardioid.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 34 -->
+        <exercise xml:id="ch10-xlv-34">
+            <p>
+                Prove that the caustic by reflection at any curve is the evolute of the envelope of a system of circles described with the various points of the curve as centres, and all passing through the luminous point.
+            </p>
+            <p>
+                What is the corresponding theorem for the case of refraction?
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 162 -->
+    <section xml:id="ch10-art-162">
+        <title>Displacement of a Figure in its own Plane. Centre of Rotation</title>
+        <p>
+            Suppose that we have two plane figures, each of invariable form, and that a curve fixed in one rolls without sliding on a curve fixed in the other. Any point of either figure will then describe a curve relatively to the other; a curve so described is called a <sq>roulette.</sq>
+        </p>
+        <p>
+            The cases where the rolling curves are circles have been considered in Arts. 136<ndash/>138<!-- XREF: ch9, Arts. 136-138 (cycloid, epicycloids, special cases) -->.
+        </p>
+        <p>
+            The general theory of roulettes is of some importance in Geometry and in Kinematics, owing to the fact that any continuous motion whatever of a figure in its own plane may be regarded as consisting in the rolling of a certain curve fixed relatively to the figure on a certain curve fixed in space. This theorem will be proved in Art. <xref ref="ch10-art-167" text="custom">167</xref>; but it is necessary, as a preliminary, to recall one or two propositions of elementary Kinematics, which are, moreover, of independent interest.
+        </p>
+        <p>
+            In the first place, any displacement whatever of a figure in its own plane is equivalent to a rotation about some finite or infinitely distant point.
+        </p>
+        <p>
+            If <m>A</m>, <m>B</m> be any two points of the figure in its first position, and <m>A'</m>, <m>B'</m> the same points in the second position, the new position <m>P'</m> of any third point originally at <m>P</m> is found by constructing the triangle <m>A'P'B'</m> congruent with
+            <!-- page 434 (PDF 454) -->
+            <m>APB</m>. Hence the positions of <em>two</em> points are sufficient to determine the position of the moveable figure.
+        </p>
+        <p>
+            Now, considering any point whatever of the figure, let <m>P</m> be its initial and <m>Q</m> its final position; and let <m>R</m> be the final position of that point of the figure which was originally at <m>Q</m>. Since <m>PQ</m> and <m>QR</m> are two positions of the same line, they are equal. Hence if <m>I</m> be the centre of the circle <m>PQR</m>, the triangles <m>PIR</m>, <m>QIR</m> are congruent; that is, <m>I</m> represents the same point in the two positions. The displacement is therefore equivalent to a rotation about <m>I</m>. This point is called the <sq>centre of rotation.</sq>
+        </p>
+        <!-- Original: Fig. 129 (between "let R be the" and "final position") -->
+        <figure xml:id="ch10-fig-129">
+            <caption/>
+            <image source="ch10-figure-129" width="50%">
+                <description>
+                    <p>Three points P, Q, R on a circular arc, joined by the equal chords PQ and QR, and the centre I of the arc below, joined to P, Q and R.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            It may happen that <m>PQ</m>, <m>QR</m> are in a straight line. The displacement is then equivalent to a <em>translation</em> of the figure, without rotation; or, we may say, the centre of rotation is at infinity.
+        </p>
+    </section>
+
+    <!-- Original: Art. 163 -->
+    <section xml:id="ch10-art-163">
+        <title>Instantaneous Centre</title>
+        <p>
+            Next considering any continuous motion of a plane figure in its own plane, let us fix our attention on two consecutive positions. The figure may be brought from the first of these to the second by a rotation about the proper centre. The limiting position of this point, when the two positions are taken infinitely close to one another, is called the <sq>instantaneous centre.</sq>
+        </p>
+        <p>
+            If <m>P</m>, <m>P'</m> be consecutive positions of any the same point of the figure, and <m>\delta\theta</m> the corresponding angle of rotation,
+            <!-- page 435 (PDF 455) -->
+            the centre of rotation (<m>I</m>) is on the line bisecting <m>PP'</m> at right angles, and the angle <m>PIP'</m> is equal to <m>\delta\theta</m>. Hence, ultimately, the infinitesimal displacement of any point <m>P</m> at a finite distance from <m>I</m> is at right angles to <m>IP</m> and equal to <m>IP \cdot \delta\theta</m>.
+        </p>
+        <p>
+            If we introduce the consideration of time, and denote by <m>\delta t</m> the interval that elapses between the two positions, the limiting value of <m>\delta\theta/\delta t</m>, viz. <m>d\theta/dt</m>, is called the <sq>angular velocity</sq> of the figure. The velocity of that point of the figure which coincides with the instantaneous centre <m>I</m> is zero, that of any other point <m>P</m> is at right angles to <m>IP</m>, and equal to <m>IP \cdot d\theta/dt</m>.
+        </p>
+        <p>
+            The fact that in any motion of a plane figure (of invariable form) the normals to the paths of the various points all pass through the instantaneous centre is often useful in geometrical questions. If we know the directions of infinitesimal displacement of two points of the figure, the instantaneous centre is determined as the intersection of the normals at these points to the respective directions. We can thence assign the directions, and relative magnitudes, of the displacements of all other points.
+        </p>
+        <!-- Original: Art. 163, Ex. 1 -->
+        <example xml:id="ch10-ex-163-1">
+            <p>
+                The extremities of a straight line <m>AB</m> of constant length describe two straight lines <m>OX</m>, <m>OY</m> at right angles to one another.
+            </p>
+            <p>
+                It is known that any point <m>P</m> of the line describes an ellipse whose principal axes are along <m>OX</m>, <m>OY</m><!-- Original: footnote * --><fn xml:id="ch10-fn-435">Viz. if <m>BP = a</m>, <m>AP = b</m>, <m>\angle OAB = \phi</m>, the coordinates of <m>P</m> are <m>x = a\cos\phi</m>, <m>y = b\sin\phi</m>.</fn>. The above theorem now gives us a construction for the normal to this ellipse at <m>P</m>; viz. if we draw <m>AI</m>, <m>BI</m> perpendicular to <m>OX</m>, <m>OY</m>, respectively, <m>I</m> is the instantaneous centre, and <m>IP</m> the required normal.
+            </p>
+            <!-- Original: Fig. 130 (set beside the text of Ex. 1) -->
+            <figure xml:id="ch10-fig-130">
+                <caption/>
+                <image source="ch10-figure-130" width="50%">
+                    <description>
+                        <p>Rectangular axes OX and OY. A rod AB has A on OX and B on OY; lines from A perpendicular to OX and from B perpendicular to OY meet at I, completing the rectangle OAIB. A point P on AB traces a quarter of an ellipse from OY round to OX, and the line IP is drawn as the normal to the ellipse at P.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <!-- page 436 (PDF 456) -->
+        <!-- Original: Art. 163, Ex. 2 -->
+        <example xml:id="ch10-ex-163-2">
+            <p>
+                An arm <m>OQ</m> revolves about one extremity <m>O</m>; a bar <m>QP</m> is hinged to it at <m>Q</m>; and <m>P</m> is constrained to move in a straight line passing through <m>O</m>. It is required to find the relations between the velocities of the points <m>P</m> and <m>Q</m>. This arrangement is that of the crank and connecting rod of a steam-engine with a <em>fixed</em> cylinder.
+            </p>
+            <p>
+                The instantaneous centre <m>I</m> is at the intersection of <m>OQ</m> produced with the perpendicular to the fixed straight line at <m>P</m>.
+            </p>
+            <!-- Original: Fig. 131 -->
+            <figure xml:id="ch10-fig-131">
+                <caption/>
+                <image source="ch10-figure-131" width="85%">
+                    <description>
+                        <p>A circle with centre O, the path of the crank-pin Q. A horizontal line through O carries the point P to the right. The crank OQ is produced beyond Q to meet at I the vertical line through P. The connecting rod PQ is produced to meet at R the vertical diameter through O.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Hence the velocity of <m>P</m> is to that of <m>Q</m> as <m>IP</m> to <m>IQ</m>. Let <m>PQ</m>, produced if necessary, meet the perpendicular through <m>O</m> to the line of motion of <m>P</m> in the point <m>R</m>. Then if <m>\omega</m> be the angular velocity of <m>OQ</m>,
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch10-eq-163-1" number="yes">\text{velocity of } P = \omega \cdot OQ \times \frac{IP}{IQ} = \omega \cdot OQ \times \frac{OR}{OQ} = \omega \cdot OR.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 163, Ex. 3 -->
+        <example xml:id="ch10-ex-163-3">
+            <p>
+                In an engine with an <em>oscillating</em> cylinder, the piston rod, being connected directly with the crank <m>OQ</m>, has its direction always passing through a fixed point <m>C</m> (on the pivot line of the cylinder).
+            </p>
+            <p>
+                The instantaneous axis is now at the intersection of <m>OQ</m> produced with the perpendicular to the piston rod at <m>C</m>. Hence, if <m>ON</m> be the perpendicular from <m>O</m> on <m>CQ</m>, produced if necessary, the velocity of the point of the rod which coincides with <m>C</m> is
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch10-eq-163-2" number="yes">\omega \cdot OQ \times \frac{IC}{IQ} = \omega \cdot OQ \times \frac{ON}{OQ} = \omega \cdot ON.</mrow>
+                </md>
+            </p>
+            <!-- page 437 (PDF 457) -->
+            <!-- Original: Fig. 132 -->
+            <figure xml:id="ch10-fig-132">
+                <caption/>
+                <image source="ch10-figure-132" width="85%">
+                    <description>
+                        <p>A circle with centre O, the path of the crank-pin Q. A horizontal line runs from O to the fixed pivot C on the right. The piston rod runs from Q through C and beyond. The crank OQ is produced to meet at I the perpendicular to the rod at C. From O a perpendicular ON is drawn to the rod produced backwards beyond Q.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <p>
+            Again, considering any line (straight or curved) in the moving figure, it is evident that the point or points of ultimate intersection of this line with a consecutive position are the feet of the normals drawn to it from the instantaneous centre. For any other point of the line is moving in a direction making a finite angle with it.
+        </p>
+        <!-- Original: Art. 163, Ex. 4 -->
+        <example xml:id="ch10-ex-163-4">
+            <p>
+                Thus in the case of a line <m>AB</m> of constant length moving (as in <xref ref="ch10-ex-163-1" text="custom">Art. 163, Ex. 1</xref>) with its extremities on the axes
+                <!-- page 438 (PDF 458) -->
+                of coordinates, the point of ultimate intersection with a consecutive position is at the foot <m>Z</m> of the perpendicular from the instantaneous centre <m>I</m>. Now if
+                <md>
+                    <mrow>AB = k, \quad \angle OAB = \phi,</mrow>
+                </md>
+                the coordinates of <m>Z</m> are given by
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch10-eq-163-3" number="yes">\left.\begin{array}{l} x = BZ\cos\phi = BI\cos^2\phi = k\cos^3\phi, \\ y = AZ\sin\phi = AI\sin^2\phi = k\sin^3\phi \end{array}\right\}</mrow>
+                </md>
+                and the envelope of <m>AB</m> is therefore the astroid
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch10-eq-163-4" number="yes">x^{\frac{2}{3}} + y^{\frac{2}{3}} = k^{\frac{2}{3}};</mrow>
+                </md>
+                see <xref ref="ch10-fig-134" text="custom">Fig. 134</xref>. Cf. Art. 138, Ex. 4<!-- XREF: ch9, Art. 138, Ex. 4 -->.
+            </p>
+            <!-- page 437 (PDF 457): Fig. 133 stands after "with its extremities on the axes" -->
+            <!-- Original: Fig. 133 -->
+            <figure xml:id="ch10-fig-133">
+                <caption/>
+                <image source="ch10-figure-133" width="40%">
+                    <description>
+                        <p>Rectangular axes OX and OY. A rod AB has A on OX and B on OY; with the instantaneous centre I it completes the rectangle OAIB. The perpendicular IZ is drawn from I to AB, meeting it at Z.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 134 -->
+            <figure xml:id="ch10-fig-134">
+                <caption/>
+                <image source="ch10-figure-134" width="60%">
+                    <description>
+                        <p>Rectangular axes OX and OY with many straight segments of equal length, each running from a point of OY to a point of OX. Together they envelope a concave curve, one quarter of an astroid, running from a point high on OY down to a point far out on OX.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+    </section>
+
+    <!-- Original: Art. 164 -->
+    <section xml:id="ch10-art-164">
+        <title>Application to Rolling Curves</title>
+        <!-- Original: unnumbered theorem, printed as a paragraph without heading, p. 438 -->
+        <theorem xml:id="ch10-thm-164">
+            <statement>
+                <p>
+                    When one plane curve rolls upon another, which is regarded as fixed, the instantaneous centre is at the point of contact.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We will suppose, in the figure, that it is the <em>lower</em> curve
+            <!-- page 439 (PDF 459) -->
+            which is fixed. Let <m>A</m> be the point of contact, and let equal infinitely small arcs <m>AP</m>, <m>AP'</m> (<m>= \delta s</m>, say) be measured off along the two curves. Let the normals at <m>P</m> and <m>P'</m> meet the common normal at <m>A</m> in the points <m>O</m> and <m>O'</m>. Then ultimately we have
+            <md>
+                <mrow>OA = R, \quad O'A = R',</mrow>
+            </md>
+            where <m>R</m>, <m>R'</m> are the radii of curvature of the two curves at <m>A</m>. After an infinitely small displacement, <m>P'O'</m> will come into the same straight line with <m>OP</m>, the two curves being then in contact at <m>P</m>. Hence the angle (<m>\delta\theta</m>) through which the rolling curve will turn, being equal to the acute angle between <m>OP</m> and <m>P'O'</m>, is equal to the sum of the angles at <m>O</m> and <m>O'</m>, so that
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-164-1" number="yes">\delta\theta = \frac{\delta s}{R} + \frac{\delta s}{R'},</mrow>
+            </md>
+            ultimately. Again, the chords <m>AP</m>, <m>AP'</m> are ultimately equal, and they include an infinitely small angle at <m>A</m>. Hence the distance <m>PP'</m> is ultimately of the <em>second order</em> in <m>\delta s</m>. It follows that when <m>\delta s</m> is indefinitely diminished the limiting position of the centre of rotation (<m>I</m>) coincides with <m>A</m>, for if it were at a finite distance from this point, the displacement of <m>P'</m>, being equal to <m>IP' \cdot \delta\theta</m>, by Art. <xref ref="ch10-art-163" text="custom">163</xref>, would be of the <em>first</em> order in <m>\delta s</m>.
+        </p>
+        <!-- Original: Fig. 135 (set beside the text) -->
+        <figure xml:id="ch10-fig-135">
+            <caption/>
+            <image source="ch10-figure-135" width="30%">
+                <description>
+                    <p>Two curves touching at A, the upper one concave upwards and the lower one concave downwards. Their common normal at A is a vertical line from O' above to O below. P' lies on the upper curve and P on the lower curve, a little to the right of A; P'O' and PO are the normals at these points.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            It follows that when a curve rolls upon a fixed curve, the normals to the paths of all points connected with the moving curve pass through the point of contact. We have already had instances of this result in the cycloidal and trochoidal curves discussed in Arts. 136, 137<!-- XREF: ch9, Arts. 136, 137 -->. Again if a straight line roll on a curve, it is normal to the path traced out by any of its points (Art. <xref ref="ch10-art-161" text="custom">161</xref>).
+        </p>
+        <p>
+            Further, if we consider any line (straight or curved) which is carried with the rolling curve, the points of ultimate
+            <!-- page 440 (PDF 460) -->
+            intersection of the carried curve with its consecutive position are the feet of the normals drawn to it from the point of contact. And the envelope of the carried line is the locus of these feet.
+        </p>
+        <!-- Original: Art. 164, Ex. 1 -->
+        <example xml:id="ch10-ex-164-1">
+            <p>
+                If a circle roll on a fixed straight line, any diameter envelopes a cycloid.
+            </p>
+            <!-- Original: Fig. 136 -->
+            <figure xml:id="ch10-fig-136">
+                <caption/>
+                <image source="ch10-figure-136" width="45%">
+                    <description>
+                        <p>A large circle with centre C rests on a horizontal line at I. A diameter PQ runs from P at the lower left through C to Q at the upper right. A small circle on CI as diameter lies inside the large one; it passes through Z, the foot of the perpendicular IZ from I on PQ.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Let <m>C</m> be the centre of the rolling circle, <m>I</m> the point of contact, <m>IZ</m> the perpendicular on the diameter <m>PQ</m>. Since <m>Z</m> is on the circle whose diameter is <m>CI</m>, it is easily seen that if this circle be supposed to roll always with twice the angular velocity of the large circle, it will always have the same point of contact with the fixed line, and the point <m>Z</m> will move as if it were carried by the small circle. Its locus is therefore a cycloid.
+            </p>
+        </example>
+        <!-- Original: Art. 164, Ex. 2 -->
+        <example xml:id="ch10-ex-164-2">
+            <p>
+                Similarly if a circle (<m>A</m>) roll on a fixed circle (<m>B</m>), the envelope of any diameter of <m>A</m> is an epi- or hypo-cycloid which would be generated by the rolling of a circle of half the size of <m>A</m> on the circumference of <m>B</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 165 -->
+    <section xml:id="ch10-art-165">
+        <title>Curvature of a Point-Roulette</title>
+        <p>
+            To investigate the curvature of any point <m>P</m> fixed relatively to the rolling curve, let <m>I</m> be the point of contact, and let <m>I'</m> be a consecutive point of contact, <m>P'</m> the corresponding position of <m>P</m>. Since the displacement of the point of the rolling curve which comes to <m>I'</m> is of the second order of small quantities, the angle through which the figure has turned is
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-165-1" number="yes">\delta\theta = \angle PI'P',</mrow>
+            </md>
+            ultimately. Let the normals to the path of <m>P</m>, viz. <m>PI</m> and
+            <!-- page 441 (PDF 461) -->
+            <m>P'I'</m>, be produced to meet in <m>C</m>. If <m>\delta\psi</m> be the inclination of these normals, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-165-2" number="yes">\delta\psi = \angle ICI' = \frac{\delta s\cos\phi}{CI},</mrow>
+            </md>
+            if <m>\phi</m> be the angle which <m>IP</m> makes with the normal at <m>I</m>.
+        </p>
+        <!-- Original: Fig. 137 -->
+        <figure xml:id="ch10-fig-137">
+            <caption/>
+            <image source="ch10-figure-137" width="45%">
+                <description>
+                    <p>Two curves touching at I, with their common normal drawn vertically through I; I' is a neighbouring point of contact to the right. A point P at the upper right moves to P'. The normals PI and P'I' are produced downwards to meet at C, at the lower left, where the small angle between them is marked δψ. The angle φ between IP and the vertical normal at I is marked. A dotted line joins P to I'.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Also, from the figure
+            <md>
+                <mrow>\delta\psi = \angle PI'P' - \angle IPI'</mrow>
+                <mrow>= \delta\theta - \frac{\delta s\cos\phi}{PI}</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-165-3" number="yes">= \delta s\left(\frac{1}{R} + \frac{1}{R'} - \frac{\cos\phi}{PI}\right),</mrow>
+            </md>
+            by <xref ref="ch10-eq-164-1" text="custom">Art. 164 (1)</xref>, if <m>R</m> and <m>R'</m> be the radii of curvature of the fixed and rolling curves. Equating <xref ref="ch10-eq-165-2" text="custom">(2)</xref> and <xref ref="ch10-eq-165-3" text="custom">(3)</xref>, we find
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-165-4" number="yes">\cos\phi\left(\frac{1}{CI} + \frac{1}{IP}\right) = \frac{1}{R} + \frac{1}{R'}.</mrow>
+            </md>
+            This gives the limiting position of <m>C</m>, <ie/> the centre of curvature of the path of <m>P</m>. The radius of curvature (<m>\rho</m>) is then found from
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-165-5" number="yes">\rho = CP = CI + IP.</mrow>
+            </md>
+        </p>
+        <!-- page 442 (PDF 462) -->
+        <p>
+            We have taken as our standard case that in which the two curves are convex to one another, as in Figs. <xref ref="ch10-fig-135" text="custom">135</xref>, <xref ref="ch10-fig-137" text="custom">137</xref>. Any other case may be included by giving proper signs to <m>R</m> and <m>R'</m>.
+        </p>
+        <!-- Original: Art. 165, Ex. 1 -->
+        <example xml:id="ch10-ex-165-1">
+            <p>
+                In the cycloid, if <m>a</m> be the radius of the generating circle, we have
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch10-eq-165-6" number="yes">R = \infty, \quad R' = a, \quad IP = 2a\cos\phi.</mrow>
+                </md>
+                Substituting in <xref ref="ch10-eq-165-4" text="custom">(4)</xref>, we find
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch10-eq-165-7" number="yes">CI = 2a\cos\phi = IP,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch10-eq-165-8" number="yes">\rho = 2IP.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 165, Ex. 2 -->
+        <example xml:id="ch10-ex-165-2">
+            <p>
+                In the epicycloid (Art. 137<!-- XREF: ch9, Art. 137 (epicycloids) -->) we have
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch10-eq-165-9" number="yes">R = a, \quad R' = b, \quad IP = 2b\cos\phi,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch10-eq-165-10" number="yes">CI = \frac{2ab}{a + 2b}\cos\phi = \frac{a}{a + 2b} \cdot IP,</mrow>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch10-eq-165-11" number="yes">\rho = \frac{2(a + b)}{a + 2b} \cdot IP.</mrow>
+                </md>
+            </p>
+            <p>
+                We note that if <m>b = -\frac{1}{2}a</m>, we have <m>\rho = \infty</m>; cf. Art. 138, Ex. 2<!-- XREF: ch9, Art. 138, Ex. 2 -->.
+            </p>
+        </example>
+        <p>
+            The result contained in <xref ref="ch10-eq-165-4" text="custom">(4)</xref> and <xref ref="ch10-eq-165-5" text="custom">(5)</xref> may be put in a simple geometrical form as follows. On the normal at <m>I</m> mark off a length <m>IH</m> such that
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch10-eq-165-12" number="yes">\frac{1}{IH} = \frac{1}{R} + \frac{1}{R'},</mrow>
+            </md>
+            and describe a circle on <m>IH</m> as diameter. Let <m>IP</m> meet this circle in <m>Q</m>. We have then
+            <md>
+                <mrow>\frac{1}{IQ} = \frac{1}{IH\cos\phi} = \left(\frac{1}{R} + \frac{1}{R'}\right)\sec\phi,</mrow>
+            </md>
+            and the relation <xref ref="ch10-eq-165-4" text="custom">(4)</xref> takes the form
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch10-eq-165-13" number="yes">\frac{1}{CI} + \frac{1}{IP} = \frac{1}{IQ}.</mrow>
+            </md>
+            This shews that if <m>P</m> coincide with <m>Q</m>, <m>CI</m> is infinite; <ie/> any point of the moving figure which lies on the circle just defined is at a point of inflexion of its path. For this reason, the circle in question is called the <sq>circle of inflexions.</sq>
+        </p>
+        <!-- Original: Fig. 138 (set beside the text) -->
+        <figure xml:id="ch10-fig-138">
+            <caption/>
+            <image source="ch10-figure-138" width="30%">
+                <description>
+                    <p>Two curves touching at I. A dotted circle, the circle of inflexions, stands on the diameter IH drawn along the common normal upwards from I. A straight line through I, making the angle φ with IH, runs from C at the lower left up through Q, where it meets the circle, to P beyond; HQ is joined.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 443 (PDF 463) -->
+        <p>
+            From <xref ref="ch10-eq-165-13" text="custom">(13)</xref> and <xref ref="ch10-eq-165-5" text="custom">(5)</xref> we find
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch10-eq-165-14" number="yes">CI = \frac{IP \cdot IQ}{QP}, \quad \rho = \frac{IP^2}{QP}.</mrow>
+            </md>
+            The latter result shews that <m>\rho</m> changes sign with <m>QP</m>; that is, the paths of the various points of the moving figure are concave or convex to <m>I</m>, according to the side of the circle of inflexions on which they lie. In the standard case represented in the figures, the paths are concave or convex according as <m>P</m> is outside or inside the circle.
+        </p>
+        <p>
+            An example is furnished by the trochoidal curves figured on p. 349<!-- XREF: page 349 (PDF 369), ch9, Fig. 85 (trochoids) -->. The circle of inflexions has in this case half the size of the rolling circle.
+        </p>
+        <p>
+            The preceding theory has an important application to the problem of <sq>rocking stones</sq> in Statics. When one rough body rests on another, with a single point of contact, its centre of gravity must be vertically above this point. And for stability of equilibrium it is necessary that the path of the centre of gravity, in any possible rolling displacement, should be concave upwards.
+        </p>
+    </section>
+
+    <!-- Original: Art. 166 -->
+    <section xml:id="ch10-art-166">
+        <title>Curvature of a Line-Roulette</title>
+        <p>
+            The curvature of a line-roulette, <ie/> of the envelope of a straight line carried by the rolling curve, can be found still more simply. The perpendiculars <m>IZ</m>, <m>I'Z'</m> let fall on two consecutive positions of the line, from the corresponding positions (in space) of the instantaneous centre, are normals to the envelope, and the angle which they make with one another at their intersection (<m>C</m>) is equal to the angle of rotation <m>\delta\theta</m>. Hence if <m>\phi</m> be the angle which <m>IZ</m> makes with the normal to the rolling curve at <m>I</m>, and <m>II' = \delta s</m>, we have ultimately
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-166-1" number="yes">\delta s\cos\phi = CI \cdot \delta\theta.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 139 (set beside the text) -->
+        <figure xml:id="ch10-fig-139">
+            <caption/>
+            <image source="ch10-figure-139" width="35%">
+                <description>
+                    <p>Two curves touching at I, with their common normal drawn vertically through I and down to K. I' is a neighbouring point of contact. Two positions of a carried straight line are drawn at the upper right; IZ and I'Z' are the perpendiculars on them from I and I', making the angle φ with the normal at I, and produced backwards they meet at C. A dotted circle on IK as diameter passes through C.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 444 (PDF 464) -->
+        <p>
+            Hence, substituting the value of <m>\delta\theta</m> from <xref ref="ch10-eq-164-1" text="custom">Art. 164 (1)</xref>, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-166-2" number="yes">\frac{\cos\phi}{CI} = \frac{1}{R} + \frac{1}{R'}.</mrow>
+            </md>
+            The radius of curvature of the envelope is then given by
+            <md>
+                <!-- Original: (3), with the footnote mark after it -->
+                <mrow xml:id="ch10-eq-166-3" number="yes">\rho = CI + IZ.</mrow>
+            </md>
+            <!-- Original: footnote * (its mark stands after "(3)" in the display; moved to the end of the display) --><fn xml:id="ch10-fn-444">For the method of finding the curvature of the envelope of <em>any</em> carried curve reference may be made to Williamson, <pubtitle>Diff. Calc.</pubtitle> § 291.</fn>
+        </p>
+        <p>
+            If, along the normal to the rolling curve at <m>I</m>, but in the direction opposite to that chosen in the preceding Art., we measure off a length <m>IK</m> such that
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-166-4" number="yes">\frac{1}{IK} = \frac{1}{R} + \frac{1}{R'},</mrow>
+            </md>
+            and describe a circle on this line as diameter, it appears from <xref ref="ch10-eq-166-2" text="custom">(2)</xref> that <m>C</m> lies on this circle; in other words, the locus of the centres of curvature of all line-roulettes, in any given position of the rolling curve, is a circle. Also, when the carried line passes through <m>K</m>, <m>Z</m> coincides with <m>C</m>, and <m>C</m> is a <sq>stationary point</sq> (Art. <xref ref="ch10-art-150" text="custom">150</xref>) on the envelope. The aforesaid circle is therefore called the <sq>circle of cusps.</sq>
+        </p>
+        <!-- Original: Art. 166, Ex. 1 -->
+        <example xml:id="ch10-ex-166-1">
+            <p>
+                Regarding a cycloid as the envelope of the diameter of a circle which rolls on a fixed straight line (<xref ref="ch10-ex-164-1" text="custom">Art. 164, Ex. 1</xref>), we infer that the radius of curvature is double the normal.
+            </p>
+        </example>
+        <!-- Original: Art. 166, Ex. 2 -->
+        <example xml:id="ch10-ex-166-2">
+            <p>
+                If an epicycloid be generated as the envelope of the diameter of a circle rolling on a fixed circle, then, to conform with the notation of Art. 137<!-- XREF: ch9, Art. 137 -->, we must write <m>R = a</m>, <m>R' = 2b</m>, and therefore, from <xref ref="ch10-eq-166-2" text="custom">(2)</xref>,
+                <md>
+                    <mrow>CI = \frac{2ab}{a + 2b}\cos\phi = \frac{a}{a + 2b} \cdot IZ,</mrow>
+                </md>
+                in agreement with <xref ref="ch10-ex-165-2" text="custom">Art. 165, Ex. 2</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 167 -->
+    <section xml:id="ch10-art-167">
+        <title>Continuous Motion of a Figure in its own Plane</title>
+        <p>
+            Consider now any continuous series of positions of a plane figure moveable in its own plane. We may suppose
+            <!-- page 445 (PDF 465) -->
+            that any one of these positions can be specified by the value assigned to some independent variable <m>t</m> (<eg/> the time). The instantaneous centre will have a certain locus in space, and also a certain locus in the figure. The curves so defined are called <sq>centrodes</sq>; the former is distinguished as the <sq>space-centrode,</sq> and the latter as the <sq>body-centrode.</sq> The theorem referred to in Art. <xref ref="ch10-art-162" text="custom">162</xref>, and now to be proved, is that the given motion of the figure can be represented as due to the rolling of the body-centrode, without slipping, on the space-centrode.
+        </p>
+        <p>
+            Considering, in the first place, any number of successive positions assumed by the moving figure, let us distinguish these by the numerals 1, 2, 3, …; and let the corresponding values of the independent variable be <m>t_1, t_2, t_3, \ldots</m>. Let <m>O_{12}, O_{23}, O_{34}, \ldots</m> be the positions (in space) of the centres of rotation by which the figure can be brought from position 1 to position 2, from position 2 to position 3, and so on, respectively. Further, in the position 1, let <m>O_{12}, O'_{23}, O'_{34}, \ldots</m> be the positions <em>in the figure</em> of these successive centres of rotation. It is then plain that the given series of positions 1, 2, 3, … will be assumed in succession by the moving figure, if we imagine this to rotate about <m>O_{12}</m> until <m>O'_{23}</m> comes into coincidence with <m>O_{23}</m>, then about <m>O_{23}</m> until <m>O'_{34}</m> comes into coincidence with <m>O_{34}</m>, and so on. In other words, the figure
+            <!-- page 446 (PDF 466) -->
+            will pass through the actual series of positions 1, 2, 3, … if we imagine the polygon <m>O_{12}O'_{23}O'_{34}\ldots</m>, supposed fixed relatively to the figure, to roll on the polygon <m>O_{12}O_{23}O_{34}\ldots</m>, supposed fixed in space. The intermediate positions of the figure, in this process, will of course be different from those assumed in the actual motion; and the path in space of any point <m>P</m> of the figure will consist of a succession of circular arcs instead of a continuous curve. It is evident, however, that by taking the positions 1, 2, 3, … sufficiently close to one another, the path of any point <m>P</m> can be made to deviate from the true path as little as we please.
+        </p>
+        <!-- Original: Fig. 140 (on p. 445, between "centres of" and "rotation.") -->
+        <figure xml:id="ch10-fig-140">
+            <caption/>
+            <image source="ch10-figure-140" width="55%">
+                <description>
+                    <p>Two broken lines (polygons) starting from a common vertex O₁₂ on the left. The upper one runs through O'₂₃ and O'₃₄ to O'₄₅, rising to the upper right; the lower one runs through O₂₃ and O₃₄ to O₄₅, falling to the lower right. Corresponding sides are equal in length.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            It remains to compare the polygons <m>O_{12}O_{23}O_{34}\ldots</m> and <m>O_{12}O'_{23}O'_{34}\ldots</m> with the corresponding centrodes. Let <m>I_1, I_2, I_3, \ldots</m> be the positions in space of the instantaneous centre corresponding to the values <m>t_1, t_2, t_3, \ldots</m> of the independent variable. Then if, keeping <m>t_1</m> fixed, we make <m>|t_2 - t_1|</m> smaller and smaller, the point <m>O_{12}</m> approaches, and ultimately coincides with <m>I_1</m>. Again if, keeping <m>t_2</m> fixed, we make <m>|t_2 - t_1|</m> smaller and smaller, <m>O_{12}</m> will move into coincidence with <m>I_2</m>. Since these variations of <m>t</m> are equal and opposite, and since the coordinates of <m>O_{12}</m> are as a rule symmetric functions of <m>t_1</m>, <m>t_2</m>, the displacements of <m>O_{12}</m> will in general be ultimately equal and opposite; that is, the triangle <m>I_1O_{12}I_2</m> is ultimately isosceles, with its equal angles infinitely small. It follows that when the positions 1, 2, 3, … are taken closer and closer, the length of any finite portion of the polygon <m>O_{12}O_{23}O_{34}\ldots</m> is ultimately equal to that of the corresponding arc of the space-centrode, and that any side of the polygon is ultimately a tangent to this centrode. Similar relations can be proved in the same manner to exist between the polygon <m>O_{12}O'_{23}O'_{34}\ldots</m> and the body-centrode. It follows that in each position of the moving figure the two centrodes are in contact, and that the lengths of their arcs between corresponding points are equal. This proves the theorem.
+        </p>
+        <!-- Original: Fig. 141 (on p. 446, between "coincides with I₁." and "Again if") -->
+        <figure xml:id="ch10-fig-141">
+            <caption/>
+            <image source="ch10-figure-141" width="50%">
+                <description>
+                    <p>A gently curving arc, the space-centrode, with points I₁, I₂, I₃ marked on it from left to right. Just above the arc, between I₁ and I₂, a cross marks O₁₂; between I₂ and I₃ another cross marks O₂₃.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 447 (PDF 467) -->
+        <!-- Original: Art. 167, Ex. 1 -->
+        <example xml:id="ch10-ex-167-1">
+            <p>
+                A straight line <m>AB</m> of constant length moves with its extremities on two fixed straight lines <m>OX</m>, <m>OY</m>.
+            </p>
+            <!-- Original: Fig. 142 -->
+            <figure xml:id="ch10-fig-142">
+                <caption/>
+                <image source="ch10-figure-142" width="60%">
+                    <description>
+                        <p>Two straight lines OX and OY from O, meeting at an acute angle. A rod AB has A on OX and B on OY. The perpendiculars to OX at A and to OY at B meet at I. A circle on OI as diameter (OI dotted) passes through O, A, I and B. An arc of a larger circle with centre O passes through I.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                The instantaneous centre <m>I</m> is at the intersection of perpendiculars to <m>OX</m>, <m>OY</m> at the points <m>A</m>, <m>B</m> respectively. The points <m>A</m>, <m>B</m> lie on the circle described on <m>OI</m> as diameter; and since in this circle the chord <m>AB</m>, of given length, subtends a constant angle <m>AOB</m> at the circumference, the diameter is determinate. Hence the space-locus of <m>I</m> is a circle with centre <m>O</m>. Again, since the angle <m>AIB</m> is constant, the locus of <m>I</m> relative to <m>AB</m> is a circle whose diameter is equal to the constant value of <m>OI</m>. Hence the motion is equivalent to the rolling of a circle on the inside of a fixed circle of twice its size. This kind of motion has been considered in Art. 138, Ex. 2<!-- XREF: ch9, Art. 138, Ex. 2 -->, and it has been shewn that any point <m>P</m> fixed relatively to <m>AB</m> will describe an ellipse, which in certain cases, viz. when <m>P</m> is on the circumference of the rolling circle, degenerates into a straight line.
+            </p>
+        </example>
+        <!-- Original: Art. 167, Ex. 2 -->
+        <example xml:id="ch10-ex-167-2">
+            <p>
+                In the linkage known as the <sq>crossed parallelogram</sq> (see Art. 146, 2<degree/><!-- XREF: ch9, Art. 146, 2° (Hart's linkage) -->), if the bar <m>AD</m> be held fixed, the instantaneous centre <m>I</m> for the opposite bar <m>BC</m> is at the intersection of <m>AB</m> and <m>CD</m>. Also it is evident from symmetry that the sums
+                <md>
+                    <mrow>AI + ID \quad\text{and}\quad BI + IC</mrow>
+                </md>
+                are constant, being each equal to <m>AB</m> or <m>CD</m>. Hence the locus of
+                <!-- page 448 (PDF 468) -->
+                <m>I</m> relative to <m>AD</m> is an ellipse with <m>A</m>, <m>D</m> as foci, and the locus of <m>I</m> relative to <m>BC</m> is an equal ellipse with <m>B</m>, <m>C</m> as foci. The motion of <m>BC</m> relative to <m>AD</m> is therefore represented by the rolling of an ellipse on an equal ellipse.
+            </p>
+            <!-- Original: Fig. 143 -->
+            <figure xml:id="ch10-fig-143">
+                <caption/>
+                <image source="ch10-figure-143" width="75%">
+                    <description>
+                        <p>A crossed parallelogram ADBC: bars AD and BC, and crossing bars AB and DC that meet at I. An ellipse with foci A and D and an equal ellipse with foci B and C touch each other at I.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                If the bar <m>AB</m> be supposed fixed, the relative motion of <m>CD</m> will be represented by the rolling of a hyperbola with <m>C</m>, <m>D</m> as foci on an equal hyperbola with <m>A</m>, <m>B</m> as foci.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 168 -->
+    <section xml:id="ch10-art-168">
+        <title>Double Generation of Epicyclics as Roulettes</title>
+        <p>
+            As a further example we return to the mechanical method of compounding uniform circular motions, by means of a jointed parallelogram <m>OQPQ'</m>, referred to in Art. 139<!-- XREF: ch9, Art. 139 (superposition of circular motions) -->.
+        </p>
+        <p>
+            We will suppose for definiteness that the angular velocities <m>n</m>, <m>n'</m>, of the bars <m>OQ</m>, <m>OQ'</m>, have the same sign.
+        </p>
+        <p>
+            The instantaneous centre (<m>I</m>) of the bar <m>QP</m> will be a point in <m>QO</m> such that
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-168-1" number="yes">n' \cdot QI = n \cdot OQ.</mrow>
+            </md>
+            For the velocity of any point rigidly attached to <m>QP</m> will be made up of a translation <m>n \cdot OQ</m> at right angles to <m>OQ</m>, and a rotation with angular velocity <m>n'</m> relatively to <m>Q</m>. Hence under the above condition the velocity of the point attached
+            <!-- page 449 (PDF 469) -->
+            to <m>QP</m> which at the instant under consideration is at <m>I</m> will be zero. The two centrodes for the motion of the bar <m>QP</m> are therefore the circles described, with <m>O</m> and <m>Q</m> as centres, to pass through <m>I</m>.
+        </p>
+        <!-- Original: Fig. 144 -->
+        <figure xml:id="ch10-fig-144">
+            <caption/>
+            <image source="ch10-figure-144" width="60%">
+                <description>
+                    <p>A jointed parallelogram OQPQ', with O on the left, Q and P on the right. The point I lies on OQ, and I' lies on Q'O produced beyond O. Circles are drawn with centre O through I and through I', with centre Q through I, and with centre Q' through I'; the circle about Q touches the circle about O at I, and the circle about Q' touches the circle about O through I' at I'.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For a similar reason, the instantaneous centre (<m>I'</m>) of the bar <m>Q'P</m> will be a point in <m>Q'O</m>, such that
+            <md>
+                <!-- Original: (2), with the footnote mark after it -->
+                <mrow xml:id="ch10-eq-168-2" number="yes">n \cdot Q'I' = n' \cdot OQ'.</mrow>
+            </md>
+            <!-- Original: footnote * (its mark stands after "(2)" in the display) --><fn xml:id="ch10-fn-449">The figure corresponds to the case of <m>n' \gt n</m>. If <m>n' \lt n</m>, <m>I</m> will lie in <m>QO</m> produced, and <m>I'</m> between <m>Q'</m> and <m>O</m>.</fn>
+            Hence, for the motion of the bar <m>Q'P</m>, the two centrodes are the circles described, with <m>O</m> and <m>Q'</m> as centres, to pass through <m>I'</m>.
+        </p>
+        <p>
+            Since <m>P</m> is a point on each of the bars <m>QP</m>, <m>Q'P</m>, we see that any direct epicyclic can be described in two ways as an epitrochoid.
+        </p>
+        <p>
+            In the particular case where <m>QP = QI</m>, it follows from <xref ref="ch10-eq-168-1" text="custom">(1)</xref> and <xref ref="ch10-eq-168-2" text="custom">(2)</xref> that
+            <md>
+                <mrow>QP : OQ = QI : OQ = n : n' = OQ' : Q'I' = QP : Q'I',</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>Q'P = OQ = Q'I'.</mrow>
+            </md>
+            <!-- page 450 (PDF 470) -->
+            The path of <m>P</m> is in this case an epicycloid, and we learn that any epicycloid can be generated in two ways, viz. by the rolling of either of two determinate circles on the outside of the same fixed circle<!-- Original: footnote * --><fn xml:id="ch10-fn-450">This proposition is due to Euler (1781).</fn>.
+        </p>
+        <!-- Original: Fig. 145 -->
+        <figure xml:id="ch10-fig-145">
+            <caption/>
+            <image source="ch10-figure-145" width="75%">
+                <description>
+                    <p>The jointed parallelogram OQPQ' of Fig. 144 in the case QP = QI. A fixed circle with centre O passes through I; a small circle with centre Q through I and P, and a larger circle with centre Q' through P and I', touch it at I and I' respectively. The point P lies on both rolling circles.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            As an instance, we have the double generation of the cardioid explained in Art. 138, Exs. 1, 3<!-- XREF: ch9, Art. 138, Exs. 1, 3 -->.
+        </p>
+        <p>
+            The case where the angular velocities <m>n</m>, <m>n'</m> have opposite signs may be left to the reader to examine. It will appear that any retrograde epicyclic can be generated in two distinct ways as a hypotrochoid. And, in particular, any hypocycloid can be generated in two ways by the rolling of either of two determinate circles on the inside of the same fixed circle<!-- Original: second mark * of the one footnote on p. 450 --><xref ref="ch10-fn-450" text="custom">*</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 169 -->
+    <section xml:id="ch10-art-169">
+        <title>Teeth of Wheels</title>
+        <p>
+            The theory explained in Arts. <xref ref="ch10-art-167" text="custom">167</xref>, <xref ref="ch10-art-168" text="custom">168</xref> has an interesting application in practical Mechanics, viz. to the determination of the proper shapes to be given to the teeth of wheels.
+        </p>
+        <!-- page 451 (PDF 471) -->
+        <p>
+            The kinematical problem is to determine the relations between the forms of two cylindrical surfaces <m>\Omega</m>, <m>\Omega'</m>, which are free to rotate about fixed parallel axes, so that, when either drives the other by sliding contact, the rotations may be in a constant ratio.
+        </p>
+        <p>
+            There are two methods of solving this problem; they may be distinguished as the method of <sq>envelopes</sq> and the method of <sq>roulettes.</sq>
+        </p>
+        <p>
+            Considering the section made by a plane perpendicular to the generating lines, let <m>O</m>, <m>O'</m> represent the fixed axes. We take as the standard case that in which the directions of the angular velocities (<m>n</m>, <m>n'</m>) are opposite, as indicated in <xref ref="ch10-fig-146" text="custom">Fig. 146</xref>. If we divide <m>OO'</m> in <m>I</m>, so that
+            <md>
+                <mrow>n \cdot OI = n' \cdot O'I,</mrow>
+            </md>
+            the point <m>I</m> will have the same velocity whether we regard it as belonging to the first cylinder or the second. The circles (<m>C</m>, <m>C'</m>) described through <m>I</m>, with <m>O</m>, <m>O'</m> as centres, are called the <sq>pitch-circles</sq> of the respective cylinders. It is evident that in the desired motion these circles will roll on one another without slipping.
+        </p>
+        <!-- Original: Fig. 146 -->
+        <figure xml:id="ch10-fig-146">
+            <caption/>
+            <image source="ch10-figure-146" width="75%">
+                <description>
+                    <p>Two circles touching externally at I: a larger circle C with centre O on the left and a smaller circle C' with centre O' on the right, with the line of centres OO' through I. Curved arrows above the circles show them turning in opposite senses, the left one clockwise and the right one anticlockwise.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The <em>relative</em> motion of the cylinders will be unaltered if we impress on the whole system an angular velocity about <m>O</m>, equal and opposite to that of the first cylinder. The
+            <!-- page 452 (PDF 472) -->
+            pitch-circle <m>C'</m> will then roll with angular velocity <m>n + n'</m> on the pitch-circle <m>C</m>, which is at rest. Evidently, the required condition is that, in the motion as thus modified, the section of the cylinder <m>\Omega'</m> shall constantly touch that of the cylinder <m>\Omega</m>, which is fixed. In other words, the section of <m>\Omega</m> must be the envelope of the successive positions of <m>\Omega'</m>. Hence, subject to limitations of a practical kind, we may adopt any curve we please as the section of <m>\Omega'</m>; the corresponding form of the section of <m>\Omega</m> is then determined as the envelope obtained when the circle <m>C'</m> rolls on <m>C</m>, carrying the assigned curve with it.
+        </p>
+        <p>
+            For example, if the section of <m>\Omega'</m> be a straight line through <m>O'</m>, the envelope will be the epicycloid generated by a point on the circumference of the circle described on <m>O'I</m> as diameter (see <xref ref="ch10-ex-164-2" text="custom">Art. 164, Ex. 2</xref>). This design is very frequent, the profile of the <sq>flanks</sq><!-- Original: footnote * --><fn xml:id="ch10-fn-452a">That is, the portions inside the respective pitch-circles.</fn> of the teeth being straight, and that of the <sq>faces</sq><!-- Original: footnote † --><fn xml:id="ch10-fn-452b">That is, the portions outside the pitch-circles.</fn> epicycloidal.
+        </p>
+        <p>
+            Again, if the section of <m>\Omega'</m> reduce to a point on the pitch-circle <m>C'</m>, the envelope is simply the path traced by this point as <m>C'</m> rolls on <m>C</m>, <ie/> an epicycloid. If the section of <m>\Omega'</m> be a circle of finite size, having its centre on the pitch-circle <m>C'</m>, the envelope is a curve parallel to the epicycloid traced by the centre, and therefore having the same evolute (Art. <xref ref="ch10-art-161" text="custom">161</xref>). It has been shewn (Art. <xref ref="ch10-art-159" text="custom">159</xref>) that the evolute of an epicycloid is a similar epicycloid; the envelope in question is therefore an involute of an epicycloid. This case occurs in practice when a toothed wheel is driven by a lantern-pinion, or trundle, or by a row of pins projecting from the plane face of a circular disk.
+        </p>
+        <p>
+            Another interesting example is that of <sq>involute teeth.</sq> Two smaller circles, called <sq>base-circles,</sq> are drawn concentric with the pitch-circles, and having their radii in proportion; and involutes of the base-circles are traced. In any position in which these involutes are in contact, the common normal will be a tangent to both the base-circles, and will therefore go through the point of contact <m>I</m> of the pitch-circles, owing to the proportionality of the radii. Hence the involutes fulfil the condition for sliding contact with a constant ratio of angular velocities. It is evident that any two involute wheels will work together with a constant velocity-ratio, equal to the ratio of the radii of the
+            <!-- page 453 (PDF 473) -->
+            base-circles, and therefore independent of the particular distance between the axes <m>O</m>, <m>O'</m>.
+        </p>
+        <!-- Original: Fig. 147 -->
+        <figure xml:id="ch10-fig-147">
+            <caption/>
+            <image source="ch10-figure-147" width="80%">
+                <description>
+                    <p>Two pairs of concentric circles, with centres O on the left and O' on the right: the outer circles are the pitch-circles, touching at I on the line of centres OO', and the inner circles are the base-circles. A straight line through I touches both base-circles. Two involute curves, one of each base-circle, touch each other on this line.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In the second method of solving the kinematical problem, we imagine that as the circle <m>C'</m> rolls on <m>C</m> another curve (<m>\Sigma</m>), chosen at will, also rolls on <m>C</m>, but so as to have always the same point of contact <m>I</m>. Any point <m>P</m> carried by <m>\Sigma</m> will then trace out a fixed curve, which may be taken as the contour of the cylinder <m>\Omega</m>, and also another curve relatively to the pitch-circle <m>C'</m>, which may be taken as the contour of the cylinder <m>\Omega'</m>. The two curves are in fact roulettes obtained by rolling <m>\Sigma</m> on <m>C</m> and <m>C'</m> respectively; and to see that they touch at <m>P</m> we need only remark that the absolute motion of <m>P</m>, and the motion of that point of the second figure which instantaneously coincides with <m>P</m>, are both at right angles to <m>IP</m>, so that the motion of <m>P</m> relatively to the circle <m>C'</m> is also at right angles to <m>IP</m>.
+        </p>
+        <p>
+            In practice, the auxiliary curve <m>\Sigma</m> is usually a circle, and the tracing point <m>P</m> is taken on its circumference. The roulettes are then (in the standard case) an epicycloid, and a hypocycloid, respectively. As a particular case, <m>\Sigma</m> may be a circle passing always through <m>O</m>, and having its diameter therefore equal to <m>OI</m>. The hypocycloid then reduces to a straight line (Art. 138, Ex. 2<!-- XREF: ch9, Art. 138, Ex. 2 -->), and we fall back on the case of radial flanks obtained above by the envelope method.
+        </p>
+        <!-- page 454 (PDF 474) -->
+        <p>
+            When we have a wheel in gear with a straight rack the radius of one of the pitch-circles is infinite. The further examination of this case is left to the reader.
+        </p>
+    </section>
+
+    <!-- Original: Examples XLVI -->
+    <exercises xml:id="ch10-examples-xlvi">
+        <title>Examples XLVI</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch10-xlvi-1">
+            <p>
+                A lamina moves in any manner in its own plane; prove that parallel straight lines in the lamina envelope parallel curves.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch10-xlvi-2">
+            <p>
+                A straight line moves so as always to pass through a fixed point <m>O</m>, whilst a point <m>Q</m> on it describes a circle passing through <m>O</m>. Prove that the instantaneous centre is at the other extremity of the diameter through <m>Q</m>, and determine the two centrodes.
+            </p>
+            <p>
+                Deduce a construction for the normal to a limaçon; and infer that in a cardioid the normals at the extremity of any chord through the cusp meet at right angles on the perpendicular to the chord at this point.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch10-xlvi-3">
+            <p>
+                A plane figure moves so that two straight lines in it touch two fixed circles; determine the two centrodes.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch10-xlvi-4">
+            <p>
+                If a circle roll on a fixed circle of half the size, which it surrounds, every straight line carried by the rolling circle will envelope a circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch10-xlvi-5">
+            <p>
+                Prove that if a plane figure move so that a straight line in it rolls on a fixed circle, the envelope of any other straight line in the figure is an involute of a circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch10-xlvi-6">
+            <p>
+                The radius of curvature of the envelope of the straight line
+                <md>
+                    <mrow>\alpha x + \beta y = 1,</mrow>
+                </md>
+                where <m>\alpha</m>, <m>\beta</m> are given functions of a parameter <m>t</m>, is
+                <md>
+                    <mrow>\pm\frac{(\alpha^2 + \beta^2)^{\frac{3}{2}}(\alpha''\beta' - \alpha'\beta'')}{(\alpha\beta' - \alpha'\beta)^3},</mrow>
+                </md>
+                the accents denoting differentiations with respect to <m>t</m>.
+            </p>
+        </exercise>
+        <!-- page 455 (PDF 475) -->
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch10-xlvi-7">
+            <p>
+                If the curve whose tangential-polar equation is <m>r = f(p)</m> roll on a fixed straight line, the curvature of the path of the pole is
+                <md>
+                    <mrow>-\frac{d}{dp}\left(\frac{p}{r}\right),</mrow>
+                </md>
+                where <m>r</m> is the radius vector to the point of contact.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch10-xlvi-8">
+            <p>
+                Prove that if a parabola roll on a fixed straight line the path of the focus is a catenary.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch10-xlvi-9">
+            <p>
+                Prove that if a conic roll on a fixed straight line the path of either focus is a curve such that
+                <md>
+                    <mrow>\frac{1}{\rho} + \frac{1}{n} = \frac{1}{c},</mrow>
+                </md>
+                where <m>\rho</m> is the radius of curvature, <m>n</m> is the normal, and <m>c</m> is a constant.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch10-xlvi-10">
+            <p>
+                If an equiangular spiral roll on a fixed straight line, the path of the pole is a straight line.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch10-xlvi-11">
+            <p>
+                If the reciprocal spiral <m>r = a/\theta</m> roll on a straight line, the path of the pole is a tractrix.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch10-xlvi-12">
+            <p>
+                If any one of the Cotes' spirals
+                <md>
+                    <mrow>\frac{1}{p^2} = \frac{A}{r^2} + B</mrow>
+                </md>
+                rolls on a straight line, the pole traces out a curve such that the curvature varies as the normal.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch10-xlvi-13">
+            <p>
+                A curve rolls on a fixed straight line; prove that the arc of the roulette traced by any carried point <m>O</m> is equal to the corresponding arc of the pedal of the given curve with respect to <m>O</m>. (Steiner.)
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch10-xlvi-14">
+            <p>
+                A closed oval curve rolls on a fixed straight line; prove that in a complete revolution the area swept over by the variable line which joins the point of contact to any internal carried point <m>O</m> is double the area of the pedal of the given curve with respect to <m>O</m>. (Steiner.)
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch10-xlvi-15">
+            <p>
+                Prove that if two wheels with epicycloidal teeth work together about fixed axes, the locus of the point of contact of any two teeth is an arc of a circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch10-xlvi-16">
+            <p>
+                Prove that in the case of involute teeth the locus of the point of contact is a straight line.
+            </p>
+        </exercise>
+    </exercises>
+
 </chapter>
