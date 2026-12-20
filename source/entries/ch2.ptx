@@ -1,8 +1,3102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Derived functions -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Derived functions</title>
-    <p>
-        Not yet transcribed (printed pages 64-99).
-    </p>
+    <title>Derived Functions</title>
+
+    <!-- page 64 (PDF 84) -->
+    <!-- Original: Art. 31 -->
+    <section xml:id="ch2-art-31">
+        <title>Definition and Notation</title>
+
+        <p>
+            Let <m>y</m> be a function which is continuous over a certain range of the independent variable <m>x</m>;
+            let <m>\delta x</m> be any increment of <m>x</m> such that <m>x + \delta x</m> lies within the above range,
+            and let <m>\delta y</m> be the consequent increment of <m>y</m>.
+            Then, <m>x</m> being regarded as fixed, the ratio
+            <md>
+                <!-- Original: Art. 31 (1) -->
+                <mrow xml:id="ch2-eq-31-1" number="yes">\frac{\delta y}{\delta x}</mrow>
+            </md>
+            will be a function of <m>\delta x</m>.
+            If as <m>\delta x</m> (and consequently also <m>\delta y</m>) approaches the value zero,
+            this ratio tends to a definite and unique limiting value,
+            the value thus arrived at is called the <sq>derived function,</sq> or the <sq>derivative,</sq>
+            or the <sq>differential coefficient,</sq> of <m>y</m> with respect to <m>x</m>,
+            and is denoted by the symbol
+            <md>
+                <!-- Original: Art. 31 (2) -->
+                <mrow xml:id="ch2-eq-31-2" number="yes">\frac{dy}{dx}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            More concisely, the derived function (when it exists) is the limiting value of the ratio of the increment of the function
+            to the increment of the independent variable, when both increments are indefinitely diminished.
+        </p>
+
+        <p>
+            It is to be carefully noticed that in the above definition we speak of the limiting value of a certain ratio,
+            and not of the ratio of the limiting values of <m>\delta y</m>, <m>\delta x</m>.
+            The latter ratio is indeterminate, being of the form <m>0/0</m>.
+        </p>
+
+        <p>
+            The symbol <m>dy/dx</m> is to be regarded as indecomposable, it is not a fraction,
+            but the limiting value of a fraction.
+            The fractional appearance is preserved merely in order to remind us of the manner in which the limiting value was approached.
+        </p>
+
+        <!-- page 65 (PDF 85) -->
+        <p>
+            When we say that the ratio <m>\delta y/\delta x</m> tends to a unique limiting value,
+            it is implied that (when <m>x</m> lies <em>within</em> the range of the independent variable)
+            this value is the same whether <m>\delta x</m> approach the value 0 from the positive or from the negative side.
+            It may happen that there is one limiting value when <m>\delta x</m> approaches 0 from the positive,
+            and another when <m>\delta x</m> approaches 0 from the negative side.
+            In this case we may say that there is a <sq>right-derivative,</sq> and a <sq>left-derivative,</sq>
+            but no proper <sq>derivative</sq> in the sense of the above definition.
+        </p>
+
+        <p>
+            The question whether the ratio <m>\delta y/\delta x</m> really has a determinate limiting value
+            depends on the nature of the original function <m>y</m>.
+            Functions for which the limit is determinate and unique (save for isolated values of <m>x</m>)
+            are said to be <sq>differentiable.</sq>
+            All other functions are excluded <em>ab initio</em> from the scope of the Differential Calculus.
+        </p>
+
+        <p>
+            A differentiable function is necessarily continuous, but the converse statement is now known not to be correct.
+            Functions which are continuous without being differentiable are, however,
+            of very rare occurrence in Mathematics, and will not be met with in this book.
+        </p>
+
+        <p>
+            There are various other notations for the derived function, in place of <m>dy/dx</m>.
+            The derived function is often indicated by attaching an accent to the symbol denoting the original function.
+            Thus if
+            <md>
+                <!-- Original: Art. 31 (3) -->
+                <mrow xml:id="ch2-eq-31-3" number="yes">y = \phi(x)</mrow>
+            </md>,
+            the derived function may be denoted by <m>y'</m> or by <m>\phi'(x)</m>.
+        </p>
+
+        <p>
+            Since
+            <md>
+                <mrow>\frac{\delta y}{\delta x} = \frac{\phi(x + \delta x) - \phi(x)}{\delta x}</mrow>
+            </md>,
+            we have, writing <m>h</m> for <m>\delta x</m>,
+            <md>
+                <!-- Original: Art. 31 (4) -->
+                <mrow xml:id="ch2-eq-31-4" number="yes">\phi'(x) = \lim_{h=0} \frac{\phi(x + h) - \phi(x)}{h}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The operation of finding the differential coefficient of a given function is called <sq>differentiating.</sq>
+            If <m>x</m> be the independent variable, we may look upon <m>d/dx</m> as a symbol denoting this operation.
+            It is often convenient to replace
+            <!-- page 66 (PDF 86) -->
+            this by the single letter <m>D</m>; thus we may write, indifferently,
+            <md>
+                <mrow>\frac{dy}{dx}, \quad \frac{d}{dx}y, \quad Dy,</mrow>
+            </md>
+            for the differential coefficient of <m>y</m> with respect to <m>x</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 32 -->
+    <section xml:id="ch2-art-32">
+        <title>Geometrical meaning of the Derived Function</title>
+
+        <p>
+            In the annexed figure, let
+            <md>
+                <mrow>OM = x, \quad ON = x + \delta x, \quad PM = y, \quad QN = y + \delta y,</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 26 -->
+        <figure xml:id="ch2-fig-26">
+            <caption/>
+            <image source="ch2-figure-26" width="85%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        An upward-curving arc passes through two points P and Q, Q above and to the right of P.
+                        The ordinates PM and QN are drawn down to the axis of x, and PR is drawn parallel to OX to meet QN in R.
+                        The chord QP is produced to meet the axis of x in S, to the left of O;
+                        the tangent at P meets the axis of x in T, further to the left.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            and draw <m>PR</m> parallel to <m>OX</m>.
+            Let <m>QP</m> produced cut the axis of <m>x</m> in <m>S</m>.
+            Then
+            <md>
+                <!-- Original: Art. 32 (1) -->
+                <mrow xml:id="ch2-eq-32-1" number="yes">\frac{\delta y}{\delta x} = \frac{QR}{PR} = \frac{PM}{SM} = \tan PSX</mrow>
+            </md>.
+            As <m>\delta x</m> is indefinitely diminished, <m>Q</m> approaches <m>P</m>,
+            and it follows that if the derived function exist the line <m>PQ</m> tends to a definite limiting position <m>PT</m>,
+            such that
+            <md>
+                <!-- Original: Art. 32 (2) -->
+                <mrow xml:id="ch2-eq-32-2" number="yes">\tan PTX = \frac{dy}{dx}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            It appears then that the assemblage of points (Art. 11)<!-- XREF: Art. 11, in ch1 -->
+            which represents any differentiable function has at each
+            <!-- page 67 (PDF 87) -->
+            of its points a definite direction, or a definite <sq>tangent-line.</sq>
+            And the derived function is the tangent of the angle which this line makes with the axis of <m>x</m>.
+        </p>
+
+        <p>
+            The question as to whether a continuous function can be represented by a curve depends,
+            as already stated (Art. 11),<!-- XREF: Art. 11, in ch1 -->
+            on the meaning which we attribute to the term <sq>curve.</sq>
+            In its ordinary acceptation, the word implies not merely the idea of a connected assemblage of points,
+            but also the existence of a definite tangent-line at every point,
+            and (further) that the direction of this tangent-line varies continuously as we pass along the assemblage.
+            That is, it is implied that the ordinate <m>y</m> is a differentiable function of the abscissa <m>x</m>,
+            and that the derived function <m>dy/dx</m> is itself a continuous function of <m>x</m>.
+            These conditions will be found to be satisfied, save occasionally at isolated points,
+            by all the functions met with in the ordinary applications of the Calculus.
+            And whenever we speak of a <sq>curve,</sq> we shall, for the present,
+            not attach to the term any connotation beyond what is contained in the above statements.
+        </p>
+
+        <p>
+            It is convenient to have a name for the property of a curve which is measured by the derived function.
+            We shall use the term <sq>gradient</sq> in this sense, viz. if from any point <m>P</m> on the curve,
+            we draw the tangent-line, <em>to the right</em>,
+            the gradient is the tangent of the angle which this line makes with the positive direction of the axis of <m>x</m>.
+        </p>
+
+        <!-- Original: Fig. 27 -->
+        <figure xml:id="ch2-fig-27">
+            <caption/>
+            <image source="ch2-figure-27" width="100%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        A curve falls from the axis of y to a lowest point, where a short tangent-line is drawn horizontal,
+                        then rises to a sharp point, and falls again more slowly to the right.
+                        Tangent-lines are drawn at a point of the first falling part and, on either side of the sharp point,
+                        to the two branches that meet there at an angle.
+                        Dotted ordinates are drawn from these three points to the axis of x.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If this angle be negative, the gradient is negative.
+            If the tangent-line be parallel to the axis of <m>x</m>, the gradient is zero.
+            If
+            <!-- page 68 (PDF 88) -->
+            it be perpendicular to the axis of <m>x</m>, the gradient is infinite.
+            When for a particular value of <m>x</m> we have a right-derivative and a left-derivative,
+            different from one another, then on the corresponding curve there are two branches making an angle with one another.
+            The value of <m>dy/dx</m> is then discontinuous.
+            The figure illustrates some of these cases.
+        </p>
+    </section>
+
+    <!-- Original: Art. 33 -->
+    <section xml:id="ch2-art-33">
+        <title>Physical Illustrations</title>
+
+        <p>
+            The importance of the derived function in the various applications of the subject rests on the fact
+            that it gives us a measure of the <em>rate of increase</em> of the original function,
+            per unit increase of the independent variable.
+        </p>
+
+        <p>
+            To illustrate this, we may consider, first, the rectilinear motion of a point.
+            The distance <m>s</m> of the point from some fixed origin in the line of motion
+            will be a function of the time <m>t</m> reckoned from some fixed epoch.
+            The relation between these variables is often exhibited graphically by a <sq>curve of positions,</sq>
+            in which the abscissæ are proportional to <m>t</m> and the ordinates to <m>s</m>;
+            see Fig. 7, p. 14.<!-- XREF: Fig. 7, page 14 (PDF 34), in ch1 -->
+            If in the interval <m>\delta t</m> the space <m>\delta s</m> is described,
+            the ratio <m>\delta s/\delta t</m> is called the <sq>mean velocity</sq> during the interval <m>\delta t</m>;
+            <em>i.e.</em> a point moving with a constant velocity equal to this would accomplish
+            the same space <m>\delta s</m> in the same time <m>\delta t</m>.
+            In the limit, when <m>\delta t</m> (and consequently also <m>\delta s</m>) is indefinitely diminished,
+            the limiting value to which this mean velocity tends is adopted, by definition,
+            as the measure of the <sq>velocity at the instant <m>t</m>.</sq>
+            In the notation of the calculus, therefore, this velocity <m>v</m> is given by the formula
+            <md>
+                <!-- Original: Art. 33 (1) -->
+                <mrow xml:id="ch2-eq-33-1" number="yes">v = \frac{ds}{dt}</mrow>
+            </md>.
+            In the graphical representation aforesaid, <m>v</m> is the gradient of the curve of positions.
+        </p>
+
+        <p>
+            Again, the velocity <m>v</m> is itself a function of <m>t</m>.
+            The curve representing this relation is called the <sq>curve of velocities.</sq>
+            If <m>\delta v</m> be the increase of velocity in the interval <m>\delta t</m>,
+            then <m>\delta v/\delta t</m> is called the <sq>mean rate of increase of velocity,</sq>
+            or the <sq>mean acceleration</sq> in this interval.
+            The limiting value to which the mean acceleration tends when <m>\delta t</m> is indefinitely diminished
+            is called the <sq>acceleration at the instant <m>t</m>.</sq>
+            If this acceleration be denoted by <m>\alpha</m>, we have
+            <md>
+                <!-- Original: Art. 33 (2) -->
+                <mrow xml:id="ch2-eq-33-2" number="yes">\alpha = \frac{dv}{dt}</mrow>
+            </md>.
+            <!-- page 69 (PDF 89) -->
+            In the graphical representation, <m>\alpha</m> is the gradient of the curve of velocities.
+        </p>
+
+        <p>
+            In the case of a rigid body revolving about a fixed axis,
+            if <m>\theta</m> be the angle through which the body has revolved from some standard position,
+            the <sq>mean angular velocity</sq> in any interval <m>\delta t</m> is denoted by <m>\delta\theta/\delta t</m>,
+            and the <sq>angular velocity at the instant <m>t</m>,</sq> by
+            <md>
+                <!-- Original: Art. 33 (3) -->
+                <mrow xml:id="ch2-eq-33-3" number="yes">\frac{d\theta}{dt}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Again, if <m>\omega</m> denote this angular velocity,
+            the <sq>mean angular acceleration in the interval <m>\delta t</m></sq> is denoted by <m>\delta\omega/\delta t</m>,
+            and the <sq>angular acceleration at the instant <m>t</m></sq> by
+            <md>
+                <!-- Original: Art. 33 (4) -->
+                <mrow xml:id="ch2-eq-33-4" number="yes">\frac{d\omega}{dt}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Again, the length of a bar of given material is a function of the temperature (<m>\theta</m>).
+            If <m>x</m> be the length at temperature <m>\theta</m> of a bar whose length at some standard temperature
+            (say <m>0^\circ</m>) is unity, then <m>\delta x/\delta\theta</m> represents the mean coefficient of (linear) expansion
+            from temperature <m>\theta</m> to temperature <m>\theta + \delta\theta</m>,
+            and <m>dx/d\theta</m> represents the coefficient of expansion at temperature <m>\theta</m>.
+        </p>
+
+        <p>
+            As another example, suppose we have a fluid which is free to assume a series of states
+            such that the pressure (<m>p</m>) is a definite function of the volume (<m>v</m>) of unit mass.
+            If the volume change from <m>v</m> to <m>v + \delta v</m>, the fraction <m>-\delta v/v</m>
+            measures the ratio of the diminution of volume to the original volume, and gives therefore the <sq>compression.</sq>
+            The ratio of the increment of pressure <m>\delta p</m> required to produce this compression, to the compression,
+            is <m>-v\delta p/\delta v</m>.
+            The limiting value of this when <m>\delta v</m> is infinitely small, viz. <m>-vdp/dv</m>,
+            is defined to be the <sq>elasticity of volume</sq> of the fluid under the given conditions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 34 -->
+    <section xml:id="ch2-art-34">
+        <title>Differentiations <em>ab initio</em></title>
+
+        <p>
+            Before investigating general rules for calculating the derivatives of given analytical functions,
+            we may discuss a few examples independently from first principles.
+        </p>
+
+        <!-- Original: Art. 34, Ex. 1 -->
+        <example xml:id="ch2-art-34-ex-1">
+            <p>
+                If <m>y = x</m>, we have <m>\delta y = \delta x</m>, and therefore
+                <md>
+                    <mrow>\frac{\delta y}{\delta x} = 1, \text{ whence } \frac{dy}{dx} = 1.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 70 (PDF 90) -->
+        <!-- Original: Art. 34, Ex. 2 -->
+        <example xml:id="ch2-art-34-ex-2">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 34 (1) -->
+                    <mrow xml:id="ch2-eq-34-1" number="yes">y = x^2</mrow>
+                </md>.
+                We have, writing <m>h</m> for <m>\delta x</m>,
+                <md>
+                    <mrow>\frac{\delta y}{\delta x} = \frac{(x + h)^2 - x^2}{h} = 2x + h.</mrow>
+                </md>
+                Proceeding to the limit, when <m>h = 0</m>, we find
+                <md>
+                    <!-- Original: Art. 34 (2) -->
+                    <mrow xml:id="ch2-eq-34-2" number="yes">\frac{dy}{dx} = 2x</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 34, Ex. 3 -->
+        <example xml:id="ch2-art-34-ex-3">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 34 (3) -->
+                    <mrow xml:id="ch2-eq-34-3" number="yes">y = \frac{1}{x}</mrow>
+                </md>.
+                We have
+                <md>
+                    <mrow>\delta y = \frac{1}{x + h} - \frac{1}{x} = -\frac{h}{x(x + h)},</mrow>
+                </md>
+                and therefore
+                <md>
+                    <mrow>\frac{\delta y}{\delta x} = -\frac{1}{x(x + h)}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: Art. 34 (4) -->
+                    <mrow xml:id="ch2-eq-34-4" number="yes">\frac{dy}{dx} = -\lim_{h=0} \frac{1}{x(x + h)} = -\frac{1}{x^2}</mrow>
+                </md>.
+                The negative sign indicates that <m>y</m> diminishes as <m>x</m> increases.
+            </p>
+        </example>
+
+        <!-- Original: Art. 34, Ex. 4 -->
+        <example xml:id="ch2-art-34-ex-4">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 34 (5) -->
+                    <mrow xml:id="ch2-eq-34-5" number="yes">y = \sqrt{x}</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>\delta y = \sqrt{(x + h)} - \sqrt{x} = \frac{h}{\sqrt{(x + h)} + \sqrt{x}},</mrow>
+                </md>
+                <md>
+                    <mrow>\frac{\delta y}{\delta x} = \frac{1}{\sqrt{(x + h)} + \sqrt{x}}.</mrow>
+                </md>
+                Proceeding to the limit (<m>h = 0</m>), we find
+                <md>
+                    <!-- Original: Art. 34 (6) -->
+                    <mrow xml:id="ch2-eq-34-6" number="yes">\frac{dy}{dx} = \frac{1}{2\sqrt{x}}</mrow>
+                </md>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples V -->
+    <exercises xml:id="ch2-examples-5">
+        <title>Examples. V</title>
+
+        <!-- Original: Examples V, 1 -->
+        <exercise xml:id="ch2-examples-5-1">
+            <statement>
+                <p>
+                    Find, from first principles, the derived functions of
+                    <md>
+                        <mrow>x^3, \quad x^4, \quad \frac{1}{x^2}, \quad \frac{1}{\sqrt{x}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 2 -->
+        <exercise xml:id="ch2-examples-5-2">
+            <statement>
+                <p>
+                    Also of
+                    <md>
+                        <mrow>\frac{1}{x + a}, \qquad \frac{x + a}{x - a}, \qquad \frac{1}{x^2 - a^2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 3 -->
+        <exercise xml:id="ch2-examples-5-3">
+            <statement>
+                <p>
+                    Also of
+                    <md>
+                        <mrow>\sqrt{(x^2 + a^2)}, \quad \frac{1}{\sqrt{(x^2 + a^2)}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 4 -->
+        <exercise xml:id="ch2-examples-5-4">
+            <statement>
+                <p>
+                    Also of
+                    <md>
+                        <mrow>\cot x, \quad \sec x, \quad \operatorname{cosec} x.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 71 (PDF 91) -->
+        <!-- Original: Examples V, 5 -->
+        <exercise xml:id="ch2-examples-5-5">
+            <statement>
+                <p>
+                    Also of
+                    <md>
+                        <mrow>\sin^2 x, \quad \cos^2 x, \quad \sin 2x, \quad \cos 2x.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 6 -->
+        <exercise xml:id="ch2-examples-5-6">
+            <statement>
+                <p>
+                    If, in the rectilinear motion of a point,
+                    <md>
+                        <mrow>s = ut + \tfrac{1}{2}\alpha t^2,</mrow>
+                    </md>
+                    where <m>u</m>, <m>\alpha</m> are constants, prove that the velocity at time <m>t</m> is <m>u + \alpha t</m>,
+                    and that the acceleration is constant.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 7 -->
+        <exercise xml:id="ch2-examples-5-7">
+            <statement>
+                <p>
+                    If the pressure and the volume of a gas kept at constant temperature be connected by the relation
+                    <md>
+                        <mrow>pv = \text{const.},</mrow>
+                    </md>
+                    the cubical elasticity is equal to <m>p</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 8 -->
+        <exercise xml:id="ch2-examples-5-8">
+            <statement>
+                <p>
+                    If the radius of a circle be increasing at the rate of one foot per second,
+                    find the rate of increase of the area, in square feet per second, at the instant when the radius is 10 feet.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 9 -->
+        <exercise xml:id="ch2-examples-5-9">
+            <statement>
+                <p>
+                    If the area of a circle increase at a uniform rate,
+                    the rate of increase of the perimeter varies inversely as the radius.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples V, 10 -->
+        <exercise xml:id="ch2-examples-5-10">
+            <statement>
+                <p>
+                    If the volume of a gramme of water varies as
+                    <md>
+                        <mrow>1 + \frac{(\theta - 4)^2}{144000},</mrow>
+                    </md>
+                    where <m>\theta</m> is the temperature centigrade,
+                    find the coefficients of cubical expansion for <m>\theta = 0^\circ</m> and <m>\theta = 20^\circ</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 35 -->
+    <section xml:id="ch2-art-35">
+        <title>Differentiation of Standard Functions</title>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 35 (1) -->
+                <mrow xml:id="ch2-eq-35-1" number="yes">y = x^m</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} = \frac{(x + \delta x)^m - x^m}{(x + \delta x) - x}.</mrow>
+            </md>
+            It has been shewn in Art. 29, 1<degree/>,<!-- XREF: Art. 29, 1°, in ch1 --> that, for all rational values of <m>m</m>,
+            the limiting value of this fraction when <m>\delta x = 0</m> is <m>mx^{m-1}</m>.
+            Hence
+            <md>
+                <!-- Original: Art. 35 (2) -->
+                <mrow xml:id="ch2-eq-35-2" number="yes">\frac{dy}{dx} = mx^{m-1}</mrow>
+            </md>.
+        </p>
+
+        <!-- Original: Art. 35, Ex. -->
+        <example xml:id="ch2-art-35-ex">
+            <p>
+                If <m>m = 2</m>, <m>dy/dx = 2x</m>; if <m>m = \frac{1}{2}</m>, <m>dy/dx = \frac{1}{2}x^{-\frac{1}{2}}</m>.
+                Cf. <xref ref="ch2-art-34" text="custom">Art. 34</xref>.
+            </p>
+        </example>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 35 (3) -->
+                <mrow xml:id="ch2-eq-35-3" number="yes">y = \sin x</mrow>
+            </md>
+            we have, writing <m>h</m> for <m>\delta x</m>,
+            <md>
+                <mrow>\frac{\delta y}{\delta x} = \frac{\sin(x + h) - \sin x}{h} = \frac{\sin\frac{1}{2}h}{\frac{1}{2}h} \cdot\cos(x + \tfrac{1}{2}h).</mrow>
+            </md>
+            <!-- page 72 (PDF 92) -->
+            If the angles be expressed in <sq>circular measure,</sq> we have
+            <md>
+                <mrow>\lim_{h=0} \left(\frac{\sin\frac{1}{2}h}{\frac{1}{2}h}\right) = 1,</mrow>
+            </md>
+            by Art. 29, 2<degree/>;<!-- XREF: Art. 29, 2°, in ch1 -->
+            and the limiting value of the second factor is <m>\cos x</m>.
+            Hence
+            <md>
+                <!-- Original: Art. 35 (4) -->
+                <mrow xml:id="ch2-eq-35-4" number="yes">\frac{dy}{dx} = \cos x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The student should refer to the graph of <m>\sin x</m> on p. 34,<!-- XREF: page 34 (PDF 54), Fig. 18, in ch1 -->
+            and notice how the gradient of the curve varies in accordance with this formula.
+        </p>
+
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: Art. 35 (5) -->
+                <mrow xml:id="ch2-eq-35-5" number="yes">y = \cos x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} \amp = \frac{\cos(x + h) - \cos x}{h}</mrow>
+                <mrow>\amp = -\frac{\sin\frac{1}{2}h}{\frac{1}{2}h} \cdot\sin(x + \tfrac{1}{2}h);</mrow>
+            </md>
+            the limiting value of which is, on the same understanding as before,
+            <md>
+                <!-- Original: Art. 35 (6) -->
+                <mrow xml:id="ch2-eq-35-6" number="yes">\frac{dy}{dx} = -\sin x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            4<degree/>. If
+            <md>
+                <!-- Original: Art. 35 (7) -->
+                <mrow xml:id="ch2-eq-35-7" number="yes">y = \tan x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} \amp = \frac{\tan(x + h) - \tan x}{h} = \frac{\sin(x + h)\cos x - \cos(x + h)\sin x}{h\cos x\cos(x + h)}</mrow>
+                <mrow>\amp = \frac{\sin h}{h} \cdot\frac{1}{\cos x\cos(x + h)}.</mrow>
+            </md>
+            Hence, in the limit,
+            <md>
+                <!-- Original: Art. 35 (8) -->
+                <mrow xml:id="ch2-eq-35-8" number="yes">\frac{dy}{dx} = \frac{1}{\cos^2 x} = \sec^2 x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            This shews that the gradient of the curve <m>y = \tan x</m>, between the points of discontinuity,
+            is always positive; see Fig. 19, p. 34.<!-- XREF: Fig. 19, page 34 (PDF 54), in ch1 -->
+        </p>
+
+        <p>
+            5<degree/>. If
+            <md>
+                <!-- Original: Art. 35 (9) -->
+                <mrow xml:id="ch2-eq-35-9" number="yes">y = e^x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} = \frac{e^{x+h} - e^x}{h} = \frac{e^h - 1}{h}\, e^x.</mrow>
+            </md>
+            <!-- page 73 (PDF 93) -->
+            It was shewn in Art. 29, 3<degree/><!-- XREF: Art. 29, 3°, in ch1 --> that
+            <md>
+                <mrow>\lim_{h=0} \frac{e^h - 1}{h} = 1.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: Art. 35 (10) -->
+                <mrow xml:id="ch2-eq-35-10" number="yes">\frac{dy}{dx} = e^x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            More generally, if
+            <md>
+                <!-- Original: Art. 35 (11) -->
+                <mrow xml:id="ch2-eq-35-11" number="yes">y = e^{kx}</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{dy}{dx} \amp = \lim_{h=0} \frac{e^{k(x+h)} - e^{kx}}{h} = \lim_{kh=0} \frac{e^{kh} - 1}{kh} \cdotke^{kx}</mrow>
+                <!-- Original: Art. 35 (12) -->
+                <mrow xml:id="ch2-eq-35-12" number="yes">\amp = ke^{kx}</mrow>
+            </md>.
+            In particular, if
+            <md>
+                <!-- Original: Art. 35 (13) -->
+                <mrow xml:id="ch2-eq-35-13" number="yes">y = e^{-x}</mrow>
+            </md>,
+            we have
+            <md>
+                <!-- Original: Art. 35 (14) -->
+                <mrow xml:id="ch2-eq-35-14" number="yes">\frac{dy}{dx} = -e^{-x}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Again, if <m>a</m> be any positive quantity, we have by the definition of Art. 22 (2),<!-- XREF: Art. 22 (2), in ch1 -->
+            <md>
+                <mrow>a^x = e^{x\log a}.</mrow>
+            </md>
+            Hence if
+            <md>
+                <!-- Original: Art. 35 (15) -->
+                <mrow xml:id="ch2-eq-35-15" number="yes">y = a^x</mrow>
+            </md>,
+            we have, by <xref ref="ch2-eq-35-12"/>,
+            <md>
+                <!-- Original: Art. 35 (16) -->
+                <mrow xml:id="ch2-eq-35-16" number="yes">\frac{dy}{dx} = \log a \cdote^{x\log a} = \log a \cdota^x</mrow>
+            </md>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 36 -->
+    <section xml:id="ch2-art-36">
+        <title>Rules for differentiating combinations of simple types. Differentiation of a Sum</title>
+
+        <p>
+            1<degree/>. Let
+            <md>
+                <!-- Original: Art. 36 (1) -->
+                <mrow xml:id="ch2-eq-36-1" number="yes">y = u + C</mrow>
+            </md>,
+            where <m>u</m> is a known function of <m>x</m>, and <m>C</m> is a constant.
+            We have
+            <md>
+                <mrow>y + \delta y \amp = u + \delta u + C,</mrow>
+                <intertext>and therefore</intertext>
+                <mrow>\delta y \amp = \delta u,</mrow>
+                <mrow>\frac{\delta y}{\delta x} \amp = \frac{\delta u}{\delta x},</mrow>
+                <intertext>or, in the limit,</intertext>
+                <!-- Original: Art. 36 (2) -->
+                <mrow xml:id="ch2-eq-36-2" number="yes">\frac{dy}{dx} \amp = \frac{du}{dx}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            This fact, that an <em>additive</em> constant disappears on differentiation, obvious as it is, is very important.
+            The geometrical
+            <!-- page 74 (PDF 94) -->
+            meaning is that shifting a curve bodily parallel to the axis of <m>y</m> does not alter the gradient.
+        </p>
+
+        <p>
+            2<degree/>. Let
+            <md>
+                <!-- Original: Art. 36 (3) -->
+                <mrow xml:id="ch2-eq-36-3" number="yes">y = u + v</mrow>
+            </md>,
+            where <m>u</m>, <m>v</m> are given functions of <m>x</m>.
+            As in Art. 13,<!-- XREF: Art. 13, in ch1 --> we find
+            <md>
+                <mrow>\delta y \amp = \delta u + \delta v,</mrow>
+                <intertext>and therefore</intertext>
+                <mrow>\frac{\delta y}{\delta x} \amp = \frac{\delta u}{\delta x} + \frac{\delta v}{\delta x}.</mrow>
+            </md>
+            Hence, since the limiting value of a sum is the sum of the limiting values of the several terms,
+            <md>
+                <!-- Original: Art. 36 (4) -->
+                <mrow xml:id="ch2-eq-36-4" number="yes">\frac{dy}{dx} = \frac{du}{dx} + \frac{dv}{dx}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Again, if
+            <md>
+                <!-- Original: Art. 36 (5) -->
+                <mrow xml:id="ch2-eq-36-5" number="yes">y = u + v + w</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{dy}{dx} \amp = \frac{d}{dx}(u + v) + \frac{dw}{dx}</mrow>
+                <!-- Original: Art. 36 (6) -->
+                <mrow xml:id="ch2-eq-36-6" number="yes">\amp = \frac{du}{dx} + \frac{dv}{dx} + \frac{dw}{dx}</mrow>
+            </md>,
+            by a double application of the preceding result.
+            In this way we can prove, step by step, that the derived function of the sum of any <em>finite</em> number of given functions
+            is the sum of the derivatives of the separate functions.
+        </p>
+
+        <!-- Original: Art. 36, Ex. -->
+        <example xml:id="ch2-art-36-ex">
+            <p>
+                The derived function of
+                <md>
+                    <mrow>A_0 x^m + A_1 x^{m-1} + \dots + A_{m-1} x + A_m</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>mA_0 x^{m-1} + (m - 1) A_1 x^{m-2} + \dots + A_{m-1}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 37 -->
+    <section xml:id="ch2-art-37">
+        <title>Differentiation of a Product</title>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 37 (1) -->
+                <mrow xml:id="ch2-eq-37-1" number="yes">y = Cu</mrow>
+            </md>,
+            where <m>C</m> is a constant, and <m>u</m> a function of <m>x</m>, we have
+            <md>
+                <mrow>y + \delta y \amp = C(u + \delta u),</mrow>
+                <intertext>and therefore</intertext>
+                <mrow>\delta y \amp = C\delta u.</mrow>
+                <intertext>Hence</intertext>
+                <mrow>\frac{\delta y}{\delta x} \amp = C\frac{\delta u}{\delta x},</mrow>
+            </md>
+            and, proceeding to the limit,
+            <md>
+                <!-- Original: Art. 37 (2) -->
+                <mrow xml:id="ch2-eq-37-2" number="yes">\frac{dy}{dx} = C\frac{du}{dx}</mrow>
+            </md>.
+            <!-- page 75 (PDF 95) -->
+            Hence a constant factor remains attached after the differentiation.
+        </p>
+
+        <p>
+            The geometrical meaning of this result is that if all the ordinates of a curve be altered in a given ratio,
+            the gradient is altered in the same ratio.
+            Cf. Fig. 24, p. 47.<!-- XREF: Fig. 24, page 47 (PDF 67), in ch1 -->
+        </p>
+
+        <p>
+            2<degree/>. Let
+            <md>
+                <!-- Original: Art. 37 (3) -->
+                <mrow xml:id="ch2-eq-37-3" number="yes">y = uv</mrow>
+            </md>,
+            where <m>u</m>, <m>v</m> are both functions of <m>x</m>.
+            As in Art. 13,<!-- XREF: Art. 13, in ch1 --> we find
+            <md>
+                <mrow>\delta y \amp = (u + \delta u)(v + \delta v) - uv</mrow>
+                <mrow>\amp = v\delta u + u\delta v + \delta u\delta v,</mrow>
+                <intertext>and therefore</intertext>
+                <mrow>\frac{\delta y}{\delta x} \amp = v\frac{\delta u}{\delta x} + (u + \delta u)\frac{\delta v}{\delta x}.</mrow>
+            </md>
+            Hence, proceeding to the limit, and making use of the principle that the limit of a product
+            is the product of the limits, we have
+            <md>
+                <!-- Original: Art. 37 (4) -->
+                <mrow xml:id="ch2-eq-37-4" number="yes">\frac{dy}{dx} = v\frac{du}{dx} + u\frac{dv}{dx}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            If we divide both sides of this equation by <m>y, = uv</m>, we obtain the form
+            <md>
+                <mrow>\frac{1}{y}\frac{dy}{dx} = \frac{1}{u}\frac{du}{dx} + \frac{1}{v}\frac{dv}{dx}.</mrow>
+            </md>
+            This result is easily extended; thus if <m>y = uvw</m>, we have, writing <m>y = zw</m>, where <m>z = uv</m>,
+            <md>
+                <mrow>\frac{1}{y}\frac{dy}{dx} \amp = \frac{1}{z}\frac{dz}{dx} + \frac{1}{w}\frac{dw}{dx}</mrow>
+                <!-- Original: Art. 37 (5) -->
+                <mrow xml:id="ch2-eq-37-5" number="yes">\amp = \frac{1}{u}\frac{du}{dx} + \frac{1}{v}\frac{dv}{dx} + \frac{1}{w}\frac{dw}{dx}</mrow>
+            </md>,
+            by a double application of the preceding result.
+            And so on for any finite number of factors.
+        </p>
+
+        <p>
+            If we multiply both sides by <m>y, = uvw\dots</m>, the generalized form of the last result becomes
+            <md>
+                <!-- Original: Art. 37 (6) -->
+                <mrow xml:id="ch2-eq-37-6" number="yes">\frac{dy}{dx} = vw\dots\frac{du}{dx} + uw\dots\frac{dv}{dx} + uv\dots\frac{dw}{dx} + \dots</mrow>
+            </md>,
+            or, in words:
+        </p>
+
+        <p>
+            The derived function of a product is found by differentiating with respect to <m>x</m>,
+            so far as it is involved in each factor
+            <!-- page 76 (PDF 96) -->
+            separately, the other factors being treated as constants, and adding the results.
+        </p>
+
+        <!-- Original: Art. 37, Ex. 1 -->
+        <example xml:id="ch2-art-37-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 37 (7) -->
+                    <mrow xml:id="ch2-eq-37-7" number="yes">y = u \cdot u \cdot u \dots\dots \text{ to } m \text{ factors} = u^m</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>\frac{1}{y}\frac{dy}{dx} = \frac{1}{u}\frac{du}{dx} + \frac{1}{u}\frac{du}{dx} + \dots \text{ to } m \text{ terms} = \frac{m}{u}\frac{du}{dx},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 37 (8) -->
+                    <mrow xml:id="ch2-eq-37-8" number="yes">\frac{dy}{dx} = mu^{m-1}\frac{du}{dx}</mrow>
+                </md>.
+                A general proof of this result, free from the restriction that <m>m</m> is a positive integer,
+                is given in <xref ref="ch2-art-39" text="custom">Art. 39</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 37, Ex. 2 -->
+        <example xml:id="ch2-art-37-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 37 (9) -->
+                    <mrow xml:id="ch2-eq-37-9" number="yes">y = \sin x\cos x</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>\frac{dy}{dx} \amp = \cos x\frac{d}{dx}(\sin x) + \sin x\frac{d}{dx}(\cos x)</mrow>
+                    <mrow>\amp = \cos x \cdot\cos x - \sin x \cdot\sin x</mrow>
+                    <!-- Original: Art. 37 (10) -->
+                    <mrow xml:id="ch2-eq-37-10" number="yes">\amp = \cos^2 x - \sin^2 x = \cos 2x</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 37, Ex. 3 -->
+        <example xml:id="ch2-art-37-ex-3">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 37 (11) -->
+                    <mrow xml:id="ch2-eq-37-11" number="yes">y = x^2\sin x</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>\frac{dy}{dx} \amp = x^2\frac{d}{dx}(\sin x) + \sin x\frac{d}{dx}(x^2)</mrow>
+                    <!-- Original: Art. 37 (12) -->
+                    <mrow xml:id="ch2-eq-37-12" number="yes">\amp = x^2\cos x + 2x\sin x</mrow>
+                </md>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 38 -->
+    <section xml:id="ch2-art-38">
+        <title>Differentiation of a Quotient</title>
+
+        <p>
+            Let
+            <md>
+                <!-- Original: Art. 38 (1) -->
+                <mrow xml:id="ch2-eq-38-1" number="yes">y = \frac{u}{v}</mrow>
+            </md>,
+            where <m>u</m>, <m>v</m> are given functions of <m>x</m>.
+            As in Art. 13,<!-- XREF: Art. 13, in ch1 --> we find
+            <md>
+                <mrow>\delta y \amp = \frac{u + \delta u}{v + \delta v} - \frac{u}{v} = \frac{v\delta u - u\delta v}{v(v + \delta v)},</mrow>
+                <intertext>whence</intertext>
+                <mrow>\frac{\delta y}{\delta x} \amp = \frac{v\dfrac{\delta u}{\delta x} - u\dfrac{\delta v}{\delta x}}{v(v + \delta v)}.</mrow>
+                <intertext>Hence, in the limit,</intertext>
+                <!-- Original: Art. 38 (2) -->
+                <mrow xml:id="ch2-eq-38-2" number="yes">\frac{dy}{dx} \amp = \frac{v\dfrac{du}{dx} - u\dfrac{dv}{dx}}{v^2}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            In words: To find the derived function of a quotient,
+            from the product of the denominator into the derived function of
+            <!-- page 77 (PDF 97) -->
+            the numerator subtract the product of the numerator into the derived function of the denominator,
+            and divide the result by the square of the denominator.
+        </p>
+
+        <!-- Original: Art. 38, Ex. 1 -->
+        <example xml:id="ch2-art-38-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 38 (3) -->
+                    <mrow xml:id="ch2-eq-38-3" number="yes">y = \frac{1 + x + x^2}{1 - x + x^2}</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>\frac{du}{dx} = 1 + 2x, \quad \frac{dv}{dx} = -1 + 2x,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\frac{dy}{dx} \amp = \frac{(1 + 2x)(1 - x + x^2) + (1 - 2x)(1 + x + x^2)}{(1 - x + x^2)^2}</mrow>
+                    <!-- Original: Art. 38 (4) -->
+                    <mrow xml:id="ch2-eq-38-4" number="yes">\amp = \frac{2(1 - x^2)}{(1 - x + x^2)^2}</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <p>
+            The particular case
+            <md>
+                <!-- Original: Art. 38 (5) -->
+                <mrow xml:id="ch2-eq-38-5" number="yes">y = \frac{1}{v}</mrow>
+            </md>
+            is worthy of separate notice.
+            We then have
+            <md>
+                <mrow>\delta y \amp = \frac{1}{v + \delta v} - \frac{1}{v} = -\frac{\delta v}{v(v + \delta v)},</mrow>
+                <mrow>\frac{\delta y}{\delta x} \amp = -\frac{\dfrac{\delta v}{\delta x}}{v(v + \delta v)},</mrow>
+                <!-- Original: Art. 38 (6) -->
+                <mrow xml:id="ch2-eq-38-6" number="yes">\frac{dy}{dx} \amp = -\frac{1}{v^2}\frac{dv}{dx}</mrow>
+            </md>.
+            This might of course have been deduced by putting <m>u = 1</m>, <m>du/dx = 0</m>
+            in the general formula <xref ref="ch2-eq-38-2"/>.
+        </p>
+
+        <!-- Original: Art. 38, Ex. 2 -->
+        <example xml:id="ch2-art-38-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 38 (7) -->
+                    <mrow xml:id="ch2-eq-38-7" number="yes">y = \frac{1}{u^m}</mrow>
+                </md>,
+                where <m>m</m> is a positive integer, we have
+                <md>
+                    <!-- Original: Art. 38 (8) -->
+                    <mrow xml:id="ch2-eq-38-8" number="yes">\frac{dy}{dx} = -\frac{1}{u^{2m}} \cdotmu^{m-1}\frac{du}{dx} = -mu^{-m-1}\frac{du}{dx}</mrow>
+                </md>;
+                see <xref ref="ch2-art-39" text="custom">Art. 39</xref>.
+            </p>
+        </example>
+
+        <p>
+            The formula of this Art. might also be deduced from the result of
+            <xref ref="ch2-art-37" text="custom">Art. 37</xref>, 2<degree/>.
+            If <m>y = u/v</m>, we have <m>u = vy</m>, and therefore
+            <md>
+                <!-- Original: Art. 38 (9) -->
+                <mrow xml:id="ch2-eq-38-9" number="yes">\frac{1}{u}\frac{du}{dx} = \frac{1}{v}\frac{dv}{dx} + \frac{1}{y}\frac{dy}{dx}</mrow>
+            </md>,
+            <!-- page 78 (PDF 98) -->
+            whence
+            <md>
+                <!-- Original: Art. 38 (10) -->
+                <mrow xml:id="ch2-eq-38-10" number="yes">\frac{1}{y}\frac{dy}{dx} = \frac{1}{u}\frac{du}{dx} - \frac{1}{v}\frac{dv}{dx}</mrow>
+            </md>;
+            this is equivalent to <xref ref="ch2-eq-38-2"/> above.
+        </p>
+
+        <p>
+            The following examples are important:
+        </p>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 38 (11) -->
+                <mrow xml:id="ch2-eq-38-11" number="yes">y = \tan x = \frac{\sin x}{\cos x}</mrow>
+            </md>,
+            we find
+            <md>
+                <mrow>\frac{dy}{dx} \amp = \frac{\cos x\dfrac{d}{dx}(\sin x) - \sin x\dfrac{d}{dx}(\cos x)}{\cos^2 x}</mrow>
+                <!-- Original: Art. 38 (12) -->
+                <mrow xml:id="ch2-eq-38-12" number="yes">\amp = \frac{\cos^2 x + \sin^2 x}{\cos^2 x} = \sec^2 x</mrow>
+            </md>.
+            This agrees with <xref ref="ch2-art-35" text="custom">Art. 35</xref>, 4<degree/>.
+        </p>
+
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: Art. 38 (13) -->
+                <mrow xml:id="ch2-eq-38-13" number="yes">y = \cot x</mrow>
+            </md>,
+            we find
+            <md>
+                <!-- Original: Art. 38 (14) -->
+                <mrow xml:id="ch2-eq-38-14" number="yes">\frac{dy}{dx} = -\operatorname{cosec}^2 x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 38 (15) -->
+                <mrow xml:id="ch2-eq-38-15" number="yes">y = \sec x = \frac{1}{\cos x}</mrow>
+            </md>,
+            we have
+            <md>
+                <!-- Original: Art. 38 (16) -->
+                <mrow xml:id="ch2-eq-38-16" number="yes">\frac{dy}{dx} = -\frac{1}{\cos^2 x}\frac{d}{dx}(\cos x) = \frac{\sin x}{\cos^2 x}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: Art. 38 (17) -->
+                <mrow xml:id="ch2-eq-38-17" number="yes">y = \operatorname{cosec} x</mrow>
+            </md>,
+            we find
+            <md>
+                <!-- Original: Art. 38 (18) -->
+                <mrow xml:id="ch2-eq-38-18" number="yes">\frac{dy}{dx} = -\frac{\cos x}{\sin^2 x}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            If, as explained in <xref ref="ch2-art-31" text="custom">Art. 31</xref>,
+            we employ the symbol <m>D</m> to denote the operation of differentiating with respect to <m>x</m>,
+            the results of <xref ref="ch2-art-36" text="custom">Arts. 36</xref><mdash/><xref ref="ch2-art-38" text="custom">38</xref>
+            may be summed up as follows:
+            <md>
+                <!-- Original: Art. 38 (19) -->
+                <mrow xml:id="ch2-eq-38-19" number="yes">D(u + v) \amp = Du + Dv</mrow>
+                <!-- Original: Art. 38 (20) -->
+                <mrow xml:id="ch2-eq-38-20" number="yes">D(uv) \amp = vDu + uDv</mrow>
+                <!-- Original: Art. 38 (21) -->
+                <mrow xml:id="ch2-eq-38-21" number="yes">D\left(\frac{u}{v}\right) \amp = \frac{vDu - uDv}{v^2}</mrow>
+            </md>.
+        </p>
+    </section>
+
+    <!-- page 79 (PDF 99) -->
+    <!-- Original: Examples VI -->
+    <exercises xml:id="ch2-examples-6">
+        <title>Examples. VI</title>
+
+        <introduction>
+            <p>
+                Verify the following differentiations:
+            </p>
+        </introduction>
+
+        <!-- Original: Examples VI, 1 -->
+        <exercise xml:id="ch2-examples-6-1">
+            <statement>
+                <p><md><mrow>y = x(1 - x), \qquad Dy = 1 - 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 2 -->
+        <exercise xml:id="ch2-examples-6-2">
+            <statement>
+                <p><md><mrow>y = x(1 - x)^2, \qquad Dy = (1 - x)(1 - 3x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 3 -->
+        <exercise xml:id="ch2-examples-6-3">
+            <statement>
+                <p><md><mrow>y = x^m(1 - x)^n, \qquad Dy = x^{m-1}(1 - x)^{n-1}\{m - (m + n)x\}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 4 -->
+        <exercise xml:id="ch2-examples-6-4">
+            <statement>
+                <p><md><mrow>y = (x - 1)(x - 2)(x - 3), \qquad Dy = 3x^2 - 12x + 11.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 5 -->
+        <exercise xml:id="ch2-examples-6-5">
+            <statement>
+                <p><md><mrow>y = x(1 - x)^2(1 + x)^3, \qquad Dy = (1 - x)(1 + x)^2(1 + 3x)(1 - 2x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 6 -->
+        <exercise xml:id="ch2-examples-6-6">
+            <statement>
+                <p><md><mrow>y = (1 + x^2)(1 - 2x^2), \qquad Dy = -2x(1 + 4x^2).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 7 -->
+        <exercise xml:id="ch2-examples-6-7">
+            <statement>
+                <p><md><mrow>y = \left(x + \frac{1}{x}\right)^2, \qquad Dy = 2\left(x + \frac{1}{x}\right)\left(1 - \frac{1}{x^2}\right).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 8 -->
+        <exercise xml:id="ch2-examples-6-8">
+            <statement>
+                <p><md><mrow>y = \frac{x}{1 - x}, \qquad Dy = \frac{1}{(1 - x)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 9 -->
+        <exercise xml:id="ch2-examples-6-9">
+            <statement>
+                <p><md><mrow>y = \frac{x}{1 + x^2}, \qquad Dy = \frac{1 - x^2}{(1 + x^2)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 10 -->
+        <exercise xml:id="ch2-examples-6-10">
+            <statement>
+                <p><md><mrow>y = \frac{1 + x^2}{1 - x^2}, \qquad Dy = \frac{4x}{(1 - x^2)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 11 -->
+        <exercise xml:id="ch2-examples-6-11">
+            <statement>
+                <p><md><mrow>y = \frac{x^m}{(1 - x)^n}, \qquad Dy = \frac{x^{m-1}}{(1 - x)^{n+1}}\{m - (m - n)x\}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 12 -->
+        <exercise xml:id="ch2-examples-6-12">
+            <statement>
+                <p><md><mrow>y = x\sin x, \qquad Dy = \sin x + x\cos x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 13 -->
+        <exercise xml:id="ch2-examples-6-13">
+            <statement>
+                <p><md><mrow>y = x^2\cos x, \qquad Dy = 2x\cos x - x^2\sin x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 14 -->
+        <exercise xml:id="ch2-examples-6-14">
+            <statement>
+                <p><md><mrow>y = \sin^2 x, \cos x, \qquad Dy = 2\sin x - 3\sin^3 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 15 -->
+        <exercise xml:id="ch2-examples-6-15">
+            <statement>
+                <p><md><mrow>y = \frac{\sin x}{x}, \qquad Dy = \frac{x\cos x - \sin x}{x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 16 -->
+        <exercise xml:id="ch2-examples-6-16">
+            <statement>
+                <p><md><mrow>y = \frac{x}{\sin x}, \qquad Dy = \frac{\sin x - x\cos x}{\sin^2 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 17 -->
+        <exercise xml:id="ch2-examples-6-17">
+            <statement>
+                <p><md><mrow>y = \frac{\tan x}{x}, \qquad Dy = \frac{x - \sin x\cos x}{x^2\cos^2 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 18 -->
+        <exercise xml:id="ch2-examples-6-18">
+            <statement>
+                <p><md><mrow>y = \tan^2 x, \qquad Dy = 2\tan x\sec^2 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 19 -->
+        <exercise xml:id="ch2-examples-6-19">
+            <statement>
+                <p><md><mrow>y = \sec^2 x, \qquad Dy = 2\tan x\sec^2 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 20 -->
+        <exercise xml:id="ch2-examples-6-20">
+            <statement>
+                <p><md><mrow>y = \frac{\sin x}{1 + \tan x}, \qquad Dy = \frac{\cos^3 x - \sin^3 x}{(\sin x + \cos x)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- page 80 (PDF 100) -->
+        <!-- Original: Examples VI, 21 -->
+        <exercise xml:id="ch2-examples-6-21">
+            <statement>
+                <p><md><mrow>y = \frac{1 + \sin x}{1 - \sin x}, \qquad Dy = \frac{2\cos x}{(1 - \sin x)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 22 -->
+        <exercise xml:id="ch2-examples-6-22">
+            <statement>
+                <p><md><mrow>y = \frac{1 - \cos x}{1 + \cos x}, \qquad Dy = \frac{2\sin x}{(1 + \cos x)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 23 -->
+        <exercise xml:id="ch2-examples-6-23">
+            <statement>
+                <p><md><mrow>y = xe^x, \qquad Dy = (x + 1)e^x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 24 -->
+        <exercise xml:id="ch2-examples-6-24">
+            <statement>
+                <p><md><mrow>y = xe^{-x}, \qquad Dy = (1 - x)e^{-x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 25 -->
+        <exercise xml:id="ch2-examples-6-25">
+            <statement>
+                <p><md><mrow>y = x^m e^x, \qquad Dy = (x + m)x^{m-1}e^x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 26 -->
+        <exercise xml:id="ch2-examples-6-26">
+            <statement>
+                <p><md><mrow>y = e^x\sin x, \qquad Dy = e^x(\sin x + \cos x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 27 -->
+        <exercise xml:id="ch2-examples-6-27">
+            <statement>
+                <p><md><mrow>y = e^x\cos x, \qquad Dy = e^x(\cos x - \sin x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VI, 28 -->
+        <exercise xml:id="ch2-examples-6-28">
+            <statement>
+                <p><md><mrow>y = \frac{e^x - 1}{e^x + 1}, \qquad Dy = \frac{2e^x}{(e^x + 1)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 39 -->
+    <section xml:id="ch2-art-39">
+        <title>Differentiation of a Function of a Function</title>
+
+        <p>
+            If
+            <md>
+                <!-- Original: Art. 39 (1) -->
+                <mrow xml:id="ch2-eq-39-1" number="yes">y \amp = F(u)</mrow>
+                <intertext>where</intertext>
+                <!-- Original: Art. 39 (2) -->
+                <mrow xml:id="ch2-eq-39-2" number="yes">u \amp = f(x)</mrow>
+            </md>,
+            the symbols <m>F</m>, <m>f</m> denoting given functions, then
+            <md>
+                <!-- Original: Art. 39 (3) -->
+                <mrow xml:id="ch2-eq-39-3" number="yes">\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx} = F'(u) \cdot f'(x)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            For, if <m>\delta x</m>, <m>\delta y</m>, <m>\delta u</m> be simultaneous increments, we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} = \frac{\delta y}{\delta u} \cdot \frac{\delta u}{\delta x},</mrow>
+            </md>
+            identically; and therefore, since the limit of a product is the product of the limits,
+            <md>
+                <mrow>\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A useful application of the formula <xref ref="ch2-eq-39-3"/> occurs in the theory of rectilinear motion.
+            Thus if, as in <xref ref="ch2-art-33" text="custom">Art. 33</xref>, we denote by <m>v</m> and <m>\alpha</m>
+            the velocity and the acceleration, respectively, of a moving point, we have
+            <md>
+                <!-- Original: Art. 39 (4) -->
+                <mrow xml:id="ch2-eq-39-4" number="yes">v = \frac{ds}{dt}, \qquad \alpha = \frac{dv}{dt}</mrow>
+            </md>.
+            Hence if <m>v</m> be regarded as a function of the space described (<m>s</m>), we have
+            <md>
+                <!-- Original: Art. 39 (5) -->
+                <mrow xml:id="ch2-eq-39-5" number="yes">\alpha = \frac{dv}{ds}\frac{ds}{dt} = v\frac{dv}{ds}</mrow>
+            </md>.
+        </p>
+
+        <!-- page 81 (PDF 101) -->
+        <p>
+            Similarly, in the case of a rigid body rotating about an axis, the angular acceleration,
+            when the angular velocity is regarded as a function of <m>\theta</m>, will be given by
+            <md>
+                <!-- Original: Art. 39 (6) -->
+                <mrow xml:id="ch2-eq-39-6" number="yes">\frac{d\omega}{d\theta}\frac{d\theta}{dt}, \text{ or } \omega\frac{d\omega}{d\theta}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The following deductions from <xref ref="ch2-eq-39-3"/> are important:
+        </p>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 39 (7) -->
+                <mrow xml:id="ch2-eq-39-7" number="yes">y = F(x + a)</mrow>
+            </md>,
+            then, putting <m>u = x + a</m>, <m>du/dx = 1</m>, the formula <xref ref="ch2-eq-39-2"/> gives
+            <md>
+                <!-- Original: Art. 39 (8) -->
+                <mrow xml:id="ch2-eq-39-8" number="yes">\frac{dy}{dx} = F'(x + a)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The geometrical meaning of this is that shifting a curve bodily parallel to the axis of <m>x</m>
+            does not alter the gradient.
+        </p>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 39 (9) -->
+                <mrow xml:id="ch2-eq-39-9" number="yes">y = F(kx)</mrow>
+            </md>,
+            we have, putting <m>u = kx</m>, <m>du/dx = k</m>,
+            <md>
+                <!-- Original: Art. 39 (10) -->
+                <mrow xml:id="ch2-eq-39-10" number="yes">\frac{dy}{dx} = kF'(kx)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: Art. 39 (11) -->
+                <mrow xml:id="ch2-eq-39-11" number="yes">y = u^m</mrow>
+            </md>,
+            where <m>m</m> is any rational quantity, we have
+            <md>
+                <mrow>F(u) \amp = u^m, \quad F'(u) = mu^{m-1},</mrow>
+                <intertext>and therefore</intertext>
+                <!-- Original: Art. 39 (12) -->
+                <mrow xml:id="ch2-eq-39-12" number="yes">\frac{dy}{dx} \amp = mu^{m-1}\frac{du}{dx}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            In particular, in the cases <m>m = \frac{1}{2}</m>, <m>m = -\frac{1}{2}</m>, we find
+            <md>
+                <!-- Original: Art. 39 (13) -->
+                <mrow xml:id="ch2-eq-39-13" number="yes">\left.\begin{aligned} \frac{d}{dx}\sqrt{u} \amp = \frac{1}{2\sqrt{u}}\frac{du}{dx}, \\ \frac{d}{dx}\frac{1}{\sqrt{u}} \amp = -\frac{1}{2u^{\frac{3}{2}}}\frac{du}{dx} \end{aligned}\right\}</mrow>
+            </md>,
+            respectively.
+        </p>
+
+        <p>
+            We add a few examples on the above rules.
+        </p>
+
+        <!-- Original: Art. 39, Ex. 1 -->
+        <example xml:id="ch2-art-39-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 39 (14) -->
+                    <mrow xml:id="ch2-eq-39-14" number="yes">y = \sin^m x</mrow>
+                </md>,
+                that is,
+                <md>
+                    <mrow>y = u^m, \text{ where } u = \sin x,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 39 (15) -->
+                    <mrow xml:id="ch2-eq-39-15" number="yes">Dy = mu^{m-1}\frac{du}{dx} = m\sin^{m-1}x\cos x</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- page 82 (PDF 102) -->
+        <!-- Original: Art. 39, Ex. 2 -->
+        <example xml:id="ch2-art-39-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 39 (16) -->
+                    <mrow xml:id="ch2-eq-39-16" number="yes">y = \sqrt{(a^2 - x^2)}</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>Dy \amp = D(a^2 - x^2)^{\frac{1}{2}} = \tfrac{1}{2}(a^2 - x^2)^{-\frac{1}{2}} \cdot D(a^2 - x^2)</mrow>
+                    <!-- Original: Art. 39 (17) -->
+                    <mrow xml:id="ch2-eq-39-17" number="yes">\amp = -\frac{x}{\sqrt{(a^2 - x^2)}}</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 39, Ex. 3 -->
+        <example xml:id="ch2-art-39-ex-3">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 39 (18) -->
+                    <mrow xml:id="ch2-eq-39-18" number="yes">y = \frac{x}{\sqrt{(a^2 - x^2)}}</mrow>
+                </md>.
+                If we put
+                <md>
+                    <mrow>u = x, \quad v = \sqrt{(a^2 - x^2)},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>Du = 1, \text{ and } Dv = \frac{-x}{\sqrt{(a^2 - x^2)}},</mrow>
+                </md>
+                as in the preceding Ex.
+                The rule for differentiating a fraction then gives
+                <md>
+                    <mrow>Dy \amp = \frac{vDu - uDv}{v^2} = \frac{\sqrt{(a^2 - x^2)} + \dfrac{x^2}{\sqrt{(a^2 - x^2)}}}{a^2 - x^2}</mrow>
+                    <!-- Original: Art. 39 (19) -->
+                    <mrow xml:id="ch2-eq-39-19" number="yes">\amp = \frac{a^2}{(a^2 - x^2)^{\frac{3}{2}}}</mrow>
+                </md>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples VII -->
+    <exercises xml:id="ch2-examples-7">
+        <title>Examples. VII</title>
+
+        <!-- Original: Examples VII, 1 -->
+        <exercise xml:id="ch2-examples-7-1">
+            <statement>
+                <p><md><mrow>y = (x + a)^m(x + b)^n, \qquad Dy = (x + a)^{m-1}(x + b)^{n-1}\{(m + n)x + mb + na\}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 2 -->
+        <exercise xml:id="ch2-examples-7-2">
+            <statement>
+                <p><md><mrow>y = \frac{x^n}{(1 + x)^n}, \qquad Dy = \frac{nx^{n-1}}{(1 + x)^{n+1}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 3 -->
+        <exercise xml:id="ch2-examples-7-3">
+            <statement>
+                <p><md><mrow>y = x\sqrt{(1 + x)}, \qquad Dy = \frac{2 + 3x}{2\sqrt{(1 + x)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 4 -->
+        <exercise xml:id="ch2-examples-7-4">
+            <statement>
+                <p><md><mrow>y = \sqrt{\{(x + 1)(x + 2)\}}, \qquad Dy = \frac{2x + 3}{2\sqrt{\{(x + 1)(x + 2)\}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 5 -->
+        <exercise xml:id="ch2-examples-7-5">
+            <statement>
+                <p><md><mrow>y = (1 + x)\sqrt{(1 - x)}, \qquad Dy = \frac{1 - 3x}{2\sqrt{(1 - x)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 6 -->
+        <exercise xml:id="ch2-examples-7-6">
+            <statement>
+                <p><md><mrow>y = (1 - x)\sqrt{(1 + x^2)}, \qquad Dy = -\frac{(1 - x + 2x^2)}{\sqrt{(1 + x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 7 -->
+        <exercise xml:id="ch2-examples-7-7">
+            <statement>
+                <p><md><mrow>y = \frac{1}{\sqrt{(1 - x^2)}}, \qquad Dy = \frac{x}{(1 - x^2)^{\frac{3}{2}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 8 -->
+        <exercise xml:id="ch2-examples-7-8">
+            <statement>
+                <p><md><mrow>y = \frac{x}{\sqrt{(1 + x^2)}}, \qquad Dy = \frac{1}{(1 + x^2)^{\frac{3}{2}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 83 (PDF 103) -->
+        <!-- Original: Examples VII, 9 -->
+        <exercise xml:id="ch2-examples-7-9">
+            <statement>
+                <p><md><mrow>y = \frac{\sqrt{(1 + x^2)}}{x}, \qquad Dy = -\frac{1}{x^2\sqrt{(1 + x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 10 -->
+        <exercise xml:id="ch2-examples-7-10">
+            <statement>
+                <p><md><mrow>y = \sqrt{\left(\frac{1 + x}{1 - x}\right)}, \qquad Dy = \frac{1}{(1 - x)\sqrt{(1 - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 11 -->
+        <exercise xml:id="ch2-examples-7-11">
+            <statement>
+                <p><md><mrow>y = \frac{1}{\sqrt{(1 + x^2)} + x}, \qquad Dy = \frac{x}{\sqrt{(x^2 + 1)}} - 1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 12 -->
+        <exercise xml:id="ch2-examples-7-12">
+            <statement>
+                <p><md><mrow>y = \frac{x}{\sqrt{(1 + x^2)} + x}, \qquad Dy = \frac{1 + 2x^2}{\sqrt{(1 + x^2)}} - 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 13 -->
+        <exercise xml:id="ch2-examples-7-13">
+            <statement>
+                <p><md><mrow>y = \sqrt{\left(\frac{1 + x + x^2}{1 - x + x^2}\right)}, \qquad Dy = \frac{1 - x^2}{(1 + x + x^2)^{\frac{1}{2}}(1 - x + x^2)^{\frac{3}{2}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 14 -->
+        <exercise xml:id="ch2-examples-7-14">
+            <statement>
+                <p><md><mrow>y = \sin 2(x - \alpha), \qquad Dy = 2\cos 2(x - \alpha).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 15 -->
+        <exercise xml:id="ch2-examples-7-15">
+            <statement>
+                <p><md><mrow>y = \sin^2 2x, \qquad Dy = 2\sin 4x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 16 -->
+        <exercise xml:id="ch2-examples-7-16">
+            <statement>
+                <p><md><mrow>y = \sqrt{(1 + \sin x)}, \qquad Dy = \tfrac{1}{2}\sqrt{(1 - \sin x)}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 17 -->
+        <exercise xml:id="ch2-examples-7-17">
+            <statement>
+                <p><md><mrow>y = \tan^2 x, \qquad Dy = \frac{2\sin x}{\cos^3 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 18 -->
+        <exercise xml:id="ch2-examples-7-18">
+            <statement>
+                <p><md><mrow>y = \sec^2 x, \qquad Dy = \frac{2\sin x}{\cos^3 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 19 -->
+        <exercise xml:id="ch2-examples-7-19">
+            <statement>
+                <p><md><mrow>y = \tan^3 x, \qquad Dy = \frac{3\sin^2 x}{\cos^4 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 20 -->
+        <exercise xml:id="ch2-examples-7-20">
+            <statement>
+                <p><md><mrow>y = \sin^3 x + \cos^3 x, \qquad Dy = 3\sin x\cos x(\sin x - \cos x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 21 -->
+        <exercise xml:id="ch2-examples-7-21">
+            <statement>
+                <p><md><mrow>y = \sin x - \tfrac{1}{3}\sin^3 x, \qquad Dy = \cos^3 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 22 -->
+        <exercise xml:id="ch2-examples-7-22">
+            <statement>
+                <p><md><mrow>y = \tan x + \tfrac{1}{3}\tan^3 x, \qquad Dy = \sec^4 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 23 -->
+        <exercise xml:id="ch2-examples-7-23">
+            <statement>
+                <p><md><mrow>y = \frac{\sin^2 x}{x^2}, \qquad Dy = \frac{2\sin x}{x^3}(x\cos x - \sin x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 24 -->
+        <exercise xml:id="ch2-examples-7-24">
+            <statement>
+                <p><md><mrow>y = e^{x^2}, \qquad Dy = 2xe^{x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 25 -->
+        <exercise xml:id="ch2-examples-7-25">
+            <statement>
+                <p><md><mrow>y = \frac{e^{x^2}}{x}, \qquad Dy = e^{x^2}\left(2 - \frac{1}{x^2}\right).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 26 -->
+        <exercise xml:id="ch2-examples-7-26">
+            <statement>
+                <p><md><mrow>y = e^{\sin x}, \qquad Dy = \cos x\, e^{\sin x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 27 -->
+        <exercise xml:id="ch2-examples-7-27">
+            <statement>
+                <p><md><mrow>y = e^{\sin^2 x}, \qquad Dy = \sin 2x\, e^{\sin^2 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 28 -->
+        <exercise xml:id="ch2-examples-7-28">
+            <statement>
+                <p><md><mrow>y = e^{\alpha x}\sin\beta x, \qquad Dy = e^{\alpha x}(\alpha\sin\beta x + \beta\cos\beta x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 29 -->
+        <exercise xml:id="ch2-examples-7-29">
+            <statement>
+                <p><md><mrow>y = e^{\alpha x}\cos\beta x, \qquad Dy = e^{\alpha x}(\alpha\cos\beta x - \beta\sin\beta x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- page 84 (PDF 104) -->
+        <!-- Original: Examples VII, 30 -->
+        <exercise xml:id="ch2-examples-7-30">
+            <statement>
+                <p><md><mrow>y = \sin mx\sin nx, \qquad Dy = n\sin mx\cos nx + m\cos mx\sin nx.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VII, 31 -->
+        <exercise xml:id="ch2-examples-7-31">
+            <statement>
+                <p><md><mrow>y = \sqrt{(\alpha\sin^2 x + \beta\cos^2 x)}, \qquad Dy = \tfrac{1}{2}(\alpha - \beta)\frac{\sin 2x}{\sqrt{(\alpha\sin^2 x + \beta\cos^2 x)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 40 -->
+    <section xml:id="ch2-art-40">
+        <title>Differentiation of the Hyperbolic Functions</title>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 40 (1) -->
+                <mrow xml:id="ch2-eq-40-1" number="yes">y = \sinh x</mrow>
+            </md>,
+            we have
+            <md>
+                <!-- The type of "De^x" is broken on PDF page 104; the reading is the one the remaining strokes allow. -->
+                <mrow>\frac{dy}{dx} \amp = D\left(\frac{e^x - e^{-x}}{2}\right) = \tfrac{1}{2}(De^x - De^{-x})</mrow>
+                <!-- Original: Art. 40 (2) -->
+                <mrow xml:id="ch2-eq-40-2" number="yes">\amp = \tfrac{1}{2}(e^x + e^{-x}) = \cosh x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: Art. 40 (3) -->
+                <mrow xml:id="ch2-eq-40-3" number="yes">y = \cosh x</mrow>
+            </md>,
+            we find
+            <md>
+                <!-- Original: Art. 40 (4) -->
+                <mrow xml:id="ch2-eq-40-4" number="yes">\frac{dy}{dx} = \sinh x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 40 (5) -->
+                <mrow xml:id="ch2-eq-40-5" number="yes">y = \tanh x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\frac{dy}{dx} \amp = D\frac{\sinh x}{\cosh x} = \frac{\cosh x\, D\sinh x - \sinh x\, D\cosh x}{\cosh^2 x}</mrow>
+                <!-- Original: Art. 40 (6) -->
+                <mrow xml:id="ch2-eq-40-6" number="yes">\amp = \frac{\cosh^2 x - \sinh^2 x}{\cosh^2 x} = \operatorname{sech}^2 x</mrow>
+            </md>,
+            by Art. 19 (4).<!-- XREF: Art. 19 (4), in ch1 -->
+        </p>
+
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: Art. 40 (7) -->
+                <mrow xml:id="ch2-eq-40-7" number="yes">y = \coth x</mrow>
+            </md>,
+            we find
+            <md>
+                <!-- Original: Art. 40 (8) -->
+                <mrow xml:id="ch2-eq-40-8" number="yes">\frac{dy}{dx} = -\operatorname{cosech}^2 x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: Art. 40 (9) -->
+                <mrow xml:id="ch2-eq-40-9" number="yes">y = \operatorname{sech} x</mrow>
+            </md>,
+            we have, by <xref ref="ch2-eq-38-6" text="custom">Art. 38 (6)</xref>,
+            <md>
+                <mrow>\frac{dy}{dx} \amp = D\left(\frac{1}{\cosh x}\right) = \frac{-D\cosh x}{\cosh^2 x}</mrow>
+                <!-- Original: Art. 40 (10) -->
+                <mrow xml:id="ch2-eq-40-10" number="yes">\amp = -\frac{\sinh x}{\cosh^2 x}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: Art. 40 (11) -->
+                <mrow xml:id="ch2-eq-40-11" number="yes">y = \operatorname{cosech} x</mrow>
+            </md>,
+            we find
+            <md>
+                <!-- Original: Art. 40 (12) -->
+                <mrow xml:id="ch2-eq-40-12" number="yes">\frac{dy}{dx} = -\frac{\cosh x}{\sinh^2 x}</mrow>
+            </md>.
+        </p>
+    </section>
+    <!-- page 85 (PDF 105) -->
+    <!-- Original: Examples VIII -->
+    <exercises xml:id="ch2-examples-8">
+        <title>Examples. VIII</title>
+
+        <introduction>
+            <p>
+                Verify the following differentiations:
+            </p>
+        </introduction>
+
+        <!-- Original: Examples VIII, 1 -->
+        <exercise xml:id="ch2-examples-8-1">
+            <statement>
+                <p><md><mrow>y = \sinh^2 x, \qquad Dy = \sinh 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 2 -->
+        <exercise xml:id="ch2-examples-8-2">
+            <statement>
+                <p><md><mrow>y = \cosh^2 x, \qquad Dy = \sinh 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 3 -->
+        <exercise xml:id="ch2-examples-8-3">
+            <statement>
+                <p><md><mrow>y = \tanh^2 x, \qquad Dy = \frac{2\sinh x}{\cosh^3 x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 4 -->
+        <exercise xml:id="ch2-examples-8-4">
+            <statement>
+                <p><md><mrow>y = \sinh x + \tfrac{1}{3}\sinh^3 x, \qquad Dy = \cosh^3 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 5 -->
+        <exercise xml:id="ch2-examples-8-5">
+            <statement>
+                <p><md><mrow>y = \tanh x - \tfrac{1}{3}\tanh^3 x, \qquad Dy = \operatorname{sech}^4 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 6 -->
+        <exercise xml:id="ch2-examples-8-6">
+            <statement>
+                <p><md><mrow>y = \cosh x\cos x + \sinh x\sin x, \qquad Dy = 2\sinh x\cos x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 7 -->
+        <exercise xml:id="ch2-examples-8-7">
+            <statement>
+                <p><md><mrow>y = \cosh x\sin x + \sinh x\cos x, \qquad Dy = 2\cosh x\cos x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples VIII, 8 -->
+        <exercise xml:id="ch2-examples-8-8">
+            <statement>
+                <p><md><mrow>y = \frac{\cosh x - \cos x}{\sinh x + \sin x}, \qquad Dy = \frac{2\sin x\sinh x}{(\sinh x + \sin x)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 41 -->
+    <section xml:id="ch2-art-41">
+        <title>Differentiation of Inverse Functions</title>
+
+        <p>
+            If <m>y</m> be a continuous function of <m>x</m>, then under a certain condition (see Art. 20),<!-- XREF: Art. 20, in ch1 -->
+            which is fulfilled in the case of most ordinary mathematical functions,
+            <m>x</m> will be a continuous function of <m>y</m>.
+        </p>
+
+        <p>
+            If <m>\delta x</m>, <m>\delta y</m> be corresponding increments of <m>x</m> and <m>y</m>, we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} \cdot \frac{\delta x}{\delta y} = 1,</mrow>
+            </md>
+            identically.
+            Hence, since the limit of the product is equal to the product of the limits,
+            <md>
+                <!-- Original: Art. 41 (1) -->
+                <mrow xml:id="ch2-eq-41-1" number="yes">\frac{dy}{dx} \cdot \frac{dx}{dy} = 1</mrow>
+            </md>.
+            Hence, it being presupposed that <m>y</m> is a differentiable function of <m>x</m>,
+            it follows that <m>x</m> is in general a differentiable function of <m>y</m>,
+            and that the two derived functions are reciprocals.
+        </p>
+
+        <p>
+            The geometrical meaning of this is that the tangent to a curve makes complementary angles with the axes of <m>x</m> and <m>y</m>.
+        </p>
+
+        <!-- page 86 (PDF 106) -->
+        <!-- Original: Fig. 28, a full page -->
+        <figure xml:id="ch2-fig-28">
+            <caption/>
+            <image source="ch2-figure-28" width="72%">
+                <description>
+                    <p>
+                        The curve <m>y = \sin^{-1} x</m>, drawn with the axis of <m>y</m> upright:
+                        a sine-like curve winding up and down the axis of <m>y</m>, from <m>Y'</m> below to <m>Y</m> above,
+                        crossing it at <m>-2\pi</m>, <m>-\pi</m>, <m>O</m>, <m>\pi</m>, <m>2\pi</m>
+                        and turning back at dotted horizontal lines on alternate sides of the axis.
+                        The axis of <m>x</m>, <m>X'OX</m>, is marked at <m>\pm 1</m>.
+                        An ordinate through a point <m>M</m> on the axis of <m>x</m> meets the curve at
+                        <m>P_{-2}</m>, <m>P_{-1}</m>, <m>P_1</m>, <m>P_2</m>, <m>P_3</m>,
+                        where the curve slopes alternately one way and the other.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 87 (PDF 107) -->
+        <p>
+            The following cases are important:
+        </p>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 41 (2) -->
+                <mrow xml:id="ch2-eq-41-2" number="yes">y = \sin^{-1} x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = \sin y, \quad \frac{dx}{dy} = \cos y.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: Art. 41 (3) -->
+                <mrow xml:id="ch2-eq-41-3" number="yes">\frac{dy}{dx} = \frac{1}{\cos y} = \pm\frac{1}{\sqrt{(1 - x^2)}}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 41 (4) -->
+                <mrow xml:id="ch2-eq-41-4" number="yes">y = \cos^{-1} x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = \cos y, \quad \frac{dx}{dy} = -\sin y,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 41 (5) -->
+                <mrow xml:id="ch2-eq-41-5" number="yes">\frac{dy}{dx} = -\frac{1}{\sin y} = \mp\frac{1}{\sqrt{(1 - x^2)}}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The ambiguity of sign in these results is to be accounted for as follows.
+            We have seen that if <m>y = \sin^{-1} x</m>, then <m>y</m> is a many-valued function of <m>x</m>;
+            viz. for any assigned value of <m>x</m> (between the limits <m>\pm 1</m>) there is a series of values of <m>y</m>,
+            and for some of these <m>dy/dx</m> is positive, for others negative.
+            See <xref ref="ch2-fig-28" text="custom">Fig. 28</xref>.
+            Similarly for <m>\cos^{-1} x</m>.
+        </p>
+
+        <p>
+            If, when <m>x</m> is positive, we agree to understand by <m>\sin^{-1} x</m>
+            the angle between 0 and <m>\frac{1}{2}\pi</m> whose sine is <m>x</m>, we must write
+            <md>
+                <!-- Original: Art. 41 (6) -->
+                <mrow xml:id="ch2-eq-41-6" number="yes">\frac{d}{dx}\sin^{-1} x = +\frac{1}{\sqrt{(1 - x^2)}}</mrow>
+            </md>.
+            Similarly if, <m>x</m> being positive, <m>\cos^{-1} x</m> be restricted to lie between 0 and <m>\frac{1}{2}\pi</m>, we have
+            <md>
+                <!-- Original: Art. 41 (7) -->
+                <mrow xml:id="ch2-eq-41-7" number="yes">\frac{d}{dx}\cos^{-1} x = -\frac{1}{\sqrt{(1 - x^2)}}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: Art. 41 (8) -->
+                <mrow xml:id="ch2-eq-41-8" number="yes">y = \tan^{-1} x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = \tan y, \quad \frac{dx}{dy} = \sec^2 y,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 41 (9) -->
+                <mrow xml:id="ch2-eq-41-9" number="yes">\frac{dy}{dx} = \frac{1}{\sec^2 y} = \frac{1}{1 + x^2}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            There is here no ambiguity of sign.
+            For each value of <m>x</m> there is an intinite series of values of <m>y</m>,
+            but the value of <m>dy/dx</m> is the
+            <!-- page 88 (PDF 108) -->
+            same for all, the tangent lines at the corresponding points of the curve <m>y = \tan^{-1} x</m> being parallel.
+            See <xref ref="ch2-fig-29" text="custom">Fig. 29</xref>.
+        </p>
+
+        <!-- Original: Fig. 29 -->
+        <figure xml:id="ch2-fig-29">
+            <caption/>
+            <image source="ch2-figure-29" width="100%">
+                <description>
+                    <p>
+                        The curve <m>y = \tan^{-1} x</m>, for <m>x</m> from <m>-2</m> to <m>2</m> (the axis of <m>x</m> marked at
+                        <m>-2</m>, <m>-1</m>, <m>1</m>, <m>2</m>): a series of like branches, one above another,
+                        each rising gently from left to right between two dotted horizontal asymptotes.
+                        The branches cross the axis of <m>y</m> at <m>-2\pi</m>, <m>-\pi</m>, <m>O</m>, <m>\pi</m>, <m>2\pi</m>.
+                        An ordinate through a point <m>M</m> meets them at <m>P_{-2}</m>, <m>P_{-1}</m>, <m>P_1</m>, <m>P_2</m>,
+                        where all the branches have the same slope.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Art. 41, Ex. 1 -->
+        <example xml:id="ch2-art-41-ex-1">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 41 (10) -->
+                    <mrow xml:id="ch2-eq-41-10" number="yes">y = \sin^{-1}\frac{x}{\sqrt{(1 + x^2)}}</mrow>
+                </md>,
+                or
+                <md>
+                    <mrow>y = \sin^{-1} u, \text{ where } u = \frac{x}{\sqrt{(1 + x^2)}}.</mrow>
+                </md>
+                <!-- page 89 (PDF 109) -->
+                We have
+                <md>
+                    <mrow>\frac{dy}{dx} = \frac{dy}{du}\frac{du}{dx} = \frac{1}{\sqrt{(1 - u^2)}}\frac{du}{dx}.</mrow>
+                </md>
+                We easily find
+                <md>
+                    <mrow>\sqrt{(1 - u^2)} = \frac{1}{\sqrt{(1 + x^2)}}, \quad \frac{du}{dx} = \frac{1}{(1 + x^2)^{\frac{3}{2}}},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 41 (11) -->
+                    <mrow xml:id="ch2-eq-41-11" number="yes">\frac{dy}{dx} = \frac{1}{1 + x^2}</mrow>
+                </md>.
+            </p>
+
+            <p>
+                It is easily proved (putting <m>x = \tan\theta</m>) that
+                <md>
+                    <mrow>\sin^{-1}\frac{x}{\sqrt{(1 + x^2)}} = \tan^{-1} x,</mrow>
+                </md>
+                so that the above result is in accordance with <xref ref="ch2-eq-41-9"/> above.
+            </p>
+        </example>
+
+        <!-- Original: Art. 41, Ex. 2 -->
+        <example xml:id="ch2-art-41-ex-2">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 41 (12) -->
+                    <mrow xml:id="ch2-eq-41-12" number="yes">y = \tan^{-1}\frac{1 + x + x^2}{1 - x + x^2}</mrow>
+                </md>.
+                If we write
+                <md>
+                    <mrow>u \amp = \frac{1 + x + x^2}{1 - x + x^2},</mrow>
+                    <intertext>we have</intertext>
+                    <mrow>\frac{dy}{dx} \amp = \frac{1}{1 + u^2}\frac{du}{dx}.</mrow>
+                </md>
+                We find
+                <md>
+                    <mrow>1 + u^2 = \frac{2(1 + 3x^2 + x^4)}{(1 - x + x^2)^2}, \quad \frac{du}{dx} = \frac{2(1 - x^2)}{(1 - x + x^2)^2},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 41 (13) -->
+                    <mrow xml:id="ch2-eq-41-13" number="yes">\frac{dy}{dx} = \frac{1 - x^2}{1 + 3x^2 + x^4}</mrow>
+                </md>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 42 -->
+    <section xml:id="ch2-art-42">
+        <title>Differentiation of a Logarithm</title>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 42 (1) -->
+                <mrow xml:id="ch2-eq-42-1" number="yes">y = \log x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = e^y, \quad \frac{dx}{dy} = e^y = x,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 42 (2) -->
+                <mrow xml:id="ch2-eq-42-2" number="yes">\frac{dy}{dx} = \frac{1}{x}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            This diminishes as <m>x</m> increases, so that the representative curve becomes less and less inclined to the axis of <m>x</m>.
+            See Fig. 24, p. 47.<!-- XREF: Fig. 24, page 47 (PDF 67), in ch1 -->
+        </p>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 42 (3) -->
+                <mrow xml:id="ch2-eq-42-3" number="yes">y = \log_a x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = a^y, \quad \frac{dx}{dy} = a^y \cdot \log_e a = x \cdot \log_e a,</mrow>
+            </md>
+            <!-- page 90 (PDF 110) -->
+            whence
+            <md>
+                <!-- Original: Art. 42 (4) -->
+                <mrow xml:id="ch2-eq-42-4" number="yes">\frac{dy}{dx} = \frac{1}{\log_e a} \cdot \frac{1}{x}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            For instance, if
+            <md>
+                <!-- Original: Art. 42 (5) -->
+                <mrow xml:id="ch2-eq-42-5" number="yes">y = \log_{10} x</mrow>
+            </md>,
+            we have
+            <md>
+                <!-- Original: Art. 42 (6) -->
+                <mrow xml:id="ch2-eq-42-6" number="yes">\frac{dy}{dx} = \frac{\mu}{x}</mrow>
+            </md>,
+            where <m>\mu = .43429\dots</m> as in Art. 22.<!-- XREF: Art. 22, in ch1 -->
+        </p>
+
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: Art. 42 (7) -->
+                <mrow xml:id="ch2-eq-42-7" number="yes">y = \log u</mrow>
+            </md>,
+            where <m>u</m> is a given function of <m>x</m>, we have, by <xref ref="ch2-art-39" text="custom">Art. 39</xref>,
+            <md>
+                <!-- Original: Art. 42 (8) -->
+                <mrow xml:id="ch2-eq-42-8" number="yes">\frac{dy}{dx} = \frac{dy}{du}\frac{du}{dx} = \frac{1}{u}\frac{du}{dx}</mrow>
+            </md>.
+        </p>
+
+        <!-- Original: Art. 42, Ex. 1 -->
+        <example xml:id="ch2-art-42-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 42 (9) -->
+                    <mrow xml:id="ch2-eq-42-9" number="yes">y = \log\sin x</mrow>
+                </md>,
+                we have
+                <md>
+                    <!-- Original: Art. 42 (10) -->
+                    <mrow xml:id="ch2-eq-42-10" number="yes">\frac{dy}{dx} = \frac{1}{\sin x} \cdot D\sin x = \cot x</mrow>
+                </md>.
+            </p>
+
+            <p>
+                Similarly, if
+                <md>
+                    <!-- Original: Art. 42 (11) -->
+                    <mrow xml:id="ch2-eq-42-11" number="yes">y = \log\sec x = -\log\cos x</mrow>
+                </md>,
+                we find
+                <md>
+                    <!-- Original: Art. 42 (12) -->
+                    <mrow xml:id="ch2-eq-42-12" number="yes">\frac{dy}{dx} = \tan x</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 42, Ex. 2 -->
+        <example xml:id="ch2-art-42-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 42 (13) -->
+                    <mrow xml:id="ch2-eq-42-13" number="yes">y = \log\tan\tfrac{1}{2}x</mrow>
+                </md>,
+                we have
+                <md>
+                    <mrow>\frac{dy}{dx} \amp = \frac{1}{\tan\frac{1}{2}x} \cdot D\tan\tfrac{1}{2}x = \frac{1}{\tan\frac{1}{2}x} \cdot \sec^2\tfrac{1}{2}x \cdot \tfrac{1}{2}</mrow>
+                    <!-- Original: Art. 42 (14) -->
+                    <mrow xml:id="ch2-eq-42-14" number="yes">\amp = \frac{1}{\sin x}</mrow>
+                </md>.
+            </p>
+
+            <p>
+                Similarly, if
+                <md>
+                    <!-- Original: Art. 42 (15) -->
+                    <mrow xml:id="ch2-eq-42-15" number="yes">y = \log\tan(\tfrac{1}{4}\pi + \tfrac{1}{2}x)</mrow>
+                </md>,
+                we should find
+                <md>
+                    <!-- Original: Art. 42 (16) -->
+                    <mrow xml:id="ch2-eq-42-16" number="yes">\frac{dy}{dx} = \frac{1}{\cos x}</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 42, Ex. 3 -->
+        <example xml:id="ch2-art-42-ex-3">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 42 (17) -->
+                    <mrow xml:id="ch2-eq-42-17" number="yes">y \amp = \tfrac{1}{2}\log\frac{1 + x}{1 - x}</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\log(1 + x) - \tfrac{1}{2}\log(1 - x).</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: Art. 42 (18) -->
+                    <mrow xml:id="ch2-eq-42-18" number="yes">\frac{dy}{dx} = \tfrac{1}{2}\,\frac{1}{1 + x} + \tfrac{1}{2}\,\frac{1}{1 - x} = \frac{1}{1 - x^2}</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 42, Ex. 4 -->
+        <example xml:id="ch2-art-42-ex-4">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 42 (19) -->
+                    <mrow xml:id="ch2-eq-42-19" number="yes">y = \log\{x + \sqrt{(x^2 \pm 1)}\}</mrow>
+                </md>.
+                <!-- page 91 (PDF 111) -->
+                We have
+                <md>
+                    <mrow>\frac{dy}{dx} \amp = \frac{1}{x + \sqrt{(x^2 \pm 1)}} \cdot D\{x + \sqrt{(x^2 \pm 1)}\}</mrow>
+                    <mrow>\amp = \frac{1}{x + \sqrt{(x^2 \pm 1)}}\left\{1 + \frac{x}{\sqrt{(x^2 \pm 1)}}\right\}</mrow>
+                    <!-- Original: Art. 42 (20) -->
+                    <mrow xml:id="ch2-eq-42-20" number="yes">\amp = \frac{1}{\sqrt{(x^2 \pm 1)}}</mrow>
+                </md>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 43 -->
+    <section xml:id="ch2-art-43">
+        <title>Logarithmic Differentiation</title>
+
+        <p>
+            In the case of a function consisting of a number of factors it is sometimes convenient
+            to take the logarithm before differentiating.
+            Thus if
+            <md>
+                <!-- Original: Art. 43 (1) -->
+                <mrow xml:id="ch2-eq-43-1" number="yes">y = \frac{u_1 u_2 u_3 \dots}{v_1 v_2 v_3 \dots}</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>\log y = \log u_1 + \log u_2 + \log u_3 + \dots \amp</mrow>
+                <!-- Original: Art. 43 (2) -->
+                <mrow xml:id="ch2-eq-43-2" number="yes">\amp - \log v_1 - \log v_2 - \log v_3 - \dots</mrow>
+            </md>,
+            and therefore, by <xref ref="ch2-art-42" text="custom">Art. 42</xref>, 3<degree/>,
+            <md>
+                <mrow>\frac{1}{y}\frac{dy}{dx} = \frac{1}{u_1}\frac{du_1}{dx} + \frac{1}{u_2}\frac{du_2}{dx} + \frac{1}{u_3}\frac{du_3}{dx} + \dots \amp</mrow>
+                <!-- Original: Art. 43 (3) -->
+                <mrow xml:id="ch2-eq-43-3" number="yes">\amp - \frac{1}{v_1}\frac{dv_1}{dx} - \frac{1}{v_2}\frac{dv_2}{dx} - \frac{1}{v_3}\frac{dv_3}{dx} - \dots</mrow>
+            </md>.
+        </p>
+
+        <p>
+            This is a generalization of the results of
+            <xref ref="ch2-art-37" text="custom">Arts. 37</xref>, <xref ref="ch2-art-38" text="custom">38</xref>.
+        </p>
+
+        <!-- Original: Art. 43, Ex. -->
+        <example xml:id="ch2-art-43-ex">
+            <p>
+                If
+                <md>
+                    <mrow>y = \sqrt{\left\{\frac{(a + x)(b + x)}{(a - x)(b - x)}\right\}},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\log y = \tfrac{1}{2}\log(a + x) + \tfrac{1}{2}\log(b + x) - \tfrac{1}{2}\log(a - x) - \tfrac{1}{2}\log(b - x).</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\frac{1}{y}\frac{dy}{dx} \amp = \tfrac{1}{2}\left\{\frac{1}{a + x} + \frac{1}{b + x} + \frac{1}{a - x} + \frac{1}{b - x}\right\}</mrow>
+                    <mrow>\amp = \frac{a}{a^2 - x^2} + \frac{b}{b^2 - x^2} = \frac{(a + b)(ab - x^2)}{(a^2 - x^2)(b^2 - x^2)},</mrow>
+                    <mrow>\frac{dy}{dx} \amp = \frac{(a + b)(ab - x^2)}{(a - x)^{\frac{3}{2}}(b - x)^{\frac{3}{2}}(a + x)^{\frac{1}{2}}(b + x)^{\frac{1}{2}}}</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 92 (PDF 112) -->
+    <!-- Original: Examples IX -->
+    <exercises xml:id="ch2-examples-9">
+        <title>Examples. IX</title>
+
+        <introduction>
+            <p>
+                Verify the following differentiations:
+            </p>
+        </introduction>
+
+        <!-- Original: Examples IX, 1 -->
+        <exercise xml:id="ch2-examples-9-1">
+            <statement>
+                <p><md><mrow>y = x\log x, \qquad Dy = 1 + \log x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 2 -->
+        <exercise xml:id="ch2-examples-9-2">
+            <statement>
+                <p><md><mrow>y = x^m\log x, \qquad Dy = x^{m-1}(1 + m\log x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 3 -->
+        <exercise xml:id="ch2-examples-9-3">
+            <statement>
+                <p><md><mrow>y = \log\sin x, \qquad Dy = \cot x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 4 -->
+        <exercise xml:id="ch2-examples-9-4">
+            <statement>
+                <p><md><mrow>y = \log\cos x, \qquad Dy = -\tan x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 5 -->
+        <exercise xml:id="ch2-examples-9-5">
+            <statement>
+                <p><md><mrow>y = \log\tan x, \qquad Dy = 2\operatorname{cosec} 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 6 -->
+        <exercise xml:id="ch2-examples-9-6">
+            <statement>
+                <p><md><mrow>y = \log\sinh x, \qquad Dy = \coth x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 7 -->
+        <exercise xml:id="ch2-examples-9-7">
+            <statement>
+                <p><md><mrow>y = \log\cosh x, \qquad Dy = \tanh x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 8 -->
+        <exercise xml:id="ch2-examples-9-8">
+            <statement>
+                <p><md><mrow>y = \log\tanh x, \qquad Dy = 2\operatorname{cosech} 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 9 -->
+        <exercise xml:id="ch2-examples-9-9">
+            <statement>
+                <p><md><mrow>y = \log\frac{x}{1 + x}, \qquad Dy = \frac{1}{x(1 + x)}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 10 -->
+        <exercise xml:id="ch2-examples-9-10">
+            <statement>
+                <p><md><mrow>y = \log\frac{1 - x}{1 + x}, \qquad Dy = -\frac{2}{1 - x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 11 -->
+        <exercise xml:id="ch2-examples-9-11">
+            <statement>
+                <p><md><mrow>y = \log\frac{x}{\sqrt{(x^2 + 1)}}, \qquad Dy = \frac{1}{x(x^2 + 1)}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 12 -->
+        <exercise xml:id="ch2-examples-9-12">
+            <statement>
+                <p><md><mrow>y = \log\frac{1 + \sqrt{x}}{1 - \sqrt{x}}, \qquad Dy = \frac{1}{(1 - x)\sqrt{x}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 13 -->
+        <exercise xml:id="ch2-examples-9-13">
+            <statement>
+                <p><md><mrow>y = \log\{\sqrt{(x + 1)} + \sqrt{(x - 1)}\}, \qquad Dy = \frac{1}{2\sqrt{(x^2 - 1)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 14 -->
+        <exercise xml:id="ch2-examples-9-14">
+            <statement>
+                <p><md><mrow>y = \log\frac{x}{\sqrt{(x^2 + 1)} - x}, \qquad Dy = \frac{1}{x} + \frac{1}{\sqrt{(x^2 + 1)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 15 -->
+        <exercise xml:id="ch2-examples-9-15">
+            <statement>
+                <p><md><mrow>y = \log(x - 1) - \frac{2x - 1}{(x - 1)^2}, \qquad Dy = \frac{x^2 + 1}{(x - 1)^3}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 16 -->
+        <exercise xml:id="ch2-examples-9-16">
+            <statement>
+                <p><md><mrow>y = \log\frac{1 + x + x^2}{1 - x + x^2}, \qquad Dy = \frac{2(1 - x^2)}{1 + x^2 + x^4}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 17 -->
+        <exercise xml:id="ch2-examples-9-17">
+            <statement>
+                <p><md><mrow>y = \sin^{-1}(1 - x), \qquad Dy = -\frac{1}{\sqrt{(2x - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 18 -->
+        <exercise xml:id="ch2-examples-9-18">
+            <statement>
+                <p><md><mrow>y = x\sin^{-1} x, \qquad Dy = \sin^{-1} x + \frac{x}{\sqrt{(1 - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 93 (PDF 113) -->
+        <!-- Original: Examples IX, 19 -->
+        <exercise xml:id="ch2-examples-9-19">
+            <statement>
+                <p><md><mrow>y = \cot^{-1} x, \qquad Dy = -\frac{1}{1 + x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 20 -->
+        <exercise xml:id="ch2-examples-9-20">
+            <statement>
+                <p><md><mrow>y = \sec^{-1} x, \qquad Dy = \frac{1}{x\sqrt{(x^2 - 1)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 21 -->
+        <exercise xml:id="ch2-examples-9-21">
+            <statement>
+                <p><md><mrow>y = \operatorname{cosec}^{-1} x, \qquad Dy = -\frac{1}{x\sqrt{(x^2 - 1)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 22 -->
+        <exercise xml:id="ch2-examples-9-22">
+            <statement>
+                <p><md><mrow>y = \sin^{-1} x + \sin^{-1}\sqrt{(1 - x^2)}, \qquad Dy = 0.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 23 -->
+        <exercise xml:id="ch2-examples-9-23">
+            <statement>
+                <p><md><mrow>y = \tan^{-1} x + \tan^{-1}\frac{1}{x}, \qquad Dy = 0.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 24 -->
+        <exercise xml:id="ch2-examples-9-24">
+            <statement>
+                <p><md><mrow>y = \sin^{-1}\{2x\sqrt{(1 - x^2)}\}, \qquad Dy = \frac{2}{\sqrt{(1 - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 25 -->
+        <exercise xml:id="ch2-examples-9-25">
+            <statement>
+                <p><md><mrow>y = \tan^{-1}\frac{2x}{1 - x^2}, \qquad Dy = \frac{2}{1 + x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 26 -->
+        <exercise xml:id="ch2-examples-9-26">
+            <statement>
+                <p><md><mrow>y = \tan^{-1}\{\sqrt{(x^2 + 1)} - x\}, \qquad Dy = -\frac{1}{2(x^2 + 1)}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 27 -->
+        <exercise xml:id="ch2-examples-9-27">
+            <statement>
+                <p><md><mrow>y = \sin^{-1}(\cos x), \qquad Dy = -1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 28 -->
+        <exercise xml:id="ch2-examples-9-28">
+            <statement>
+                <p><md><mrow>y = \cos^{-1}\frac{1 - x^2}{1 + x^2}, \qquad Dy = \frac{2}{1 + x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 29 -->
+        <exercise xml:id="ch2-examples-9-29">
+            <statement>
+                <p><md><mrow>y = \sqrt{\left(\frac{1 + x^2}{1 - x^2}\right)}, \qquad Dy = \frac{2x}{(1 + x^2)^{\frac{1}{2}}(1 - x^2)^{\frac{3}{2}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 30 -->
+        <exercise xml:id="ch2-examples-9-30">
+            <statement>
+                <p><md><mrow>y = \frac{\sqrt{(1 + x^2)} - x}{\sqrt{(1 + x^2)} + x}, \qquad Dy = \frac{-2}{\sqrt{(1 + x^2)}\{\sqrt{(1 + x^2)} + x\}^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 31 -->
+        <exercise xml:id="ch2-examples-9-31">
+            <statement>
+                <p><md><mrow>y = \frac{\sqrt{(1 + x)} + \sqrt{(1 - x)}}{\sqrt{(1 + x)} - \sqrt{(1 - x)}}, \qquad Dy = -\frac{1}{x^2\sqrt{(1 - x^2)}} - \frac{1}{x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IX, 32 -->
+        <exercise xml:id="ch2-examples-9-32">
+            <statement>
+                <p><md><mrow>y = \frac{\sqrt{(1 + x^2)} + \sqrt{(1 - x^2)}}{\sqrt{(1 + x^2)} - \sqrt{(1 - x^2)}}, \qquad Dy = -\frac{2}{x^3\sqrt{(1 - x^4)}} - \frac{2}{x^3}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 44 -->
+    <section xml:id="ch2-art-44">
+        <title>Differentiation of the Inverse Hyperbolic Functions</title>
+
+        <p>
+            1<degree/>. If
+            <md>
+                <!-- Original: Art. 44 (1) -->
+                <mrow xml:id="ch2-eq-44-1" number="yes">y = \sinh^{-1} x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = \sinh y, \quad \frac{dx}{dy} = \cosh y = \sqrt{(x^2 + 1)},</mrow>
+            </md>
+            <!-- page 94 (PDF 114) -->
+            and therefore
+            <md>
+                <!-- Original: Art. 44 (2) -->
+                <mrow xml:id="ch2-eq-44-2" number="yes">\frac{dy}{dx} = \frac{1}{\sqrt{(1 + x^2)}}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            There is no ambiguity of sign, for <m>\cosh y</m> is essentially positive.
+        </p>
+
+        <p>
+            2<degree/>. If
+            <md>
+                <!-- Original: Art. 44 (3) -->
+                <mrow xml:id="ch2-eq-44-3" number="yes">y = \cosh^{-1} x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = \cosh y, \quad \frac{dx}{dy} = \sinh y = \pm\sqrt{(x^2 - 1)},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: Art. 44 (4) -->
+                <mrow xml:id="ch2-eq-44-4" number="yes">\frac{dy}{dx} = \pm\frac{1}{\sqrt{(x^2 - 1)}}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            For any given value of <m>x</m>, greater than unity, there are two possible values of <m>y</m>,
+            one positive, the other negative, and for these <m>dy/dx</m> has opposite signs.
+            [Cf. Fig. 21, Art. 19, interchanging <m>x</m> and <m>y</m>.]<!-- XREF: Fig. 21, Art. 19, in ch1 -->
+        </p>
+
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: Art. 44 (5) -->
+                <mrow xml:id="ch2-eq-44-5" number="yes">y = \tanh^{-1} x</mrow>
+            </md>,
+            we have
+            <md>
+                <mrow>x = \tanh y, \quad \frac{dx}{dy} = \operatorname{sech}^2 y = 1 - x^2,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 44 (6) -->
+                <mrow xml:id="ch2-eq-44-6" number="yes">\frac{dy}{dx} = \frac{1}{1 - x^2}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            This agrees with <xref ref="ch2-art-42-ex-3" text="custom">Art. 42, Ex. 3</xref>.
+            It is to be noticed that <m>y</m> is real only when <m>x \lt 1</m>.
+            See Fig. 22.<!-- XREF: Fig. 22, in ch1 -->
+        </p>
+
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: Art. 44 (7) -->
+                <mrow xml:id="ch2-eq-44-7" number="yes">y = \coth^{-1} x</mrow>
+            </md>,
+            we find
+            <md>
+                <!-- Original: Art. 44 (8) -->
+                <mrow xml:id="ch2-eq-44-8" number="yes">\frac{dy}{dx} = -\frac{1}{x^2 - 1}</mrow>
+            </md>,
+            <m>x</m> being necessarily <m>\gt 1</m>, if <m>y</m> is real.
+        </p>
+    </section>
+
+    <!-- Original: Examples X -->
+    <exercises xml:id="ch2-examples-10">
+        <title>Examples. X</title>
+
+        <introduction>
+            <p>
+                Verify the following differentiations:
+            </p>
+        </introduction>
+
+        <!-- Original: Examples X, 1 -->
+        <exercise xml:id="ch2-examples-10-1">
+            <statement>
+                <p><md><mrow>y = \operatorname{sech}^{-1} x, \qquad Dy = -\frac{1}{x\sqrt{(1 - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples X, 2 -->
+        <exercise xml:id="ch2-examples-10-2">
+            <statement>
+                <p><md><mrow>y = \operatorname{cosech}^{-1} x, \qquad Dy = -\frac{1}{x\sqrt{(1 + x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples X, 3 -->
+        <exercise xml:id="ch2-examples-10-3">
+            <statement>
+                <p><md><mrow>y = \sin^{-1}(\tanh x), \qquad Dy = \operatorname{sech} x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples X, 4 -->
+        <exercise xml:id="ch2-examples-10-4">
+            <statement>
+                <p><md><mrow>y = \tan^{-1}(\sinh x), \qquad Dy = \operatorname{sech} x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples X, 5 -->
+        <exercise xml:id="ch2-examples-10-5">
+            <statement>
+                <p><md><mrow>y = \tan^{-1}(\tanh\tfrac{1}{2}x), \qquad Dy = \tfrac{1}{2}\operatorname{sech} x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples X, 6 -->
+        <exercise xml:id="ch2-examples-10-6">
+            <statement>
+                <p><md><mrow>y = \tanh^{-1}(\tan\tfrac{1}{2}x), \qquad Dy = \tfrac{1}{2}\sec x.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- page 95 (PDF 115) -->
+    <!-- Original: Examples XI -->
+    <exercises xml:id="ch2-examples-11">
+        <title>Examples. XI</title>
+
+        <!-- Original: Examples XI, 1 -->
+        <exercise xml:id="ch2-examples-11-1">
+            <statement>
+                <p>
+                    What is the geometrical meaning of the theorem
+                    <md>
+                        <mrow>\frac{d}{dx}\phi(kx) = k\phi'(kx)\,?</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 2 -->
+        <exercise xml:id="ch2-examples-11-2">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>y \amp = \tan^{-1}\frac{u}{v},</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>Dy \amp = \frac{vDu - uDv}{u^2 + v^2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 3 -->
+        <exercise xml:id="ch2-examples-11-3">
+            <statement>
+                <p>
+                    Assuming that
+                    <md>
+                        <mrow>\frac{1 - x^{n+1}}{1 - x} = 1 + x + x^2 + \dots + x^n,</mrow>
+                    </md>
+                    deduce, by differentiation, the sum of the series
+                    <md>
+                        <mrow>1 + 2x + 3x^2 + \dots + nx^{n-1},</mrow>
+                    </md>
+                    and test the result by putting <m>x = 1</m>.
+                </p>
+                <p>
+                    Hence shew that, if <m>|x| \lt 1</m>,
+                    <md>
+                        <mrow>1 + 2x + 3x^2 + 4x^3 + \dots \text{ to } \infty = (1 - x)^{-2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 4 -->
+        <exercise xml:id="ch2-examples-11-4">
+            <statement>
+                <p>
+                    If, in the rectilinear motion of a point, <m>v^2</m> be a linear function of <m>s</m>,
+                    the acceleration is constant.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 5 -->
+        <exercise xml:id="ch2-examples-11-5">
+            <statement>
+                <p>
+                    If <m>v^2</m> be a quadratic function of <m>s</m>,
+                    the acceleration varies as the distance from a fixed point in the line of motion.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 6 -->
+        <exercise xml:id="ch2-examples-11-6">
+            <statement>
+                <p>
+                    If the time be a quadratic function of the space described,
+                    the acceleration varies as the cube of the velocity.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 7 -->
+        <exercise xml:id="ch2-examples-11-7">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <!-- UNREADABLE: PDF page 115, Examples XI, 7: the denominator of the fraction B/... is an ink blot in the scan; a square stands in for it. -->
+                        <mrow>v^2 = A + \frac{B}{\square},</mrow>
+                    </md>
+                    the acceleration varies inversely as the square of the distance from a fixed point in the line of motion.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 8 -->
+        <exercise xml:id="ch2-examples-11-8">
+            <statement>
+                <p>
+                    If <m>s^2</m> be a quadratic function of <m>t</m>, the acceleration varies as <m>1/s^3</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XI, 9 -->
+        <exercise xml:id="ch2-examples-11-9">
+            <statement>
+                <p>
+                    If the pressure and the volume of a gas be connected by the relation
+                    <md>
+                        <mrow>pv^\gamma = \text{const.},</mrow>
+                    </md>
+                    the cubical elasticity is <m>\gamma p</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 45 -->
+    <section xml:id="ch2-art-45">
+        <title>Functions of two or more independent variables. Partial Derivatives</title>
+
+        <p>
+            Although in this treatise we are concerned mainly with functions of a single independent variable,
+            it will occasionally
+            <!-- page 96 (PDF 116) -->
+            be useful to have at our command ideas and notations borrowed from the more general theory.
+        </p>
+
+        <p>
+            One quantity <m>u</m> is said to be a function of two or more independent variables <m>x, y, \dots</m>,
+            when its value is determined by those of the latter, which may be assigned arbitrarily and independently
+            within (in each case) a certain range.
+            Thus if <m>P</m> be any point of a given surface, and a perpendicular <m>PN</m> be drawn to any fixed horizontal plane,
+            the altitude <m>PN</m> is a function of the coordinates (<m>x</m>, <m>y</m>) of the point <m>N</m>.
+        </p>
+
+        <!-- Original: Fig. 30 -->
+        <figure xml:id="ch2-fig-30">
+            <caption/>
+            <image source="ch2-figure-30" width="92%">
+                <description>
+                    <p>
+                        Axes <m>OX</m>, <m>OY</m>, <m>OZ</m> in perspective, <m>OZ</m> upright.
+                        Over a rectangle of the horizontal plane <m>XOY</m> stands a solid whose curved top is part of a surface.
+                        Two sections of the top by upright planes, one parallel to <m>ZOX</m> through <m>H</m> and <m>K</m>
+                        and one parallel to <m>ZOY</m> through <m>L</m> and <m>M</m>, cross at a point <m>P</m> of the surface.
+                        The perpendicular <m>PN</m> is dotted down to the point <m>N</m> of the plane <m>XOY</m>,
+                        and dotted lines in that plane show the coordinates of <m>N</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            So again, in Physics, the pressure of a gas is a function of two independent variables,
+            viz. the volume (per unit mass) and the temperature.
+        </p>
+
+        <p>
+            The functional relation is expressed by an equation of the form
+            <md>
+                <!-- Original: Art. 45 (1) -->
+                <mrow xml:id="ch2-eq-45-1" number="yes">u = \phi(x, y, \dots)</mrow>
+            </md>.
+            In particular, in the aforesaid case of a surface, if we denote the altitude <m>PN</m> by <m>z</m>, we have
+            <md>
+                <!-- Original: Art. 45 (2) -->
+                <mrow xml:id="ch2-eq-45-2" number="yes">z = \phi(x, y)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Let us now suppose that all the independent variables save one (<m>x</m>) are kept constant.
+            Then the function <m>u</m> may or
+            <!-- page 97 (PDF 117) -->
+            may not be a differentiable function of <m>x</m>; if it is differentiable,
+            its derived function with respect to <m>x</m> is called the <sq>partial differential coefficient</sq>
+            or <sq>partial derivative</sq> of <m>u</m> with respect to <m>x</m>,
+            and is conveniently denoted by <m>\partial u/\partial x</m>.
+            Thus
+            <md>
+                <!-- Original: Art. 45 (3) -->
+                <mrow xml:id="ch2-eq-45-3" number="yes">\frac{\partial u}{\partial x} = \lim_{\delta x=0} \frac{\phi(x + \delta x, y, \dots) - \phi(x, y, \dots)}{\delta x}</mrow>
+            </md>.
+            In like manner
+            <md>
+                <!-- Original: Art. 45 (4) -->
+                <mrow xml:id="ch2-eq-45-4" number="yes">\frac{\partial u}{\partial y} = \lim_{\delta y=0} \frac{\phi(x, y + \delta y, \dots) - \phi(x, y, \dots)}{\delta y}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            In the case of the surface <xref ref="ch2-eq-45-2"/> it is plain that the partial derivatives
+            <md>
+                <mrow>\frac{\partial z}{\partial x}, \quad \frac{\partial z}{\partial y}</mrow>
+            </md>
+            are the gradients of the sections (<m>HK</m>, <m>LM</m>, in the figure) of the surface
+            by planes parallel to the planes <m>ZOX</m>, <m>ZOY</m> respectively.
+        </p>
+
+        <!-- Original: Art. 45, Ex. 1 -->
+        <example xml:id="ch2-art-45-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 45 (5) -->
+                    <mrow xml:id="ch2-eq-45-5" number="yes">z = x^m y^n</mrow>
+                </md>,
+                we have
+                <md>
+                    <!-- Original: Art. 45 (6) -->
+                    <mrow xml:id="ch2-eq-45-6" number="yes">\frac{\partial z}{\partial x} = mx^{m-1}y^n, \quad \frac{\partial z}{\partial y} = nx^m y^{n-1}</mrow>
+                </md>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 45, Ex. 2 -->
+        <example xml:id="ch2-art-45-ex-2">
+            <p>
+                Assuming that in a gas the pressure (<m>p</m>), volume (<m>v</m>), and temperature (<m>\theta</m>)
+                are connected by the relation
+                <md>
+                    <!-- Original: Art. 45 (7) -->
+                    <mrow xml:id="ch2-eq-45-7" number="yes">p = \frac{R\theta}{v}</mrow>
+                </md>,
+                we have
+                <md>
+                    <!-- Original: Art. 45 (8) -->
+                    <mrow xml:id="ch2-eq-45-8" number="yes">\frac{\partial p}{\partial v} = -\frac{R\theta}{v^2}, \quad \frac{\partial p}{\partial\theta} = \frac{R}{v}</mrow>
+                </md>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 46 -->
+    <section xml:id="ch2-art-46">
+        <title>Implicit Functions</title>
+
+        <p>
+            An equation of the type
+            <md>
+                <!-- Original: Art. 46 (1) -->
+                <mrow xml:id="ch2-eq-46-1" number="yes">\phi(x, y) = 0</mrow>
+            </md>
+            in general determines <m>y</m> as a function of <m>x</m>;
+            for if we assign any arbitrary value to <m>x</m>, the resulting equation in <m>y</m> has in general one or more definite roots.
+            These roots may be real or imaginary, but we shall only contemplate cases where,
+            for values of <m>x</m> within a certain range, one value (at least) of <m>y</m> is
+            <!-- page 98 (PDF 118) -->
+            real.
+            The term <sq>implicit</sq> is applied to functions determined in this manner,
+            by way of contrast with cases where <m>y</m> is given <sq>explicitly</sq> in the form
+            <md>
+                <!-- Original: Art. 46 (2) -->
+                <mrow xml:id="ch2-eq-46-2" number="yes">y = f(x)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            If we regard
+            <md>
+                <!-- Original: Art. 46 (3) -->
+                <mrow xml:id="ch2-eq-46-3" number="yes">z = \phi(x, y)</mrow>
+            </md>
+            as the equation of a surface, then <xref ref="ch2-eq-46-1"/> is the equation of the section of this surface
+            by the plane <m>z = 0</m>.
+            If the plane <m>xy</m> be regarded as horizontal, the sections <m>z = C</m>,
+            where <m>C</m> may have different constant values, are the <sq>contour-lines.</sq>
+        </p>
+
+        <p>
+            If we require to differentiate an implicit function, we may seek, first,
+            to solve the equation <xref ref="ch2-eq-46-1"/> with respect to <m>y</m>,
+            so as to bring it into the form <xref ref="ch2-eq-46-2"/>.
+            It is useful, however, to have a rule to meet cases when this process would be inconvenient or impracticable.
+            It will be sufficient, for the present, to consider the case where <m>\phi(x, y)</m> is a rational integral function
+            of <m>x</m> and <m>y</m>, <em>i.e.</em> it is the sum of a series of terms of the type <m>A_{m,n}x^m y^n</m>,
+            where <m>m</m>, <m>n</m> may have the values <m>0, 1, 2, 3, \dots</m>.
+            Since, by hypothesis, <m>\phi(x, y)</m> is constantly null,
+            its derived function with respect to <m>x</m> will be zero.
+            Now by <xref ref="ch2-art-35" text="custom">Arts. 35</xref>, <xref ref="ch2-art-37" text="custom">37</xref>,
+            <xref ref="ch2-art-39" text="custom">39</xref>, we have
+            <md>
+                <mrow>\frac{d}{dx}(x^m y^n) = mx^{m-1}y^n + nx^m y^{n-1}\frac{dy}{dx}.</mrow>
+            </md>
+            Hence, if
+            <md>
+                <!-- Original: Art. 46 (4) -->
+                <mrow xml:id="ch2-eq-46-4" number="yes">\phi(x, y) = \Sigma A_{m,n}x^m y^n</mrow>
+            </md>,
+            we have
+            <md>
+                <!-- Original: Art. 46 (5) -->
+                <mrow xml:id="ch2-eq-46-5" number="yes">\Sigma A_{m,n}mx^{m-1}y^n + \Sigma A_{m,n}nx^m y^{n-1}\frac{dy}{dx} = 0</mrow>
+            </md>.
+        </p>
+
+        <p>
+            In the notation of <xref ref="ch2-art-45" text="custom">Art. 45</xref>, this may be written
+            <md>
+                <!-- Original: Art. 46 (6) -->
+                <mrow xml:id="ch2-eq-46-6" number="yes">\frac{\partial\phi}{\partial x} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0</mrow>
+                <intertext>or</intertext>
+                <!-- Original: Art. 46 (7) -->
+                <mrow xml:id="ch2-eq-46-7" number="yes">\frac{dy}{dx} = -\frac{\dfrac{\partial\phi}{\partial x}}{\dfrac{\partial\phi}{\partial y}}</mrow>
+            </md>.
+            It will be shewn in the <xref ref="ch3" text="custom">next Chapter</xref>
+            that the results <xref ref="ch2-eq-46-6"/> and <xref ref="ch2-eq-46-7"/>
+            are not limited to the above special form of <m>\phi(x, y)</m>;
+            but the present case is sufficient for most geometrical applications.
+        </p>
+    </section>
+
+    <!-- page 99 (PDF 119) -->
+    <!-- Original: Examples XII -->
+    <exercises xml:id="ch2-examples-12">
+        <title>Examples. XII</title>
+
+        <!-- Original: Examples XII, 1 -->
+        <exercise xml:id="ch2-examples-12-1">
+            <statement>
+                <p>
+                    Sketch the contour-lines of the surface
+                    <md>
+                        <mrow>az = x^2 + y^2,</mrow>
+                    </md>
+                    and describe the general form of the surface.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 2 -->
+        <exercise xml:id="ch2-examples-12-2">
+            <statement>
+                <p>
+                    Also of the surface <m>az = xy</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 3 -->
+        <exercise xml:id="ch2-examples-12-3">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>z \amp = f(x + y),</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>\frac{\partial z}{\partial x} \amp = \frac{\partial z}{\partial y},</mrow>
+                    </md>
+                    and give the geometrical interpretation of this result.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 4 -->
+        <exercise xml:id="ch2-examples-12-4">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>r = \sqrt{(x^2 + y^2)},</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>r\frac{\partial r}{\partial x} = x, \qquad r\frac{\partial r}{\partial y} = y.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 5 -->
+        <exercise xml:id="ch2-examples-12-5">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>z = a\tan^{-1}\frac{y}{x},</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>\frac{\partial z}{\partial x} = -\frac{ay}{x^2 + y^2}, \qquad \frac{\partial z}{\partial y} = \frac{ax}{x^2 + y^2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 6 -->
+        <exercise xml:id="ch2-examples-12-6">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>z = f(x^2 + y^2),</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>\frac{\partial z}{\partial x} : \frac{\partial z}{\partial y} = x : y.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 7 -->
+        <exercise xml:id="ch2-examples-12-7">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>z = f\left(\frac{y}{x}\right),</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>x\frac{\partial z}{\partial x} + y\frac{\partial z}{\partial y} = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XII, 8 -->
+        <exercise xml:id="ch2-examples-12-8">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0,</mrow>
+                        <intertext>prove that</intertext>
+                        <mrow>\frac{dy}{dx} = -\frac{ax + hy + g}{hx + by + f}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
