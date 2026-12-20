@@ -1,0 +1,165 @@
+entry: ch10
+decisions:
+  - pdf_page: 414
+    where: "Art. 150, footnote call after 'these methods'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'methods*,': the footnote mark comes before the comma. The fn now stands before the comma."
+  - pdf_page: 415
+    where: "Numbered displays throughout the chapter (e.g. Art. 150 (1)-(4); Art. 165 (3), (11) on PDF 461-462)"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "conventions.md says punctuation after the last row 'follows </md> as usual', but this chapter (127 rows) and every other transcribed chapter put it at the end of the last mrow; no chapter has punctuation after </md>. The output looks the same either way. A person must decide book-wide whether the convention's wording or the book's uniform practice holds. I left it unchanged so this one chapter does not diverge."
+  - pdf_page: 422
+    where: "Art. 152, line after (10): 'tangential-polar equation'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "When zoomed, the page clearly shows 'taugential' (a turned n). It is now kept as printed, with an XML comment marking the misprint."
+  - pdf_page: 422
+    where: "Art. 153, Fig. 116 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The figure is set mid-sentence on the page. Where floats go is an accepted difference, and putting the figure mid-sentence would split the paragraph."
+  - pdf_page: 424
+    where: "Art. 153, Ex. 2, Fig. 118 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 427
+    where: "Art. 154, Ex., 'have QV.VR = PV.VW, and therefore VW = 4SP.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is an ordinary justified line of prose with wide spacing, not a centred display, and 'Hence' carries on the paragraph. Inline math matches."
+  - pdf_page: 427
+    where: "Art. 154, extent of the unnumbered Ex. (paragraph 'If in Fig. 42, p. 153')"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page leaves extra space before 'If in Fig. 42', and that paragraph is the general derivation leading to Art. 153 (9), not part of the parabola/ellipse example. The current example boundary is the most likely reading."
+  - pdf_page: 427
+    where: "Headings 'EXAMPLES. XLIV.', 'EXAMPLES. XLV.' (PDF 449), 'EXAMPLES. XLVI.' (PDF 474)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a full stop between the word and the numeral. Titles are now 'Examples. XLIV' etc., matching ch2's 'Examples. V'. The final stop is left to PreTeXt."
+  - pdf_page: 436
+    where: "Art. 157, 'the rule of the preceding Art.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "This is a reference within the entry (Art. 156). 'Art.' is now an xref to ch10-art-156 with the printed text."
+  - pdf_page: 439
+    where: "Art. 158, Fig. 122 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 441
+    where: "Art. 159, footnote, 'straight line'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "'straight line' is italic on the page and is now <em>."
+  - pdf_page: 443
+    where: "Art. 159, Ex. 3, display (15)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'const. ...... (15).', where the stop after the number ends the sentence. Following the chapter's practice, a stop now follows \\text{const.} inside the mrow."
+  - pdf_page: 445
+    where: "§ 159, Ex. 4, footnote (ch10-fn-425): display 'p = c cos mψ, or p = c sin mψ' and second paragraph"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "The scan does show a display and two paragraphs, but a PreTeXt fn can hold neither an md nor a p, so the footnote has to stay one run of text with inline math."
+  - pdf_page: 446
+    where: "Art. 160, Fig. 126 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 446
+    where: "Art. 160, 'of Art. 150' after (3)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed text 'Art. 150' is kept. The sentence refers to 'the equations ... of Art. 150', which are equation (4) of that article, so linking to ch10-eq-150-4 is the right target."
+  - pdf_page: 447
+    where: "Art. 161, display (1)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'const. ...... (1).'. As with (15), a sentence stop now follows \\text{const.} inside the mrow."
+  - pdf_page: 448
+    where: "Art. 161, Fig. 128 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 454
+    where: "Art. 162, Fig. 129 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 455
+    where: "Art. 163, Ex. 1, footnote: 'x = a cos φ, y = b sin φ.' displayed"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A PreTeXt fn cannot hold a display. Inline math is the only option."
+  - pdf_page: 457
+    where: "Art. 163, Ex. 4, Fig. 133 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence across a page turn."
+  - pdf_page: 463
+    where: "Art. 166, Fig. 139 description"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "In the figure and the text, φ is the angle between IZ alone and the normal at I. The description had given φ to both perpendiculars and is now corrected."
+  - pdf_page: 464
+    where: "Art. 166 (3) and Art. 168 (2) (PDF 469): footnote marks printed after the equation numbers"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot place an fn inside display math. The fn follows </md>, and an XML comment already records where the mark stands."
+  - pdf_page: 464
+    where: "Art. 166, 'that chosen in the preceding Art.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "This is a reference within the entry (Art. 165). 'Art.' is now an xref to ch10-art-165 with the printed text."
+  - pdf_page: 465
+    where: "Art. 167, Fig. 140 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 466
+    where: "Art. 167, Fig. 141 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference."
+  - pdf_page: 470
+    where: "Art. 168, Fig. 145 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 471
+    where: "Art. 169, Fig. 146 placement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+summary: "Nine findings were real and are fixed: a footnote mark before a comma, the printed misprint 'taugential' (now kept with a comment), the full stops in the Examples headings, two in-entry 'preceding Art.' references made into xrefs, an italic 'straight line', sentence stops after 'const.' in two displays, and the φ angle in the Fig. 139 description. Float placement and the footnote displays/paragraphs are rejected, since PreTeXt cannot express them. One question remains: the convention's wording on punctuation after the last numbered row disagrees with the book's uniform practice."
