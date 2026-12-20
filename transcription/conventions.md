@@ -16,6 +16,22 @@ Each rule gives a reference page (printed / PDF).
   printed letter, and do not replace `table` with a bare `tabular` to avoid the label.
   (pp. 616–618 / PDF 636–638)
 
+## References
+
+- **References into other entries.** A printed reference to an article, equation,
+  figure or page of another entry ("Art. 11", "Art. 29, 2°", "Fig. 7, p. 14") stays as
+  printed plain text, followed with no space by `<!-- XREF: … -->` naming the target and
+  its entry, so it can be linked once that entry is merged. Do not write an `xref` to an
+  id in another entry: entries are transcribed in parallel and the target may not exist.
+  References within the entry are `xref`s. (p. 66 / PDF 86)
+
+## Displays
+
+- **Punctuation after an equation number.** A comma or semicolon printed after the
+  number of a row that is not the last row of a display ("D(u + v) = Du + Dv ……(19),")
+  goes at the end of that `mrow`, inside the mathematics. Punctuation after the last row
+  follows `</md>` as usual. (p. 78 / PDF 98)
+
 ## Tables
 
 - **Decimal points.** Raised (centred) decimal points are written as ordinary full stops

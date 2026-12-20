@@ -558,7 +558,10 @@
             <md>
                 <mrow>\frac{\delta y}{\delta x} = \frac{\sin(x + h) - \sin x}{h} = \frac{\sin\frac{1}{2}h}{\frac{1}{2}h} \cdot\cos(x + \tfrac{1}{2}h).</mrow>
             </md>
-            <!-- page 72 (PDF 92) -->
+        </p>
+
+        <!-- page 72 (PDF 92) -->
+        <p>
             If the angles be expressed in <sq>circular measure,</sq> we have
             <md>
                 <mrow>\lim_{h=0} \left(\frac{\sin\frac{1}{2}h}{\frac{1}{2}h}\right) = 1,</mrow>
@@ -648,7 +651,7 @@
             </md>,
             we have
             <md>
-                <mrow>\frac{dy}{dx} \amp = \lim_{h=0} \frac{e^{k(x+h)} - e^{kx}}{h} = \lim_{kh=0} \frac{e^{kh} - 1}{kh} \cdotke^{kx}</mrow>
+                <mrow>\frac{dy}{dx} \amp = \lim_{h=0} \frac{e^{k(x+h)} - e^{kx}}{h} = \lim_{kh=0} \frac{e^{kh} - 1}{kh} \cdot ke^{kx}</mrow>
                 <!-- Original: Art. 35 (12) -->
                 <mrow xml:id="ch2-eq-35-12" number="yes">\amp = ke^{kx}</mrow>
             </md>.
@@ -677,7 +680,7 @@
             we have, by <xref ref="ch2-eq-35-12"/>,
             <md>
                 <!-- Original: Art. 35 (16) -->
-                <mrow xml:id="ch2-eq-35-16" number="yes">\frac{dy}{dx} = \log a \cdote^{x\log a} = \log a \cdota^x</mrow>
+                <mrow xml:id="ch2-eq-35-16" number="yes">\frac{dy}{dx} = \log a \cdot e^{x\log a} = \log a \cdot a^x</mrow>
             </md>.
         </p>
     </section>
@@ -988,7 +991,7 @@
                 where <m>m</m> is a positive integer, we have
                 <md>
                     <!-- Original: Art. 38 (8) -->
-                    <mrow xml:id="ch2-eq-38-8" number="yes">\frac{dy}{dx} = -\frac{1}{u^{2m}} \cdotmu^{m-1}\frac{du}{dx} = -mu^{-m-1}\frac{du}{dx}</mrow>
+                    <mrow xml:id="ch2-eq-38-8" number="yes">\frac{dy}{dx} = -\frac{1}{u^{2m}} \cdot mu^{m-1}\frac{du}{dx} = -mu^{-m-1}\frac{du}{dx}</mrow>
                 </md>;
                 see <xref ref="ch2-art-39" text="custom">Art. 39</xref>.
             </p>
@@ -1076,9 +1079,9 @@
             may be summed up as follows:
             <md>
                 <!-- Original: Art. 38 (19) -->
-                <mrow xml:id="ch2-eq-38-19" number="yes">D(u + v) \amp = Du + Dv</mrow>
+                <mrow xml:id="ch2-eq-38-19" number="yes">D(u + v) \amp = Du + Dv,</mrow>
                 <!-- Original: Art. 38 (20) -->
-                <mrow xml:id="ch2-eq-38-20" number="yes">D(uv) \amp = vDu + uDv</mrow>
+                <mrow xml:id="ch2-eq-38-20" number="yes">D(uv) \amp = vDu + uDv,</mrow>
                 <!-- Original: Art. 38 (21) -->
                 <mrow xml:id="ch2-eq-38-21" number="yes">D\left(\frac{u}{v}\right) \amp = \frac{vDu - uDv}{v^2}</mrow>
             </md>.
@@ -1302,7 +1305,7 @@
             If
             <md>
                 <!-- Original: Art. 39 (1) -->
-                <mrow xml:id="ch2-eq-39-1" number="yes">y \amp = F(u)</mrow>
+                <mrow xml:id="ch2-eq-39-1" number="yes">y \amp = F(u),</mrow>
                 <intertext>where</intertext>
                 <!-- Original: Art. 39 (2) -->
                 <mrow xml:id="ch2-eq-39-2" number="yes">u \amp = f(x)</mrow>
@@ -2211,7 +2214,7 @@
                 Let
                 <md>
                     <!-- Original: Art. 42 (17) -->
-                    <mrow xml:id="ch2-eq-42-17" number="yes">y \amp = \tfrac{1}{2}\log\frac{1 + x}{1 - x}</mrow>
+                    <mrow xml:id="ch2-eq-42-17" number="yes">y \amp = \tfrac{1}{2}\log\frac{1 + x}{1 - x},</mrow>
                     <mrow>\amp = \tfrac{1}{2}\log(1 + x) - \tfrac{1}{2}\log(1 - x).</mrow>
                 </md>
                 Hence
@@ -2760,8 +2763,8 @@
                 <p>
                     If
                     <md>
-                        <!-- UNREADABLE: PDF page 115, Examples XI, 7: the denominator of the fraction B/... is an ink blot in the scan; a square stands in for it. -->
-                        <mrow>v^2 = A + \frac{B}{\square},</mrow>
+                        <!-- PDF page 115, Examples XI, 7: the denominator is broken type the size of a lower-case italic s; read as s, which the statement requires (v dv/ds = -B/2s^2, inverse square of the distance). -->
+                        <mrow>v^2 = A + \frac{B}{s},</mrow>
                     </md>
                     the acceleration varies inversely as the square of the distance from a fixed point in the line of motion.
                 </p>
@@ -2975,7 +2978,7 @@
             In the notation of <xref ref="ch2-art-45" text="custom">Art. 45</xref>, this may be written
             <md>
                 <!-- Original: Art. 46 (6) -->
-                <mrow xml:id="ch2-eq-46-6" number="yes">\frac{\partial\phi}{\partial x} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0</mrow>
+                <mrow xml:id="ch2-eq-46-6" number="yes">\frac{\partial\phi}{\partial x} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0,</mrow>
                 <intertext>or</intertext>
                 <!-- Original: Art. 46 (7) -->
                 <mrow xml:id="ch2-eq-46-7" number="yes">\frac{dy}{dx} = -\frac{\dfrac{\partial\phi}{\partial x}}{\dfrac{\partial\phi}{\partial y}}</mrow>
