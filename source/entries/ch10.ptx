@@ -15,7 +15,7 @@
             The subject of curvature, to which we now proceed, can be treated from several independent stand-points, and although all the methods lead to identically the same formulæ, it is important for the student to observe that they are in their foundations logically distinct.
         </p>
         <p>
-            In the first of these methods<!-- Original: footnote * -->,<fn xml:id="ch10-fn-394">Other methods are explained in Arts. <xref ref="ch10-art-153" text="custom">153</xref>, <xref ref="ch10-art-154" text="custom">154</xref>.</fn> we begin by defining the <sq>total</sq> or <sq>integral</sq> curvature of an arc of a curve as the angle (<m>\delta\psi</m>) through which the tangent turns as the point of contact travels from one end of the arc to the other.
+            In the first of these methods<!-- Original: footnote * --><fn xml:id="ch10-fn-394">Other methods are explained in Arts. <xref ref="ch10-art-153" text="custom">153</xref>, <xref ref="ch10-art-154" text="custom">154</xref>.</fn>, we begin by defining the <sq>total</sq> or <sq>integral</sq> curvature of an arc of a curve as the angle (<m>\delta\psi</m>) through which the tangent turns as the point of contact travels from one end of the arc to the other.
         </p>
         <p>
             The <sq>mean curvature</sq> of the arc is defined as the ratio of the total curvature to the length (<m>\delta s</m>) of the arc; it is therefore equal to
@@ -395,7 +395,7 @@
                 <!-- Original: (10) -->
                 <mrow xml:id="ch10-eq-152-10" number="yes">\rho = r\frac{dr}{dp},</mrow>
             </md>
-            a form which is very convenient of application when the tangential-polar equation (Art. 143<!-- XREF: ch9, Art. 143 (tangential-polar equations) -->) is given.
+            a form which is very convenient of application when the <!-- Misprint kept as printed: "taugential" (turned n) for "tangential" -->taugential-polar equation (Art. 143<!-- XREF: ch9, Art. 143 (tangential-polar equations) -->) is given.
         </p>
         <!-- Original: Art. 152, Ex. 2 -->
         <example xml:id="ch10-ex-152-2">
@@ -619,7 +619,7 @@
 
     <!-- Original: Examples XLIV -->
     <exercises xml:id="ch10-examples-xliv">
-        <title>Examples XLIV</title>
+        <title>Examples. XLIV</title>
         <!-- Original: Ex. 1 -->
         <exercise xml:id="ch10-xliv-1">
             <p>
@@ -1258,7 +1258,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch10-eq-157-1" number="yes">\phi(x, y, \alpha) = 0,</mrow>
             </md>
-            <m>\phi</m> be a rational integral function of <m>\alpha</m>, the rule of the preceding Art. may be investigated otherwise as follows.
+            <m>\phi</m> be a rational integral function of <m>\alpha</m>, the rule of the preceding <xref ref="ch10-art-156" text="custom">Art.</xref> may be investigated otherwise as follows.
         </p>
         <!-- page 417 (PDF 437) -->
         <p>
@@ -1445,7 +1445,7 @@
     <section xml:id="ch10-art-159">
         <title>Evolutes</title>
         <p>
-            The <sq>evolute</sq> of a curve is the locus of its centre of curvature. Since the centre of curvature is (Art. <xref ref="ch10-art-150" text="custom">150</xref>) the intersection of two consecutive normals, the evolute is also the envelope of the normals to the given curve. Hence the normals to the original curve are tangents to the evolute<!-- Original: footnote * --><fn xml:id="ch10-fn-421">It being evident that the exceptional cases noted at the end of Art. <xref ref="ch10-art-158" text="custom">158</xref> cannot present themselves in the envelope of a straight line.</fn>.
+            The <sq>evolute</sq> of a curve is the locus of its centre of curvature. Since the centre of curvature is (Art. <xref ref="ch10-art-150" text="custom">150</xref>) the intersection of two consecutive normals, the evolute is also the envelope of the normals to the given curve. Hence the normals to the original curve are tangents to the evolute<!-- Original: footnote * --><fn xml:id="ch10-fn-421">It being evident that the exceptional cases noted at the end of Art. <xref ref="ch10-art-158" text="custom">158</xref> cannot present themselves in the envelope of a <em>straight line</em>.</fn>.
         </p>
         <!-- Original: Art. 159, Ex. 1 -->
         <example xml:id="ch10-ex-159-1">
@@ -1573,7 +1573,7 @@
                 It appears, further, from Art. 136 (4)<!-- XREF: ch9, Art. 136, equation (4) -->, that the cycloidal arc <m>P'D</m> is equal to <m>2IP'</m>, or <m>P'P</m>. Hence
                 <md>
                     <!-- Original: (15) -->
-                    <mrow xml:id="ch10-eq-159-15" number="yes">\text{arc } D'P' + P'P = \text{const.}</mrow>
+                    <mrow xml:id="ch10-eq-159-15" number="yes">\text{arc } D'P' + P'P = \text{const.}.</mrow>
                 </md>
                 <!-- page 424 (PDF 444) -->
                 The lower cycloid in <xref ref="ch10-fig-125" text="custom">Fig. 125</xref> is therefore an <sq>involute</sq> (Art. <xref ref="ch10-art-161" text="custom">161</xref>) of the upper one<!-- Original: footnote * --><fn xml:id="ch10-fn-424">This example is interesting historically in connection with the theory of the cycloidal pendulum. The results are due to Huyghens (1673).</fn>.
@@ -1723,7 +1723,7 @@
             We say <em>an</em> involute because any given curve has an infinity of involutes. To obtain an involute we take any fixed point <m>O</m> on the curve, and along the tangent at a variable point <m>P</m> measure off a length <m>PQ</m> in the direction <em>from</em> <m>O</m>, so that
             <md>
                 <!-- Original: (1) -->
-                <mrow xml:id="ch10-eq-161-1" number="yes">\text{arc } OP + PQ = \text{const.}</mrow>
+                <mrow xml:id="ch10-eq-161-1" number="yes">\text{arc } OP + PQ = \text{const.}.</mrow>
             </md>
             It is easily shewn, by an inversion of the argument of Art. <xref ref="ch10-art-160" text="custom">160</xref>, that the tangents to the given curve are normals to the locus of <m>Q</m>, so that this locus fulfils the above definition of an involute. And, by varying the <sq>constant,</sq> we obtain a series of involutes of the same curve.
         </p>
@@ -1796,7 +1796,7 @@
 
     <!-- Original: Examples XLV -->
     <exercises xml:id="ch10-examples-xlv">
-        <title>Examples XLV</title>
+        <title>Examples. XLV</title>
         <!-- Original: Ex. 1 -->
         <exercise xml:id="ch10-xlv-1">
             <p>
@@ -2521,7 +2521,7 @@
             <caption/>
             <image source="ch10-figure-139" width="35%">
                 <description>
-                    <p>Two curves touching at I, with their common normal drawn vertically through I and down to K. I' is a neighbouring point of contact. Two positions of a carried straight line are drawn at the upper right; IZ and I'Z' are the perpendiculars on them from I and I', making the angle φ with the normal at I, and produced backwards they meet at C. A dotted circle on IK as diameter passes through C.</p>
+                    <p>Two curves touching at I, with their common normal drawn vertically through I and down to K. I' is a neighbouring point of contact. Two positions of a carried straight line are drawn at the upper right; IZ and I'Z' are the perpendiculars on them from I and I'; IZ makes the angle φ with the normal at I. Produced backwards, the two perpendiculars meet at C. A dotted circle on IK as diameter passes through C.</p>
                 </description>
             </image>
         </figure>
@@ -2540,7 +2540,7 @@
             <!-- Original: footnote * (its mark stands after "(3)" in the display; moved to the end of the display) --><fn xml:id="ch10-fn-444">For the method of finding the curvature of the envelope of <em>any</em> carried curve reference may be made to Williamson, <pubtitle>Diff. Calc.</pubtitle> § 291.</fn>
         </p>
         <p>
-            If, along the normal to the rolling curve at <m>I</m>, but in the direction opposite to that chosen in the preceding Art., we measure off a length <m>IK</m> such that
+            If, along the normal to the rolling curve at <m>I</m>, but in the direction opposite to that chosen in the preceding <xref ref="ch10-art-165" text="custom">Art.</xref>, we measure off a length <m>IK</m> such that
             <md>
                 <!-- Original: (4) -->
                 <mrow xml:id="ch10-eq-166-4" number="yes">\frac{1}{IK} = \frac{1}{R} + \frac{1}{R'},</mrow>
@@ -2781,7 +2781,7 @@
 
     <!-- Original: Examples XLVI -->
     <exercises xml:id="ch10-examples-xlvi">
-        <title>Examples XLVI</title>
+        <title>Examples. XLVI</title>
         <!-- Original: Ex. 1 -->
         <exercise xml:id="ch10-xlvi-1">
             <p>
