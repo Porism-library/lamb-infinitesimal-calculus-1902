@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: lamb-infinitesimal-calculus-1902
+scan: {provider: internet-archive, provider_id: "cu31924031219375", sha256: f856f700640fede1cdcd1274e7ba2b96893d6312a51555f0f192c049dbd42a6a}
