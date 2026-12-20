@@ -1,0 +1,21 @@
+entry: appendix
+decisions:
+  - pdf_page: 636
+    where: "Appendix heading"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "new rule. The page prints APPENDIX. / NUMERICAL TABLES. with no letter. The title holds the printed words, and an XML comment already records the printed heading. The letter comes from PreTeXt's numbering, which the entry file cannot switch off. The skill's fidelity principle accepts numbering differences. Recorded in conventions.md (Divisions and numbering, 'The appendix')."
+  - pdf_page: 636
+    where: "Headings of Tables A, B. 1, B. 2, C, D, E, F (PDF 636-638)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "new rule. Each title begins with the printed letter exactly as on the page. The extra 'Table N' label is PreTeXt's own numbering of a table, which the fidelity principle accepts (references/numbering.md: 'PreTeXt wins'). Dropping the letter would lose printed words, and a bare tabular would lose the title. Recorded in conventions.md ('Lettered tables')."
+  - pdf_page: 637
+    where: "Table D, right-hand angle column (1.00 ... .50)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "new rule. The zoom confirms these labels are printed bold, like the left-hand column, and every value matches the transcription. PreTeXt's row-headers marks only the first column and has no markup for a header column on the right, so the cells stay plain. The existing XML comment explains how the table reads both ways. Recorded in conventions.md ('Bold row labels')."
+summary: "There were three markup findings, all from codex, and all are rejected. Each asks for something PreTeXt's numbering or tabular markup cannot express. The table values match the scan, as Claude's reviewer also found. The transcription is unchanged, and the three book-wide choices behind these findings are now rules in a new transcription/conventions.md."
