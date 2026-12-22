@@ -30,7 +30,7 @@ Each rule gives a reference page (printed / PDF).
 - **Punctuation after an equation number.** A comma or semicolon printed after the
   number of a row that is not the last row of a display ("D(u + v) = Du + Dv ……(19),")
   goes at the end of that `mrow`, inside the mathematics. Punctuation after the last row
-  follows `</md>` as usual. (p. 78 / PDF 98)
+  goes at the end of that row too, inside the mathematics, as in every chapter. (p. 78 / PDF 98)
 
 ## Tables
 
