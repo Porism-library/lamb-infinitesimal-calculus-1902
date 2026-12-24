@@ -1192,7 +1192,7 @@
                 <!-- Original: (4) -->
                 <mrow xml:id="ch10-eq-156-4" number="yes">\frac{\partial}{\partial\alpha}\phi(x, y, \alpha) = 0,</mrow>
             </md>
-            where <m>\partial/\partial\alpha</m> is the symbol of partial differentiation with respect to <m>\alpha</m>. See Art. 45<!-- XREF: ch2, Art. 45 (partial derivatives) -->.
+            where <m>\partial/\partial\alpha</m> is the symbol of partial differentiation with respect to <m>\alpha</m>. See <xref ref="ch2-art-45" text="custom">Art. 45</xref>.
         </p>
         <p>
             The coordinates of the point, or points, of ultimate intersection are determined by <xref ref="ch10-eq-156-1" text="custom">(1)</xref> and <xref ref="ch10-eq-156-4" text="custom">(4)</xref> as simultaneous equations, and the locus of the ultimate intersections is to be found by elimination of <m>\alpha</m> between these equations.
