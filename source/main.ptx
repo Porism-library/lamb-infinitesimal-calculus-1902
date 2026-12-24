@@ -15,12 +15,14 @@
         <title>An Elementary Course of Infinitesimal Calculus</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Horace Lamb</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface to the second edition, printed pages v-vi -->
             <xi:include href="entries/preface.ptx"/>
         </frontmatter>
