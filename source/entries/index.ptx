@@ -1,7 +1,687 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Index, printed pages 619-623 (PDF 639-643).  Printed in two columns; each column is read in turn. -->
+<!-- Every number is a page of the original.  Each is followed by an XREF comment naming the entry -->
+<!-- that holds that page, for later linking.  Sub-entries, printed indented, are nested lists.     -->
+<!-- A heading word repeated at the top of a column ("Differentiation of inverse functions",        -->
+<!-- "Integration by substitution") is kept as the page prints it, as an entry of its own.          -->
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
+    <!-- page 619 (PDF 639) -->
     <p>
-        Not yet transcribed (printed pages 619-623).
+        [<em>The numerals refer to the pages.</em>]
+    </p>
+
+    <p>
+        <ul marker="">
+            <li><p>Acceleration, 68<!-- XREF: ch2, page 68 (PDF 88) -->
+                <ul marker="">
+                    <li>angular, 69<!-- XREF: ch2, page 69 (PDF 89) --></li>
+                    <li>tangential and normal, 397<!-- XREF: ch10, page 397 (PDF 417) --></li>
+                </ul></p>
+            </li>
+            <li>Accidental convergence, 10<!-- XREF: ch1, page 10 (PDF 30) --></li>
+            <li>Algebraic functions, continuity of, 26<!-- XREF: ch1, page 26 (PDF 46) --></li>
+            <li>Amsler's planimetre, 250<!-- XREF: ch7, page 250 (PDF 270) --></li>
+            <li><p>Anchor-ring, surface of, 272<!-- XREF: ch7, page 272 (PDF 292) -->
+                <ul marker="">
+                    <li>volume of, 259<!-- XREF: ch7, page 259 (PDF 279) --></li>
+                </ul></p>
+            </li>
+            <li>Approximate integration, 275<!-- XREF: ch7, page 275 (PDF 295) --></li>
+            <li>Arbitrary constants, 166<!-- XREF: ch5, page 166 (PDF 186) --></li>
+            <li>Arc of a curve, formulæ for, 264<!-- XREF: ch7, page 264 (PDF 284) -->, 266<!-- XREF: ch7, page 266 (PDF 286) -->, 268<!-- XREF: ch7, page 268 (PDF 288) --></li>
+            <li>Archimedes, spiral of, 354<!-- XREF: ch9, page 354 (PDF 374) -->, 367<!-- XREF: ch9, page 367 (PDF 387) --></li>
+            <li><p>Area, definition of, 241<!-- XREF: ch7, page 241 (PDF 261) -->
+                <ul marker="">
+                    <li>sign of, 245<!-- XREF: ch7, page 245 (PDF 265) --></li>
+                    <li>swept over by a moving line, 249<!-- XREF: ch7, page 249 (PDF 269) --></li>
+                </ul></p>
+            </li>
+            <li><p>Areas of plane curves, formulæ for, 242<!-- XREF: ch7, page 242 (PDF 262) -->, 247<!-- XREF: ch7, page 247 (PDF 267) -->
+                <ul marker="">
+                    <li>mechanical measurement of, 250<!-- XREF: ch7, page 250 (PDF 270) --></li>
+                    <li>of surfaces of revolution, 270<!-- XREF: ch7, page 270 (PDF 290) --></li>
+                </ul></p>
+            </li>
+            <li>Astroid, 359<!-- XREF: ch9, page 359 (PDF 379) -->, 438<!-- XREF: ch10, page 438 (PDF 458) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Bernoulli, lemniscate of, 370<!-- XREF: ch9, page 370 (PDF 390) -->, 389<!-- XREF: ch9, page 389 (PDF 409) --></li>
+            <li>Binomial theorem, 564<!-- XREF: ch13, page 564 (PDF 584) -->, 574<!-- XREF: ch14, page 574 (PDF 594) -->, 584<!-- XREF: ch14, page 584 (PDF 604) --></li>
+            <li>Bipolar coordinates, 386<!-- XREF: ch9, page 386 (PDF 406) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <!-- The last digit of 278 is worn on its left side; read as 8 at 1200 dpi (PDF 639). -->
+            <li>Calculation of <m>\pi</m>, 278<!-- XREF: ch7, page 278 (PDF 298) -->, 554<!-- XREF: ch13, page 554 (PDF 574) --></li>
+            <li>Cardioid, 356<!-- XREF: ch9, page 356 (PDF 376) -->, 358<!-- XREF: ch9, page 358 (PDF 378) -->, 369<!-- XREF: ch9, page 369 (PDF 389) -->, 370<!-- XREF: ch9, page 370 (PDF 390) -->, 383<!-- XREF: ch9, page 383 (PDF 403) --></li>
+            <li>Cartesian ovals, 388<!-- XREF: ch9, page 388 (PDF 408) --></li>
+            <li>Cassini, ovals of, 389<!-- XREF: ch9, page 389 (PDF 409) --></li>
+            <li><p>Catenary, 342<!-- XREF: ch9, page 342 (PDF 362) -->
+                <ul marker="">
+                    <li>arc of, 265<!-- XREF: ch7, page 265 (PDF 285) --></li>
+                    <li>curvature of, 397<!-- XREF: ch10, page 397 (PDF 417) -->, 400<!-- XREF: ch10, page 400 (PDF 420) --></li>
+                    <li>parabolic, 465<!-- XREF: ch11, page 465 (PDF 485) --></li>
+                </ul></p>
+            </li>
+            <!-- Right-hand column of page 619. -->
+            <li><p>Centre, instantaneous, 434<!-- XREF: ch10, page 434 (PDF 454) -->, 439<!-- XREF: ch10, page 439 (PDF 459) -->
+                <ul marker="">
+                    <li>of curvature, 395<!-- XREF: ch10, page 395 (PDF 415) -->, 400<!-- XREF: ch10, page 400 (PDF 420) --></li>
+                    <li>of mass, <em>see</em> <sq>Mass-Centre</sq></li>
+                    <li>of pressure, 296<!-- XREF: ch8, page 296 (PDF 316) --></li>
+                    <li>of rotation, 433<!-- XREF: ch10, page 433 (PDF 453) --></li>
+                </ul></p>
+            </li>
+            <li>Centrodes, 445<!-- XREF: ch10, page 445 (PDF 465) --></li>
+            <li>Change of variable in integration, 179<!-- XREF: ch5, page 179 (PDF 199) --></li>
+            <li>Chord of curvature, 395<!-- XREF: ch10, page 395 (PDF 415) -->, 403<!-- XREF: ch10, page 403 (PDF 423) --></li>
+            <li><p>Circle, perimeter of, 5<!-- XREF: ch1, page 5 (PDF 25) -->
+                <ul marker="">
+                    <li>area of, 241<!-- XREF: ch7, page 241 (PDF 261) --></li>
+                    <li>involute of, 354<!-- XREF: ch9, page 354 (PDF 374) -->, 428<!-- XREF: ch10, page 428 (PDF 448) --></li>
+                    <li>of curvature, 395<!-- XREF: ch10, page 395 (PDF 415) --></li>
+                    <li>osculating, 406<!-- XREF: ch10, page 406 (PDF 426) --></li>
+                </ul></p>
+            </li>
+            <li><p>Circular arc, mass-centre of, 293<!-- XREF: ch8, page 293 (PDF 313) -->
+                <ul marker="">
+                    <li>disk, radii of gyration of, 315<!-- XREF: ch8, page 315 (PDF 335) -->, 320<!-- XREF: ch8, page 320 (PDF 340) --></li>
+                </ul></p>
+            </li>
+            <li><p>Circular Functions, continuity of, 33<!-- XREF: ch1, page 33 (PDF 53) -->
+                <ul marker="">
+                    <li>differentiation of, 71<!-- XREF: ch2, page 71 (PDF 91) -->, 72<!-- XREF: ch2, page 72 (PDF 92) -->, 78<!-- XREF: ch2, page 78 (PDF 98) --></li>
+                    <li>graphs of, 34<!-- XREF: ch1, page 34 (PDF 54) --></li>
+                </ul></p>
+            </li>
+            <li>Circular motions, superposition of, 359<!-- XREF: ch9, page 359 (PDF 379) --></li>
+            <li>Cissoid, 337<!-- XREF: ch9, page 337 (PDF 357) --></li>
+            <li>Clairaut's differential equation, 485<!-- XREF: ch11, page 485 (PDF 505) --></li>
+            <li>Complementary function, 474<!-- XREF: ch11, page 474 (PDF 494) -->, 502<!-- XREF: ch12, page 502 (PDF 522) -->, 509<!-- XREF: ch12, page 509 (PDF 529) --></li>
+            <li>Concavity and convexity, 157<!-- XREF: ch4, page 157 (PDF 177) --></li>
+            <li><p>Cone, right circular, mass-centre of, 304<!-- XREF: ch8, page 304 (PDF 324) -->, 305<!-- XREF: ch8, page 305 (PDF 325) -->
+                <ul marker="">
+                    <li>surface of, 270<!-- XREF: ch7, page 270 (PDF 290) --></li>
+                    <li>volume of, 257<!-- XREF: ch7, page 257 (PDF 277) --></li>
+                </ul></p>
+            </li>
+            <li>Continuity of functions defined, 15<!-- XREF: ch1, page 15 (PDF 35) --></li>
+            <li>Continuous functions, properties of, 17<!-- XREF: ch1, page 17 (PDF 37) -->, 18<!-- XREF: ch1, page 18 (PDF 38) -->, 23<!-- XREF: ch1, page 23 (PDF 43) -->, 52<!-- XREF: ch1, page 52 (PDF 72) -->, 54<!-- XREF: ch1, page 54 (PDF 74) --></li>
+            <li>Continuous variation, 1<!-- XREF: ch1, page 1 (PDF 21) --></li>
+            <!-- page 620 (PDF 640) -->
+            <li>Conjugate point, 333<!-- XREF: ch9, page 333 (PDF 353) --></li>
+            <li>Contour lines, 98<!-- XREF: ch2, page 98 (PDF 118) -->, 605<!-- XREF: ch14, page 605 (PDF 625) --></li>
+            <li><p>Convergence of infinite series, 4<!-- XREF: ch1, page 4 (PDF 24) -->
+                <ul marker="">
+                    <li>essential and accidental, 10<!-- XREF: ch1, page 10 (PDF 30) --></li>
+                    <li>uniform, 543<!-- XREF: ch13, page 543 (PDF 563) --></li>
+                </ul></p>
+            </li>
+            <li><p>Convergence of a definite integral, 211<!-- XREF: ch6, page 211 (PDF 231) -->
+                <ul marker="">
+                    <li>of power-series, 543<!-- XREF: ch13, page 543 (PDF 563) --></li>
+                </ul></p>
+            </li>
+            <li>Corrections, calculation of small, 133<!-- XREF: ch3, page 133 (PDF 153) -->, 138<!-- XREF: ch3, page 138 (PDF 158) --></li>
+            <li>Cotes' method of approximate integration, 276<!-- XREF: ch7, page 276 (PDF 296) --></li>
+            <li>Crossed parallelogram, 447<!-- XREF: ch10, page 447 (PDF 467) --></li>
+            <li>Cubic curves, 333<!-- XREF: ch9, page 333 (PDF 353) --></li>
+            <li><p>Curvature, 394<!-- XREF: ch10, page 394 (PDF 414) -->, 402<!-- XREF: ch10, page 402 (PDF 422) -->, 406<!-- XREF: ch10, page 406 (PDF 426) -->
+                <ul marker="">
+                    <li>centre of, 395<!-- XREF: ch10, page 395 (PDF 415) --></li>
+                    <li>chord of, 395<!-- XREF: ch10, page 395 (PDF 415) -->, 403<!-- XREF: ch10, page 403 (PDF 423) --></li>
+                    <li>circle of, 395<!-- XREF: ch10, page 395 (PDF 415) --></li>
+                    <li>radius of, 395<!-- XREF: ch10, page 395 (PDF 415) -->, 397<!-- XREF: ch10, page 397 (PDF 417) -->, 400<!-- XREF: ch10, page 400 (PDF 420) -->, 402<!-- XREF: ch10, page 402 (PDF 422) -->, 406<!-- XREF: ch10, page 406 (PDF 426) --></li>
+                </ul></p>
+            </li>
+            <li>Cusp, 336<!-- XREF: ch9, page 336 (PDF 356) --></li>
+            <li>Cusp-locus, 420<!-- XREF: ch10, page 420 (PDF 440) --></li>
+            <li>Cusps, circle of, 444<!-- XREF: ch10, page 444 (PDF 464) --></li>
+            <li><p>Cycloid, 347<!-- XREF: ch9, page 347 (PDF 367) -->
+                <ul marker="">
+                    <li>arc of, 348<!-- XREF: ch9, page 348 (PDF 368) --></li>
+                    <li>area of, 350<!-- XREF: ch9, page 350 (PDF 370) --></li>
+                    <li>curvature of, 398<!-- XREF: ch10, page 398 (PDF 418) -->, 442<!-- XREF: ch10, page 442 (PDF 462) -->, 444<!-- XREF: ch10, page 444 (PDF 464) --></li>
+                    <li>evolute of, 423<!-- XREF: ch10, page 423 (PDF 443) --></li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Definite integral, <em>see</em> <sq>Integral</sq></li>
+            <li>Degree of a differential equation, 463<!-- XREF: ch11, page 463 (PDF 483) --></li>
+            <li>Density, mean, 288<!-- XREF: ch8, page 288 (PDF 308) --></li>
+            <li><p>Derived Function, definition of, 64<!-- XREF: ch2, page 64 (PDF 84) -->
+                <ul marker="">
+                    <li>geometrical meaning of, 66<!-- XREF: ch2, page 66 (PDF 86) --></li>
+                    <li>properties of, 100<!-- XREF: ch3, page 100 (PDF 120) -->, 103<!-- XREF: ch3, page 103 (PDF 123) -->, 104<!-- XREF: ch3, page 104 (PDF 124) -->, 106<!-- XREF: ch3, page 106 (PDF 126) --></li>
+                </ul></p>
+            </li>
+            <li>Differential coefficients, 64<!-- XREF: ch2, page 64 (PDF 84) -->, 95<!-- XREF: ch2, page 95 (PDF 115) -->, 144<!-- XREF: ch4, page 144 (PDF 164) --></li>
+            <li><p>Differential Equations, 456<!-- XREF: ch11, page 456 (PDF 476) -->
+                <ul marker="">
+                    <li>exact, 466<!-- XREF: ch11, page 466 (PDF 486) --></li>
+                    <li>homogeneous, 469<!-- XREF: ch11, page 469 (PDF 489) --></li>
+                    <li>integration of, by series, 559<!-- XREF: ch13, page 559 (PDF 579) --></li>
+                    <li>linear, 473<!-- XREF: ch11, page 473 (PDF 493) -->, 476<!-- XREF: ch11, page 476 (PDF 496) --></li>
+                    <li>of first order and first degree, 462<!-- XREF: ch11, page 462 (PDF 482) --></li>
+                    <li>of first order and higher degree, 484<!-- XREF: ch11, page 484 (PDF 504) --></li>
+                    <li>of second order, 490<!-- XREF: ch12, page 490 (PDF 510) --></li>
+                    <li>simultaneous, 529<!-- XREF: ch12, page 529 (PDF 549) --></li>
+                </ul></p>
+            </li>
+            <li>Differentials, 132<!-- XREF: ch3, page 132 (PDF 152) -->, 138<!-- XREF: ch3, page 138 (PDF 158) --></li>
+            <li><p>Differentiation, 69<!-- XREF: ch2, page 69 (PDF 89) -->, 71<!-- XREF: ch2, page 71 (PDF 91) -->
+                <ul marker="">
+                    <li>of a sum, product, quotient, etc., 73<!-- XREF: ch2, page 73 (PDF 93) -->, 74<!-- XREF: ch2, page 74 (PDF 94) -->, 76<!-- XREF: ch2, page 76 (PDF 96) --></li>
+                    <li>of a function of a function, 80<!-- XREF: ch2, page 80 (PDF 100) -->, 139<!-- XREF: ch3, page 139 (PDF 159) --></li>
+                    <li>of a definite integral, 219<!-- XREF: ch6, page 219 (PDF 239) --></li>
+                    <li>of implicit functions, 98<!-- XREF: ch2, page 98 (PDF 118) -->, 139<!-- XREF: ch3, page 139 (PDF 159) -->, 607<!-- XREF: ch14, page 607 (PDF 627) --></li>
+                </ul></p>
+            </li>
+            <!-- Right-hand column of page 620: the heading word "Differentiation" is repeated at its head. -->
+            <li><p>Differentiation of inverse functions, 85<!-- XREF: ch2, page 85 (PDF 105) -->
+                <ul marker="">
+                    <li>of power-series, 557<!-- XREF: ch13, page 557 (PDF 577) --></li>
+                    <li>partial, <em>see</em> <sq>Partial differentiation</sq></li>
+                    <li>successive, 144<!-- XREF: ch4, page 144 (PDF 164) --></li>
+                </ul></p>
+            </li>
+            <li>Discontinuity, 21<!-- XREF: ch1, page 21 (PDF 41) --></li>
+            <li>Displacement of a plane figure, 433<!-- XREF: ch10, page 433 (PDF 453) --></li>
+            <li>Distributed stresses, 322<!-- XREF: ch8, page 322 (PDF 342) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Elasticity of volume, 69<!-- XREF: ch2, page 69 (PDF 89) --></li>
+            <li>Elimination of arbitrary constants, 456<!-- XREF: ch11, page 456 (PDF 476) --></li>
+            <li><p>Ellipse, area of, 243<!-- XREF: ch7, page 243 (PDF 263) -->, 248<!-- XREF: ch7, page 248 (PDF 268) -->
+                <ul marker="">
+                    <li>perimeter of, 267<!-- XREF: ch7, page 267 (PDF 287) -->, 548<!-- XREF: ch13, page 548 (PDF 568) --></li>
+                    <li>curvature of, 398<!-- XREF: ch10, page 398 (PDF 418) -->, 402<!-- XREF: ch10, page 402 (PDF 422) -->, 404<!-- XREF: ch10, page 404 (PDF 424) --></li>
+                    <li>evolute of, 422<!-- XREF: ch10, page 422 (PDF 442) --></li>
+                </ul></p>
+            </li>
+            <li><p>Ellipsoid, volume of, 260<!-- XREF: ch7, page 260 (PDF 280) -->
+                <ul marker="">
+                    <!-- The mark after 321 is a worn comma: a dot with only a trace of its tail (PDF 640). -->
+                    <li>radii of gyration of, 317<!-- XREF: ch8, page 317 (PDF 337) -->, 321<!-- XREF: ch8, page 321 (PDF 341) -->, 328<!-- XREF: ch8, page 328 (PDF 348) --></li>
+                    <li>of revolution, surface of, 273<!-- XREF: ch7, page 273 (PDF 293) --></li>
+                </ul></p>
+            </li>
+            <li>Elliptic disk, radii of gyration of, 316<!-- XREF: ch8, page 316 (PDF 336) -->, 327<!-- XREF: ch8, page 327 (PDF 347) --></li>
+            <li>Elliptic segment, mass-centre of, 326<!-- XREF: ch8, page 326 (PDF 346) --></li>
+            <li>Elliptic-harmonic motion, 346<!-- XREF: ch9, page 346 (PDF 366) --></li>
+            <li>Elliptic integrals, 268<!-- XREF: ch7, page 268 (PDF 288) --></li>
+            <li><p>Envelopes, 413<!-- XREF: ch10, page 413 (PDF 433) -->, 415<!-- XREF: ch10, page 415 (PDF 435) -->
+                <ul marker="">
+                    <li>contact-property of, 418<!-- XREF: ch10, page 418 (PDF 438) --></li>
+                </ul></p>
+            </li>
+            <li><p>Epicyclics, 359<!-- XREF: ch9, page 359 (PDF 379) -->
+                <ul marker="">
+                    <li>as roulettes, 448<!-- XREF: ch10, page 448 (PDF 468) --></li>
+                </ul></p>
+            </li>
+            <li><p>Epicycloid, 350<!-- XREF: ch9, page 350 (PDF 370) -->
+                <ul marker="">
+                    <li>arc of, 353<!-- XREF: ch9, page 353 (PDF 373) --></li>
+                    <li>curvature of, 398<!-- XREF: ch10, page 398 (PDF 418) -->, 442<!-- XREF: ch10, page 442 (PDF 462) -->, 444<!-- XREF: ch10, page 444 (PDF 464) --></li>
+                    <li>evolute of, 425<!-- XREF: ch10, page 425 (PDF 445) --></li>
+                    <li>double generation of, 450<!-- XREF: ch10, page 450 (PDF 470) --></li>
+                </ul></p>
+            </li>
+            <li>Epitrochoid, 354<!-- XREF: ch9, page 354 (PDF 374) --></li>
+            <li>Equations, theory of, 104<!-- XREF: ch3, page 104 (PDF 124) -->, 161<!-- XREF: ch4, page 161 (PDF 181) --></li>
+            <li><p>Equiangular spiral, 366<!-- XREF: ch9, page 366 (PDF 386) -->
+                <ul marker="">
+                    <li>curvature of, 399<!-- XREF: ch10, page 399 (PDF 419) --></li>
+                </ul></p>
+            </li>
+            <li>Even and odd functions, 41<!-- XREF: ch1, page 41 (PDF 61) --></li>
+            <li><p>Evolute, 421<!-- XREF: ch10, page 421 (PDF 441) -->
+                <ul marker="">
+                    <li>arc of, 425<!-- XREF: ch10, page 425 (PDF 445) --></li>
+                </ul></p>
+            </li>
+            <li>Exact differential, condition for, 598<!-- XREF: ch14, page 598 (PDF 618) --></li>
+            <li>Exact differential equations, 466<!-- XREF: ch11, page 466 (PDF 486) --></li>
+            <li>Expansion, coefficient of, 69<!-- XREF: ch2, page 69 (PDF 89) --></li>
+            <li><p>Expansions by means of differential equations, 562<!-- XREF: ch13, page 562 (PDF 582) -->
+                <ul marker="">
+                    <li>by Maclaurin's theorem, 573<!-- XREF: ch14, page 573 (PDF 593) -->, 583<!-- XREF: ch14, page 583 (PDF 603) --></li>
+                </ul></p>
+            </li>
+            <li><p>Exponential function, 35<!-- XREF: ch1, page 35 (PDF 55) -->, 560<!-- XREF: ch13, page 560 (PDF 580) -->
+                <ul marker="">
+                    <li>graph of, 38<!-- XREF: ch1, page 38 (PDF 58) --></li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Flexure of beams, 299<!-- XREF: ch8, page 299 (PDF 319) -->, 323<!-- XREF: ch8, page 323 (PDF 343) --></li>
+            <li><p>Function, definition of, 12<!-- XREF: ch1, page 12 (PDF 32) -->
+                <ul marker="">
+                    <li>graphical representation of, 13<!-- XREF: ch1, page 13 (PDF 33) --></li>
+                </ul></p>
+            </li>
+            <!-- page 621 (PDF 641) -->
+            <li><p>Functions, algebraic and transcendental, 26<!-- XREF: ch1, page 26 (PDF 46) -->
+                <ul marker="">
+                    <li>implicit, 97<!-- XREF: ch2, page 97 (PDF 117) --></li>
+                    <li>inverse, 44<!-- XREF: ch1, page 44 (PDF 64) -->, 85<!-- XREF: ch2, page 85 (PDF 105) --></li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Geometrical representation of magnitudes, 2<!-- XREF: ch1, page 2 (PDF 22) --></li>
+            <li><p>Goniometric functions, 45<!-- XREF: ch1, page 45 (PDF 65) -->
+                <ul marker="">
+                    <li>differentiations of, 87<!-- XREF: ch2, page 87 (PDF 107) --></li>
+                    <li>graphs of, 86<!-- XREF: ch2, page 86 (PDF 106) -->, 88<!-- XREF: ch2, page 88 (PDF 108) --></li>
+                </ul></p>
+            </li>
+            <li>Gradient of a curve, 67<!-- XREF: ch2, page 67 (PDF 87) --></li>
+            <li>Graph of a function, 18<!-- XREF: ch1, page 18 (PDF 38) --></li>
+            <li>Gregory's series, 552<!-- XREF: ch13, page 552 (PDF 572) --></li>
+            <li>Guldin, <em>see</em> <sq>Pappus</sq></li>
+            <li>Gyration, Radius of, 313<!-- XREF: ch8, page 313 (PDF 333) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Hart's linkage, 381<!-- XREF: ch9, page 381 (PDF 401) --></li>
+            <li><p>Hemisphere, mass-centre of solid, 304<!-- XREF: ch8, page 304 (PDF 324) -->
+                <ul marker="">
+                    <li>mass-centre of surface of, 301<!-- XREF: ch8, page 301 (PDF 321) --></li>
+                </ul></p>
+            </li>
+            <li>Homogeneous differential equations, 469<!-- XREF: ch11, page 469 (PDF 489) --></li>
+            <li>Homogeneous functions, Euler's theorem, 603<!-- XREF: ch14, page 603 (PDF 623) --></li>
+            <li>Homogeneous strain, 324<!-- XREF: ch8, page 324 (PDF 344) -->, 327<!-- XREF: ch8, page 327 (PDF 347) --></li>
+            <li>Hyperbola, area of sector of, 243<!-- XREF: ch7, page 243 (PDF 263) --></li>
+            <li><p>Hyperbolic functions, 41<!-- XREF: ch1, page 41 (PDF 61) -->
+                <ul marker="">
+                    <li>differentiation of, 84<!-- XREF: ch2, page 84 (PDF 104) --></li>
+                    <li>graphs of, 42<!-- XREF: ch1, page 42 (PDF 62) -->, 43<!-- XREF: ch1, page 43 (PDF 63) --></li>
+                    <li>inverse, 48<!-- XREF: ch1, page 48 (PDF 68) --></li>
+                    <!-- Printed at the same indent as "inverse", though it belongs to the inverse functions. -->
+                    <li>differentiation of, 93<!-- XREF: ch2, page 93 (PDF 113) --></li>
+                </ul></p>
+            </li>
+            <li>Hypocycloid, <em>see</em> <sq>Epicycloid</sq></li>
+            <li>Hypotrochoid, <em>see</em> <sq>Epitrochoid</sq></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li><p>Implicit functions, 97<!-- XREF: ch2, page 97 (PDF 117) -->
+                <ul marker="">
+                    <li>differentiation of, 98<!-- XREF: ch2, page 98 (PDF 118) -->, 140<!-- XREF: ch3, page 140 (PDF 160) -->, 608<!-- XREF: ch14, page 608 (PDF 628) --></li>
+                </ul></p>
+            </li>
+            <li>Indicator diagram, 211<!-- XREF: ch6, page 211 (PDF 231) -->, 247<!-- XREF: ch7, page 247 (PDF 267) --></li>
+            <li>Inertia, moment of, 313<!-- XREF: ch8, page 313 (PDF 333) --></li>
+            <li><p>Infinite series, 4<!-- XREF: ch1, page 4 (PDF 24) -->, 9<!-- XREF: ch1, page 9 (PDF 29) -->
+                <ul marker="">
+                    <li>addition and multiplication of, 11<!-- XREF: ch1, page 11 (PDF 31) -->, 35<!-- XREF: ch1, page 35 (PDF 55) --></li>
+                    <li>differentiation and integration of, 549<!-- XREF: ch13, page 549 (PDF 569) -->, 556<!-- XREF: ch13, page 556 (PDF 576) --></li>
+                </ul></p>
+            </li>
+            <li>Infinitesimals, 61<!-- XREF: ch1, page 61 (PDF 81) --></li>
+            <li>Inflexion, points of, 157<!-- XREF: ch4, page 157 (PDF 177) --></li>
+            <li>Instantaneous centre, 434<!-- XREF: ch10, page 434 (PDF 454) -->, 439<!-- XREF: ch10, page 439 (PDF 459) --></li>
+            <li><p>Integrals, definite, 208<!-- XREF: ch6, page 208 (PDF 228) -->, 214<!-- XREF: ch6, page 214 (PDF 234) -->
+                <ul marker="">
+                    <li>convergence of, 211<!-- XREF: ch6, page 211 (PDF 231) --></li>
+                    <li>properties of, 217<!-- XREF: ch6, page 217 (PDF 237) -->, 232<!-- XREF: ch6, page 232 (PDF 252) --></li>
+                    <li>rule for finding, 221<!-- XREF: ch6, page 221 (PDF 241) --></li>
+                    <li>approximate calculation of, 275<!-- XREF: ch7, page 275 (PDF 295) --></li>
+                </ul></p>
+            </li>
+            <li>Integrals, multiple, 282<!-- XREF: ch7, page 282 (PDF 302) --></li>
+            <li><p>Integration, 165<!-- XREF: ch5, page 165 (PDF 185) -->
+                <ul marker="">
+                    <li>by parts, 187<!-- XREF: ch5, page 187 (PDF 207) --></li>
+                </ul></p>
+            </li>
+            <!-- Right-hand column of page 621: the heading word "Integration" is repeated at its head. -->
+            <li><p>Integration by substitution, 179<!-- XREF: ch5, page 179 (PDF 199) -->, 184<!-- XREF: ch5, page 184 (PDF 204) -->
+                <ul marker="">
+                    <li>of irrational functions, 176<!-- XREF: ch5, page 176 (PDF 196) -->, 203<!-- XREF: ch5, page 203 (PDF 223) --></li>
+                    <li>of power-series, 549<!-- XREF: ch13, page 549 (PDF 569) --></li>
+                    <li>of rational fractions, 171<!-- XREF: ch5, page 171 (PDF 191) -->, 193<!-- XREF: ch5, page 193 (PDF 213) -->, 195<!-- XREF: ch5, page 195 (PDF 215) -->, 197<!-- XREF: ch5, page 197 (PDF 217) --></li>
+                    <li>of trigonometrical functions, 182<!-- XREF: ch5, page 182 (PDF 202) -->, 229<!-- XREF: ch6, page 229 (PDF 249) --></li>
+                </ul></p>
+            </li>
+            <li>Interpolation by proportional parts, 156<!-- XREF: ch4, page 156 (PDF 176) --></li>
+            <li>Intrinsic equation of a curve, 397<!-- XREF: ch10, page 397 (PDF 417) --></li>
+            <li><p>Inverse functions, 44<!-- XREF: ch1, page 44 (PDF 64) -->
+                <ul marker="">
+                    <li>differentiation of, 85<!-- XREF: ch2, page 85 (PDF 105) --></li>
+                </ul></p>
+            </li>
+            <li><p>Inversion, 378<!-- XREF: ch9, page 378 (PDF 398) -->
+                <ul marker="">
+                    <li>mechanical, 380<!-- XREF: ch9, page 380 (PDF 400) --></li>
+                </ul></p>
+            </li>
+            <li>Involutes, 427<!-- XREF: ch10, page 427 (PDF 447) --></li>
+            <li>Involute teeth, 452<!-- XREF: ch10, page 452 (PDF 472) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Leibnitz' theorem, 146<!-- XREF: ch4, page 146 (PDF 166) --></li>
+            <li>Lemniscate of Bernoulli, 370<!-- XREF: ch9, page 370 (PDF 390) -->, 383<!-- XREF: ch9, page 383 (PDF 403) --></li>
+            <li>Limaçon, 357<!-- XREF: ch9, page 357 (PDF 377) -->, 368<!-- XREF: ch9, page 368 (PDF 388) -->, 383<!-- XREF: ch9, page 383 (PDF 403) --></li>
+            <li>Limit, upper and lower, of an assemblage, 3<!-- XREF: ch1, page 3 (PDF 23) -->, 51<!-- XREF: ch1, page 51 (PDF 71) --></li>
+            <li>Limiting values, 8<!-- XREF: ch1, page 8 (PDF 28) -->, 54<!-- XREF: ch1, page 54 (PDF 74) -->, 55<!-- XREF: ch1, page 55 (PDF 75) -->, 58<!-- XREF: ch1, page 58 (PDF 78) --></li>
+            <li>Limits, upper and lower, of a definite integral, 209<!-- XREF: ch6, page 209 (PDF 229) --></li>
+            <li><p>Linear differential equations of first order, 473<!-- XREF: ch11, page 473 (PDF 493) -->, 476<!-- XREF: ch11, page 476 (PDF 496) -->
+                <ul marker="">
+                    <li>of second order, 501<!-- XREF: ch12, page 501 (PDF 521) --></li>
+                    <li>with constant coefficients, 509<!-- XREF: ch12, page 509 (PDF 529) -->, 513<!-- XREF: ch12, page 513 (PDF 533) --></li>
+                </ul></p>
+            </li>
+            <li>Line-density, 289<!-- XREF: ch8, page 289 (PDF 309) --></li>
+            <li>Line-roulette, 443<!-- XREF: ch10, page 443 (PDF 463) --></li>
+            <li>Lissajous' curves, 344<!-- XREF: ch9, page 344 (PDF 364) --></li>
+            <li>Logarithmic differentiation, 91<!-- XREF: ch2, page 91 (PDF 111) --></li>
+            <li><p>Logarithmic Function, 46<!-- XREF: ch1, page 46 (PDF 66) -->
+                <ul marker="">
+                    <li>graph of, 47<!-- XREF: ch1, page 47 (PDF 67) --></li>
+                    <li>differentiation of, 89<!-- XREF: ch2, page 89 (PDF 109) --></li>
+                </ul></p>
+            </li>
+            <li>Logarithmic series, 552<!-- XREF: ch13, page 552 (PDF 572) -->, 575<!-- XREF: ch14, page 575 (PDF 595) -->, 585<!-- XREF: ch14, page 585 (PDF 605) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Maclaurin's Theorem, 573<!-- XREF: ch14, page 573 (PDF 593) -->, 576<!-- XREF: ch14, page 576 (PDF 596) -->, 582<!-- XREF: ch14, page 582 (PDF 602) --></li>
+            <li>Magnetic curves, 389<!-- XREF: ch9, page 389 (PDF 409) --></li>
+            <li><p>Mass-centre, 291<!-- XREF: ch8, page 291 (PDF 311) -->
+                <ul marker="">
+                    <li>of an arc, 293<!-- XREF: ch8, page 293 (PDF 313) --></li>
+                    <li>of an area, 293<!-- XREF: ch8, page 293 (PDF 313) -->, 295<!-- XREF: ch8, page 295 (PDF 315) --></li>
+                    <li>of a surface of revolution, 301<!-- XREF: ch8, page 301 (PDF 321) --></li>
+                    <li>of a solid, 303<!-- XREF: ch8, page 303 (PDF 323) -->, 306<!-- XREF: ch8, page 306 (PDF 326) --></li>
+                </ul></p>
+            </li>
+            <li><p>Maxima and minima, 106<!-- XREF: ch3, page 106 (PDF 126) -->, 160<!-- XREF: ch4, page 160 (PDF 180) -->, 588<!-- XREF: ch14, page 588 (PDF 608) -->
+                <ul marker="">
+                    <li>by algebraic methods, 111<!-- XREF: ch3, page 111 (PDF 131) -->, 136<!-- XREF: ch3, page 136 (PDF 156) --></li>
+                    <li>of functions of several variables, 135<!-- XREF: ch3, page 135 (PDF 155) -->, 603<!-- XREF: ch14, page 603 (PDF 623) --></li>
+                </ul></p>
+            </li>
+            <li><p>Mean density, 288<!-- XREF: ch8, page 288 (PDF 308) -->
+                <ul marker="">
+                    <li>pressure, 296<!-- XREF: ch8, page 296 (PDF 316) --></li>
+                </ul></p>
+            </li>
+            <li>Mean values, 279<!-- XREF: ch7, page 279 (PDF 299) --></li>
+            <li>Mean-value theorems, 129<!-- XREF: ch3, page 129 (PDF 149) -->, 217<!-- XREF: ch6, page 217 (PDF 237) --></li>
+            <!-- page 622 (PDF 642) -->
+            <li>Modulus (in logarithms) 48<!-- XREF: ch1, page 48 (PDF 68) --></li>
+            <li>Moment of inertia, 313<!-- XREF: ch8, page 313 (PDF 333) --></li>
+            <li>Multiple integrals, 282<!-- XREF: ch7, page 282 (PDF 302) --></li>
+            <li>Multiple roots of equations, 161<!-- XREF: ch4, page 161 (PDF 181) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Newton's treatment of curvature, 402<!-- XREF: ch10, page 402 (PDF 422) --></li>
+            <li>Node-locus, 420<!-- XREF: ch10, page 420 (PDF 440) --></li>
+            <li>Node, 333<!-- XREF: ch9, page 333 (PDF 353) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Order of a differential equation, 456<!-- XREF: ch11, page 456 (PDF 476) --></li>
+            <li>Orthogonal projection, 324<!-- XREF: ch8, page 324 (PDF 344) --></li>
+            <li>Orthogonal trajectories, 478<!-- XREF: ch11, page 478 (PDF 498) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Pappus, theorems of, 307<!-- XREF: ch8, page 307 (PDF 327) --></li>
+            <li><p>Parabola, arc of, 265<!-- XREF: ch7, page 265 (PDF 285) -->
+                <ul marker="">
+                    <li>curvature of, 398<!-- XREF: ch10, page 398 (PDF 418) -->, 402<!-- XREF: ch10, page 402 (PDF 422) -->, 403<!-- XREF: ch10, page 403 (PDF 423) --></li>
+                    <li>evolute of, 421<!-- XREF: ch10, page 421 (PDF 441) --></li>
+                </ul></p>
+            </li>
+            <li><p>Parabolic segment, area of, 243<!-- XREF: ch7, page 243 (PDF 263) -->
+                <ul marker="">
+                    <li>mass-centre of, 294<!-- XREF: ch8, page 294 (PDF 314) -->, 295<!-- XREF: ch8, page 295 (PDF 315) --></li>
+                </ul></p>
+            </li>
+            <li><p>Paraboloid, volume of, 259<!-- XREF: ch7, page 259 (PDF 279) -->, 260<!-- XREF: ch7, page 260 (PDF 280) -->
+                <ul marker="">
+                    <li>mass-centre of, 304<!-- XREF: ch8, page 304 (PDF 324) --></li>
+                </ul></p>
+            </li>
+            <li>Parallel curves, 428<!-- XREF: ch10, page 428 (PDF 448) --></li>
+            <li>Parallel projection, 324<!-- XREF: ch8, page 324 (PDF 344) --></li>
+            <li><p>Partial derivatives, 95<!-- XREF: ch2, page 95 (PDF 115) -->
+                <ul marker="">
+                    <li>of higher orders, 595<!-- XREF: ch14, page 595 (PDF 615) --></li>
+                </ul></p>
+            </li>
+            <li>Partial differentiation, commutative property of, 596<!-- XREF: ch14, page 596 (PDF 616) -->, 600<!-- XREF: ch14, page 600 (PDF 620) --></li>
+            <li>Partial Fractions, 172<!-- XREF: ch5, page 172 (PDF 192) -->, 194<!-- XREF: ch5, page 194 (PDF 214) -->, 195<!-- XREF: ch5, page 195 (PDF 215) -->, 197<!-- XREF: ch5, page 197 (PDF 217) --></li>
+            <li>Particular integral of a linear differential equation, 474<!-- XREF: ch11, page 474 (PDF 494) -->, 502<!-- XREF: ch12, page 502 (PDF 522) --></li>
+            <li>Peaucellier's linkage, 380<!-- XREF: ch9, page 380 (PDF 400) --></li>
+            <li>Pedal curves, 382<!-- XREF: ch9, page 382 (PDF 402) --></li>
+            <li>Pedals, negative, 384<!-- XREF: ch9, page 384 (PDF 404) --></li>
+            <li>Pericycloid, 350<!-- XREF: ch9, page 350 (PDF 370) --></li>
+            <li>Perimeter of a circle, 5<!-- XREF: ch1, page 5 (PDF 25) --></li>
+            <li>Planimeter, 250<!-- XREF: ch7, page 250 (PDF 270) --></li>
+            <li>Point-roulette, 433<!-- XREF: ch10, page 433 (PDF 453) -->, 440<!-- XREF: ch10, page 440 (PDF 460) --></li>
+            <li>Polars, reciprocal, 384<!-- XREF: ch9, page 384 (PDF 404) --></li>
+            <li>Positions, curve of, 68<!-- XREF: ch2, page 68 (PDF 88) --></li>
+            <li><p>Power-series, continuity of, 547<!-- XREF: ch13, page 547 (PDF 567) -->
+                <ul marker="">
+                    <li>differentiation of, 557<!-- XREF: ch13, page 557 (PDF 577) --></li>
+                    <li>integration of, 549<!-- XREF: ch13, page 549 (PDF 569) --></li>
+                </ul></p>
+            </li>
+            <li>Pressure, centre of, 296<!-- XREF: ch8, page 296 (PDF 316) --></li>
+            <li>Primitive of a differential equation, 457<!-- XREF: ch11, page 457 (PDF 477) -->, 459<!-- XREF: ch11, page 459 (PDF 479) --></li>
+            <li>Prismoid, volume of, 261<!-- XREF: ch7, page 261 (PDF 281) --></li>
+            <li>Proportional parts, 156<!-- XREF: ch4, page 156 (PDF 176) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Quadrature, approximate, 275<!-- XREF: ch7, page 275 (PDF 295) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Radius of curvature, <em>see</em> <sq>Curvature</sq></li>
+            <!-- Right-hand column of page 622. -->
+            <li>Radius of gyration, 313<!-- XREF: ch8, page 313 (PDF 333) --></li>
+            <li><p>Rational fractions, graphs of, 28<!-- XREF: ch1, page 28 (PDF 48) -->
+                <ul marker="">
+                    <li>integration of, 171<!-- XREF: ch5, page 171 (PDF 191) -->, 193<!-- XREF: ch5, page 193 (PDF 213) -->, 195<!-- XREF: ch5, page 195 (PDF 215) -->, 197<!-- XREF: ch5, page 197 (PDF 217) --></li>
+                </ul></p>
+            </li>
+            <li>Rational integral functions, 26<!-- XREF: ch1, page 26 (PDF 46) --></li>
+            <li>Reciprocal polars, 384<!-- XREF: ch9, page 384 (PDF 404) --></li>
+            <li>Reciprocal spiral, 368<!-- XREF: ch9, page 368 (PDF 388) --></li>
+            <li><p>Rectification of curves, 264<!-- XREF: ch7, page 264 (PDF 284) -->, 266<!-- XREF: ch7, page 266 (PDF 286) -->, 268<!-- XREF: ch7, page 268 (PDF 288) -->
+                <ul marker="">
+                    <li>of evolutes, 425<!-- XREF: ch10, page 425 (PDF 445) --></li>
+                </ul></p>
+            </li>
+            <li>Reduction, formulæ of, 189<!-- XREF: ch5, page 189 (PDF 209) -->, 190<!-- XREF: ch5, page 190 (PDF 210) -->, 229<!-- XREF: ch6, page 229 (PDF 249) --></li>
+            <li>Remainder in Taylor's and Maclaurin's Theorems, 581<!-- XREF: ch14, page 581 (PDF 601) -->, 582<!-- XREF: ch14, page 582 (PDF 602) --></li>
+            <li><p>Ring, radius of gyration of a, 317<!-- XREF: ch8, page 317 (PDF 337) -->
+                <ul marker="">
+                    <li>surface of a, 272<!-- XREF: ch7, page 272 (PDF 292) -->, 308<!-- XREF: ch8, page 308 (PDF 328) --></li>
+                    <li>volume of a, 259<!-- XREF: ch7, page 259 (PDF 279) -->, 308<!-- XREF: ch8, page 308 (PDF 328) --></li>
+                </ul></p>
+            </li>
+            <li>Rolle's theorem, 105<!-- XREF: ch3, page 105 (PDF 125) --></li>
+            <li>Roots of algebraic equations, separation of, 105<!-- XREF: ch3, page 105 (PDF 125) --></li>
+            <li><p>Roulettes, 433<!-- XREF: ch10, page 433 (PDF 453) -->
+                <ul marker="">
+                    <li>curvature of, 440<!-- XREF: ch10, page 440 (PDF 460) -->, 443<!-- XREF: ch10, page 443 (PDF 463) --></li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li><p>Second derivative, 144<!-- XREF: ch4, page 144 (PDF 164) -->
+                <ul marker="">
+                    <li>geometrical meaning of, 151<!-- XREF: ch4, page 151 (PDF 171) -->, 154<!-- XREF: ch4, page 154 (PDF 174) --></li>
+                </ul></p>
+            </li>
+            <li>Sector of a circle, <em>see</em> <sq>Circle</sq></li>
+            <li>Semi-cubical parabola, 336<!-- XREF: ch9, page 336 (PDF 356) --></li>
+            <li><p>Separation of roots of an algebraic equation, 105<!-- XREF: ch3, page 105 (PDF 125) -->
+                <ul marker="">
+                    <li>of variables in a differential equation, 464<!-- XREF: ch11, page 464 (PDF 484) --></li>
+                </ul></p>
+            </li>
+            <li>Series, <em>see</em> <sq>Convergence</sq> and <sq>Infinite Series</sq></li>
+            <li>Sign of an area, 245<!-- XREF: ch7, page 245 (PDF 265) --></li>
+            <li>Similar curves, 376<!-- XREF: ch9, page 376 (PDF 396) -->, 470<!-- XREF: ch11, page 470 (PDF 490) --></li>
+            <li>Simpson's rules, 260<!-- XREF: ch7, page 260 (PDF 280) -->, 277<!-- XREF: ch7, page 277 (PDF 297) --></li>
+            <li>Simultaneous differential equations, 529<!-- XREF: ch12, page 529 (PDF 549) --></li>
+            <li><m>\text{Sin}\, x</m>, expansion of, 562<!-- XREF: ch13, page 562 (PDF 582) -->, 575<!-- XREF: ch14, page 575 (PDF 595) -->, 605<!-- XREF: ch14, page 605 (PDF 625) --></li>
+            <li><m>\text{Sin}^{-1} x</m>, expansion of, 556<!-- XREF: ch13, page 556 (PDF 576) --></li>
+            <li>Singular solutions, 487<!-- XREF: ch11, page 487 (PDF 507) --></li>
+            <li><p>Sphere, radius of gyration of, 317<!-- XREF: ch8, page 317 (PDF 337) -->, 320<!-- XREF: ch8, page 320 (PDF 340) -->
+                <ul marker="">
+                    <li>surface of, 272<!-- XREF: ch7, page 272 (PDF 292) --></li>
+                    <li>volume of, 259<!-- XREF: ch7, page 259 (PDF 279) --></li>
+                </ul></p>
+            </li>
+            <li>Spherical sector, mass-centre of a, 305<!-- XREF: ch8, page 305 (PDF 325) --></li>
+            <li>Spherical segment, volume of, 258<!-- XREF: ch7, page 258 (PDF 278) --></li>
+            <li>Spherical shell, radius of gyration, 316<!-- XREF: ch8, page 316 (PDF 336) --></li>
+            <li><p>Spherical surface, area of a, 272<!-- XREF: ch7, page 272 (PDF 292) -->
+                <ul marker="">
+                    <li>mass-centre of a 301<!-- XREF: ch8, page 301 (PDF 321) -->, 302<!-- XREF: ch8, page 302 (PDF 322) --></li>
+                </ul></p>
+            </li>
+            <li>Spherical wedge, mass-centre of a, 306<!-- XREF: ch8, page 306 (PDF 326) --></li>
+            <!-- page 623 (PDF 643) -->
+            <li><p>Spiral, equiangular, 366<!-- XREF: ch9, page 366 (PDF 386) -->
+                <ul marker="">
+                    <li>of Archimedes, 354<!-- XREF: ch9, page 354 (PDF 374) -->, 367<!-- XREF: ch9, page 367 (PDF 387) --></li>
+                    <li>reciprocal, 368<!-- XREF: ch9, page 368 (PDF 388) --></li>
+                </ul></p>
+            </li>
+            <li>Stationary point, 396<!-- XREF: ch10, page 396 (PDF 416) --></li>
+            <li>Stationary tangent, 157<!-- XREF: ch4, page 157 (PDF 177) -->, 396<!-- XREF: ch10, page 396 (PDF 416) --></li>
+            <li>Stationary values of functions, 110<!-- XREF: ch3, page 110 (PDF 130) -->, 604<!-- XREF: ch14, page 604 (PDF 624) --></li>
+            <li>Subnormal, 122<!-- XREF: ch3, page 122 (PDF 142) --></li>
+            <li>Subtangent, 122<!-- XREF: ch3, page 122 (PDF 142) --></li>
+            <li><p>Successive differentiation, 144<!-- XREF: ch4, page 144 (PDF 164) -->, 589<!-- XREF: ch14, page 589 (PDF 609) -->
+                <ul marker="">
+                    <li>of a product, 146<!-- XREF: ch4, page 146 (PDF 166) --></li>
+                </ul></p>
+            </li>
+            <li>Surface-density, 289<!-- XREF: ch8, page 289 (PDF 309) --></li>
+            <li><p>Surface of revolution, area of, 270<!-- XREF: ch7, page 270 (PDF 290) -->
+                <ul marker="">
+                    <li>mass-centre of, 301<!-- XREF: ch8, page 301 (PDF 321) --></li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Tangent to a curve, 66<!-- XREF: ch2, page 66 (PDF 86) --></li>
+            <li>Tangential polar equation, 371<!-- XREF: ch9, page 371 (PDF 391) --></li>
+            <li><p>Taylor's Theorem, 154<!-- XREF: ch4, page 154 (PDF 174) -->, 572<!-- XREF: ch14, page 572 (PDF 592) -->, 573<!-- XREF: ch14, page 573 (PDF 593) -->, 582<!-- XREF: ch14, page 582 (PDF 602) -->
+                <ul marker="">
+                    <li>expansions by, 574<!-- XREF: ch14, page 574 (PDF 594) -->, 583<!-- XREF: ch14, page 583 (PDF 603) --></li>
+                    <li>extension of, 599<!-- XREF: ch14, page 599 (PDF 619) --></li>
+                </ul></p>
+            </li>
+            <li>Teeth of wheels, 450<!-- XREF: ch10, page 450 (PDF 470) --></li>
+            <li>Tetrahedron, volume of a, 257<!-- XREF: ch7, page 257 (PDF 277) --></li>
+            <li>Theory of equations, 104<!-- XREF: ch3, page 104 (PDF 124) -->, 161<!-- XREF: ch4, page 161 (PDF 181) --></li>
+            <li>Time-integral, 210<!-- XREF: ch6, page 210 (PDF 230) --></li>
+            <!-- Right-hand column of page 623. -->
+            <li>Total variation of a function, 136<!-- XREF: ch3, page 136 (PDF 156) -->, 601<!-- XREF: ch14, page 601 (PDF 621) --></li>
+            <li>Tractrix, 344<!-- XREF: ch9, page 344 (PDF 364) --></li>
+            <li>Trajectories, orthogonal, 478<!-- XREF: ch11, page 478 (PDF 498) --></li>
+            <li>Transcendental functions, 26<!-- XREF: ch1, page 26 (PDF 46) -->, 33<!-- XREF: ch1, page 33 (PDF 53) --></li>
+            <li>Triangle, mass-centre of a, 293<!-- XREF: ch8, page 293 (PDF 313) -->, 294<!-- XREF: ch8, page 294 (PDF 314) --></li>
+            <li>Trigonometrical Functions, <em>see</em> <sq>Circular Functions</sq></li>
+            <li>Trochoid, 350<!-- XREF: ch9, page 350 (PDF 370) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Uniform convergence of series, 543<!-- XREF: ch13, page 543 (PDF 563) --></li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li>Variable, dependent and independent, 12<!-- XREF: ch1, page 12 (PDF 32) --></li>
+            <li>Variable, change of, in integration, 179<!-- XREF: ch5, page 179 (PDF 199) -->, 184<!-- XREF: ch5, page 184 (PDF 204) --></li>
+            <li>Variation, continuous, 1<!-- XREF: ch1, page 1 (PDF 21) -->, 2<!-- XREF: ch1, page 2 (PDF 22) --></li>
+            <li>Velocities, component, 267<!-- XREF: ch7, page 267 (PDF 287) -->, 270<!-- XREF: ch7, page 270 (PDF 290) --></li>
+            <li><p>Velocity, 68<!-- XREF: ch2, page 68 (PDF 88) -->
+                <ul marker="">
+                    <li>angular, 69<!-- XREF: ch2, page 69 (PDF 89) --></li>
+                </ul></p>
+            </li>
+            <li><p>Volumes of solids, 255<!-- XREF: ch7, page 255 (PDF 275) -->, 328<!-- XREF: ch8, page 328 (PDF 348) -->
+                <ul marker="">
+                    <li>of revolution, 258<!-- XREF: ch7, page 258 (PDF 278) --></li>
+                </ul></p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        <ul marker="">
+            <li><sq>Witch</sq> of Agnesi, 337<!-- XREF: ch9, page 337 (PDF 357) --></li>
+            <li>Work, 210<!-- XREF: ch6, page 210 (PDF 230) --></li>
+        </ul>
+    </p>
+
+    <!-- The printer's imprint at the foot of page 623, below a rule, printed in small capitals. -->
+    <!-- "C. F, CLAY": the page prints a comma after F (zoomed at 600 dpi), kept as printed.     -->
+    <p>
+        Cambridge: printed by J. &amp; C. F, Clay, at the University Press.
     </p>
 </appendix>
