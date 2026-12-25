@@ -1,0 +1,10 @@
+entry: ch6
+decisions:
+  - pdf_page: 246
+    where: "Art. 94, Ex. 2 first display and (4), (5); Ex. 4 display (and (7) on PDF 247)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi, the closed glyph in the denominators 'α² + β²' and 'α sin² θ' has the same shape as the α in the exponents e^{-αx}, e^{-αω}, in √(αβ) and in √(α/β) in the running text. It is the book's own alpha, not a wrong-font Latin a, and the sense needs α. The transcription's α throughout is right and needs no change. The existing XML comments are left as they are."
+summary: "There was one low-confidence finding, the α/a glyph in Art. 94, and it is rejected: the zoomed glyphs are the book's alpha, the same shape as the α in the exponents. No change was made to ch6.ptx."
