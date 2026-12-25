@@ -1,8 +1,3433 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Applications of the derived function -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Applications of the derived function</title>
-    <p>
-        Not yet transcribed (printed pages 100-143).
-    </p>
+    <title>Applications of the Derived Function</title>
+
+    <!-- page 100 (PDF 120) -->
+    <!-- Original: Art. 47 -->
+    <section xml:id="ch3-art-47">
+        <title>Inferences from the sign of the Derived Function</title>
+
+        <p>
+            If <m>y = \phi(x)</m>, and if <m>\delta x</m>, <m>\delta y</m> be simultaneous increments of <m>x</m> and <m>y</m>,
+            the limiting value of the ratio <m>\delta y/\delta x</m> when <m>\delta x</m> is indefinitely diminished is,
+            by definition, <m>\phi'(x)</m>.
+            Hence, before the limit, we may write
+            <md>
+                <!-- Original: Art. 47 (1) -->
+                <mrow xml:id="ch3-eq-47-1" number="yes">\frac{\delta y}{\delta x} = \phi'(x) + \sigma,</mrow>
+            </md>
+            where <m>\sigma</m> is an ultimately vanishing quantity.
+        </p>
+
+        <p>
+            A numerical example of the manner in which the ratio <m>\delta y/\delta x</m> approximates to its limiting value
+            may be of interest.
+            We take the case of <m>y = \log_{10} x</m>, for the neighbourhood of <m>x = 1</m>.
+            The limiting value is here
+            <md>
+                <mrow>\frac{dy}{dx} = \frac{\mu}{x} = .43429\ldots.</mrow>
+            </md>
+            The numbers in the second column are taken from the printed tables.
+        </p>
+
+        <!-- An unnumbered table, ruled as on the page. Raised decimal points are written as full stops. -->
+        <tabular halign="left" top="minor" bottom="minor" left="minor" right="minor">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row halign="center" bottom="minor">
+                <cell><m>\delta x</m></cell>
+                <cell><m>\delta y</m></cell>
+                <cell><m>\delta y/\delta x</m></cell>
+            </row>
+            <row>
+                <cell>.1000</cell>
+                <cell>.041393</cell>
+                <cell>.41393</cell>
+            </row>
+            <row>
+                <cell>.0500</cell>
+                <cell>.021189</cell>
+                <cell>.42379</cell>
+            </row>
+            <row>
+                <cell>.0100</cell>
+                <cell>.0043214</cell>
+                <cell>.43214</cell>
+            </row>
+            <row>
+                <cell>.0050</cell>
+                <cell>.0021661</cell>
+                <cell>.43321</cell>
+            </row>
+            <row>
+                <cell>.0010</cell>
+                <cell>.00043408</cell>
+                <cell>.43408</cell>
+            </row>
+            <row>
+                <cell>.0005</cell>
+                <cell>.00021709</cell>
+                <cell>.43419</cell>
+            </row>
+            <row>
+                <cell>.0001</cell>
+                <cell>.000043427</cell>
+                <cell>.43427</cell>
+            </row>
+        </tabular>
+
+        <!-- page 101 (PDF 121) -->
+        <p>
+            Let us first suppose that
+            <md>
+                <mrow>\phi'(x) \gt 0.</mrow>
+            </md>
+            Since the limiting value of <m>\sigma</m> is zero, we can by taking <m>\delta x</m> small enough ensure that
+            <md>
+                <mrow>\phi'(x) + \sigma \gt 0.</mrow>
+            </md>
+            That is, by <xref ref="ch3-eq-47-1"/>, <m>\delta y</m> will have the same sign as <m>\delta x</m>
+            for all admissible values of <m>\delta x</m> which are less in absolute value than a certain magnitude <m>\epsilon</m>.
+        </p>
+
+        <p>
+            In the same way, if
+            <md>
+                <mrow>\phi'(x) \lt 0,</mrow>
+            </md>
+            <m>\delta y</m> will have the opposite sign to <m>\delta x</m> for all admissible values of <m>\delta x</m>
+            which are less in absolute value than a certain quantity <m>\epsilon</m>.
+        </p>
+
+        <p>
+            If the independent variable be represented geometrically as in Fig. 1, Art. 1,<!-- XREF: ch1, Fig. 1, Art. 1 -->
+            and if <m>x = OM</m>, where <m>M</m> is a point within the range considered,
+            we may say that if <m>\phi'(x)</m> be positive there is a certain interval to the right of <m>M</m>
+            for every point of which the value of the function <m>\phi(x)</m> is greater than its value at <m>M</m>,
+            and a certain interval to the left of <m>M</m> at every point of which the value of the function
+            is less than its value at <m>M</m>.
+            If <m>\phi'(x)</m> be negative, the words <sq>greater</sq> and <sq>less</sq> must be interchanged in this statement.
+            When <m>M</m> is at the beginning or end of the range of <m>x</m>,
+            the intervals referred to lie of course to the right or left of <m>M</m>, respectively.
+        </p>
+
+        <p>
+            It follows that if <m>\phi'(x)</m> be positive over any finite range,
+            the value of <m>\phi(x)</m> will steadily increase with <m>x</m> throughout the range;
+            <em>i.e.</em> if <m>x_1</m> and <m>x_2</m> be any two values of <m>x</m> belonging to the range,
+            such that <m>x_2 \gt x_1</m>, then
+            <md>
+                <mrow>\phi(x_2) \gt \phi(x_1).</mrow>
+            </md>
+            For <m>\phi(x)</m>, being by hypothesis differentiable, and therefore continuous,
+            must have (Art. 25)<!-- XREF: ch1, Art. 25 --> a greatest and a least value in the interval from <m>x_1</m> to <m>x_2</m> (inclusive).
+            And the preceding argument shews that the <em>greatest</em> value cannot occur at the beginning of the interval,
+            or in the interior; it must therefore occur at the end.
+            Similarly the <em>least</em> value of <m>\phi(x)</m> must occur at the beginning of the interval.
+        </p>
+
+        <p>
+            In the same way it appears that if <m>\phi'(x)</m> be negative
+            <!-- page 102 (PDF 122) -->
+            over any finite range, then <m>\phi(x)</m> will steadily decrease as <m>x</m> increases, throughout this range;
+            <em>i.e.</em> if <m>x_1</m> and <m>x_2</m> be any two values of <m>x</m> belonging to the range,
+            such that <m>x_2 \gt x_1</m>, then
+            <md>
+                <mrow>\phi(x_2) \lt \phi(x_1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The geometrical meaning of these results is obvious.
+            When the gradient of a curve is positive the ordinates increase with <m>x</m>;
+            when the gradient is negative the ordinates decrease as <m>x</m> increases.
+            The graphs of various functions given in <xref ref="ch1" text="custom">Chapter I.</xref> will serve as illustrations.
+        </p>
+
+        <p>
+            The converse statements that if <m>\phi(x)</m> steadily increases with <m>x</m> throughout any range,
+            <m>\phi'(x)</m> cannot be negative for any value of <m>x</m> belonging to this range,
+            and that, if <m>\phi(x)</m> steadily decreases as <m>x</m> increases, <m>\phi'(x)</m> cannot be positive,
+            follow immediately from the definition of <m>\phi'(x)</m>.
+        </p>
+
+        <p>
+            Again, even if <m>\phi'(x)</m> vanish at a finite number of isolated points,
+            provided it be elsewhere uniformly positive, <m>\phi(x)</m> will steadily increase.
+            Suppose, for example, that <m>\phi'(x_1) = 0</m>,
+            and that with this exception <m>\phi'(x)</m> is positive in the interval from <m>x = x_1</m> to <m>x = x_2</m>,
+            where <m>x_2 \gt x_1</m>.
+            The least value of <m>\phi(x)</m> cannot then occur within this interval, or at the upper extremity (<m>x = x_2</m>).
+            It must therefore occur at the lower extremity (<m>x = x_1</m>).
+            Hence
+            <md>
+                <mrow>\phi(x_2) \gt \phi(x_1).</mrow>
+            </md>
+            The same conclusion is arrived at if <m>\phi'(x)</m> is positive from <m>x = x_1</m> to <m>x = x_2</m>,
+            except for <m>x = x_2</m>, where it vanishes.
+        </p>
+
+        <!-- Original: Fig. 31 -->
+        <figure xml:id="ch3-fig-31">
+            <caption/>
+            <image source="ch3-figure-31" width="80%">
+                <description>
+                    <p>
+                        Axes <m>OX</m> and <m>OY</m>.
+                        A curve rises from a point some way above the axis of <m>x</m>, flattens out to become
+                        horizontal at a middle point, and then rises again more steeply.
+                        Dotted ordinates are drawn from its two ends and from the middle point, where the tangent is horizontal.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 103 (PDF 123) -->
+        <p>
+            In the same way, if <m>\phi'(x)</m> vanish at a finite number of isolated points,
+            but is otherwise negative, <m>\phi(x)</m> will steadily decrease.
+        </p>
+
+        <!-- Original: Art. 47, Ex. -->
+        <example xml:id="ch3-art-47-ex">
+            <p>
+                If
+                <md>
+                    <mrow>y = \tan x - x,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\frac{dy}{dx} = \sec^2 x - 1 = \tan^2 x.</mrow>
+                </md>
+                Hence <m>dy/dx</m> is positive, except for <m>x = 0, \pi, 2\pi, \ldots</m>.
+                Hence <m>y</m> steadily increases with <m>x</m> throughout any range which does not include one of the points
+                of discontinuity (<m>x = \frac{1}{2}\pi, \frac{3}{2}\pi, \ldots</m>).
+            </p>
+
+            <p>
+                It easily follows that the equation
+                <md>
+                    <mrow>\tan x - x = 0</mrow>
+                </md>
+                has no root <em>between</em> 0 and <m>\frac{1}{2}\pi</m>;
+                one, and only one, root between <m>\frac{1}{2}\pi</m> and <m>\frac{3}{2}\pi</m>; and so on.
+            </p>
+
+            <p>
+                These results may be verified by a graphical construction.
+                If we draw the lines
+                <md>
+                    <mrow>y = \tan x, \quad y = x,</mrow>
+                </md>
+                their intersections will determine the values of <m>x</m> which make
+                <md>
+                    <mrow>\tan x = x.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 48 -->
+    <section xml:id="ch3-art-48">
+        <title>The Derivative vanishes in the interval between two equal values of the Function</title>
+
+        <!-- The statement is set as an ordinary paragraph, without a heading; marked up as a theorem. -->
+        <theorem xml:id="ch3-thm-48">
+            <statement>
+                <p>
+                    If <m>\phi(x)</m> vanish for <m>x = a</m> and <m>x = b</m>, and if <m>\phi'(x)</m> be finite
+                    for all values of <m>x</m> between <m>a</m> and <m>b</m>,
+                    then <m>\phi'(x)</m> will vanish for some value of <m>x</m> <em>between</em> <m>a</m> and <m>b</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, either <m>\phi(x)</m> is constantly zero throughout the interval from <m>a</m> to <m>b</m>,
+            or it will have (Art. 25)<!-- XREF: ch1, Art. 25 --> a greatest or a least value for some value (<m>x_1</m>) of <m>x</m> within this interval.
+            In the former case we shall have <m>\phi'(x) = 0</m> throughout the interval;
+            in the latter case <m>\phi'(x_1)</m> cannot be either positive or negative
+            (<xref ref="ch3-art-47" text="custom">Art. 47</xref>)
+            and must therefore vanish, since it is by hypothesis finite.
+        </p>
+
+        <p>
+            The geometrical statement of this theorem is that if a curve meets the axis of <m>x</m> at two points,
+            and if the gradient is everywhere finite, there must be at least one intervening point
+            at which the tangent is parallel to the axis of <m>x</m>.
+            See, for example, the graph of <m>\sin x</m> on p. 34;<!-- XREF: ch1, Fig. 18, page 34 (PDF 54), the graph of sin x -->
+            also Fig. 13, p. 27.<!-- XREF: ch1, Fig. 13, page 27 (PDF 47) -->
+        </p>
+
+        <!-- page 104 (PDF 124) -->
+        <!-- Original: Art. 48, Ex. 1 -->
+        <example xml:id="ch3-art-48-ex-1">
+            <p>
+                If
+                <md>
+                    <mrow>\phi(x) = (x - a)(x - b),</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\phi'(x) = 2x - (a + b).</mrow>
+                </md>
+                Hence <m>\phi'(x)</m> vanishes for <m>x = \frac{1}{2}(a + b)</m>, which lies between <m>a</m> and <m>b</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 48, Ex. 2 -->
+        <example xml:id="ch3-art-48-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- The page shows a speck above this equals sign; read as =. -->
+                    <mrow>\phi(x) = \frac{\sin x}{x},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\phi'(x) = \frac{x\cos x - \sin x}{x^2}.</mrow>
+                </md>
+                Here <m>\phi(x) = 0</m> for <m>x = \pi</m> and <m>x = 2\pi</m>;
+                hence <m>\phi'(x)</m> must vanish for some intermediate value of <m>x</m>.
+                This is in agreement with <xref ref="ch3-art-47" text="custom">Art. 47</xref>,
+                where it was shewn that the equation <m>x = \tan x</m> has a root between <m>\pi</m> and <m>\frac{3}{2}\pi</m>.
+            </p>
+        </example>
+
+        <p>
+            It is to be carefully noticed that, in the above demonstration,
+            the conditions that <m>\phi(x)</m> and <m>\phi'(x)</m> should each have a definite (and therefore finite) value
+            throughout the interval from <m>x = a</m> to <m>x = b</m> are essential.
+            The annexed figures exhibit various cases when the conclusion does not hold,
+            owing to the violation of one or other of these conditions.
+        </p>
+
+        <!-- Original: Fig. 32 -->
+        <figure xml:id="ch3-fig-32">
+            <caption/>
+            <image source="ch3-figure-32" width="90%">
+                <description>
+                    <p>
+                        Three small diagrams side by side, each with a horizontal axis on which two points <m>A</m> and <m>B</m> are marked.
+                        In the first, the curve rises from <m>A</m> and falls to <m>B</m>, both branches running up indefinitely
+                        towards a dotted vertical line between <m>A</m> and <m>B</m>.
+                        In the second, the curve rises from <m>A</m> to a sharp vertical cusp over a dotted ordinate and falls to <m>B</m>.
+                        In the third, two straight-sided arcs meet at a corner over a dotted ordinate,
+                        the gradient passing abruptly from a positive to a negative value.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            A slightly more general form of the theorem of this Art. is that if <m>\phi(x)</m> has the same value (<m>\beta</m>)
+            for <m>x = a</m> and <m>x = b</m>, then under the same conditions as to the continuity and finiteness of
+            <m>\phi(x)</m> and <m>\phi'(x)</m>, the derived function <m>\phi'(x)</m> will vanish for some intermediate value of <m>x</m>.
+            This follows by the same argument, applied now to the function <m>\phi(x) - \beta</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 49 -->
+    <section xml:id="ch3-art-49">
+        <title>Application to the Theory of Equations</title>
+
+        <p>
+            If <m>\phi(x)</m> be a rational integral function of <m>x</m>,
+            then <m>\phi(x)</m> and its derivative <m>\phi'(x)</m> are both of them continuous (and finite)
+            for all finite values of <m>x</m>.
+            Hence at least one real root of the equation
+            <md>
+                <!-- Original: Art. 49 (1) -->
+                <mrow xml:id="ch3-eq-49-1" number="yes">\phi'(x) = 0</mrow>
+            </md>
+            <!-- page 105 (PDF 125) -->
+            will lie between any two real roots of
+            <md>
+                <!-- Original: Art. 49 (2) -->
+                <mrow xml:id="ch3-eq-49-2" number="yes">\phi(x) = 0.</mrow>
+            </md>
+            This result, which is known as <sq>Rolle's Theorem,</sq> is important in the Theory of Equations.
+            It is an immediate consequence that at most one real root of <xref ref="ch3-eq-49-2"/>
+            lies between any two <em>consecutive</em> roots of <xref ref="ch3-eq-49-1"/>.
+            That is, the roots of <xref ref="ch3-eq-49-1"/> separate those of <xref ref="ch3-eq-49-2"/>.
+        </p>
+
+        <!-- Original: Art. 49, Ex. 1 -->
+        <example xml:id="ch3-art-49-ex-1">
+            <p>
+                If
+                <md>
+                    <mrow>\phi(x) = 4x^3 - 21x^2 + 18x + 20,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\phi'(x) = 12x^2 - 42x + 18 = 6(2x - 1)(x - 3).</mrow>
+                </md>
+                Hence the real roots of <m>\phi(x) = 0</m>, if any, will lie in the intervals between <m>-\infty</m> and <m>\frac{1}{2}</m>,
+                <m>\frac{1}{2}</m> and 3, 3 and <m>+\infty</m>, respectively.
+                Now, for
+                <md>
+                    <mrow>x = -\infty, \quad \tfrac{1}{2}, \quad 3, \quad +\infty,</mrow>
+                </md>
+                the signs of <m>\phi(x)</m> are
+                <md>
+                    <!-- On the page this line begins with the words "the signs of φ(x) are", the signs set under the values above. -->
+                    <mrow>-, \quad +, \quad -, \quad +,</mrow>
+                </md>
+                respectively, so that <m>\phi(x)</m> must in fact vanish once (by Art. 10)<!-- XREF: ch1, Art. 10 -->
+                in each of the above intervals.
+                Hence there are three real roots.
+                The figure shews the graph of <m>\phi(x)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Fig. 33 -->
+        <figure xml:id="ch3-fig-33">
+            <caption/>
+            <image source="ch3-figure-33" width="85%">
+                <description>
+                    <p>
+                        The graph of <m>4x^3 - 21x^2 + 18x + 20</m>, with the axis of <m>x</m> marked from <m>-1</m> to 4
+                        and the axis of <m>y</m> marked 5, 10, 15, 20, 25.
+                        The curve rises steeply, crossing the axis of <m>x</m> between <m>-1</m> and 0 and the axis of <m>y</m> at 20,
+                        reaches a maximum a little above 24 at <m>x = \frac{1}{2}</m>, falls through the axis of <m>x</m> a little beyond 2
+                        to a minimum at <m>x = 3</m>, and rises again, crossing the axis between 3 and 4.
+                        Dotted ordinates mark the maximum and the minimum.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If by continuous modification of the form of <m>\phi(x)</m>, for example by the addition or subtraction of a constant,
+            two roots are made to coalesce, the root of <m>\phi'(x) = 0</m> which lies between must coalesce with them.
+            Hence a double root of <m>\phi(x) = 0</m> is also a root of <m>\phi'(x) = 0</m>.
+        </p>
+
+        <!-- page 106 (PDF 126) -->
+        <p>
+            More generally, an <m>r</m>-fold root of <m>\phi(x) = 0</m> being regarded as due to the coalescence of <m>r</m> distinct roots,
+            the equation <m>\phi'(x) = 0</m> will have <m>r - 1</m> intervening roots which coalesce.
+        </p>
+
+        <p>
+            This suggests a method of ascertaining the multiple roots, if any, of a proposed algebraic equation.
+            If <m>\alpha</m> be an <m>r</m>-fold root of <m>\phi(x)</m>, we have
+            <md>
+                <!-- Original: Art. 49 (3) -->
+                <mrow xml:id="ch3-eq-49-3" number="yes">\phi(x) = (x - \alpha)^r \chi(x),</mrow>
+            </md>
+            where <m>\chi(x)</m> is a rational integral function.
+            Hence
+            <md>
+                <!-- Original: Art. 49 (4) -->
+                <mrow xml:id="ch3-eq-49-4" number="yes">\phi'(x) = (x - \alpha)^{r-1}\{r\chi(x) + (x - \alpha)\chi'(x)\};</mrow>
+            </md>
+            <em>i.e.</em> <m>(x - \alpha)^{r-1}</m> will be a common factor of <m>\phi(x)</m> and <m>\phi'(x)</m>.
+            And it is easily seen that <m>(x - \alpha)^{r-1}</m> will not be a common factor unless <m>\phi(x)</m>
+            is divisible by <m>(x - \alpha)^r</m>.
+            Hence the multiple roots of <m>\phi(x)</m>, if any, are to be detected by finding the common factors of
+            <m>\phi(x)</m> and <m>\phi'(x)</m> by the usual algebraical process.
+        </p>
+
+        <!-- Original: Art. 49, Ex. 2 -->
+        <example xml:id="ch3-art-49-ex-2">
+            <p>
+                If
+                <md>
+                    <mrow>\phi(x) = x^4 - 9x^2 + 4x + 12,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\phi'(x) = 4x^3 - 18x + 4.</mrow>
+                </md>
+                The usual method leads to the conclusion that <m>x - 2</m> is a common factor of <m>\phi(x)</m> and <m>\phi'(x)</m>;
+                whence we infer that <m>(x - 2)^2</m> is a factor of <m>\phi(x)</m>.
+                The remaining factors are then easily ascertained; thus we find
+                <md>
+                    <mrow>\phi(x) = (x - 2)^2(x + 1)(x + 3).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 49, Ex. 3 -->
+        <example xml:id="ch3-art-49-ex-3">
+            <p>
+                To find the condition that the cubic
+                <md>
+                    <!-- Original: Art. 49 (5) -->
+                    <mrow xml:id="ch3-eq-49-5" number="yes">x^3 + qx + r = 0</mrow>
+                </md>
+                should have a double root.
+            </p>
+
+            <p>
+                The double root, if it exists, must satisfy
+                <md>
+                    <!-- Original: Art. 49 (6) -->
+                    <mrow xml:id="ch3-eq-49-6" number="yes">3x^2 + q = 0 \quad\text{or}\quad x = \pm\sqrt{(-\tfrac{1}{3}q)}.</mrow>
+                </md>
+                Substituting in <xref ref="ch3-eq-49-5"/>, we find
+                <md>
+                    <!-- Original: Art. 49 (7) -->
+                    <mrow xml:id="ch3-eq-49-7" number="yes">r = \pm\tfrac{2}{3}\sqrt{(-\tfrac{1}{3}q^3)}, \quad\text{or}\quad r^2 = -\tfrac{4}{27}q^3,</mrow>
+                </md>
+                which is the required condition.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 50 -->
+    <section xml:id="ch3-art-50">
+        <title>Maxima and Minima</title>
+
+        <p>
+            A <sq>maximum</sq> value of a continuous function is one which is greater,
+            and a <sq>minimum</sq> value is one which is less than the values in the immediate neighbourhood, on either side.
+        </p>
+
+        <p>
+            More precisely, the function <m>\phi(x)</m> is a maximum for
+            <!-- page 107 (PDF 127) -->
+            <m>x = x_1</m>, if two positive quantities, <m>\epsilon</m> and <m>\epsilon'</m>, can be found such that
+            <m>\phi(x_1)</m> is greater than the value which <m>\phi(x)</m> assumes for any other value of <m>x</m>
+            in the interval from <m>x = x_1 - \epsilon</m> to <m>x = x_1 + \epsilon'</m>.
+            Similarly for a minimum.
+        </p>
+
+        <p>
+            Since the comparison is made with values of the function in the immediate neighbourhood only of <m>x_1</m>,
+            a maximum is not necessarily the <em>greatest</em>, nor a minimum the <em>least</em>, of all the values of the function.
+            See <xref ref="ch3-fig-33" text="custom">Fig. 33, p. 105</xref>.
+        </p>
+
+        <p>
+            We will limit ourselves for the present to the case, which includes all the more important applications,
+            where <m>\phi(x)</m> has a determinate and finite derivative at all points of the range considered.
+            The argument of <xref ref="ch3-art-47" text="custom">Art. 47</xref> then shews that if <m>\phi(x_1)</m> be a maximum or minimum,
+            <m>\phi'(x_1)</m> cannot differ from zero.
+            For if it be either positive or negative, there will be points in the immediate neighbourhood of <m>x_1</m>
+            for which <m>\phi(x)</m> will be greater, and others for which it will be less, than <m>\phi(x_1)</m>.
+            Hence, in the case supposed, a first condition for a maximum or minimum value of <m>\phi(x)</m>
+            is that <m>\phi'(x)</m> should vanish.
+        </p>
+
+        <p>
+            This condition is necessary, but it is not sufficient.
+            To investigate the matter further, we will suppose that on each side of the point <m>x_1</m>
+            there is a certain interval throughout which <m>\phi'(x)</m> is altogether positive or altogether negative<!-- Original: footnote * --><fn xml:id="ch3-fn-1">That is, we exclude cases where <m>\phi'(x)</m> changes sign an infinite number of times within any interval including <m>x_1</m>, however short. The point <m>x = 0</m> in the function <m>x^2\sin 1/x</m> is an instance.</fn><!-- Sic: no full stop after the footnote mark in the original -->
+            Now if <m>\phi'(x)</m> be positive for all values of <m>x</m> between <m>x_1 - \epsilon</m> and <m>x_1</m>,
+            <m>\phi(x)</m> will (<xref ref="ch3-art-47" text="custom">Art. 47</xref>) steadily increase throughout the interval thus defined;
+            and if <m>\phi'(x)</m> be negative for all values of <m>x</m> between <m>x_1</m> and <m>x_1 + \epsilon'</m>,
+            <m>\phi(x)</m> will steadily decrease throughout the corresponding interval.
+            Hence if both these conditions hold, <m>\phi(x_1)</m> is a maximum.
+            And it is evident that if the signs be otherwise, <m>\phi(x_1)</m> cannot be the greatest value
+            which the function assumes within the interval extending from <m>x_1 - \epsilon</m> to <m>x_1 + \epsilon'</m>.
+        </p>
+
+        <p>
+            We may express this shortly by saying that the necessary and sufficient condition in order that
+            <m>\phi(x_1)</m> may be a maximum value of <m>\phi(x)</m> is that <m>\phi'(x)</m> should change sign
+            from <m>+</m> to <m>-</m> as <m>x</m> increases through the value <m>x_1</m>.
+        </p>
+
+        <!-- page 108 (PDF 128) -->
+        <p>
+            In the same way we find that the necessary and sufficient condition in order that <m>\phi(x_1)</m>
+            may be a minimum value of <m>\phi(x)</m> is that <m>\phi'(x)</m> should change sign from <m>-</m> to <m>+</m>
+            as <m>x</m> increases through the value <m>x_1</m>.
+        </p>
+
+        <p>
+            In geometrical language, when the ordinate of a curve is a maximum the gradient must change from positive to negative;
+            when the ordinate is a minimum the gradient must change from negative to positive.
+            This is abundantly illustrated in our diagrams; see, for example,
+            Figs. 13, 17, 18,<!-- XREF: ch1, Figs. 13, 17, 18 --> <xref ref="ch3-fig-33" text="custom">33</xref>.
+        </p>
+
+        <!-- Original: Art. 50, Ex. 1 -->
+        <example xml:id="ch3-art-50-ex-1">
+            <p>
+                The distance (<m>s</m>), from an arbitrary origin, of a point moving in a straight line is a maximum
+                when the velocity (<m>ds/dt</m>) changes from positive to negative,
+                and is a minimum when the velocity changes from negative to positive.
+            </p>
+
+            <p>
+                Thus, in the case of a particle moving upwards under gravity, we have
+                <md>
+                    <mrow>s = ut - \tfrac{1}{2}gt^2, \quad \frac{ds}{dt} = u - gt.</mrow>
+                </md>
+                Hence <m>ds/dt</m> changes from positive to negative as <m>t</m> increases through the value <m>u/g</m>.
+                The altitude (<m>s</m>) is therefore then a maximum.
+            </p>
+        </example>
+
+        <!-- Original: Art. 50, Ex. 2 -->
+        <example xml:id="ch3-art-50-ex-2">
+            <p>
+                To find the rectangle of greatest area having a given perimeter.
+            </p>
+
+            <p>
+                Denoting the perimeter by <m>2a</m>, the lengths of two adjacent sides may be taken to be <m>x</m> and <m>a - x</m>;
+                hence we have to find the maximum value of the function
+                <md>
+                    <!-- Original: Art. 50 (1) -->
+                    <mrow xml:id="ch3-eq-50-1" number="yes">x(a - x).</mrow>
+                </md>
+                The derivative of this is <m>a - 2x</m>, which changes sign from <m>+</m> to <m>-</m>
+                as <m>x</m> increases through the value <m>\frac{1}{2}a</m>.
+                The rectangle of greatest area is therefore a square.
+            </p>
+
+            <p>
+                The graph of the function <xref ref="ch3-eq-50-1"/> has been given in Fig. 13, p. 27.<!-- XREF: ch1, Fig. 13, page 27 (PDF 47) -->
+            </p>
+        </example>
+
+        <!-- Original: Art. 50, Ex. 3 -->
+        <example xml:id="ch3-art-50-ex-3">
+            <p>
+                To find the maxima and minima of the function
+                <md>
+                    <!-- Original: Art. 50 (2) -->
+                    <mrow xml:id="ch3-eq-50-2" number="yes">\phi(x) \equiv 4x^3 - 21x^2 + 18x + 20.</mrow>
+                </md>
+                We have
+                <md>
+                    <!-- Original: Art. 50 (3) -->
+                    <mrow xml:id="ch3-eq-50-3" number="yes">\phi'(x) = 12(x - \tfrac{1}{2})(x - 3).</mrow>
+                </md>
+                This can only change sign when <m>x</m> passes through the values <m>\frac{1}{2}</m> and 3.
+                Now when <m>x</m> is a little less than <m>\frac{1}{2}</m>, the signs of the second and third factors are
+                <m>-</m>, <m>-</m>; whilst when <m>x</m> is a little greater than <m>\frac{1}{2}</m> they are <m>+</m>, <m>-</m>.
+                Hence as <m>x</m> increases through the value <m>\frac{1}{2}</m>, <m>\phi'(x)</m> changes sign from <m>+</m> to <m>-</m>.
+                In a similar manner we find that as <m>x</m> increases through the value 3, <m>\phi'(x)</m> changes
+                <!-- page 109 (PDF 129) -->
+                sign from <m>-</m> to <m>+</m>.
+                Hence <m>\phi(x)</m> is a maximum when <m>x = \frac{1}{2}</m>, and a minimum when <m>x = 3</m>.
+                If we substitute in <xref ref="ch3-eq-50-2"/> we find that the maximum value is <m>24\frac{1}{4}</m>,
+                and the minimum value <m>-7</m>.
+                See <xref ref="ch3-fig-33" text="custom">Fig. 33, p. 105</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 50, Ex. 4 -->
+        <example xml:id="ch3-art-50-ex-4">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 50 (4) -->
+                    <mrow xml:id="ch3-eq-50-4" number="yes">\phi(x) = \frac{2x}{1 + x^2},</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: Art. 50 (5) -->
+                    <mrow xml:id="ch3-eq-50-5" number="yes">\phi'(x) = \frac{2(1 - x^2)}{(1 + x^2)^2}.</mrow>
+                </md>
+                This can only change sign for <m>x = \pm 1</m>.
+                As <m>x</m> increases (algebraically) through the value <m>-1</m>, <m>1 - x^2</m> changes sign from <m>-</m> to <m>+</m>.
+                As <m>x</m> increases through <m>+1</m>, <m>1 - x^2</m> changes sign from <m>+</m> to <m>-</m>.
+                Hence for <m>x = -1</m> we have a minimum value <m>-1</m> of <m>\phi(x)</m>, and for <m>x = 1</m> a maximum value 1.
+                See Fig. 17, p. 31.<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->
+            </p>
+        </example>
+
+        <!-- Original: Art. 50, Ex. 5 -->
+        <example xml:id="ch3-art-50-ex-5">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 50 (6) -->
+                    <mrow xml:id="ch3-eq-50-6" number="yes">\phi(x) = \frac{2x}{1 - x^2},</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 50 (7) -->
+                    <mrow xml:id="ch3-eq-50-7" number="yes">\phi'(x) = \frac{2(1 + x^2)}{(1 - x^2)^2}.</mrow>
+                </md>
+                Here <m>\phi'(x)</m> is always positive, and the function <m>\phi(x)</m> has no finite maxima or minima.
+                See Fig. 16, p. 31.<!-- XREF: ch1, Fig. 16, page 31 (PDF 51) -->
+            </p>
+        </example>
+
+        <!-- Original: Art. 50, Ex. 6 -->
+        <example xml:id="ch3-art-50-ex-6">
+            <p>
+                To find the right circular cylinder of least surface for a given volume.
+            </p>
+
+            <p>
+                If <m>x</m> denote the radius and <m>y</m> the altitude, the surface is
+                <md>
+                    <mrow>2\pi x^2 + 2\pi xy,</mrow>
+                </md>
+                and if the given volume be <m>2\pi a^3</m>, we have
+                <md>
+                    <mrow>x^2 y = 2a^3.</mrow>
+                </md>
+                Hence, eliminating <m>y</m>, the expression to be made a minimum is
+                <md>
+                    <mrow>x^2 + \frac{2a^3}{x},</mrow>
+                </md>
+                the derived function of which is
+                <md>
+                    <mrow>2\left(x - \frac{a^3}{x^2}\right).</mrow>
+                </md>
+                This changes sign as <m>x</m> increases through the value <m>a</m>, and the change is from <m>-</m> to <m>+</m>.
+                Hence <m>x = a</m> makes the surface a minimum;
+                and since <m>y</m> then <m>= 2a</m>, the height of the cylinder is equal to its diameter.
+            </p>
+
+            <p>
+                The reader may verify that with these proportions the surface is <m>1.1447\ldots</m> of that of a sphere of equal volume.
+            </p>
+        </example>
+
+        <!-- page 110 (PDF 130) -->
+        <p>
+            Whenever the derived function <m>\phi'(x)</m> vanishes, the rate of increase (Art. 33)<!-- XREF: ch2, Art. 33 -->
+            of the original function <m>\phi(x)</m> is momentarily zero, and the value of <m>\phi(x)</m> is said to be <sq>stationary.</sq>
+            As already stated, a stationary value is not necessarily a maximum or minimum,
+            for cases may of course occur in which <m>\phi'(x)</m> vanishes without changing sign.
+        </p>
+
+        <!-- Original: Art. 50, Ex. 7 -->
+        <example xml:id="ch3-art-50-ex-7">
+            <p>
+                The simplest instance of this is furnished by the function
+                <md>
+                    <!-- Original: Art. 50 (8) -->
+                    <mrow xml:id="ch3-eq-50-8" number="yes">\phi(x) \equiv x^3.</mrow>
+                </md>
+                <!-- "vanishes": the page prints "vanish s", the e broken or missing in the type. -->
+                This makes <m>\phi'(x) = 3x^2</m>, which vanishes, but does not change sign, as <m>x</m> increases through the value 0.
+                Hence <m>\phi(x)</m>, though <sq>stationary,</sq> is not a maximum or minimum for <m>x = 0</m>.
+                <xref ref="ch3-fig-34" text="custom">Fig. 34</xref> shews the graph of the function <m>x^3</m>.
+            </p>
+        </example>
+
+        <!-- Original: Fig. 34 -->
+        <figure xml:id="ch3-fig-34">
+            <caption/>
+            <image source="ch3-figure-34" width="80%">
+                <description>
+                    <p>
+                        The curve <m>y = x^3</m>, with axes <m>X'OX</m> and <m>Y'OY</m>.
+                        The curve rises from the lower left, flattens to touch the axis of <m>x</m> at the origin <m>O</m>,
+                        and rises again steeply to the upper right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In most cases of interest, the derived function <m>\phi'(x)</m> is
+            <!-- page 111 (PDF 131) -->
+            continuous as well as determinate (and finite).
+            It can then only change sign by passing through the value zero;
+            and it is further evident from Art. 10<!-- XREF: ch1, Art. 10 --> that the changes (if there are more than one)
+            will take place from <m>+</m> to <m>-</m>, and from <m>-</m> to <m>+</m>, alternately.
+            The maxima and minima will therefore occur alternately.
+            See Fig. 18, p. 34.<!-- XREF: ch1, Fig. 18, page 34 (PDF 54) -->
+        </p>
+    </section>
+
+    <!-- Original: Art. 51 -->
+    <section xml:id="ch3-art-51">
+        <title>Exceptional Cases</title>
+
+        <p>
+            It will, however, occasionally happen that <m>\phi'(x)</m>, though generally continuous,
+            becomes discontinuous for some isolated value of <m>x</m>;
+            and if the discontinuity be accompanied by a change of sign as <m>x</m> increases through the value in question,
+            we shall have a maximum or minimum, by the same argument as in <xref ref="ch3-art-50" text="custom">Art. 50</xref>.
+        </p>
+
+        <!-- Original: Art. 51, Ex. -->
+        <example xml:id="ch3-art-51-ex">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 51 (1) -->
+                    <mrow xml:id="ch3-eq-51-1" number="yes">\phi(x) = a^{\frac{1}{3}}x^{\frac{2}{3}},</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 51 (2) -->
+                    <mrow xml:id="ch3-eq-51-2" number="yes">\phi'(x) = \frac{2}{3}\left(\frac{a}{x}\right)^{\frac{1}{3}}.</mrow>
+                </md>
+                As <m>x</m> increases through the value 0, this changes from <m>-\infty</m> to <m>+\infty</m>.
+                Hence <m>\phi(x)</m> is a minimum for <m>x = 0</m>.
+                See <xref ref="ch3-fig-35" text="custom">Fig. 35</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Fig. 35 -->
+        <figure xml:id="ch3-fig-35">
+            <caption/>
+            <image source="ch3-figure-35" width="80%">
+                <description>
+                    <p>
+                        The curve <m>y = a^{\frac{1}{3}}x^{\frac{2}{3}}</m>, with axes <m>X'OX</m> and <m>OY</m>:
+                        two symmetrical branches rising from the origin <m>O</m> to the left and right,
+                        meeting at <m>O</m> in a sharp point where they touch the axis of <m>y</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Again, in <xref ref="ch3-fig-32" text="custom">Fig. 32</xref> there occurs a point where <m>\phi'(x)</m> is discontinuous,
+            passing abruptly from a finite positive to a finite negative value.
+            The ordinate is then a maximum.
+        </p>
+    </section>
+
+    <!-- Original: Art. 52 -->
+    <section xml:id="ch3-art-52">
+        <title>Algebraical Methods</title>
+
+        <p>
+            It is to be noticed that many important problems of maxima and minima can be solved
+            by elementary algebraical methods, without recourse to the Calculus.
+            This is especially the case with questions involving quadratic expressions.
+            These are all easily treated by the method of <sq>completing the square.</sq>
+        </p>
+
+        <!-- page 112 (PDF 132) -->
+        <!-- Original: Art. 52, Ex. 1 -->
+        <example xml:id="ch3-art-52-ex-1">
+            <p>
+                Thus, in the problem of <xref ref="ch3-art-50-ex-2" text="custom">Ex. 2, Art. 50</xref>, we have
+                <md>
+                    <mrow>x(a - x) = \tfrac{1}{4}a^2 - (x - \tfrac{1}{2}a)^2.</mrow>
+                </md>
+                Since the last term cannot fall below zero, this expression has its greatest value (<m>\frac{1}{4}a^2</m>)
+                when <m>x = \frac{1}{2}a</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 52, Ex. 2 -->
+        <example xml:id="ch3-art-52-ex-2">
+            <p>
+                The expression <m>2x^2 - 3x + 2</m>, may be put in the form
+                <md>
+                    <mrow>2(x^2 - \tfrac{3}{2}x + 1) = 2(x - \tfrac{3}{4})^2 + \tfrac{7}{8}.</mrow>
+                </md>
+                Hence the expression has the minimum value <m>\frac{7}{8}</m>, corresponding to <m>x = \frac{3}{4}</m>.
+            </p>
+        </example>
+
+        <p>
+            Again, the solution of many important problems comes at once from identities such as
+            <md>
+                <!-- Original: Art. 52 (1) -->
+                <mrow xml:id="ch3-eq-52-1" number="yes">xy = \tfrac{1}{4}\{(x + y)^2 - (x - y)^2\},</mrow>
+                <!-- Original: Art. 52 (2) -->
+                <mrow xml:id="ch3-eq-52-2" number="yes">(x + y)^2 = (x - y)^2 + 4xy,</mrow>
+                <!-- Original: Art. 52 (3) -->
+                <mrow xml:id="ch3-eq-52-3" number="yes">x^2 + y^2 = \tfrac{1}{2}\{(x + y)^2 + (x - y)^2\}.</mrow>
+            </md>
+            Thus:
+        </p>
+
+        <p>
+            The product (<m>xy</m>) of two positive magnitudes, whose sum (<m>x + y</m>) is given, is greatest when they are equal;
+        </p>
+
+        <p>
+            The sum of two positive magnitudes whose product is given is least when they are equal;
+        </p>
+
+        <p>
+            The sum of the squares of two magnitudes whose sum is given is least when they are equal.
+        </p>
+
+        <!-- Original: Art. 52, Ex. 3 -->
+        <example xml:id="ch3-art-52-ex-3">
+            <p>
+                To find the greatest rectangle which can be inscribed in a given circle.
+            </p>
+
+            <p>
+                If <m>2x</m>, <m>2y</m> be the sides, we have to make <m>xy</m> a maximum
+                subject to the condition that <m>x^2 + y^2 = a^2</m>, where <m>a</m> is the radius of the circle.
+                Now
+                <md>
+                    <!-- Original: Art. 52 (4) -->
+                    <mrow xml:id="ch3-eq-52-4" number="yes">2xy = x^2 + y^2 - (x - y)^2 = a^2 - (x - y)^2,</mrow>
+                </md>
+                which is obviously greatest when <m>x = y</m>.
+                Hence the greatest inscribed rectangle is a square.
+            </p>
+        </example>
+
+        <!-- Original: Art. 52, Ex. 4 -->
+        <example xml:id="ch3-art-52-ex-4">
+            <p>
+                To find the minimum value of
+                <md>
+                    <!-- Original: Art. 52 (5) -->
+                    <mrow xml:id="ch3-eq-52-5" number="yes">a\cot\theta + b\tan\theta,</mrow>
+                </md>
+                for values of <m>\theta</m> between 0 and <m>\frac{1}{2}\pi</m>.
+            </p>
+
+            <p>
+                The product of <m>a\cot\theta</m> and <m>b\tan\theta</m> is constant,
+                hence their sum is least when they are equal, <em>i.e.</em> when
+                <md>
+                    <!-- Original: Art. 52 (6) -->
+                    <mrow xml:id="ch3-eq-52-6" number="yes">\tan\theta = (a/b)^{\frac{1}{2}}.</mrow>
+                </md>
+                The minimum value of the sum is therefore <m>2a^{\frac{1}{2}}b^{\frac{1}{2}}</m>.
+            </p>
+        </example>
+
+        <!-- page 113 (PDF 133) -->
+        <!-- Original: Art. 52, Ex. 5 -->
+        <example xml:id="ch3-art-52-ex-5">
+            <p>
+                To find the greatest cylinder which can be inscribed in a frustum of a paraboloid of revolution
+                cut off by a plane perpendicular to the axis.
+            </p>
+
+            <p>
+                Supposing the paraboloid to be generated by the revolution of the curve
+                <md>
+                    <!-- Original: Art. 52 (7) -->
+                    <mrow xml:id="ch3-eq-52-7" number="yes">y^2 = 4ax,</mrow>
+                </md>
+                about the axis of <m>x</m>, then if <m>h</m> be the length of the axis,
+                and <m>x</m> the abscissa of the end of the cylinder nearest the origin, the volume of the cylinder is
+                <md>
+                    <!-- Original: Art. 52 (8). Below and after the closing bracket the page has a stray broken mark, not transcribed. -->
+                    <mrow xml:id="ch3-eq-52-8" number="yes">\pi y^2(h - x) = \pi y^2\left(h - \frac{y^2}{4a}\right).</mrow>
+                </md>
+                Now the sum of the quantities <m>y^2</m> and <m>4ah - y^2</m> is constant;
+                their product is therefore greatest when they are equal, <em>i.e.</em> when
+                <md>
+                    <!-- Original: Art. 52 (9) -->
+                    <mrow xml:id="ch3-eq-52-9" number="yes">y^2 = 2ah, \quad\text{or}\quad x = \tfrac{1}{2}h.</mrow>
+                </md>
+                The height of the cylinder is therefore one-half that of the frustum.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XIII -->
+    <exercises xml:id="ch3-examples-13">
+        <title>Examples. XIII</title>
+
+        <!-- Original: Examples XIII, 1 -->
+        <exercise xml:id="ch3-examples-13-1">
+            <statement>
+                <p>
+                    Verify the theorem of <xref ref="ch3-art-48" text="custom">Art. 48</xref> in the following cases:
+                    <ol marker="(1)">
+                        <li><m>\phi(x) = (x - a)^m(x - b)^n</m>,</li>
+                        <li><m>\phi(x) = \log\dfrac{x^2 + ab}{(a + b)x}</m>,</li>
+                        <li><m>\phi(x) = \dfrac{(x - a)(x - b)}{x^2}</m>.</li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 2 -->
+        <exercise xml:id="ch3-examples-13-2">
+            <statement>
+                <p>
+                    Prove that the curves
+                    <md>
+                        <mrow>y = x^4 - 6x^3 + 9x^2 + 4x - 12,</mrow>
+                        <intertext>and</intertext>
+                        <mrow>y = x^4 - x^3 - 3x^2 + 5x - 2,</mrow>
+                    </md>
+                    touch the axis of <m>x</m>, and find where they cut it.
+                    Trace the curves.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 3 -->
+        <exercise xml:id="ch3-examples-13-3">
+            <statement>
+                <p>
+                    Prove that when <m>x</m> increases through a root of <m>\phi(x) = 0</m>,
+                    <m>\phi(x)</m> and <m>\phi'(x)</m> will have opposite signs just before, and the same sign just after the passage.
+                    Does this hold in the case of a double root?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 4 -->
+        <exercise xml:id="ch3-examples-13-4">
+            <statement>
+                <p>
+                    If, for <m>a \gt x \gt 0</m>,
+                    <md>
+                        <mrow>\phi(x) = \frac{x^2}{a} - a,</mrow>
+                    </md>
+                    <!-- page 114 (PDF 134) -->
+                    and, for <m>x \gt a</m>,
+                    <md>
+                        <mrow>\phi(x) = a - \frac{a^3}{x^2},</mrow>
+                    </md>
+                    whilst for <m>x = a</m>,
+                    <md>
+                        <mrow>\phi(x) = 0,</mrow>
+                    </md>
+                    prove that <m>\phi(x)</m> and <m>\phi'(x)</m> are continuous from <m>x = 0</m> to <m>x = \infty</m>.
+                    Trace the curve <m>y = \phi(x)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 5 -->
+        <exercise xml:id="ch3-examples-13-5">
+            <statement>
+                <p>
+                    Prove that the expression
+                    <md>
+                        <mrow>(x - 1)e^x + 1,</mrow>
+                    </md>
+                    is positive for all positive values of <m>x</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 6 -->
+        <exercise xml:id="ch3-examples-13-6">
+            <statement>
+                <p>
+                    Prove that in the rectilinear motion of a point, the velocity is a maximum or a minimum
+                    when the acceleration changes sign.
+                </p>
+                <p>
+                    Illustrate this from the simple-harmonic motion
+                    <md>
+                        <mrow>s = a\cos nt.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 7 -->
+        <exercise xml:id="ch3-examples-13-7">
+            <statement>
+                <p>
+                    Find the maxima or minima of the function
+                    <md>
+                        <mrow>x^4 - 8x^3 + 22x^2 - 24x + 12.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 8 -->
+        <exercise xml:id="ch3-examples-13-8">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>2x^3 - 3x^2 - 36x + 10</mrow>
+                    </md>
+                    is a maximum when <m>x = -2</m>, and a minimum when <m>x = 3</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 9 -->
+        <exercise xml:id="ch3-examples-13-9">
+            <statement>
+                <p>
+                    The function <m>4x^3 - 18x^2 + 27x - 7</m> has no maxima or minima.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 10 -->
+        <exercise xml:id="ch3-examples-13-10">
+            <statement>
+                <p>
+                    Find the stationary points of the function
+                    <md>
+                        <mrow>x^5 - 5x^4 + 5x^3 + 1,</mrow>
+                    </md>
+                    and examine for which of them the function is a maximum or minimum.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 11 -->
+        <exercise xml:id="ch3-examples-13-11">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>10x^6 - 12x^5 + 15x^4 - 20x^3 + 20</mrow>
+                    </md>
+                    has a minimum value when <m>x = 1</m>, and no other maxima or minima.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 12 -->
+        <exercise xml:id="ch3-examples-13-12">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>x\sqrt{(ax - x^2)}</mrow>
+                    </md>
+                    is a maximum when <m>x = \frac{3}{4}a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 13 -->
+        <exercise xml:id="ch3-examples-13-13">
+            <statement>
+                <p>
+                    The function
+                    <md>
+                        <mrow>\frac{x}{(a + x)(b + x)}</mrow>
+                    </md>
+                    is a maximum when <m>x = \sqrt{(ab)}</m>, and a minimum when <m>x = -\sqrt{(ab)}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 115 (PDF 135) -->
+        <!-- Original: Examples XIII, 14 -->
+        <exercise xml:id="ch3-examples-13-14">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>\frac{(x - 1)^2}{(x + 1)^3}</mrow>
+                    </md>
+                    has a maximum value <m>\frac{2}{27}</m>, and a minimum value 0.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 15 -->
+        <exercise xml:id="ch3-examples-13-15">
+            <statement>
+                <p>
+                    Prove that the expression
+                    <md>
+                        <mrow>\frac{1 + x + x^2}{1 - x + x^2}</mrow>
+                    </md>
+                    has a maximum value 3, and a minimum value <m>\frac{1}{3}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 16 -->
+        <exercise xml:id="ch3-examples-13-16">
+            <statement>
+                <p>
+                    The function
+                    <md>
+                        <mrow>\frac{x(x^2 + 1)}{x^4 - x^2 + 1}</mrow>
+                    </md>
+                    has a maximum value 2, and a minimum value <m>-2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 17 -->
+        <exercise xml:id="ch3-examples-13-17">
+            <statement>
+                <p>
+                    The function
+                    <md>
+                        <mrow>\frac{x(x^2 - 1)}{x^4 - x^2 + 1}</mrow>
+                    </md>
+                    has two maxima, each <m>= \frac{1}{2}</m>, and two minima, each <m>= -\frac{1}{2}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 18 -->
+        <exercise xml:id="ch3-examples-13-18">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\cos\theta + \sin\theta</mrow>
+                    </md>
+                    is a maximum when <m>\theta = \frac{1}{4}\pi</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 19 -->
+        <exercise xml:id="ch3-examples-13-19">
+            <statement>
+                <p>
+                    <!-- alpha: the glyph has the open, tailed shape of the alpha, not the hooked italic a of "a cos θ" in Ex. 23 (zoom p135-ex19). -->
+                    Prove that
+                    <md>
+                        <mrow>\sin(\theta - \alpha)\cos(\theta - \beta)</mrow>
+                    </md>
+                    is a maximum or a minimum when
+                    <md>
+                        <mrow>\theta = \tfrac{1}{2}(\alpha + \beta) + \tfrac{1}{4}\pi + \tfrac{1}{2}n\pi,</mrow>
+                    </md>
+                    according as <m>n</m> is even or odd.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 20 -->
+        <exercise xml:id="ch3-examples-13-20">
+            <statement>
+                <p>
+                    Find the maximum ordinate of the curve
+                    <md>
+                        <mrow>y = xe^{-x}.</mrow>
+                    </md>
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 21 -->
+        <exercise xml:id="ch3-examples-13-21">
+            <statement>
+                <p>
+                    The curve
+                    <md>
+                        <mrow>y = x\log x</mrow>
+                    </md>
+                    has a minimum ordinate <m>-.3678\ldots</m>.
+                </p>
+                <p>
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 22 -->
+        <exercise xml:id="ch3-examples-13-22">
+            <statement>
+                <p>
+                    Prove that the ratio of the logarithm of a number (<m>x</m>) to the number itself is greatest when <m>x = e</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 23 -->
+        <exercise xml:id="ch3-examples-13-23">
+            <statement>
+                <p>
+                    Prove that the expression
+                    <md>
+                        <mrow>a\cos\theta + b\sin\theta</mrow>
+                    </md>
+                    has the maximum and minimum values <m>\pm\sqrt{(a^2 + b^2)}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 116 (PDF 136) -->
+        <!-- Original: Examples XIII, 24 -->
+        <exercise xml:id="ch3-examples-13-24">
+            <statement>
+                <p>
+                    Prove that if <m>a \gt b</m> the expression
+                    <md>
+                        <mrow>a\cosh x + b\sinh x</mrow>
+                    </md>
+                    has the minimum value <m>\sqrt{(a^2 - b^2)}</m>, but that if <m>a \lt b</m> it has neither a maximum nor a minimum.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 25 -->
+        <exercise xml:id="ch3-examples-13-25">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>\cosh x + \cos x</mrow>
+                    </md>
+                    has a minimum value when <m>x = 0</m>, but no other maxima or minima.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 26 -->
+        <exercise xml:id="ch3-examples-13-26">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>\cosh x\cos x</mrow>
+                    </md>
+                    has a maximum value when <m>x = 0</m>, a minimum value when <m>x = \frac{5}{4}\pi</m> (nearly),
+                    and a series of alternate maxima and minima corresponding to <m>x = n\pi + \frac{1}{4}\pi</m>, approximately,
+                    where <m>n = 1, 2, 3, \ldots</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 27 -->
+        <exercise xml:id="ch3-examples-13-27">
+            <statement>
+                <p>
+                    Prove that the function
+                    <md>
+                        <mrow>m_1(x - x_1)^2 + m_2(x - x_2)^2 + \ldots + m_n(x - x_n)^2</mrow>
+                    </md>
+                    is a minimum when
+                    <md>
+                        <mrow>x = \frac{m_1 x_1 + m_2 x_2 + \ldots + m_n x_n}{m_1 + m_2 + \ldots + m_n}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 28 -->
+        <exercise xml:id="ch3-examples-13-28">
+            <statement>
+                <p>
+                    The velocity of waves of length <m>\lambda</m> on deep water is proportional to
+                    <md>
+                        <mrow>\sqrt{\left(\frac{\lambda}{a} + \frac{a}{\lambda}\right)},</mrow>
+                    </md>
+                    where <m>a</m> is a certain linear magnitude; prove that the velocity is a minimum when <m>\lambda = a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 29 -->
+        <exercise xml:id="ch3-examples-13-29">
+            <statement>
+                <p>
+                    The inclination of a pendulum to the vertical, when the resistance of the air is taken into account,
+                    is given by the formula
+                    <md>
+                        <mrow>\theta = ae^{-kt}\cos(nt + \epsilon);</mrow>
+                    </md>
+                    prove that the greatest elongations occur at equal intervals <m>\pi/n</m> of time,
+                    and that they form a series diminishing in geometrical progression.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIII, 30 -->
+        <exercise xml:id="ch3-examples-13-30">
+            <statement>
+                <p>
+                    The force exerted by a circular electric current of radius <m>a</m> on a small magnet
+                    whose axis coincides with the axis of the circle, varies as
+                    <md>
+                        <!-- UNREADABLE: PDF page 136, the numerator is a damaged blot of type; supplied as x, which the answer x = a/2 forces (the derivative of x(a^2 + x^2)^{-5/2} vanishes there). -->
+                        <mrow>\frac{x}{(a^2 + x^2)^{\frac{5}{2}}},</mrow>
+                    </md>
+                    where <m>x</m> is the distance of the magnet from the plane of the circle.
+                    Hence prove that the force is a maximum when <m>x = \frac{1}{2}a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 117 (PDF 137) -->
+        <!-- Original: Examples XIII, 31 -->
+        <exercise xml:id="ch3-examples-13-31">
+            <statement>
+                <p>
+                    Find the straight line of quickest descent from a given point to a given vertical straight line,
+                    assuming that the time of sliding a distance <m>s</m> from rest at an inclination <m>\theta</m> to the horizontal is
+                    <md>
+                        <mrow>\left(\frac{2s}{g\sin\theta}\right)^{\frac{1}{2}}.</mrow>
+                    </md>
+                    [The minimum time is <m>2(a/g)^{\frac{1}{2}}</m>, corresponding to <m>\theta = \frac{1}{4}\pi</m>,
+                    where <m>a</m> is the horizontal distance of the point from the given straight line.]
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Examples XIV -->
+    <exercises xml:id="ch3-examples-14">
+        <title>Examples. XIV</title>
+
+        <!-- Original: Examples XIV, 1 -->
+        <exercise xml:id="ch3-examples-14-1">
+            <statement>
+                <p>
+                    The rectangle of least perimeter for a given area is a square.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 2 -->
+        <exercise xml:id="ch3-examples-14-2">
+            <statement>
+                <p>
+                    The rectangle of given perimeter which has the shortest diagonal is a square.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 3 -->
+        <exercise xml:id="ch3-examples-14-3">
+            <statement>
+                <p>
+                    The greatest rectangle which can be inscribed in a given triangle has one-half the area of the triangle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 4 -->
+        <exercise xml:id="ch3-examples-14-4">
+            <statement>
+                <p>
+                    A rectangle is inscribed in a right-angled triangle, so as to have one angle coincident with the right angle;
+                    prove that its area is a maximum when the opposite corner bisects the hypothenuse.
+                </p>
+                <p>
+                    Shew also that under the same circumstances the perimeter of the rectangle has neither a maximum nor a minimum value.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 5 -->
+        <exercise xml:id="ch3-examples-14-5">
+            <statement>
+                <p>
+                    Find the rectangle of greatest or least perimeter which can be inscribed in a given circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 6 -->
+        <exercise xml:id="ch3-examples-14-6">
+            <statement>
+                <p>
+                    If through a given point <m>A</m> within a circle a chord <m>PAQ</m> be drawn,
+                    the sum of the squares of the segments <m>PA</m>, <m>AQ</m> is least when the chord is perpendicular
+                    to the diameter through <m>A</m>, and greatest when the chord coincides with the diameter.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 7 -->
+        <exercise xml:id="ch3-examples-14-7">
+            <statement>
+                <p>
+                    Given a fixed straight line, and two fixed points <m>A</m>, <m>B</m> outside it,
+                    it is required to find a point <m>P</m> in the straight line such that <m>AP^2 + PB^2</m> shall be a minimum.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 8 -->
+        <exercise xml:id="ch3-examples-14-8">
+            <statement>
+                <p>
+                    Find the square of least area which can be inscribed in a given square;
+                    and the square of greatest area which can be circumscribed to a given square.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 118 (PDF 138) -->
+        <!-- Original: Examples XIV, 9 -->
+        <exercise xml:id="ch3-examples-14-9">
+            <statement>
+                <p>
+                    A straight line drawn through a point (<m>a</m>, <m>b</m>) meets the (rectangular) coordinate axes
+                    in <m>P</m> and <m>Q</m>, respectively; prove that the minimum value of <m>OP + OQ</m> is
+                    <md>
+                        <mrow>a + 2\sqrt{(ab)} + b.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 10 -->
+        <exercise xml:id="ch3-examples-14-10">
+            <statement>
+                <p>
+                    A straight line is drawn through a fixed point (<m>a</m>, <m>b</m>);
+                    prove that the minimum length intercepted between the coordinate axes (supposed rectangular) is
+                    <md>
+                        <mrow>(a^{\frac{2}{3}} + b^{\frac{2}{3}})^{\frac{3}{2}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 11 -->
+        <exercise xml:id="ch3-examples-14-11">
+            <statement>
+                <p>
+                    A rectangular sheet of metal has four equal square portions removed at the corners,
+                    and the sides are then turned up so as to form an open rectangular box.
+                    Shew that when the volume contained in the box is a maximum, the depth will be
+                    <md>
+                        <mrow>\tfrac{1}{6}\{a + b - \sqrt{(a^2 - ab + b^2)}\},</mrow>
+                    </md>
+                    where <m>a</m>, <m>b</m> are the sides of the original rectangle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 12 -->
+        <exercise xml:id="ch3-examples-14-12">
+            <statement>
+                <p>
+                    At what distance from the wall of a house must a man whose eye is 5 feet from the ground
+                    station himself in order that a window 5 feet high, whose sill is 20 feet from the ground,
+                    may subtend the greatest vertical angle?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 13 -->
+        <exercise xml:id="ch3-examples-14-13">
+            <statement>
+                <p>
+                    It is required to cut from a cylindrical tree-trunk a beam of rectangular section of maximum flexural rigidity;
+                    prove that the breadth of the section must be <m>\frac{1}{2}</m> the diameter, and its depth <m>.866</m> of the diameter.
+                    (Assume that the flexural rigidity varies as the breadth and as the cube of the depth.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 14 -->
+        <exercise xml:id="ch3-examples-14-14">
+            <statement>
+                <p>
+                    A straight road runs along the edge of a common, and a person on the common at a distance of one mile
+                    from the nearest point (<m>A</m>) of the road wishes to go to a distant place on the road in the least time possible.
+                    If his rates of walking on the common and on the road be 4 and 5 miles an hour, respectively,
+                    shew that he must strike the road at a point distant <m>1\frac{1}{3}</m> miles from <m>A</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 15 -->
+        <exercise xml:id="ch3-examples-14-15">
+            <statement>
+                <p>
+                    Find at what height on the wall of a room a source of light must be placed in order to produce
+                    the greatest brightness at a point on the floor at a given distance <m>a</m> from the wall.
+                    (Assume that the brightness of a surface varies inversely as the square of the distance from the source,
+                    and directly as the cosine of the angle which the rays make with the normal to the surface.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 119 (PDF 139) -->
+        <!-- Original: Examples XIV, 16 -->
+        <exercise xml:id="ch3-examples-14-16">
+            <statement>
+                <p>
+                    Two particles <m>P</m>, <m>Q</m> describe fixed straight lines intersecting in <m>O</m>,
+                    with constant velocities <m>u</m>, <m>v</m>.
+                    Prove that if <m>A</m>, <m>B</m> be simultaneous positions of the particles,
+                    and if <m>OA = a</m>, <m>OB = b</m>, <m>\angle AOB = \omega</m>, the distance <m>PQ</m> will be least after a time
+                    <md>
+                        <mrow>\frac{au + bv - (av + bu)\cos\omega}{u^2 - 2uv\cos\omega + v^2},</mrow>
+                    </md>
+                    and that the least distance will be
+                    <md>
+                        <mrow>\frac{(av \sim bu)\sin\omega}{\sqrt{(u^2 - 2uv\cos\omega + v^2)}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 17 -->
+        <exercise xml:id="ch3-examples-14-17">
+            <statement>
+                <p>
+                    Prove that the greatest rectangle which can be inscribed in a segment of a parabola
+                    bounded by a chord perpendicular to the axis has a length equal to <m>\frac{2}{3}</m> that of the segment.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 18 -->
+        <exercise xml:id="ch3-examples-14-18">
+            <statement>
+                <p>
+                    The greatest rectangle which can be inscribed in a given ellipse has its diagonals
+                    along the equi-conjugate diameters.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 19 -->
+        <exercise xml:id="ch3-examples-14-19">
+            <statement>
+                <p>
+                    If the length of a tangent to an ellipse intercepted between the axes be a minimum,
+                    the tangent is divided at the point of contact into two portions equal to the semi-axes of the ellipse, respectively.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 20 -->
+        <exercise xml:id="ch3-examples-14-20">
+            <statement>
+                <p>
+                    If a tangent to an ellipse includes with the principal axes (produced) a triangle of minimum area,
+                    it is parallel to one of the equi-conjugate diameters.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 21 -->
+        <exercise xml:id="ch3-examples-14-21">
+            <statement>
+                <p>
+                    A circular sector has a given perimeter; prove that the area is a maximum when the angle of the sector is 2 radians,
+                    and that the area is then equal to the square on the radius.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 22 -->
+        <exercise xml:id="ch3-examples-14-22">
+            <statement>
+                <p>
+                    If a triangle have a given base, and if the sum of the other two sides be given,
+                    the area is greatest when these two sides are equal.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 23 -->
+        <exercise xml:id="ch3-examples-14-23">
+            <statement>
+                <p>
+                    A quadrilateral has its four sides of given lengths, in a given order;
+                    prove that its area is greatest when it can be inscribed in a circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIV, 24 -->
+        <exercise xml:id="ch3-examples-14-24">
+            <statement>
+                <p>
+                    If the power required to propel a steamer through the water vary as the cube of the speed,
+                    the most economical rate of steaming against a current will be at a speed equal to <m>1\frac{1}{2}</m> times
+                    that of the current.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- page 120 (PDF 140) -->
+    <!-- Original: Examples XV -->
+    <exercises xml:id="ch3-examples-15">
+        <title>Examples. XV</title>
+
+        <introduction>
+            <p>
+                [The following results may be assumed:
+                <ol marker="(1)">
+                    <li>The curved surface of a right circular cylinder of height <m>h</m> and radius <m>a</m> is <m>2\pi ah</m>;</li>
+                    <li>The volume of the same cylinder is <m>\pi a^2 h</m>;</li>
+                    <li>The curved surface of a right circular cone of height <m>h</m>, base-radius <m>a</m>, and slant side <m>l</m> is <m>\pi al</m>;</li>
+                    <li>The volume of the same cone is <m>\frac{1}{3}\pi a^2 h</m>;</li>
+                    <li>The surface of a sphere of radius <m>a</m> is <m>4\pi a^2</m>;</li>
+                    <li>The volume of the same sphere is <m>\frac{4}{3}\pi a^3</m>.]</li>
+                </ol>
+            </p>
+        </introduction>
+
+        <!-- Original: Examples XV, 1 -->
+        <exercise xml:id="ch3-examples-15-1">
+            <statement>
+                <p>
+                    The cylinder of greatest volume which can be inscribed in a given sphere has a volume equal to <m>.5773</m>
+                    of that of the sphere.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 2 -->
+        <exercise xml:id="ch3-examples-15-2">
+            <statement>
+                <p>
+                    The cylinder of greatest superficial area which can be inscribed in a given sphere has a surface equal to
+                    <m>.8090</m> of that of the sphere.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 3 -->
+        <exercise xml:id="ch3-examples-15-3">
+            <statement>
+                <p>
+                    The cylinder of greatest volume for a given superficial area has its height equal to the diameter of the base,
+                    and its volume is <m>.8165</m> of that of a sphere having the given superficial area.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 4 -->
+        <exercise xml:id="ch3-examples-15-4">
+            <statement>
+                <p>
+                    Find the cylinder of greatest volume for a given surface;
+                    and find the ratio of its volume to that of the sphere of equal surface.
+                    [<m>.8165</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 5 -->
+        <exercise xml:id="ch3-examples-15-5">
+            <statement>
+                <p>
+                    Find the proportions of a thin open cylindrical vessel in order that the amount of material required
+                    may be the least possible for a given volume.
+                    [The height must equal the radius of the base.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 6 -->
+        <exercise xml:id="ch3-examples-15-6">
+            <statement>
+                <p>
+                    A cylinder is inscribed in a right circular cone; prove that its volume is a maximum
+                    when its altitude is <m>\frac{1}{3}</m> that of the cone, and that its volume is then <m>\frac{4}{9}</m> that of the cone.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 7 -->
+        <exercise xml:id="ch3-examples-15-7">
+            <statement>
+                <p>
+                    If a cylinder be inscribed in a right circular cone the <em>curved</em> surface is a maximum
+                    when the altitude of the cylinder is <m>\frac{1}{2}</m> that of the cone.
+                </p>
+                <p>
+                    Shew also that the <em>total</em> surface of the cylinder cannot have a maximum value
+                    if the semi-angle of the cone exceeds <m>26^\circ\, 34'</m> [<m>= \tan^{-1}\frac{1}{2}</m>].
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 121 (PDF 141) -->
+        <!-- Original: Examples XV, 8 -->
+        <exercise xml:id="ch3-examples-15-8">
+            <statement>
+                <p>
+                    The cone of greatest volume which can be inscribed in a given sphere has an altitude equal to
+                    <m>\frac{2}{3}</m> the diameter of the sphere.
+                </p>
+                <p>
+                    Prove, also, that the <em>curved</em> surface of the cone is a maximum for the same value of the altitude.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 9 -->
+        <exercise xml:id="ch3-examples-15-9">
+            <statement>
+                <p>
+                    If a right circular cone be circumscribed to a given sphere, its volume will be a minimum
+                    when the altitude is double the diameter of the sphere.
+                    Shew also that the semi-vertical angle will be <m>19^\circ\, 28'</m> [<m>= \sin^{-1}\frac{1}{3}</m>].
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 10 -->
+        <exercise xml:id="ch3-examples-15-10">
+            <statement>
+                <p>
+                    The right circular cone of greatest surface for a given volume has an altitude equal to <m>\sqrt{2}</m> times
+                    the diameter of the base.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XV, 11 -->
+        <exercise xml:id="ch3-examples-15-11">
+            <statement>
+                <p>
+                    From a given circular sheet of metal it is required to cut out a sector so that the remainder
+                    can be formed into a conical vessel of maximum capacity;
+                    prove that the angle of the sector removed must be about <m>66^\circ</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 53 -->
+    <section xml:id="ch3-art-53">
+        <title>Geometrical Applications of the Derived Function. Cartesian Coordinates</title>
+
+        <p>
+            We have seen (Art. 32)<!-- XREF: ch2, Art. 32 --> that if <m>\psi</m> denotes the angle which the tangent,
+            drawn to the right, at any point of the curve
+            <md>
+                <!-- Original: Art. 53 (1) -->
+                <mrow xml:id="ch3-eq-53-1" number="yes">y = \phi(x),</mrow>
+            </md>
+            makes with the positive direction of the axis of <m>x</m>, then
+            <md>
+                <!-- Original: Art. 53 (2) -->
+                <mrow xml:id="ch3-eq-53-2" number="yes">\frac{dy}{dx} = \tan\psi.</mrow>
+            </md>
+            With the help of this formula, several magnitudes connected with a curve may be expressed in terms of
+            <m>x</m>, <m>y</m>, and <m>dy/dx</m>.
+        </p>
+
+        <!-- Original: Fig. 36 -->
+        <figure xml:id="ch3-fig-36">
+            <caption/>
+            <image source="ch3-figure-36" width="75%">
+                <description>
+                    <p>
+                        Axes <m>OX</m> and <m>OY</m>, and a curve rising to the right through a point <m>P</m>.
+                        The tangent at <m>P</m> meets the axis of <m>y</m> in <m>U</m> and the axis of <m>x</m> in <m>T</m>,
+                        to the left of <m>O</m>, making the angle <m>\psi</m> with the axis of <m>x</m>.
+                        The ordinate <m>PM</m> is drawn, and the normal <m>PG</m> meets the axis of <m>x</m> in <m>G</m>,
+                        to the right of <m>M</m>; the angle <m>MPG</m> is also marked <m>\psi</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 122 (PDF 142) -->
+        <p>
+            If the tangent and the normal at the point <m>P</m> meet the axis of <m>x</m> in <m>T</m> and <m>G</m>, respectively,
+            and if <m>M</m> be the foot of the ordinate, then <m>TM</m> is called the <sq>subtangent</sq>
+            and <m>MG</m> the <sq>subnormal.</sq>
+            Hence we find
+            <md>
+                <!-- Original: Art. 53 (3) -->
+                <mrow xml:id="ch3-eq-53-3" number="yes">\text{subtangent} \amp= TM = MP\cot\psi = y \div \frac{dy}{dx},</mrow>
+                <!-- Original: Art. 53 (4) -->
+                <mrow xml:id="ch3-eq-53-4" number="yes">\text{subnormal} \amp= MG = MP\tan\psi = y\frac{dy}{dx},</mrow>
+                <mrow>\text{tangent} \amp= TP = MP\operatorname{cosec}\psi</mrow>
+                <!-- Original: Art. 53 (5) -->
+                <mrow xml:id="ch3-eq-53-5" number="yes">\amp= y\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}} \div \frac{dy}{dx},</mrow>
+                <!-- Original: Art. 53 (6) -->
+                <mrow xml:id="ch3-eq-53-6" number="yes">\text{normal} \amp= PG = MP\sec\psi = y\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Again, the intercepts of the tangent on the coordinate axes are
+            <md>
+                <!-- Original: Art. 53 (7), one number for both rows, joined by a brace -->
+                <mrow xml:id="ch3-eq-53-7" number="yes">\left.\begin{aligned} OT \amp= OM - TM = x - \frac{y}{\dfrac{dy}{dx}} \\ OU \amp= TO\tan\psi = y - x\frac{dy}{dx} \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 53, Ex. 1 -->
+        <example xml:id="ch3-art-53-ex-1">
+            <p>
+                In the parabola
+                <md>
+                    <!-- Original: Art. 53 (8) -->
+                    <mrow xml:id="ch3-eq-53-8" number="yes">y^2 = 4ax,</mrow>
+                </md>
+                we have, differentiating both sides with respect to <m>x</m>, and omitting the factor 2,
+                <md>
+                    <!-- Original: Art. 53 (9) -->
+                    <mrow xml:id="ch3-eq-53-9" number="yes">y\frac{dy}{dx} = 2a,</mrow>
+                </md>
+                <!-- No full stop after "2a" on the page. -->
+                which shews that the subnormal is constant and equal to <m>2a</m>
+            </p>
+
+            <p>
+                Again, the subtangent is
+                <md>
+                    <!-- Original: Art. 53 (10) -->
+                    <mrow xml:id="ch3-eq-53-10" number="yes">y \div \frac{dy}{dx} = \frac{y^2}{2a} = 2x,</mrow>
+                </md>
+                and is therefore double the abscissa; in other words, the origin <m>O</m> bisects <m>TM</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 53, Ex. 2 -->
+        <example xml:id="ch3-art-53-ex-2">
+            <p>
+                In the hyperbola
+                <md>
+                    <!-- Original: Art. 53 (11) -->
+                    <mrow xml:id="ch3-eq-53-11" number="yes">xy = k^2,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 53 (12) -->
+                    <mrow xml:id="ch3-eq-53-12" number="yes">x\frac{dy}{dx} + y = 0.</mrow>
+                </md>
+                <!-- page 123 (PDF 143) -->
+                Hence the formulæ <xref ref="ch3-eq-53-7"/> for the intercepts of the tangent on the coordinate axes
+                give <m>2x</m>, <m>2y</m> as the value of these intercepts, respectively.
+                Hence <m>M</m> bisects <m>OT</m>, and therefore <m>P</m> bisects <m>TU</m>;
+                <em>i.e.</em> the portion of the tangent included between the coordinate axes is bisected at the point of contact.
+            </p>
+
+            <!-- Original: Fig. 37 -->
+            <figure xml:id="ch3-fig-37">
+                <caption/>
+                <image source="ch3-figure-37" width="55%">
+                    <description>
+                        <p>
+                            One branch of the rectangular hyperbola <m>xy = k^2</m> in the angle between the axes <m>OX</m> and <m>OY</m>,
+                            approaching both axes.
+                            The tangent at a point <m>P</m> meets the axis of <m>y</m> in <m>U</m> and the axis of <m>x</m> in <m>T</m>.
+                            <m>PM</m> is the ordinate and <m>PN</m> the perpendicular to the axis of <m>y</m>;
+                            <m>M</m> lies midway between <m>O</m> and <m>T</m>, and <m>N</m> midway between <m>O</m> and <m>U</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
+            <p>
+                Again, the product of these intercepts is equal to <m>4xy</m>, or <m>4k^2</m>.
+                Hence the area of the triangle <m>OTU</m> is constant and equal to <m>2k^2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 53, Ex. 3 -->
+        <example xml:id="ch3-art-53-ex-3">
+            <p>
+                More generally, in the curve
+                <md>
+                    <!-- Original: Art. 53 (13) -->
+                    <mrow xml:id="ch3-eq-53-13" number="yes">x^m y^n = \text{const.},</mrow>
+                </md>
+                we find, taking logarithms of both sides and then differentiating,
+                <md>
+                    <!-- Original: Art. 53 (14) -->
+                    <mrow xml:id="ch3-eq-53-14" number="yes">\frac{m}{x} + \frac{n}{y}\frac{dy}{dx} = 0.</mrow>
+                </md>
+                This makes
+                <md>
+                    <mrow>OT = x - y\left/\frac{dy}{dx}\right. = x + \frac{n}{m}x = \frac{m + n}{m}x.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: Art. 53 (15) -->
+                    <mrow xml:id="ch3-eq-53-15" number="yes">UP : PT = OM : MT = x : \frac{n}{m}x = m : n,</mrow>
+                </md>
+                that is, the tangent <m>UT</m> is divided in a constant ratio at the point of contact.
+            </p>
+
+            <p>
+                This includes the two preceding cases.
+                In the parabola (<xref ref="ch3-art-53-ex-1" text="custom"><em>Ex.</em> 1</xref>) we had <m>m = -1</m>, <m>n = 2</m>;
+                in the hyperbola (<xref ref="ch3-art-53-ex-2" text="custom"><em>Ex.</em> 2</xref>) <m>m = 1</m>, <m>n = 1</m>.
+            </p>
+        </example>
+
+        <!-- page 124 (PDF 144) -->
+        <p>
+            An important physical example is that of the <sq>adiabatic</sq> relation between the pressure and the volume of a gas, viz.
+            <md>
+                <!-- Original: Art. 53 (16) -->
+                <mrow xml:id="ch3-eq-53-16" number="yes">pv^\gamma = \text{const.}</mrow>
+            </md>
+            If a curve be constructed with <m>v</m> as abscissa and <m>p</m> as ordinate,
+            the tangent is divided at the point of contact in the ratio <m>\gamma : 1</m>.
+        </p>
+
+        <!-- Original: Art. 53, Ex. 4 -->
+        <example xml:id="ch3-art-53-ex-4">
+            <p>
+                In the ellipse
+                <md>
+                    <!-- Original: Art. 53 (17) -->
+                    <mrow xml:id="ch3-eq-53-17" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</mrow>
+                </md>
+                we find, on differentiating,
+                <md>
+                    <mrow>\frac{x}{a^2} + \frac{y}{b^2}\frac{dy}{dx} = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 53 (18) -->
+                    <mrow xml:id="ch3-eq-53-18" number="yes">\frac{dy}{dx} = -\frac{b^2}{a^2}\frac{x}{y}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                The intercept made by the tangent on the axis of <m>x</m> is
+                <md>
+                    <mrow>OT = x - y\left/\frac{dy}{dx}\right. = x + \frac{a^2}{x}\frac{y^2}{b^2} = x + \frac{a^2}{x}\left(1 - \frac{x^2}{a^2}\right) = \frac{a^2}{x},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 53 (19) -->
+                    <mrow xml:id="ch3-eq-53-19" number="yes">OM \cdot OT = a^2.</mrow>
+                </md>
+            </p>
+
+            <p>
+                The intercept made by the normal is
+                <md>
+                    <!-- Original: Art. 53 (20) -->
+                    <mrow xml:id="ch3-eq-53-20" number="yes">OG = x + y\frac{dy}{dx} = \left(1 - \frac{b^2}{a^2}\right)x = e^2 \cdot OM,</mrow>
+                </md>
+                where <m>e</m> is the eccentricity.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 54 -->
+    <section xml:id="ch3-art-54">
+        <title>Coordinates determined by a single variable</title>
+
+        <p>
+            A curve is sometimes defined by means of two equations of the type
+            <md>
+                <!-- Original: Art. 54 (1) -->
+                <mrow xml:id="ch3-eq-54-1" number="yes">x = \phi(t), \quad y = \chi(t)</mrow>
+            </md>
+            giving the coordinates in terms of a subsidiary variable <m>t</m>.
+        </p>
+
+        <p>
+            For example, in Dynamics, the coordinates of a moving particle may be given as functions of the time.
+        </p>
+
+        <p>
+            If we take any convenient series of values of <m>t</m>, we can calculate the corresponding values of <m>x</m> and <m>y</m>,
+            and so plot out as many points as we please on the curve.
+        </p>
+
+        <p>
+            If <m>\delta x</m>, <m>\delta y</m>, <m>\delta t</m> be simultaneous increments of <m>x</m>, <m>y</m>, <m>t</m>, we have
+            <md>
+                <mrow>\frac{\delta y}{\delta x} = \frac{\delta y}{\delta t} \div \frac{\delta x}{\delta t},</mrow>
+            </md>
+            <!-- page 125 (PDF 145) -->
+            and therefore in the limit, when <m>\delta t</m> is indefinitely diminished,
+            <md>
+                <!-- Original: Art. 54 (2) -->
+                <mrow xml:id="ch3-eq-54-2" number="yes">\tan\psi = \frac{dy}{dx} = \frac{dy}{dt} \div \frac{dx}{dt}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 54, Ex. 1 -->
+        <example xml:id="ch3-art-54-ex-1">
+            <p>
+                In the ellipse
+                <md>
+                    <!-- Original: Art. 54 (3) -->
+                    <mrow xml:id="ch3-eq-54-3" number="yes">x = a\cos\phi, \quad y = b\sin\phi,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 54 (4) -->
+                    <mrow xml:id="ch3-eq-54-4" number="yes">\tan\psi = \frac{dy}{d\phi}\left/\frac{dx}{d\phi}\right. = -\frac{b}{a}\cot\phi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 54, Ex. 2 -->
+        <example xml:id="ch3-art-54-ex-2">
+            <p>
+                In the case of a projectile moving under gravity, we have
+                <md>
+                    <!-- Original: Art. 54 (5) -->
+                    <mrow xml:id="ch3-eq-54-5" number="yes">x = a + u_0 t, \quad y = b + v_0 t - \tfrac{1}{2}gt^2,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- As printed: the numerator is "v - gt", the v without the subscript 0 of (5) (zoom p145-v). -->
+                    <mrow>\tan\psi = \frac{dy}{dt}\left/\frac{dx}{dt}\right. = \frac{v - gt}{u_0}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 55 -->
+    <section xml:id="ch3-art-55">
+        <title>Polar Coordinates</title>
+
+        <p>
+            Let <m>P</m>, <m>P'</m> be two neighbouring points on a curve, and let <m>r</m>, <m>\theta</m> be the polar coordinates of <m>P</m>,
+            and <m>r + \delta r</m>, <m>\theta + \delta\theta</m> those of <m>P'</m>.
+            If we join <m>PP'</m>, and draw <m>PN</m> perpendicular to <m>OP'</m>, we have
+            <md>
+                <mrow>PN = OP\sin PON = r\sin\delta\theta,</mrow>
+                <mrow>P'N = OP' - ON = r + \delta r - r\cos\delta\theta = \delta r + r(1 - \cos\delta\theta).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 38 -->
+        <figure xml:id="ch3-fig-38">
+            <caption/>
+            <image source="ch3-figure-38" width="50%">
+                <description>
+                    <p>
+                        A pole <m>O</m> at the lower left, and an arc of a curve on the right passing through two neighbouring points
+                        <m>P</m> and <m>P'</m>, <m>P'</m> above <m>P</m>.
+                        The radii <m>OP</m> and <m>OP'</m> are drawn, with the chord <m>PP'</m> and the tangent at <m>P</m>;
+                        <m>PN</m> is the perpendicular from <m>P</m> to <m>OP'</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            When <m>\delta\theta</m> is indefinitely diminished, the ratio of <m>\sin\delta\theta</m> to <m>\delta\theta</m>
+            tends to the limiting value unity, and <m>1 - \cos\delta\theta</m>, <m>= 2\sin^2\frac{1}{2}\delta\theta</m>,
+            <!-- page 126 (PDF 146) -->
+            is a small quantity of the second order.
+            Hence we may write
+            <md>
+                <!-- Original: Art. 55 (1) -->
+                <mrow xml:id="ch3-eq-55-1" number="yes">\tan PP'O = \frac{PN}{P'N} = \frac{r\delta\theta}{\delta r} + \sigma,</mrow>
+            </md>
+            where <m>\sigma</m> is a quantity whose limiting value is zero.
+            Hence ultimately, when <m>P'</m> coincides with <m>P</m>, we have, if <m>\phi</m> denotes the angle
+            which the tangent to the curve at <m>P</m>, drawn on the side of <m>\theta</m> increasing,
+            makes with the positive direction of the radius vector,
+            <md>
+                <!-- Original: Art. 55 (2), followed on the page by the footnote mark "*" -->
+                <mrow xml:id="ch3-eq-55-2" number="yes">\tan\phi = r\frac{d\theta}{dr}.</mrow>
+            </md>
+            <!-- Original: footnote *, its mark printed after the equation number "(2)*"; PreTeXt allows no fn inside display mathematics, and an fn holds no display, so the footnote's formula is set inline. --><fn xml:id="ch3-fn-2">The argument, which is an application of a principle stated in Art. 30,<!-- XREF: ch1, Art. 30 --> may be amplified as follows. We have, exactly, <m>\tan PP'O = \dfrac{r\sin\delta\theta}{\delta r + 2r\sin^2\frac{1}{2}\delta\theta} = r\dfrac{\delta\theta}{\delta r} \cdot \dfrac{\sin\delta\theta}{\delta\theta} \cdot \dfrac{1}{1 + \dfrac{r\delta\theta}{\delta r} \cdot \dfrac{\sin\frac{1}{2}\delta\theta}{\frac{1}{2}\delta\theta} \cdot \sin\frac{1}{2}\delta\theta}</m>, and the limiting value of this is evidently <m>rd\theta/dr</m>.</fn>
+            Here <m>\theta</m> is regarded as a function of <m>r</m>.
+            If <m>r</m> be regarded as a function of <m>\theta</m>, the formula is
+            <md>
+                <!-- Original: Art. 55 (3) -->
+                <mrow xml:id="ch3-eq-55-3" number="yes">\cot\phi = \frac{1}{r}\frac{dr}{d\theta}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 55, Ex. 1 -->
+        <example xml:id="ch3-art-55-ex-1">
+            <p>
+                In the circle
+                <md>
+                    <!-- Original: Art. 55 (4) -->
+                    <mrow xml:id="ch3-eq-55-4" number="yes">r = 2a\sin\theta</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\log r = \log 2a + \log\sin\theta,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <mrow>\frac{1}{r}\frac{dr}{d\theta} = \cot\theta,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 55 (5) -->
+                    <mrow xml:id="ch3-eq-55-5" number="yes">\cot\phi = \cot\theta, \quad\text{or}\quad \phi = \theta.</mrow>
+                </md>
+            </p>
+
+            <!-- Original: Fig. 39 -->
+            <figure xml:id="ch3-fig-39">
+                <caption/>
+                <image source="ch3-figure-39" width="50%">
+                    <description>
+                        <p>
+                            A circle resting on a horizontal line at its lowest point <m>O</m>, the pole, with the vertical diameter
+                            from <m>O</m> drawn.
+                            A point <m>P</m> on the right of the circle is joined to <m>O</m> and to the top of the diameter;
+                            the angle at the top, between the diameter and the chord to <m>P</m>, is marked <m>\theta</m>,
+                            as is the angle at <m>O</m> between the horizontal line and <m>OP</m>.
+                            The tangent at <m>P</m> is drawn down to the horizontal line, and the angle <m>\phi</m> between
+                            <m>OP</m> produced and the tangent is marked at <m>P</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+
+        <!-- page 127 (PDF 147) -->
+        <!-- Original: Art. 55, Ex. 2 -->
+        <example xml:id="ch3-art-55-ex-2">
+            <p>
+                When the radius vector of a curve is a maximum or a minimum, it is in general normal to the curve.
+            </p>
+
+            <p>
+                For if <m>dr/d\theta = 0</m>, we have <m>\cot\phi = 0</m>, or <m>\phi = \frac{1}{2}\pi</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XVI -->
+    <exercises xml:id="ch3-examples-16">
+        <title>Examples. XVI</title>
+
+        <!-- Original: Examples XVI, 1; the page prints the number "1" with no full stop -->
+        <exercise xml:id="ch3-examples-16-1">
+            <statement>
+                <p>
+                    Prove that the condition that the tangent to a curve should pass through the origin is
+                    <md>
+                        <mrow>\frac{y}{x} = \frac{dy}{dx}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Prove that a pair of straight lines can be drawn through the origin,
+                    each of which touches all the curves obtained by giving <m>c</m> different values in the equation
+                    <md>
+                        <mrow>y = c\cosh\frac{x}{c}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 2 -->
+        <exercise xml:id="ch3-examples-16-2">
+            <statement>
+                <p>
+                    Prove that the perpendicular drawn from the foot of the ordinate to the tangent of a curve is
+                    <md>
+                        <mrow>y \div \left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Hence shew that in the catenary <m>y = c\cosh x/c</m> this perpendicular is constant.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 3 -->
+        <exercise xml:id="ch3-examples-16-3">
+            <statement>
+                <p>
+                    Prove that the perpendicular from the origin on the tangent is
+                    <md>
+                        <mrow>\left(y - x\frac{dy}{dx}\right) \div \left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Verify that in the circle
+                    <md>
+                        <mrow>y = \pm\sqrt{(a^2 - x^2)}</mrow>
+                    </md>
+                    this perpendicular is constant, and that in the rectangular hyperbola
+                    <md>
+                        <mrow>xy = k^2</mrow>
+                    </md>
+                    it is equal to
+                    <md>
+                        <mrow>\frac{2k^2}{\sqrt{(x^2 + y^2)}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 4 -->
+        <exercise xml:id="ch3-examples-16-4">
+            <statement>
+                <p>
+                    In the exponential curve (Fig. 20, p. 38)<!-- XREF: ch1, Fig. 20, page 38 (PDF 58) -->
+                    <md>
+                        <mrow>y = be^{x/a},</mrow>
+                    </md>
+                    the subtangent is constant, and the subnormal is <m>y^2/a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 128 (PDF 148) -->
+        <!-- Original: Examples XVI, 5 -->
+        <exercise xml:id="ch3-examples-16-5">
+            <statement>
+                <p>
+                    In the catenary <m>y = c\cosh x/c</m>,
+                    the subtangent is <m>c\coth x/c</m>, the subnormal is <m>\frac{1}{2}c\sinh 2x/c</m>, and the normal is <m>y^2/c</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 6 -->
+        <exercise xml:id="ch3-examples-16-6">
+            <statement>
+                <p>
+                    The subtangent of the curve
+                    <md>
+                        <mrow>y^n = a^{n-1}x</mrow>
+                    </md>
+                    is <m>nx</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 7 -->
+        <exercise xml:id="ch3-examples-16-7">
+            <statement>
+                <p>
+                    Prove that the curve
+                    <md>
+                        <mrow>\left(\frac{x}{a}\right)^n + \left(\frac{y}{b}\right)^n = 2</mrow>
+                    </md>
+                    touches the straight line
+                    <md>
+                        <mrow>\frac{x}{a} + \frac{y}{b} = 2</mrow>
+                    </md>
+                    at the point (<m>a</m>, <m>b</m>), whatever the value of <m>n</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 8 -->
+        <exercise xml:id="ch3-examples-16-8">
+            <statement>
+                <p>
+                    In the curve of sines
+                    <md>
+                        <mrow>y = b\sin\frac{x}{a},</mrow>
+                    </md>
+                    the subtangent is <m>a\tan x/a</m>, the subnormal is <m>\frac{1}{2}b^2/a \cdot \sin 2x/a</m>, and the normal is
+                    <md>
+                        <mrow>b\sin\frac{x}{a} \cdot \sqrt{\left(1 + \frac{b^2}{a^2}\cos^2\frac{x}{a}\right)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 9 -->
+        <exercise xml:id="ch3-examples-16-9">
+            <statement>
+                <p>
+                    <!-- alpha: the small exponent letter has the shape of an alpha rather than an italic a (zoom p148-ex9); listed in the notes for the reviewer. -->
+                    Prove that the curves
+                    <md>
+                        <mrow>y = e^{-\alpha x}\sin\beta x, \quad y = e^{-\alpha x}</mrow>
+                    </md>
+                    touch at the points for which <m>\beta x = 2n\pi + \frac{1}{2}\pi</m>, where <m>n</m> is integral.
+                    Sketch the curves.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 10 -->
+        <exercise xml:id="ch3-examples-16-10">
+            <statement>
+                <p>
+                    Prove that in the parabola
+                    <md>
+                        <mrow>r = \frac{a}{\sin^2\frac{1}{2}\theta},</mrow>
+                    </md>
+                    the focus being pole,
+                    <md>
+                        <mrow>\phi = \pi - \tfrac{1}{2}\theta,</mrow>
+                    </md>
+                    and hence shew that the tangent makes equal angles with the focal distance and with the axis.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 11 -->
+        <exercise xml:id="ch3-examples-16-11">
+            <statement>
+                <p>
+                    Two adjacent points <m>P</m>, <m>P'</m> on a curve being taken, straight lines <m>PR</m>, <m>P'R</m>
+                    are drawn at right angles to the radii;
+                    prove that the limiting value of <m>PR</m>, when <m>P'</m> coincides with <m>P</m>, is <m>dr/d\theta</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 129 (PDF 149) -->
+        <!-- Original: Examples XVI, 12 -->
+        <exercise xml:id="ch3-examples-16-12">
+            <statement>
+                <p>
+                    If <m>\phi</m> be the angle which the tangent to a curve makes with the radius vector drawn from the origin, prove that
+                    <md>
+                        <mrow>\tan\phi = \frac{x\dfrac{dy}{dx} - y}{x + y\dfrac{dy}{dx}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 13 -->
+        <exercise xml:id="ch3-examples-16-13">
+            <statement>
+                <p>
+                    If a curve be constructed with the velocity (<m>v</m>) of a moving point as ordinate,
+                    and the space described (<m>s</m>) as abscissa, the acceleration will be represented by the subnormal.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVI, 14 -->
+        <exercise xml:id="ch3-examples-16-14">
+            <statement>
+                <p>
+                    If a curve be constructed with the kinetic energy (<m>\frac{1}{2}mv^2</m>) of a particle as ordinate,
+                    and the space <m>s</m> as abscissa, the force will be represented by the gradient of the curve.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 56 -->
+    <section xml:id="ch3-art-56">
+        <title>Mean-Value Theorem. Consequences</title>
+
+        <p>
+            The following very important theorem is an extension of that given in <xref ref="ch3-art-48" text="custom">Art. 48</xref>.
+        </p>
+
+        <!-- The statement is set as an ordinary paragraph, without a heading; marked up as a theorem. -->
+        <theorem xml:id="ch3-thm-56">
+            <statement>
+                <p>
+                    If a function <m>\phi(x)</m> be continuous, and have a determinate derivative,
+                    throughout the interval from <m>x = a</m> to <m>x = b</m>, then
+                    <md>
+                        <!-- Original: Art. 56 (1) -->
+                        <mrow xml:id="ch3-eq-56-1" number="yes">\frac{\phi(b) - \phi(a)}{b - a} = \phi'(x_1)</mrow>
+                    </md>
+                    where <m>x_1</m> is some value of <m>x</m> <em>between</em> <m>a</m> and <m>b</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Consider the function
+            <md>
+                <!-- Original: Art. 56 (2) -->
+                <mrow xml:id="ch3-eq-56-2" number="yes">\phi(x) - \phi(a) - \frac{\phi(b) - \phi(a)}{b - a}(x - a).</mrow>
+            </md>
+            This is, under the conditions stated, continuous from <m>x = a</m> to <m>x = b</m>,
+            and it obviously vanishes for each of these values of <m>x</m>.
+            Hence its derived function
+            <md>
+                <!-- Original: Art. 56 (3) -->
+                <mrow xml:id="ch3-eq-56-3" number="yes">\phi'(x) - \frac{\phi(b) - \phi(a)}{b - a}</mrow>
+            </md>
+            must vanish for some value (<m>x_1</m>, say,) of <m>x</m> between <m>a</m> and <m>b</m>.
+            This proves the statement <xref ref="ch3-eq-56-1"/>.
+        </p>
+
+        <p>
+            The meaning of this result, and the nature of the proof, should be carefully studied.
+            The geometrical interpretation
+            <!-- page 130 (PDF 150) -->
+            is as follows.
+            In the annexed figure, we have
+            <md>
+                <mrow>OA = a, \qquad OB = b,</mrow>
+                <mrow>PA = \phi(a), \quad QB = \phi(b),</mrow>
+                <intertext>and</intertext>
+                <!-- Original: Art. 56 (4) -->
+                <mrow xml:id="ch3-eq-56-4" number="yes">\tan QPN = \frac{QN}{PN} = \frac{\phi(b) - \phi(a)}{b - a}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 40 -->
+        <figure xml:id="ch3-fig-40">
+            <caption/>
+            <image source="ch3-figure-40" width="55%">
+                <description>
+                    <p>
+                        Axes <m>OX</m> and <m>OY</m>, and a curve rising ever more steeply from left to right
+                        through the points <m>P</m> and <m>Q</m>, whose ordinates are <m>PA</m> and <m>QB</m>.
+                        <m>PN</m> is drawn parallel to the axis of <m>x</m> to meet <m>QB</m> in <m>N</m>,
+                        and the chord <m>PQ</m> is drawn.
+                        A line parallel to the chord touches the curve at a point between <m>P</m> and <m>Q</m>,
+                        whose ordinate is drawn.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The theorem therefore asserts that (under the restrictions stated) there is some point between <m>P</m> and <m>Q</m>
+            where the tangent to the curve <m>y = \phi(x)</m> is parallel to the chord <m>PQ</m>.
+        </p>
+
+        <p>
+            The equation of the chord <m>PQ</m> is
+            <md>
+                <!-- Original: Art. 56 (5) -->
+                <mrow xml:id="ch3-eq-56-5" number="yes">y = \phi(a) + \frac{\phi(b) - \phi(a)}{b - a}(x - a),</mrow>
+            </md>
+            as is easily verified, and the expression <xref ref="ch3-eq-56-2"/> therefore measures the difference
+            between the ordinate of the curve and that of the chord.
+            This difference vanishes at <m>P</m> and <m>Q</m>, so that there must be one point at least between <m>P</m> and <m>Q</m>
+            at which it is a maximum or a minimum.
+        </p>
+
+        <!-- Original: Art. 56, Ex. 1 -->
+        <example xml:id="ch3-art-56-ex-1">
+            <p>
+                If
+                <md>
+                    <mrow>\phi(x) = x^2,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\frac{\phi(b) - \phi(a)}{b - a} = b + a,</mrow>
+                </md>
+                which is equal to the value of <m>\phi'(x)</m> for <m>x = \frac{1}{2}(a + b)</m>.
+            </p>
+
+            <p>
+                This is equivalent to the statement that any chord of a parabola is parallel to the tangent
+                at the extremity of that diameter which bisects the chord.
+            </p>
+        </example>
+
+        <!-- page 131 (PDF 151) -->
+        <p>
+            The fraction
+            <md>
+                <!-- Original: Art. 56 (6) -->
+                <mrow xml:id="ch3-eq-56-6" number="yes">\frac{\phi(b) - \phi(a)}{b - a},</mrow>
+            </md>
+            that is, the ratio of the increment of the function to that of the independent variable,
+            measures what may be called the <sq>mean rate of increase</sq> of the function in the interval <m>b - a</m>.
+            Hence the theorem expresses that, under the conditions stated, the mean rate of increase in any interval
+            is equal to the actual rate of increase at some point within the interval.
+        </p>
+
+        <p>
+            For instance, the mean velocity of a moving point in any interval of time is equal to the actual velocity
+            at some instant within the interval.
+        </p>
+
+        <p>
+            Some other modes of stating the result <xref ref="ch3-eq-56-1"/> are to be noticed.
+            The fact that <m>x_1</m> lies between <m>a</m> and <m>b</m> may be expressed by putting
+            <md>
+                <!-- Original: Art. 56 (7) -->
+                <mrow xml:id="ch3-eq-56-7" number="yes">x_1 = a + \theta(b - a),</mrow>
+            </md>
+            where <m>\theta</m> stands for <sq>some quantity between 0 and 1.</sq>
+            The precise value of <m>\theta</m> will in general depend on the values of <m>a</m> and <m>b</m>.
+            If we further write <m>a + h</m> for <m>b</m>, we get the very useful form
+            <md>
+                <!-- Original: Art. 56 (8) -->
+                <mrow xml:id="ch3-eq-56-8" number="yes">\frac{\phi(a + h) - \phi(a)}{h} = \phi'(a + \theta h)</mrow>
+                <intertext>or</intertext>
+                <!-- Original: Art. 56 (9) -->
+                <mrow xml:id="ch3-eq-56-9" number="yes">\phi(a + h) = \phi(a) + h\phi'(a + \theta h).</mrow>
+            </md>
+            Again, if we write <m>x</m> for <m>a</m>, and <m>\delta x</m> for <m>h</m>, we have
+            <md>
+                <!-- Original: Art. 56 (10) -->
+                <mrow xml:id="ch3-eq-56-10" number="yes">\delta\phi(x) = \phi'(x + \theta\,\delta x) \cdot \delta x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A very important deduction from the preceding theorem is that if
+            <md>
+                <!-- Original: Art. 56 (11) -->
+                <mrow xml:id="ch3-eq-56-11" number="yes">\phi'(x) = 0</mrow>
+            </md>
+            for <em>all</em> values of <m>x</m> within a certain range, then <m>\phi(x)</m> must be constant throughout that range.
+        </p>
+
+        <p>
+            For if <m>\phi(x)</m> vary, let <m>a</m> and <m>b</m> be two values of <m>x</m> for which it has unequal values.
+            The fraction
+            <md>
+                <!-- Original: Art. 56 (12) -->
+                <mrow xml:id="ch3-eq-56-12" number="yes">\frac{\phi(b) - \phi(a)}{b - a},</mrow>
+            </md>
+            will then be different from zero, and there will therefore be some intermediate value of <m>x</m>
+            for which <m>\phi'(x)</m> will differ from zero, contrary to the hypothesis.
+        </p>
+
+        <!-- page 132 (PDF 152) -->
+        <p>
+            Moreover, if two functions <m>\phi(x)</m> and <m>\psi(x)</m> have equal derivatives for all values of <m>x</m>
+            within a certain range, they can only differ by a constant.
+            For, by hypothesis,
+            <md>
+                <!-- Original: Art. 56 (13) -->
+                <mrow xml:id="ch3-eq-56-13" number="yes">\phi'(x) - \psi'(x) = 0,</mrow>
+                <intertext>or</intertext>
+                <!-- Original: Art. 56 (14) -->
+                <mrow xml:id="ch3-eq-56-14" number="yes">\frac{d}{dx}\{\phi(x) - \psi(x)\} = 0.</mrow>
+                <intertext>Hence</intertext>
+                <!-- Original: Art. 56 (15) -->
+                <mrow xml:id="ch3-eq-56-15" number="yes">\phi(x) - \psi(x) = \text{const.},</mrow>
+            </md>
+            by the preceding case.
+        </p>
+
+        <!-- Original: Art. 56, Ex. 2 -->
+        <example xml:id="ch3-art-56-ex-2">
+            <p>
+                If the normals to a curve all pass through a fixed point, the curve must be a circle.
+            </p>
+
+            <p>
+                For, by hypothesis, if the fixed point be taken as pole, we have, in the notation of
+                <xref ref="ch3-art-55" text="custom">Art. 55</xref>, <m>\phi = \frac{1}{2}\pi</m>,
+                and therefore <m>dr/d\theta = 0</m>, for all values of <m>\theta</m>.
+                Hence <m>r = \text{const.}</m>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 57 -->
+    <section xml:id="ch3-art-57">
+        <title>Notation of Differentials</title>
+
+        <p>
+            We return to the equation
+            <md>
+                <!-- Original: Art. 57 (1) -->
+                <mrow xml:id="ch3-eq-57-1" number="yes">\frac{\delta y}{\delta x} = \phi'(x) + \sigma,</mrow>
+            </md>
+            of <xref ref="ch3-art-47" text="custom">Art. 47</xref>.
+            This is equivalent to
+            <md>
+                <!-- Original: Art. 57 (2) -->
+                <mrow xml:id="ch3-eq-57-2" number="yes">\delta y = \phi'(x)\,\delta x + \sigma\delta x.</mrow>
+            </md>
+            As <m>\delta x</m> approaches the value 0, the second term on the right hand becomes more and more insignificant
+            compared with the first, since the limiting value of <m>\sigma</m> is zero.
+            Hence it becomes more and more nearly true that
+            <md>
+                <!-- Original: Art. 57 (3) -->
+                <mrow xml:id="ch3-eq-57-3" number="yes">\delta y = \phi'(x)\,\delta x,</mrow>
+            </md>
+            <em>not</em> in the sense that both sides ultimately vanish, but in the sense that the <em>ratio</em> of the two sides
+            approaches the value unity.
+            In this artificial sense, the last equation is often written in the form
+            <md>
+                <!-- Original: Art. 57 (4) -->
+                <mrow xml:id="ch3-eq-57-4" number="yes">dy = \phi'(x)\,dx.</mrow>
+            </md>
+            The vanishing quantities <m>dx</m>, <m>dy</m> are called <sq>differentials.</sq><!-- Original: footnote * --><fn xml:id="ch3-fn-3">It is on account of the position which it occupies in this formula that <m>\phi'(x)</m> is called the <sq>differential coefficient.</sq></fn>
+        </p>
+
+        <p>
+            The student need not take exception to the above mode of expression, which is purely conventional.
+            Its use is
+            <!-- page 133 (PDF 153) -->
+            simply to express the fact that in calculations involving the quantities <m>\delta x</m> and <m>\delta y</m>,
+            which are afterwards made to approach the limit zero, we may at any stage replace <m>\delta y</m>
+            by <m>\phi'(x)\,\delta x</m>, whenever it is plain that the omission of quantities of the second order
+            will make no difference to the accuracy of the final result.
+        </p>
+    </section>
+
+    <!-- Original: Art. 58 -->
+    <section xml:id="ch3-art-58">
+        <title>Calculation of Small Corrections</title>
+
+        <p>
+            The equation
+            <md>
+                <!-- Original: Art. 58 (1) -->
+                <mrow xml:id="ch3-eq-58-1" number="yes">\delta y = \phi'(x)\,\delta x</mrow>
+            </md>
+            may, moreover, be employed as an <em>approximate</em> formula to find the effect on the value of a function
+            of a small change in the independent variable, since (as we have seen) the outstanding error will be merely
+            a small fraction of <m>\phi'(x)\,\delta x</m> provided <m>\delta x</m> be sufficiently small.
+            An important practical application is to find the error, or the uncertainty, in a numerical result
+            deduced from given data, owing to given errors or uncertainties in the data.
+        </p>
+
+        <!-- Original: Art. 58, Ex. 1 -->
+        <example xml:id="ch3-art-58-ex-1">
+            <p>
+                To calculate the difference for one minute in a table of log sines.
+            </p>
+
+            <p>
+                If <m>y = \log_{10}\sin x</m>, we have <m>dy/dx = \mu\cot x</m>,
+                and
+                <md>
+                    <mrow>\delta y = \mu\cot x\,\delta x,</mrow>
+                </md>
+                approximately, provided <m>\delta x</m> be expressed in circular measure.
+                Putting
+                <md>
+                    <mrow>\delta x = \text{circular measure of } 1' = \frac{\pi}{10800} = .0002909,</mrow>
+                </md>
+                we find
+                <md>
+                    <mrow>\delta y = .0001263 \times \cot x.</mrow>
+                </md>
+                The numerical factor agrees with the difference for <m>1'</m>, in the neighbourhood of <m>45^\circ</m>,
+                given in the tables.
+            </p>
+        </example>
+
+        <!-- Original: Art. 58, Ex. 2 -->
+        <example xml:id="ch3-art-58-ex-2">
+            <p>
+                Two sides <m>a</m>, <m>b</m> of a triangle and the included angle <m>C</m> are measured;
+                to find the error in the computed length of the third side <m>c</m> due to a small error in the angle.
+            </p>
+
+            <p>
+                We have
+                <md>
+                    <!-- Original: Art. 58 (2) -->
+                    <mrow xml:id="ch3-eq-58-2" number="yes">c^2 = a^2 + b^2 - 2ab\cos C,</mrow>
+                </md>
+                and therefore, supposing <m>C</m> and <m>c</m> alone to vary,
+                <md>
+                    <mrow>c\,\delta c = ab\sin C\,\delta C,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 58 (3) -->
+                    <mrow xml:id="ch3-eq-58-3" number="yes">\delta c = \frac{ab}{c}\sin C\,\delta C = a\sin B\,\delta C.</mrow>
+                </md>
+            </p>
+
+            <!-- page 134 (PDF 154) -->
+            <p>
+                This result may also be obtained geometrically; thus, if in the figure <m>\angle BCB' = \delta C</m>,
+                and <m>BN</m> be drawn perpendicular to <m>AB'</m>, we have, ultimately,
+                <md>
+                    <mrow>\delta c = B'N = BB'\cos BB'N = a\,\delta C \cdot \sin CB'A = a\,\delta C \cdot \sin B,</mrow>
+                </md>
+                neglecting small quantities of the second order.
+            </p>
+
+            <!-- Original: Fig. 41 -->
+            <figure xml:id="ch3-fig-41">
+                <caption/>
+                <image source="ch3-figure-41" width="55%">
+                    <description>
+                        <p>
+                            A triangle <m>CAB</m> with the side <m>CA = b</m> horizontal and <m>CB = a</m> rising to the right.
+                            A second position <m>B'</m> of the vertex lies a little above <m>B</m>, with <m>CB' = a</m>,
+                            the small angle <m>BCB'</m> being marked <m>\delta C</m>.
+                            <m>B'</m> is joined to <m>A</m> and <m>B</m>, and <m>BN</m> is the perpendicular from <m>B</m> to <m>AB'</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
+            <p>
+                Again, to find the error in <m>c</m> due to a small error in the measured length of <m>a</m>,
+                we have, on the hypothesis that <m>a</m> and <m>c</m> alone vary,
+                <md>
+                    <mrow>c\,\delta c = (a - b\cos C)\,\delta a = c\cos B\,\delta a,</mrow>
+                    <intertext>or</intertext>
+                    <!-- Original: Art. 58 (4) -->
+                    <mrow xml:id="ch3-eq-58-4" number="yes">\delta c = \cos B\,\delta a,</mrow>
+                </md>
+                a result which, like the former, admits of easy geometrical proof.
+            </p>
+        </example>
+
+        <p>
+            <!-- "method": the OCR's "mcthod" is a worn e; the page reads "method". -->
+            The above method is defective in one respect, in that there is no indication of the magnitude of the error
+            involved in the approximation.
+            This is supplied, however, by the theorem of <xref ref="ch3-art-56" text="custom">Art. 56</xref>.
+            It was there shewn that
+            <md>
+                <!-- Original: Art. 58 (5) -->
+                <mrow xml:id="ch3-eq-58-5" number="yes">\delta y = \phi'(x + \theta\,\delta x)\,\delta x,</mrow>
+            </md>
+            where <m>\theta</m> is some quantity between 0 and 1.
+            Hence if <m>A</m> and <m>B</m> be the greatest and least values which the derived function assumes
+            in the interval from <m>x</m> to <m>x + \delta x</m>, the error committed in <xref ref="ch3-eq-58-1"/>
+            cannot be greater than <m>|(A - B)\,\delta x|</m>.
+        </p>
+    </section>
+
+    <!-- page 135 (PDF 155) -->
+    <!-- Original: Art. 59 -->
+    <section xml:id="ch3-art-59">
+        <title>Maxima and Minima of Functions of several Variables</title>
+
+        <p>
+            We close this chapter with a few indications concerning the extension of some of the preceding results
+            to functions of two or more independent variables.
+        </p>
+
+        <p>
+            In the first place let us seek for the maxima and minima of a function
+            <md>
+                <!-- Original: Art. 59 (1) -->
+                <mrow xml:id="ch3-eq-59-1" number="yes">u = \phi(x, y).</mrow>
+            </md>
+            A first condition is that we must have simultaneously
+            <md>
+                <!-- Original: Art. 59 (2) -->
+                <mrow xml:id="ch3-eq-59-2" number="yes">\frac{\partial\phi}{\partial x} = 0, \qquad \frac{\partial\phi}{\partial y} = 0,</mrow>
+            </md>
+            where the differential coefficients are <sq>partial,</sq> as in Art. 45.<!-- XREF: ch2, Art. 45 -->
+            For if <m>u</m> be greater (or less) than any other value of the function obtained by varying <m>x</m>, <m>y</m>
+            within certain limits, <m>u</m> will
+            <!-- The page sets the accented "à" upright and "fortiori" in italic. -->
+            à <em>fortiori</em> be a maximum (or minimum) when <m>y</m> is kept constant and <m>x</m> alone is varied.
+            This requires in general (<xref ref="ch3-art-50" text="custom">Art. 50</xref>) that <m>\partial\phi/\partial x = 0</m>.
+            Similarly, <m>u</m> must be a maximum (or minimum) when <m>x</m> is kept constant and <m>y</m> alone varies;
+            this requires that <m>\partial\phi/\partial y = 0</m>.
+        </p>
+
+        <p>
+            As before, these conditions, though necessary, are not sufficient.
+            The further examination of the question, in its general form, is deferred till
+            <xref ref="ch14" text="custom">Chapter XIV.</xref>;
+            but it often happens that the existence of maxima and minima can be inferred,
+            and the discrimination between them can be effected, by independent considerations.
+            The conditions <xref ref="ch3-eq-59-2"/> then supply all that is analytically necessary.
+            <!-- The page has a speck after "necessary."; no footnote on the page. -->
+        </p>
+
+        <!-- Original: Art. 59, Ex. -->
+        <example xml:id="ch3-art-59-ex">
+            <p>
+                To find the rectangular parallelepiped of least surface for a given volume.
+            </p>
+
+            <p>
+                Let <m>x</m>, <m>y</m>, <m>z</m> be the edges, and <m>a^3</m> the given volume.
+                Since
+                <md>
+                    <!-- Original: Art. 59 (3) -->
+                    <mrow xml:id="ch3-eq-59-3" number="yes">xyz = a^3,</mrow>
+                </md>
+                the function to be made a minimum is
+                <md>
+                    <!-- Original: Art. 59 (4) -->
+                    <mrow xml:id="ch3-eq-59-4" number="yes">u = xy + yz + zx = xy + \frac{a^3}{x} + \frac{a^3}{y}.</mrow>
+                </md>
+                The conditions <m>\partial u/\partial x = 0</m>, <m>\partial u/\partial y = 0</m> give
+                <md>
+                    <mrow>x^2 y = a^3, \quad xy^2 = a^3,</mrow>
+                </md>
+                the only real solution of which is <m>x = y = a</m>, whence, also, <m>z = a</m>.
+            </p>
+
+            <!-- page 136 (PDF 156) -->
+            <p>
+                It appears from <xref ref="ch3-eq-59-4"/> that, <m>x</m> and <m>y</m> being essentially positive in this problem,
+                there is a lower limit to the surface of the parallelepiped.
+                And the above investigation shews that this limit is not attained unless the figure be a cube.
+            </p>
+        </example>
+
+        <p>
+            As in <xref ref="ch3-art-52" text="custom">Art. 52</xref>, the solutions of various problems can be deduced
+            from known algebraical identities, such as
+            <md>
+                <!-- Original: Art. 59 (5); each identity runs onto a second line on the page -->
+                <mrow xml:id="ch3-eq-59-5" number="yes">\begin{aligned} x^2 + y^2 + z^2 = \tfrac{1}{3}\{(x + y + z)^2 + (y - z)^2 + (z - x)^2 \amp \\ {} + (x - y)^2\}\amp, \end{aligned}</mrow>
+                <!-- Original: Art. 59 (6) -->
+                <mrow xml:id="ch3-eq-59-6" number="yes">\begin{aligned} yz + zx + xy = x^2 + y^2 + z^2 - \tfrac{1}{2}\{(y - z)^2 + (z - x)^2 \amp \\ {} + (x - y)^2\}\amp. \end{aligned}</mrow>
+            </md>
+            Thus:
+        </p>
+
+        <p>
+            If a straight line be divided into three segments, the sum of the squares on these is least
+            when the segments are equal;
+        </p>
+
+        <p>
+            The surface of a parallelepiped inscribed in a given sphere (<m>x^2 + y^2 + z^2 = a^2</m>)
+            is greatest when the figure is a cube.
+        </p>
+    </section>
+
+    <!-- Original: Art. 60 -->
+    <section xml:id="ch3-art-60">
+        <title>Total Variation of a Function of several Variables</title>
+
+        <p>
+            Let
+            <md>
+                <!-- Original: Art. 60 (1) -->
+                <mrow xml:id="ch3-eq-60-1" number="yes">u = \phi(x, y),</mrow>
+            </md>
+            be a continuous function of <m>x</m> and <m>y</m>, and further let us suppose that the partial derivatives
+            <md>
+                <!-- Original: Art. 60 (2) -->
+                <mrow xml:id="ch3-eq-60-2" number="yes">\frac{\partial u}{\partial x}, \quad \frac{\partial u}{\partial y},</mrow>
+            </md>
+            are also continuous functions of <m>x</m> and <m>y</m>.
+        </p>
+
+        <p>
+            Let <m>\delta u</m> be the increment of <m>u</m> due to increments <m>\delta x</m> and <m>\delta y</m>
+            of the independent variables; <em>i.e.</em>
+            <md>
+                <!-- Original: Art. 60 (3) -->
+                <mrow xml:id="ch3-eq-60-3" number="yes">\delta u = \phi(x + \delta x, y + \delta y) - \phi(x, y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the geometrical representation (Art. 45),<!-- XREF: ch2, Art. 45 --> <m>\delta u</m> is the difference of altitude
+            of the two points of a surface which correspond to two points (<m>x</m>, <m>y</m>) and
+            (<m>x + \delta x</m>, <m>y + \delta y</m>) of the horizontal plane <m>xy</m>.
+        </p>
+
+        <p>
+            Now if <m>x</m> alone were varied, the corresponding increment of <m>u</m> would by
+            <xref ref="ch3-eq-56-10" text="custom">Art. 56 (10)</xref>, be of the form
+            <md>
+                <!-- Original: Art. 60 (4) -->
+                <mrow xml:id="ch3-eq-60-4" number="yes">P\delta x,</mrow>
+            </md>
+            where <m>P</m> is a certain function of <m>x</m>, <m>y</m>, and <m>\delta x</m>.
+            And it appears from the same Art., and from the meaning of a partial
+            <!-- page 137 (PDF 157) -->
+            derivative, that the limiting value of <m>P</m> when <m>\delta x</m> is indefinitely diminished is
+            <md>
+                <!-- Original: Art. 60 (5) -->
+                <mrow xml:id="ch3-eq-60-5" number="yes">P_0 = \frac{\partial u}{\partial x}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Similarly, if <m>y</m> alone were varied, the increment of <m>u</m> would be
+            <md>
+                <!-- Original: Art. 60 (6) -->
+                <mrow xml:id="ch3-eq-60-6" number="yes">Q\delta y,</mrow>
+            </md>
+            where the limiting value of <m>Q</m>, when <m>\delta y</m> is indefinitely diminished, is
+            <md>
+                <!-- Original: Art. 60 (7) -->
+                <mrow xml:id="ch3-eq-60-7" number="yes">Q_0 = \frac{\partial u}{\partial y}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let us now suppose that the actual variation from <m>x</m>, <m>y</m> to <m>x + \delta x</m>, <m>y + \delta y</m>
+            is made in two successive steps, in the first of which <m>x</m> alone, and in the second of which <m>y</m> alone is varied.
+            The total increment of <m>u</m> will then be
+            <md>
+                <!-- Original: Art. 60 (6), as printed: the number (6) is used a second time, followed by the footnote mark "*" -->
+                <mrow xml:id="ch3-eq-60-6b" number="yes">\delta u = P\delta x + Q'\delta y,</mrow>
+            </md>
+            <!-- Original: footnote *, its mark printed after the equation number "(6)*"; PreTeXt allows no fn inside display mathematics, and an fn holds no display, so the footnote's formulas are set inline. --><fn xml:id="ch3-fn-4">If we write <m>\dfrac{\partial u}{\partial x} = \phi_x(x, y)</m>, <m>\dfrac{\partial u}{\partial y} = \phi_y(x, y)</m>, we have <m>P = \dfrac{\phi(x + \delta x, y) - \phi(x, y)}{\delta x} = \phi_x(x + \theta_1\delta x, y)</m>, <m>Q' = \dfrac{\phi(x + \delta x, y + \delta y) - \phi(x + \delta x, y)}{\delta y} = \phi_y(x + \delta x, y + \theta_2\delta y)</m>, where <m>\theta_1</m>, <m>\theta_2</m> lie between 0 and 1.</fn>
+            where <m>Q'</m> differs from <m>Q</m> owing to the fact that the starting point of the second variation is now
+            (<m>x + \delta x</m>, <m>y</m>) instead of (<m>x</m>, <m>y</m>).
+        </p>
+
+        <p>
+            To find the form which <xref ref="ch3-eq-60-6b" text="custom">(6)</xref> assumes when <m>\delta x</m> and <m>\delta y</m>
+            tend simultaneously to the value 0, preserving any assigned ratio to one another, we put
+            <md>
+                <!-- Original: Art. 60 (7), as printed: the number (7) is used a second time -->
+                <mrow xml:id="ch3-eq-60-7b" number="yes">\delta x = \alpha\delta t, \quad \delta y = \beta\delta t,</mrow>
+            </md>
+            when <m>\alpha</m>, <m>\beta</m> are finite, and <m>\delta t</m> is made ultimately to vanish.
+            We have, then
+            <md>
+                <!-- Original: Art. 60 (8) -->
+                <mrow xml:id="ch3-eq-60-8" number="yes">\frac{\delta u}{\delta t} = P\alpha + Q'\beta.</mrow>
+            </md>
+            In virtue of the assumed continuity of the derivatives <xref ref="ch3-eq-60-2"/>,
+            the limiting value of the right-hand side, when <m>\delta t = 0</m>, is
+            <md>
+                <!-- Original: Art. 60 (9) -->
+                <mrow xml:id="ch3-eq-60-9" number="yes">P_0\alpha + Q_0\beta \quad\text{or}\quad \frac{\partial u}{\partial x}\alpha + \frac{\partial u}{\partial y}\beta.</mrow>
+            </md>
+            Hence, the smaller <m>\delta x</m>, <m>\delta y</m> are taken, provided they have some
+            <!-- page 138 (PDF 158) -->
+            definite ratio to one another, the more nearly does it become true that
+            <md>
+                <!-- Original: Art. 60 (10) -->
+                <mrow xml:id="ch3-eq-60-10" number="yes">\delta u = \frac{\partial u}{\partial x}\delta x + \frac{\partial u}{\partial y}\delta y,</mrow>
+            </md>
+            in the sense that the <em>ratio</em> of the two sides is ultimately one of equality.
+            This result is often expressed in the form
+            <md>
+                <!-- Original: Art. 60 (11) -->
+                <mrow xml:id="ch3-eq-60-11" number="yes">du = \frac{\partial u}{\partial x}dx + \frac{\partial u}{\partial y}dy.</mrow>
+            </md>
+            The symbols <m>dx</m>, <m>dy</m>, <m>du</m> are then called <sq>differentials,</sq>
+            and <m>du</m> is called the <sq>total differential</sq> of <m>u</m>.
+        </p>
+
+        <p>
+            The equation <xref ref="ch3-eq-60-10"/> shews that in the neighbourhood of a maximum or minimum,
+            the variation of <m>u</m> is of the second order of small quantities, since we then have
+            <md>
+                <!-- Original: Art. 60 (12) -->
+                <mrow xml:id="ch3-eq-60-12" number="yes">\frac{\partial u}{\partial x} = 0, \quad \frac{\partial u}{\partial y} = 0,</mrow>
+            </md>
+            by <xref ref="ch3-art-59" text="custom">Art. 59</xref>.
+            Thus, at a point of maximum or minimum altitude on a surface the tangent plane is in general horizontal.
+            As already indicated, the converse is not necessarily true.
+            See <xref ref="ch3-art-51" text="custom">Art. 51</xref>.
+        </p>
+
+        <p>
+            The preceding theorem can be readily extended to the case of any number of independent variables
+            <m>x, y, z, \ldots</m>.
+            We have
+            <md>
+                <!-- Original: Art. 60 (13) -->
+                <mrow xml:id="ch3-eq-60-13" number="yes">\delta u = \frac{\partial u}{\partial x}\delta x + \frac{\partial u}{\partial y}\delta y + \frac{\partial u}{\partial z}\delta z + \ldots,</mrow>
+            </md>
+            ultimately.
+        </p>
+    </section>
+
+    <!-- Original: Art. 61 -->
+    <section xml:id="ch3-art-61">
+        <title>Application to Small Corrections</title>
+
+        <p>
+            The theorem of the preceding Art. can be applied after the manner of <xref ref="ch3-art-58" text="custom">Art. 58</xref>
+            to the calculation of small corrections.
+        </p>
+
+        <!-- Original: Art. 61, Ex. 1 -->
+        <example xml:id="ch3-art-61-ex-1">
+            <p>
+                In the case of <xref ref="ch3-art-58-ex-2" text="custom">Art. 58, Ex. 2</xref>, the total error in <m>c</m>,
+                due to errors <m>\delta a</m>, <m>\delta b</m>, <m>\delta C</m> in the observed values of the two sides
+                and the included angle, is to be found from
+                <md>
+                    <!-- Original: Art. 61 (1) -->
+                    <mrow xml:id="ch3-eq-61-1" number="yes">\delta(c^2) = \frac{\partial(c^2)}{\partial a}\delta a + \frac{\partial(c^2)}{\partial b}\delta b + \frac{\partial(c^2)}{\partial C}\delta C,</mrow>
+                </md>
+                which gives
+                <md>
+                    <mrow>c\,\delta c = (a - b\cos C)\,\delta a + (b - a\cos C)\,\delta b + ab\sin C\,\delta C,</mrow>
+                    <intertext>or</intertext>
+                    <!-- Original: Art. 61 (2) -->
+                    <mrow xml:id="ch3-eq-61-2" number="yes">\delta c = \cos B\,\delta a + \cos A\,\delta b + a\sin B\,\delta C.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 139 (PDF 159) -->
+        <!-- Original: Art. 61, Ex. 2 -->
+        <example xml:id="ch3-art-61-ex-2">
+            <p>
+                If <m>\Delta</m> be the area of a triangle, as determined from a measurement of two sides <m>a</m>, <m>b</m>,
+                and the included angle <m>C</m>, we have
+                <md>
+                    <!-- Original: Art. 61 (3) -->
+                    <mrow xml:id="ch3-eq-61-3" number="yes">\Delta = \tfrac{1}{2}ab\sin C,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 61 (4) -->
+                    <mrow xml:id="ch3-eq-61-4" number="yes">\log\Delta = \log\tfrac{1}{2} + \log a + \log b + \log\sin C.</mrow>
+                </md>
+                Hence, differentiating,
+                <md>
+                    <!-- Original: Art. 61 (5) -->
+                    <mrow xml:id="ch3-eq-61-5" number="yes">\frac{\delta\Delta}{\Delta} = \frac{\delta a}{a} + \frac{\delta b}{b} + \cot C\,\delta C.</mrow>
+                </md>
+            </p>
+
+            <p>
+                This gives the <sq>proportional error,</sq> <em>i.e.</em> the ratio of the error (<m>\delta\Delta</m>)
+                to the whole quantity (<m>\Delta</m>) whose value is sought.
+            </p>
+        </example>
+
+        <p>
+            An important point brought out by the investigation of <xref ref="ch3-art-60" text="custom">Art. 60</xref>
+            is that the small variations of a quantity due to independent causes are <em>superposed</em>.
+            This follows from the linearity of the expression for <m>\delta u</m> in terms of
+            <m>\delta x, \delta y, \delta z, \ldots</m>.
+        </p>
+
+        <p>
+            Thus, in determining the weight of a body by the balance, the corrections for the buoyancy of the air,
+            and for the inequality of the arms of the balance, may be calculated separately,
+            and the (algebraic) sum of the results taken.
+            The error involved in this process will be of the second order.
+        </p>
+    </section>
+
+    <!-- Original: Art. 62 -->
+    <section xml:id="ch3-art-62">
+        <title>Differentiation of a Function of Functions, and of Implicit Functions</title>
+
+        <p>
+            Another important application of the formula <xref ref="ch3-eq-60-11" text="custom">(11) of Art. 60</xref>
+            is to the differentiation of a function of functions, and of implicit functions.
+        </p>
+
+        <p>
+            1<degree/>. Thus if
+            <md>
+                <!-- Original: Art. 62 (1) -->
+                <mrow xml:id="ch3-eq-62-1" number="yes">u = \phi(x, y),</mrow>
+            </md>
+            where <m>x</m>, <m>y</m> are given functions of a variable <m>t</m>, we have, ultimately,
+            <md>
+                <!-- Original: Art. 62 (2) -->
+                <mrow xml:id="ch3-eq-62-2" number="yes">\frac{\delta u}{\delta t} = \frac{\partial\phi}{\partial x}\frac{\delta x}{\delta t} + \frac{\partial\phi}{\partial y}\frac{\delta y}{\delta t},</mrow>
+                <intertext>or</intertext>
+                <!-- Original: Art. 62 (3) -->
+                <mrow xml:id="ch3-eq-62-3" number="yes">\frac{du}{dt} = \frac{\partial\phi}{\partial x}\frac{dx}{dt} + \frac{\partial\phi}{\partial y}\frac{dy}{dt}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This may be applied to reproduce various results obtained in <xref ref="ch2" text="custom">Chap. II.</xref>
+            To conform to previous notation we may write
+            <md>
+                <mrow>y = \phi(u, v),</mrow>
+            </md>
+            <!-- page 140 (PDF 160) -->
+            where <m>u</m>, <m>v</m> are given functions of <m>x</m>; the formula <xref ref="ch3-eq-62-3"/> then takes the shape
+            <md>
+                <!-- Original: Art. 62 (4) -->
+                <mrow xml:id="ch3-eq-62-4" number="yes">\frac{dy}{dx} = \frac{\partial\phi}{\partial u}\frac{du}{dx} + \frac{\partial\phi}{\partial v}\frac{dv}{dx}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus, if
+            <md>
+                <!-- Original: Art. 62 (5) -->
+                <mrow xml:id="ch3-eq-62-5" number="yes">\phi(u, v) = uv,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\partial\phi/\partial u = v, \quad \partial\phi/\partial v = u,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 62 (6) -->
+                <mrow xml:id="ch3-eq-62-6" number="yes">\frac{d(uv)}{dx} = v\frac{du}{dx} + u\frac{dv}{dx},</mrow>
+            </md>
+            in agreement with Art. 37.<!-- XREF: ch2, Art. 37 -->
+        </p>
+
+        <p>
+            Again, if
+            <md>
+                <!-- Original: Art. 62 (7) -->
+                <mrow xml:id="ch3-eq-62-7" number="yes">\phi(u, v) = u^v,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\partial\phi/\partial u = vu^{v-1}, \quad \partial\phi/\partial v = u^v \cdot \log u,</mrow>
+            </md>
+            by Art. 35.<!-- XREF: ch2, Art. 35 -->
+            Hence
+            <md>
+                <!-- Original: Art. 62 (8) -->
+                <mrow xml:id="ch3-eq-62-8" number="yes">\frac{d}{dx}(u^v) = vu^{v-1}\frac{du}{dx} + u^v\log u\frac{dv}{dx}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            2<degree/>. Again, if <m>y</m> be an implicit function of <m>x</m>, defined by the equation
+            <md>
+                <!-- Original: Art. 62 (9) -->
+                <mrow xml:id="ch3-eq-62-9" number="yes">\phi(x, y) = 0,</mrow>
+            </md>
+            then differentiating this equation with respect to <m>x</m>, we have
+            <md>
+                <mrow>\frac{\partial\phi}{\partial x}\frac{dx}{dx} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0,</mrow>
+                <intertext>or</intertext>
+                <!-- Original: Art. 62 (10) -->
+                <mrow xml:id="ch3-eq-62-10" number="yes">\frac{\partial\phi}{\partial x} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0.</mrow>
+            </md>
+            This is an extension of a result given in Art. 46.<!-- XREF: ch2, Art. 46 -->
+        </p>
+    </section>
+
+    <!-- Original: Examples XVII -->
+    <exercises xml:id="ch3-examples-17">
+        <title>Examples. XVII</title>
+
+        <!-- Original: Examples XVII, 1 -->
+        <exercise xml:id="ch3-examples-17-1">
+            <statement>
+                <p>
+                    Prove that in a table of logarithmic tangents to base 10 the difference for one minute
+                    in the neighbourhood of <m>60^\circ</m> will be <m>.00029</m>, approximately.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 2 -->
+        <exercise xml:id="ch3-examples-17-2">
+            <statement>
+                <p>
+                    <!-- alpha and a: the angle is the alpha, the distance the hooked italic a, both printed side by side in "If a = 100 feet, α = 30°" (zoom p160-alpha). -->
+                    The height <m>h</m> of a tower is deduced from an observation of the angular elevation (<m>\alpha</m>)
+                    at a distance <m>a</m> from the foot; prove that the error due to an error <m>\delta\alpha</m>
+                    in the observed elevation is
+                    <md>
+                        <mrow>\delta h = a\sec^2\alpha\,\delta\alpha.</mrow>
+                    </md>
+                </p>
+                <p>
+                    If <m>a = 100</m> feet, <m>\alpha = 30^\circ</m>, and the error in the angle be <m>1'</m>,
+                    prove that <m>\delta h = .47</m> inch.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 141 (PDF 161) -->
+        <!-- Original: Examples XVII, 3 -->
+        <exercise xml:id="ch3-examples-17-3">
+            <statement>
+                <p>
+                    In a tangent galvanometer the tangent of the deflection of the needle is proportional to the current;
+                    prove that the proportional error in the inferred value of the current, due to a given error of reading,
+                    is least when the deflection is <m>45^\circ</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 4 -->
+        <exercise xml:id="ch3-examples-17-4">
+            <statement>
+                <p>
+                    The distances (<m>x</m>, <m>x'</m>) of a point on the axis of a lens, and of its image, from the lens,
+                    are connected by the relation
+                    <md>
+                        <mrow>\frac{1}{x} + \frac{1}{x'} = \frac{1}{f};</mrow>
+                    </md>
+                    prove that the longitudinal magnification of a small object is <m>(x'/x)^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 5 -->
+        <exercise xml:id="ch3-examples-17-5">
+            <statement>
+                <p>
+                    Verify the theorem of <xref ref="ch3-art-56" text="custom">Art. 56</xref> in the case of
+                    <md>
+                        <mrow>\phi(x) = x^3.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 6 -->
+        <exercise xml:id="ch3-examples-17-6">
+            <statement>
+                <p>
+                    Prove that if <m>\phi(x)</m> be continuous and differentiable, except for <m>x = x_1</m>,
+                    when it becomes infinite, then <m>\phi'(x_1)</m> is also infinite.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 7 -->
+        <exercise xml:id="ch3-examples-17-7">
+            <statement>
+                <p>
+                    The error in the area (<m>S</m>) of an ellipse due to small errors in the lengths of the semi axes
+                    <m>a</m>, <m>b</m> is given by
+                    <md>
+                        <mrow>\frac{\delta S}{S} = \frac{\delta a}{a} + \frac{\delta b}{b}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 8 -->
+        <exercise xml:id="ch3-examples-17-8">
+            <statement>
+                <p>
+                    If the three sides <m>a</m>, <m>b</m>, <m>c</m> of a triangle are measured, the error in the angle <m>A</m>,
+                    due to given small errors in the sides, is
+                    <md>
+                        <mrow>\delta A = \frac{\sin A}{\sin B\sin C}\frac{\delta a}{a} - \cot C\frac{\delta b}{b} - \cot B\frac{\delta c}{c}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 9 -->
+        <exercise xml:id="ch3-examples-17-9">
+            <statement>
+                <p>
+                    If the area (<m>\Delta</m>) of a triangle be computed from measurements of one side (<m>a</m>)
+                    and the adjacent angles (<m>B</m>, <m>C</m>), shew that the proportional error in the area,
+                    due to small errors in the measurements, is given by
+                    <md>
+                        <mrow>\frac{\delta\Delta}{\Delta} = 2\frac{\delta a}{a} + \frac{c}{a}\frac{\delta B}{\sin B} + \frac{b}{a}\frac{\delta C}{\sin C}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Also, verify this result geometrically.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 10 -->
+        <exercise xml:id="ch3-examples-17-10">
+            <statement>
+                <p>
+                    If a triangle <m>ABC</m> be slightly varied, but so as to remain inscribed in the same circle, prove that
+                    <md>
+                        <mrow>\frac{\delta a}{\cos A} + \frac{\delta b}{\cos B} + \frac{\delta c}{\cos C} = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 142 (PDF 162) -->
+        <!-- Original: Examples XVII, 11 -->
+        <exercise xml:id="ch3-examples-17-11">
+            <statement>
+                <p>
+                    If the density (<m>s</m>) of a body be inferred from its weights (<m>W</m>, <m>W'</m>) in air and in water respectively,
+                    the proportional error due to errors <m>\delta W</m>, <m>\delta W'</m> in these weighings is
+                    <md>
+                        <mrow>\frac{\delta s}{s} = -\frac{W'}{W - W'} \cdot \frac{\delta W}{W} + \frac{\delta W'}{W - W'}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 12 -->
+        <exercise xml:id="ch3-examples-17-12">
+            <statement>
+                <p>
+                    A crank <m>OP</m> revolves about <m>O</m> with angular velocity <m>\omega</m>,
+                    and a connecting rod <m>PQ</m> is hinged to it at <m>P</m>, whilst <m>Q</m> is constrained to move
+                    in a fixed groove <m>OX</m>.
+                    Prove that the velocity of <m>Q</m> is <m>\omega \cdot OR</m>, where <m>R</m> is the point in which the line <m>QP</m>
+                    (produced if necessary) meets a perpendicular to <m>OX</m> drawn through <m>O</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 13 -->
+        <exercise xml:id="ch3-examples-17-13">
+            <statement>
+                <p>
+                    An open rectangular tank is to contain a given volume of water, find what must be its proportions
+                    in order that the cost of lining it with lead may be a minimum.
+                    [The length and breadth must each be double the depth.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 14; the page prints the number "14" with no full stop -->
+        <exercise xml:id="ch3-examples-17-14">
+            <statement>
+                <p>
+                    Given the sum of three concurrent edges of a rectangular parallelepiped,
+                    find its form in order that the surface may be a maximum.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 15 -->
+        <exercise xml:id="ch3-examples-17-15">
+            <statement>
+                <p>
+                    Prove that the parallelepiped of greatest volume which can be inscribed in a given sphere is a cube.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 16 -->
+        <exercise xml:id="ch3-examples-17-16">
+            <statement>
+                <p>
+                    Prove that the rectangular parallelepiped of greatest volume for a given surface is a cube.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 17 -->
+        <exercise xml:id="ch3-examples-17-17">
+            <statement>
+                <p>
+                    If a triangle of maximum area be inscribed in any closed oval curve the tangents at the vertices
+                    are respectively parallel to the opposite sides.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 18 -->
+        <exercise xml:id="ch3-examples-17-18">
+            <statement>
+                <p>
+                    If a triangle of minimum area be circumscribed to a closed oval curve,
+                    the sides are bisected at the points of contact.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 19 -->
+        <exercise xml:id="ch3-examples-17-19">
+            <statement>
+                <p>
+                    The triangle of maximum area inscribed in a given circle is equilateral;
+                    and the triangle of minimum area circumscribed to the circle is also equilateral.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 20 -->
+        <exercise xml:id="ch3-examples-17-20">
+            <statement>
+                <p>
+                    A polygon of maximum area, and of a given number (<m>n</m>) of sides, inscribed in a given circle is regular;
+                    and a polygon of minimum area, of <m>n</m> sides, circumscribed to the circle is also regular.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 143 (PDF 163) -->
+        <!-- Original: Examples XVII, 21 -->
+        <exercise xml:id="ch3-examples-17-21">
+            <statement>
+                <p>
+                    Assuming that the rectangle of greatest area for a given perimeter is a square,
+                    explain how it follows immediately that the rectangle of least perimeter for a given area is a square.
+                </p>
+                <p>
+                    What inferences can be drawn in like manner from the results of Examples
+                    <xref ref="ch3-examples-17-14" text="custom">14</xref> and <xref ref="ch3-examples-17-16" text="custom">16</xref>, above?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 22 -->
+        <exercise xml:id="ch3-examples-17-22">
+            <statement>
+                <p>
+                    The polygon of <m>n</m> sides, which has maximum area for a given perimeter,
+                    or minimum perimeter for a given area, is regular.
+                    (Assume the result of <xref ref="ch3-examples-14-23" text="custom">Example 23, p. 119</xref>.)
+                </p>
+                <p>
+                    Hence shew that the figure of maximum area for a given perimeter,
+                    or of minimum perimeter for a given area, is a circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVII, 23 -->
+        <exercise xml:id="ch3-examples-17-23">
+            <statement>
+                <p>
+                    By the regulations of the parcel post, a parcel must not exceed six feet in length and girth combined;
+                    prove that the most voluminous parcel which can be sent is a cylinder 2 feet long and 4 feet in girth,
+                    and that its volume is <m>2.546</m> cubic feet.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>

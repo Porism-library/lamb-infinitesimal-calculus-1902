@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 127
+    where: "Art. 50, 'altogether positive or altogether negative*', at the footnote mark"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the page prints 'negative*' with no full stop before 'Now if'. The supplied full stop was removed and a sic comment added, since the misprint stays as printed."
+summary: "There was one finding: a full stop the transcription had added after the footnote mark on p. 107 (PDF 127). The scan confirms the page prints none, so it was removed and a sic comment added. The reviewer found nothing else."
