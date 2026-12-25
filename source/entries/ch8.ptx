@@ -1,8 +1,3227 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: VIII. Physical applications -->
+<!-- Original: VIII. Physical applications (printed heading "CHAPTER VIII." over "PHYSICAL APPLICATIONS.") -->
+<!-- Decimal points printed raised (centred), as in ·4244, are written as ordinary full stops. -->
+<!-- The worked examples ("Ex. 1.") and the exercise sets are set in smaller type in the original; the size is not marked. -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Physical applications</title>
-    <p>
-        Not yet transcribed (printed pages 288-331).
-    </p>
+    <title>Physical Applications</title>
+
+    <!-- page 288 (PDF 308) -->
+
+    <!-- Original: Art. 115 -->
+    <section xml:id="ch8-art-115">
+        <title>Mean Density</title>
+
+        <p>
+            Many interesting applications of the process of integration
+            present themselves in physical problems. They consist, often,
+            in the calculation of the mean values (Art. 113<!-- XREF: ch7, Art. 113 -->) of various
+            physical quantities.
+        </p>
+
+        <p>
+            The <sq>mean density</sq> of any continuous distribution of
+            matter is defined as the ratio of the total mass to the total
+            volume which it occupies. Hence, if we have masses
+            <m>m_1</m>, <m>m_2</m>, <m>\ldots</m>, <m>m_n</m>, distributed over volumes <m>v_1</m>, <m>v_2</m>, <m>\ldots</m> <m>v_n</m>,
+            respectively, their mean densities <m>\rho_1</m>, <m>\rho_2</m>, <m>\ldots</m> <m>\rho_n</m> are given by
+            <md>
+                <mrow>\rho_1 = m_1/v_1, \quad \rho_2 = m_2/v_2, \quad \ldots \quad \rho_n = m_n/v_n,</mrow>
+            </md>
+            and the mean density of the whole is
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-115-1" number="yes">\bar{\rho} = \frac{m_1 + m_2 + \ldots + m_n}{v_1 + v_2 + \ldots + v_n} = \frac{\rho_1 v_1 + \rho_2 v_2 + \ldots + \rho_n v_n}{v_1 + v_2 + \ldots + v_n}.</mrow>
+            </md>
+            If the volumes <m>v_1</m>, <m>v_2</m>, <m>\ldots</m> <m>v_n</m> be all equal, this becomes
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-115-2" number="yes">\bar{\rho} = \frac{1}{n} (\rho_1 + \rho_2 + \ldots + \rho_n),</mrow>
+            </md>
+            or, the mean density of the whole is the arithmetic mean of
+            the mean densities of the several parts.
+        </p>
+
+        <p>
+            A continuous distribution of matter is specified completely
+            when the <sq>density at a point</sq> is given as a function of
+            <!-- page 289 (PDF 309) -->
+            the coordinates <m>(x, y, z)</m>. Denoting this density by <m>\rho</m>, and
+            an element of volume containing the point <m>(x, y, z)</m> by <m>\delta V</m>,
+            the mass of the body is the limit of the sum
+            <md>
+                <mrow>\Sigma (\rho \delta V),</mrow>
+            </md>
+            and the mean density is given by
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-115-3" number="yes">\bar{\rho} = \lim \frac{\Sigma (\rho \delta V)}{\Sigma (\delta V)} = \frac{\iiint \rho \, dx \, dy \, dz}{\iiint dx \, dy \, dz}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The above definitions relate to the case of <sq>volume-density.</sq>
+            If a finite mass be supposed concentrated in a
+            surface, or in a line, we are led to the conceptions of <sq>surface-density</sq>
+            and <sq>line-density,</sq> which may be defined in a similar
+            manner.
+        </p>
+
+        <p>
+            Thus if <m>\sigma</m> be the surface-density of a plane film of
+            matter, and <m>\delta A</m> an element of area, the mean surface-density
+            is
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch8-eq-115-4" number="yes">\bar{\sigma} = \lim \frac{\Sigma (\sigma \delta A)}{\Sigma (\delta A)} = \frac{\iint \sigma \, dx \, dy}{\iint dx \, dy}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            And if <m>\mu</m> be the line-density of a linear distribution of
+            mass, and <m>\delta s</m> an element of the line, the mean line-density is
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-115-5" number="yes">\bar{\mu} = \lim \frac{\Sigma (\mu \delta s)}{\Sigma (\delta s)} = \frac{\int \mu \, ds}{\int ds}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-115-1">
+            <p>
+                To find the mean density of a semicircular lamina,
+                whose density varies as the distance from the bounding diameter.
+            </p>
+
+            <p>
+                Taking the centre as origin, and the medial line as axis of <m>x</m>,
+                we have
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-115-6" number="yes">\bar{\sigma} = \frac{\displaystyle\int_0^a \sigma y \, dx}{\displaystyle\int_0^a y \, dx},</mrow>
+                </md>
+                where <m>a</m> is the radius, and <m>y = \sqrt{(a^2 - x^2)}</m>. Putting <m>\sigma = kx</m>, the
+                numerator becomes
+                <md>
+                    <mrow>k \int_0^a x \sqrt{(a^2 - x^2)} \, dx = k a^3 \int_0^{\frac{1}{2}\pi} \sin \theta \cos^2 \theta \, d\theta = \tfrac{1}{3} k a^3,</mrow>
+                </md>
+                <!-- page 290 (PDF 310) -->
+                and the denominator is of course <m>= \tfrac{1}{4} \pi a^2</m>. Hence
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-115-7" number="yes">\bar{\sigma} = \frac{4}{3\pi} \times ka = .4244 \times \text{maximum density}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-115-2">
+            <p>
+                If the density of a sphere be a function of the
+                distance <m>r</m> from the centre, taking as the element of volume
+                <md>
+                    <mrow>\delta V = \delta \left(\tfrac{4}{3} \pi r^3\right) = 4 \pi r^2 \delta r,</mrow>
+                </md>
+                we have, if <m>a</m> be the external radius,
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-115-8" number="yes">\bar{\rho} = \frac{4\pi \displaystyle\int_0^a \rho r^2 \, dr}{\tfrac{4}{3} \pi a^3} = \frac{3 \displaystyle\int_0^a \rho r^2 \, dr}{a^3}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Thus, if <m>\rho \propto r^n</m>, we find that the mean density is <m>3/(n + 3)</m> of
+                the density at the surface.
+            </p>
+
+            <p>
+                Again, assuming that in the Earth
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch8-eq-115-9" number="yes">\rho = \rho_0 \left(1 - k \frac{r^2}{a^2}\right),</mrow>
+                </md>
+                we find
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch8-eq-115-10" number="yes">\bar{\rho} = \rho_0 \left(1 - \tfrac{3}{5} k\right) = \tfrac{1}{5} (2\rho_0 + 3\rho_1),</mrow>
+                </md>
+                where <m>\rho_1</m> is the density at the surface <m>(r = a)</m>. If the above law
+                of density be really applicable (as it appears to be, approximately,)
+                to the case of the Earth, then since <m>\bar{\rho} = 2\rho_1</m>, roughly, we infer that
+                <m>\rho_0 = \tfrac{7}{2} \rho_1</m>, or the density at the centre is <m>3\tfrac{1}{2}</m> times the density at
+                the surface.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples. XXXVI -->
+    <exercises xml:id="ch8-examples-36">
+        <title>Examples. XXXVI</title>
+
+        <!-- Original: 1 -->
+        <exercise xml:id="ch8-examples-36-1">
+            <statement>
+                <p>
+                    If the line-density of a rod vary as the square of the
+                    distance from one end, the mean density is equal to the actual
+                    density at a distance of <m>1/\sqrt{3}</m> of the length from that end.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 2 -->
+        <exercise xml:id="ch8-examples-36-2">
+            <statement>
+                <p>
+                    The mean thickness of a circular plate, whose thickness
+                    varies as the <m>n</m>th power of the distance from the centre, is equal
+                    to <m>2/(n + 2)</m> of the thickness at the edge.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 3 -->
+        <exercise xml:id="ch8-examples-36-3">
+            <statement>
+                <p>
+                    If, in a spherical mass whose density <m>\rho</m> is a function of the
+                    distance <m>(r)</m> from the centre, <m>D</m> denote the mean density of the
+                    matter included within a concentric sphere of radius <m>r</m>, then
+                    <md>
+                        <mrow>\rho = D + \tfrac{1}{3} r \frac{dD}{dr}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 291 (PDF 311) -->
+
+        <!-- Original: 4 -->
+        <exercise xml:id="ch8-examples-36-4">
+            <statement>
+                <p>
+                    If the density of a solid hemisphere of radius <m>a</m> vary as
+                    the distance from the base, the mean density is equal to the
+                    density at a distance <m>\tfrac{3}{8} a</m> from the base.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 5 -->
+        <exercise xml:id="ch8-examples-36-5">
+            <statement>
+                <p>
+                    <!-- A small speck stands before "A" on the page; not transcribed. -->
+                    A disk has the form of a very flat oblate ellipsoid of
+                    revolution, prove that its mean thickness is two-thirds of the
+                    thickness at the centre.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 6 -->
+        <exercise xml:id="ch8-examples-36-6">
+            <statement>
+                <p>
+                    A rod has the form of a very elongate prolate ellipsoid of
+                    revolution, prove that its mean sectional area is two-thirds that
+                    at the centre.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 7 -->
+        <exercise xml:id="ch8-examples-36-7">
+            <statement>
+                <p>
+                    If the density at a distance <m>r</m> from the centre of the
+                    Earth be given by the formula
+                    <md>
+                        <mrow>\rho = \rho_0 \frac{\sin kr}{kr},</mrow>
+                    </md>
+                    where <m>k</m> is a constant, prove that the mean density is
+                    <md>
+                        <mrow>3\rho_0 \frac{\sin ka - ka \cos ka}{k^3 a^3},</mrow>
+                    </md>
+                    <m>a</m> denoting the Earth's radius.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 116 -->
+    <section xml:id="ch8-art-116">
+        <title>Centre of Mass</title>
+
+        <p>
+            The <sq>centre of inertia,</sq> or <sq>centre of mass,</sq> of any system
+            of particles is a geometrical point whose position may be
+            defined in various ways<!-- Original: footnote * --><fn xml:id="ch8-fn-291">The simplest and best being the vector definition proposed by Grassmann, <pubtitle>Ausdehnungslehre</pubtitle> (1844).</fn>.
+            For our present purpose it is
+            sufficient to recall that the coordinates of the centre of mass
+            of a system of particles <m>m_1</m>, <m>m_2</m>, <m>\ldots</m> <m>m_n</m>, situate at the points
+            <m>(x_1, y_1, z_1)</m>, <m>(x_2, y_2, z_2)</m>, <m>\ldots\ldots</m> <m>(x_n, y_n, z_n)</m>, are given by
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-116-1" number="yes">\bar{x} = \frac{\Sigma (mx)}{\Sigma (m)}, \quad \bar{y} = \frac{\Sigma (my)}{\Sigma (m)}, \quad \bar{z} = \frac{\Sigma (mz)}{\Sigma (m)},</mrow>
+            </md>
+            whether the axes be rectangular or oblique. The summations
+            <m>\Sigma</m> are supposed to include every particle of the system; for
+            example <m>\Sigma (mx)</m> stands for <m>m_1 x_1 + m_2 x_2 + \ldots + m_n x_n</m>.
+        </p>
+
+        <!-- page 292 (PDF 312) -->
+        <p>
+            If the origin be at the centre of mass we have
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-116-2" number="yes">\Sigma (mx) = 0, \quad \Sigma (my) = 0, \quad \Sigma (mz) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the masses <m>m_1</m>, <m>m_2</m>, <m>\ldots</m> <m>m_n</m> be all equal, the formulæ
+            <xref ref="ch8-eq-116-1"/> reduce to
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-116-3" number="yes">\bar{x} = \frac{1}{n} \Sigma (x), \quad \bar{y} = \frac{1}{n} \Sigma (y), \quad \bar{z} = \frac{1}{n} \Sigma (z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the masses <m>m_1</m>, <m>m_2</m>, <m>\ldots</m> <m>m_n</m>, though unequal, be commensurable,
+            then each may be regarded as made up by
+            superposition of a finite number of particles, all of the same
+            mass, and the formulæ <xref ref="ch8-eq-116-3"/> will then still apply. And since
+            incommensurable magnitudes may be regarded as the limits
+            of commensurable magnitudes, the formulæ <xref ref="ch8-eq-116-1"/> may in all
+            cases be interpreted as expressing that the distance of the
+            centre of mass from any plane is in a sense equal to the
+            mean distance of the whole mass from that plane.
+        </p>
+
+        <p>
+            An important principle, constantly made use of in the
+            determination of centres of mass, is that any group of
+            particles in the system may be supposed replaced by a
+            particle equal in mass to the whole group, and situate at
+            the mass-centre of the group. This is an easy deduction
+            from <xref ref="ch8-eq-116-1"/>.
+        </p>
+
+        <p>
+            In the case of a continuous distribution of matter, if we
+            denote by <m>\delta M</m> an element of mass situate about the point
+            <m>(x, y, z)</m>, the formulæ become
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch8-eq-116-4" number="yes">\bar{x} = \lim \frac{\Sigma (x \delta M)}{\Sigma (\delta M)}, \quad \bar{y} = \lim \frac{\Sigma (y \delta M)}{\Sigma (\delta M)}, \quad \bar{z} = \lim \frac{\Sigma (z \delta M)}{\Sigma (\delta M)}.</mrow>
+            </md>
+            or
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-116-5" number="yes">\bar{x} = \frac{\iiint x \rho \, dx \, dy \, dz}{\iiint \rho \, dx \, dy \, dz}, \quad \bar{y} = \frac{\iiint y \rho \, dx \, dy \, dz}{\iiint \rho \, dx \, dy \, dz}, \quad \bar{z} = \frac{\iiint z \rho \, dx \, dy \, dz}{\iiint \rho \, dx \, dy \, dz}.</mrow>
+            </md>
+            In the application to particular problems or classes of
+            problems the integrations can be greatly simplified. This
+            is illustrated in the following paragraphs.
+        </p>
+    </section>
+
+    <!-- page 293 (PDF 313) -->
+
+    <!-- Original: Art. 117 -->
+    <section xml:id="ch8-art-117">
+        <title>Line-Distributions</title>
+
+        <p>
+            If <m>\mu</m> be the line-density, and <m>\delta s</m> an element of the arc, we
+            have
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-117-1" number="yes">\bar{x} = \frac{\int x \mu \, ds}{\int \mu \, ds}, \quad \bar{y} = \frac{\int y \mu \, ds}{\int \mu \, ds}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We consider only plane curves, and take the axes of <m>x</m>, <m>y</m>
+            always in the plane, so that <m>\bar{z} = 0</m>.
+        </p>
+
+        <!-- Original: Ex. (unnumbered) -->
+        <example xml:id="ch8-ex-117">
+            <p>
+                In the case of a uniform circular arc, if the origin be
+                taken at the centre, and the axis of <m>x</m> along the medial line, we
+                have <m>\bar{y} = 0</m>, by symmetry. Also, putting <m>\mu = 1</m>, as we may do,
+                without loss of generality, we have, writing <m>x = a \cos \theta</m>, <m>\delta s = a \delta\theta</m>,
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="ch8-eq-117-2" number="yes">\bar{x} = \frac{\displaystyle\int_{-\alpha}^{\alpha} a \cos \theta \,.\, a \, d\theta}{\displaystyle\int_{-\alpha}^{\alpha} a \, d\theta} = \frac{\displaystyle\int_0^{\alpha} \cos \theta \, d\theta}{\alpha} \,.\, a = \frac{\sin \alpha}{\alpha} \,.\, a,</mrow>
+                </md>
+                if <m>2\alpha</m> denote the angle which the whole arc subtends at the centre.
+            </p>
+
+            <p>
+                As <m>\alpha</m> increases from an infinitely small value to <m>\pi</m>, <m>\bar{x}</m> decreases
+                from <m>a</m> to <m>0</m>. For the semicircle, we have <m>\alpha = \tfrac{1}{2}\pi</m>, and
+                <md>
+                    <mrow>\bar{x} = \frac{2}{\pi} a = .637a.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 118 -->
+    <section xml:id="ch8-art-118">
+        <title>Plane Areas</title>
+
+        <p>
+            If the surface-density be uniform, and if the area in
+            question possess a line of symmetry, then taking this line as
+            axis of <m>x</m>, we have, if <m>y</m> be the ordinate of the bounding line,
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-118-1" number="yes">\bar{x} = \frac{\int x \,.\, y \, dx}{\int y \, dx}, \quad \bar{y} = 0,</mrow>
+            </md>
+            the integrals being taken between the proper limits.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-118-1">
+            <p>
+                For an isosceles triangle, taking the origin at the
+                vertex, we may write <m>y = mx</m>, and therefore
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-2" number="yes">\bar{x} = \frac{\displaystyle\int_0^h x^2 \, dx}{\displaystyle\int_0^h x \, dx} = \tfrac{2}{3} h,</mrow>
+                </md>
+                <m>h</m> being the altitude.
+            </p>
+        </example>
+
+        <!-- page 294 (PDF 314) -->
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-118-2">
+            <p>
+                For a semicircular area of radius <m>a</m>, we find
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-3" number="yes">\bar{x} = \frac{\displaystyle\int_0^a x \sqrt{(a^2 - x^2)} \, dx}{\displaystyle\int_0^a \sqrt{(a^2 - x^2)} \, dx}.</mrow>
+                </md>
+                The integrations are exactly the same as in <xref ref="ch8-ex-115-1" text="custom">Art. 115, Ex. 1</xref>; and
+                the result is
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-4" number="yes">\bar{x} = \frac{4}{3\pi} a = .4244a.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-118-3">
+            <p>
+                For a segment of the parabola
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-5" number="yes">y^2 = 4ax</mrow>
+                </md>
+                bounded by the double ordinate <m>x = h</m>, we have
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-6" number="yes">\bar{x} = \frac{\displaystyle\int_0^h xy \, dx}{\displaystyle\int_0^h y \, dx} = \frac{\displaystyle\int_0^h x^{\frac{3}{2}} \, dx}{\displaystyle\int_0^h x^{\frac{1}{2}} \, dx} = \tfrac{3}{5} h.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            The formulæ <xref ref="ch8-eq-118-1"/> will apply also to the case of oblique
+            axes, provided the axis of <m>x</m> bisect all chords drawn within
+            the area parallel to the axis of <m>y</m>. For instead of an elementary
+            rectangle <m>y \delta x</m> we have now an elementary parallelogram
+            <m>y \delta x \sin \omega</m>, where <m>\omega</m> is the inclination of the axes. The
+            constant factor <m>\sin \omega</m>, occurring both in the numerator and in
+            the denominator of the expression for <m>\bar{x}</m>, will cancel.
+        </p>
+
+        <!-- This paragraph is in small type in the original. -->
+        <p>
+            Thus, with the same integrations as in Exs. <xref ref="ch8-ex-118-1" text="custom">1</xref>, <xref ref="ch8-ex-118-2" text="custom">2</xref>, <xref ref="ch8-ex-118-3" text="custom">3</xref>, above, we
+            ascertain that the mass-centre of a triangle is in any median line,
+            at a distance of <m>\tfrac{2}{3}</m> of the length, from the vertex; that the mass-centre
+            of a semi-ellipse bounded by any diameter lies in the
+            conjugate semi-diameter, at a distance <m>4/3\pi</m> of its length from the
+            centre; and that the mass-centre of any segment of a parabola
+            is in the diameter bisecting the bounding chord, and divides the
+            breadth in the ratio <m>3 : 2</m>.
+        </p>
+
+        <p>
+            In the case of any area included between a curve
+            <m>y = \phi (x)</m>, the axis of <m>x</m>, and two bounding ordinates, the
+            <!-- page 295 (PDF 315) -->
+            mass-centre of an elementary parallelogram <m>y \delta x \sin \omega</m> will be
+            at the point <m>(x, \tfrac{1}{2} y)</m>. Hence
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ch8-eq-118-7" number="yes">\bar{x} = \frac{\int xy \, dx}{\int y \, dx}, \quad \bar{y} = \frac{\int \frac{1}{2} y^2 \, dx}{\int y \, dx},</mrow>
+            </md>
+            the factor <m>\sin \omega</m> cancelling as before.
+        </p>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-118-4">
+            <p>
+                The mass-centre of the area included between the
+                parabola
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-8" number="yes">y^2 = 4ax,</mrow>
+                </md>
+                the axis of <m>x</m>, and any ordinate <m>x = h</m>, is given by
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-9" number="yes">\bar{x} = \tfrac{3}{5} h, \qquad \bar{y} = \frac{a^{\frac{1}{2}} \displaystyle\int_0^h x \, dx}{\displaystyle\int_0^h x^{\frac{1}{2}} \, dx} = \tfrac{3}{4} (ah)^{\frac{1}{2}} = \tfrac{3}{8} k,</mrow>
+                </md>
+                if <m>k</m> be the ordinate corresponding to <m>x = h</m>.
+            </p>
+        </example>
+
+        <p>
+            In <em>polar</em> coordinates, we may resolve any sectorial area
+            into elementary triangles <m>\tfrac{1}{2} r^2 \delta\theta</m>. The mass-centre of any one
+            of these is ultimately at the point <m>(\tfrac{2}{3} r, \theta)</m>. Hence referring
+            to rectangular axes, of which the axis of <m>x</m> coincides with the
+            origin of <m>\theta</m>, we have
+            <!-- Original: (10), one number for two lines joined by a brace -->
+            <md>
+                <mrow xml:id="ch8-eq-118-10" number="yes">\left.\begin{aligned} \bar{x} \amp = \frac{\int \frac{2}{3} r \cos \theta \,.\, \frac{1}{2} r^2 \, d\theta}{\int \frac{1}{2} r^2 \, d\theta} = \frac{\frac{1}{3} \int r^3 \cos \theta \, d\theta}{\frac{1}{2} \int r^2 \, d\theta}, \\ \bar{y} \amp = \frac{\int \frac{2}{3} r \sin \theta \,.\, \frac{1}{2} r^2 \, d\theta}{\int \frac{1}{2} r^2 \, d\theta} = \frac{\frac{1}{3} \int r^3 \sin \theta \, d\theta}{\frac{1}{2} \int r^2 \, d\theta} \end{aligned}\right\},</mrow>
+            </md>
+            the integrals being taken between proper limits of <m>\theta</m>.
+        </p>
+
+        <!-- Original: Ex. 5 -->
+        <example xml:id="ch8-ex-118-5">
+            <p>
+                In the case of a circular sector of angle <m>2\alpha</m>, taking
+                the origin at the centre, and the initial line along the bisector of
+                the angle, we have <m>\bar{y} = 0</m>, and
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch8-eq-118-11" number="yes">\bar{x} = \frac{\frac{1}{3} a^3 \displaystyle\int_{-\alpha}^{\alpha} \cos \theta \, d\theta}{a^2 \alpha} = \tfrac{2}{3} \frac{\sin \alpha}{\alpha} a.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            If the surface-density be not uniform, it is sometimes
+            convenient to take as the element of area the area included
+            between two consecutive lines of equal density (<m>\sigma = \text{const.}</m>).
+        </p>
+
+        <!-- page 296 (PDF 316) -->
+
+        <!-- Original: Ex. 6 -->
+        <example xml:id="ch8-ex-118-6">
+            <p>
+                For example, take the case of a semicircular lamina
+                whose density varies as the distance from the bounding diameter
+                (or, say, an infinitely thin wedge cut from a uniform solid sphere
+                by two planes meeting in a diameter). With the same axes and
+                the same notation as in <xref ref="ch8-ex-115-1" text="custom">Art. 115, Ex. 1</xref>, and putting <m>\sigma = kx</m>, as
+                before, we have <m>\bar{y} = 0</m>, and
+                <!-- Original: (12), on the second line -->
+                <md>
+                    <mrow>\bar{x} \amp = \frac{\displaystyle\int_0^a x \,.\, kx \,.\, 2y \, dx}{\displaystyle\int_0^a kx \,.\, 2y \, dx} = \frac{\displaystyle\int_0^a x^2 \sqrt{(a^2 - x^2)} \, dx}{\displaystyle\int_0^a x \sqrt{(a^2 - x^2)} \, dx}</mrow>
+                    <mrow xml:id="ch8-eq-118-12" number="yes">\amp = \frac{a \displaystyle\int_0^{\frac{1}{2}\pi} \sin^2 \theta \cos^2 \theta \, d\theta}{\displaystyle\int_0^{\frac{1}{2}\pi} \sin \theta \cos^2 \theta \, d\theta} = \frac{3\pi}{16} a = .589a.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 119 -->
+    <section xml:id="ch8-art-119">
+        <title>Mean Pressure. Centre of Pressure</title>
+
+        <p>
+            A system of parallel forces distributed continuously over
+            a plane area will in general have a single resultant equal to
+            their sum. The quotient of this resultant by the area is
+            called the <sq>mean intensity</sq> of the force over the area. The
+            <sq>intensity at a point</sq> is defined as the mean intensity over
+            an infinitely small element of the area, including the point
+            in question.
+        </p>
+
+        <p>
+            Thus, in Hydrostatics, we speak of the <sq>mean pressure-intensity</sq>
+            over an area, and of the <sq>pressure-intensity at a
+            point</sq> of the area.
+        </p>
+
+        <p>
+            If the pressure-intensity (<m>p</m>) at every point of an area be
+            given, the total pressure is the limiting value of the sum
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-119-1" number="yes">\Sigma (p \,.\, \delta A),</mrow>
+            </md>
+            where <m>\delta A</m> is an element of the area. The mean pressure-intensity
+            (<m>\bar{p}</m>, say) is then given by
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-119-2" number="yes">\bar{p} = \lim \frac{\Sigma (p \,.\, \delta A)}{\Sigma (\delta A)}.</mrow>
+            </md>
+            In the limit the summations are to be replaced by integrals,
+            thus
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-119-3" number="yes">\bar{p} = \frac{\iint p \, dx \, dy}{\iint dx \, dy}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 297 (PDF 317) -->
+        <p>
+            In a homogeneous liquid under gravity, the pressure-intensity
+            varies as the depth below the free surface. It is
+            therefore uniform over any horizontal area. In the case of an
+            inclined area we may say that the pressure-intensity varies
+            as the distance (<m>x</m>) from the straight line in which the plane
+            of the area meets the plane of the free surface; or
+            <!-- Original: (4).  A speck of ink under the sign of equality; read "=". -->
+            <md>
+                <mrow xml:id="ch8-eq-119-4" number="yes">p = kx.</mrow>
+            </md>
+            Hence, in this case,
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-119-5" number="yes">\bar{p} = \lim \frac{\Sigma (kx \,.\, \delta A)}{\Sigma (\delta A)} = k \bar{x},</mrow>
+            </md>
+            where <m>\bar{x}</m> refers to the mass-centre of the area. That is, the
+            mean intensity is equal to the intensity at the mass-centre
+            of the area.
+        </p>
+
+        <p>
+            The <sq>centre of pressure</sq> of a system of parallel forces
+            distributed over a plane area is the point in which the line of
+            action of the resultant pressure on the area meets the plane.
+            Its position may be found, on statical principles, by taking
+            moments about axes <m>x</m>, <m>y</m> in the plane of the area. Thus,
+            denoting the coordinates of the centre of pressure by <m>(\xi, \eta)</m>,
+            we have
+            <!-- Original: (6), one number for two lines joined by a brace -->
+            <md>
+                <mrow xml:id="ch8-eq-119-6" number="yes">\left.\begin{aligned} \xi \amp = \lim \frac{\Sigma (x \,.\, p \, \delta A)}{\Sigma (p \,.\, \delta A)} = \lim \frac{\Sigma (x \,.\, p \, \delta A)}{\bar{p} \,.\, \Sigma (\delta A)} = \frac{\iint xp \, dx \, dy}{\bar{p} \iint dx \, dy} \\ \eta \amp = \lim \frac{\Sigma (y \,.\, p \, \delta A)}{\Sigma (p \,.\, \delta A)} = \lim \frac{\Sigma (y \,.\, p \, \delta A)}{\bar{p} \,.\, \Sigma (\delta A)} = \frac{\iint yp \, dx \, dy}{\bar{p} \iint dx \, dy} \end{aligned}\right\}.</mrow>
+            </md>
+            The axes here may be rectangular or oblique.
+        </p>
+
+        <p>
+            In the particular case of a liquid under gravity, if the
+            axis of <m>y</m> be the intersection of the plane of the area with
+            the free surface, we put <m>p = kx</m>, and therefore
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ch8-eq-119-7" number="yes">\xi = \lim \frac{\Sigma (x^2 \,.\, \delta A)}{\bar{x} \Sigma (\delta A)}, \qquad \eta = \lim \frac{\Sigma (xy \,.\, \delta A)}{\bar{x} \Sigma (\delta A)};</mrow>
+            </md>
+            or, if we write <m>y \delta x \sin \omega</m> for <m>\delta A</m>, where <m>\omega</m> is the angle between
+            the axes of <m>x</m>, <m>y</m>,
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="ch8-eq-119-8" number="yes">\xi = \frac{\int x^2 y \, dx}{\bar{x} \int y \, dx}, \qquad \eta = \frac{\int x y^2 \, dx}{\bar{x} \int y \, dx}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-119-1">
+            <p>
+                To find the centre of pressure of a rectangle, immersed
+                in a liquid, with one pair of sides horizontal.
+            </p>
+
+            <!-- page 298 (PDF 318) -->
+            <p>
+                Taking the axis of <m>x</m> along the line which bisects this pair of
+                sides, we have obviously <m>\eta = 0</m>; and if we denote the distances
+                (measured in the plane of the rectangle) of these sides from the
+                free surface by <m>h \pm a</m>, we have
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch8-eq-119-9" number="yes">\xi = \frac{\displaystyle\int_{h-a}^{h+a} x^2 \, dx}{h \,.\, 2a} = h + \frac{1}{3} \frac{a^2}{h}.</mrow>
+                </md>
+                Hence the centre of pressure is beneath the centre of figure, at
+                the distance <m>\tfrac{1}{3} a^2/h</m>. As <m>h</m> increases, this interval diminishes, as we
+                should expect, since the pressure-intensity over the area becomes
+                more and more nearly uniform.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-119-2">
+            <p>
+                In the case of a triangle having a vertex in the free
+                surface, and the opposite side horizontal, the origin is conveniently
+                taken at this vertex, and the axis of <m>x</m> along the medial line.
+                We have, then, <m>\eta = 0</m>, and, since the breadth of the triangle at any
+                point varies as <m>x</m>,
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch8-eq-119-10" number="yes">\xi = \frac{\displaystyle\int_0^h x^3 \, dx}{\displaystyle\int_0^h x^2 \, dx} = \tfrac{3}{4} h,</mrow>
+                </md>
+                where <m>h</m> is the length of the medial line.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-119-3">
+            <p>
+                In the case of a triangle with one side in the surface,
+                taking the origin at the middle point of this side, and the axis of
+                <m>x</m> along the medial line, the breadth of the triangle will vary as
+                <m>h - x</m>; so that
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch8-eq-119-11" number="yes">\xi = \frac{\displaystyle\int_0^h x^2 (h - x) \, dx}{\displaystyle\int_0^h x (h - x) \, dx} = \tfrac{1}{2} h.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-119-4">
+            <p>
+                To find the centre of pressure of a semicircular area
+                having its base in the free surface.
+            </p>
+
+            <p>
+                This is analytically the same problem as <xref ref="ch8-ex-118-6" text="custom">Art. 118, Ex. 6</xref>, and
+                the result is
+                <!-- Original: (12) -->
+                <md>
+                    <mrow xml:id="ch8-eq-119-12" number="yes">\xi = \tfrac{3}{16} \pi a = .589a.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            It may happen that the sum of a system of parallel forces
+            distributed over an area is zero. In this case there is no
+            single resultant, but (unless the forces balance) a <sq>couple.</sq>
+        </p>
+
+        <!-- page 299 (PDF 319) -->
+        <!-- This paragraph is in small type in the original. -->
+        <p>
+            An example of this occurs in the theory of the flexure of
+            beams. In a pure flexure the algebraic sum of the tensions at
+            the various parts of a cross-section is zero, and the action across
+            the section reduces to a couple. See <xref ref="ch8-art-130" text="custom">Art. 130</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Examples. XXXVII -->
+    <exercises xml:id="ch8-examples-37">
+        <title>Examples. XXXVII</title>
+
+        <!-- Original: 1 -->
+        <exercise xml:id="ch8-examples-37-1">
+            <statement>
+                <p>
+                    Prove by integration that the mass-centre of a trapezium
+                    divides the line joining the middle points of the parallel sides in
+                    the ratio <m>2a + b : a + 2b</m>, where <m>a</m>, <m>b</m> are the lengths of the parallel
+                    sides.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 2 -->
+        <exercise xml:id="ch8-examples-37-2">
+            <statement>
+                <p>
+                    The mass-centre of the area included between one semi-undulation
+                    of the curve
+                    <md>
+                        <mrow>y = b \sin x/a</mrow>
+                    </md>
+                    and the axis of <m>x</m> is at a distance <m>\tfrac{1}{8} \pi b</m> from this axis.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 3 -->
+        <exercise xml:id="ch8-examples-37-3">
+            <statement>
+                <p>
+                    The mass-centre of the area included between the curve
+                    <md>
+                        <mrow>y = \frac{a^3}{a^2 + x^2},</mrow>
+                    </md>
+                    and the axis of <m>x</m> is at the point <m>(0, \tfrac{1}{4} a)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 4 -->
+        <exercise xml:id="ch8-examples-37-4">
+            <statement>
+                <p>
+                    The coordinates of the mass-centre of the <sq>parabolic
+                    spandril</sq> bounded by the curve
+                    <md>
+                        <mrow>y^2 = 4ax,</mrow>
+                    </md>
+                    the tangent at the vertex, and the line <m>y = k</m>, are
+                    <md>
+                        <mrow>\tfrac{3}{10} h, \quad \tfrac{3}{4} k,</mrow>
+                    </md>
+                    where <m>h</m> is the abscissa of the ordinate <m>k</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 5 -->
+        <exercise xml:id="ch8-examples-37-5">
+            <statement>
+                <p>
+                    Prove that the mass-centre of the area of the circular
+                    spandril formed by a quadrant of a circle and the tangents at its
+                    extremities is at a distance <m>.2234a</m> from either tangent, <m>a</m> being
+                    the radius.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 6 -->
+        <exercise xml:id="ch8-examples-37-6">
+            <statement>
+                <p>
+                    The mass-centre of a segment of a circle of radius <m>a</m> is at
+                    a distance
+                    <md>
+                        <mrow>\tfrac{2}{3} \frac{\sin^3 \alpha}{\alpha - \sin \alpha \cos \alpha} a</mrow>
+                    </md>
+                    from the centre of the circle, <m>2\alpha</m> being the angular measure of
+                    the arc.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 300 (PDF 320) -->
+
+        <!-- Original: 7 -->
+        <exercise xml:id="ch8-examples-37-7">
+            <statement>
+                <p>
+                    The mass-centre of the area included between the coordinate
+                    axes and the parabola
+                    <md>
+                        <mrow>\left(\frac{x}{a}\right)^{\frac{1}{2}} + \left(\frac{y}{b}\right)^{\frac{1}{2}} = 1</mrow>
+                    </md>
+                    is at the point <m>(\tfrac{1}{5} a, \tfrac{1}{5} b)</m>. <!-- hint printed at the right of the line, in brackets --> [Put <m>x = a \sin^4 \theta</m>, <m>y = b \cos^4 \theta</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 8 -->
+        <exercise xml:id="ch8-examples-37-8">
+            <statement>
+                <p>
+                    If the density (<m>\sigma</m>) of a semi-circular lamina be a function
+                    of the distance (<m>r</m>) from the centre, the distance of the centre of
+                    mass from the base is given by
+                    <md>
+                        <mrow>\bar{x} = \frac{2}{\pi} \int_0^a \sigma r^2 \, dr \div \int_0^a \sigma r \, dr,</mrow>
+                    </md>
+                    where <m>a</m> is the radius.
+                </p>
+
+                <p>
+                    Hence shew that if <m>\sigma \propto r</m>, <m>\bar{x} = .4775a</m>, and that if <m>\sigma \propto r^2</m>,
+                    <m>\bar{x} = .5093a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 9 -->
+        <exercise xml:id="ch8-examples-37-9">
+            <statement>
+                <p>
+                    If the density of a parabolic arc whose axis is vertical
+                    vary as the cosine of the inclination to the horizon, the coordinates
+                    of the mass-centre, referred to horizontal and vertical
+                    axes will be
+                    <md>
+                        <mrow>\bar{x} = \tfrac{1}{2} (x_1 + x_2), \qquad \bar{y} = \tfrac{1}{6} (y_1 + 4y' + y_2),</mrow>
+                    </md>
+                    where <m>(x_1, y_1)</m>, <m>(x_2, y_2)</m> are the coordinates of the extremities of
+                    the arc, and <m>y'</m> is the ordinate half-way between <m>y_1</m> and <m>y_2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 10 -->
+        <exercise xml:id="ch8-examples-37-10">
+            <statement>
+                <p>
+                    A uniform rod of length <m>l</m> is bent into the form of a
+                    circular arc of radius (<m>R</m>) large compared with <m>l</m>. Prove that the
+                    displacement of the mass-centre is <m>\tfrac{1}{24} l^2/R</m>, approximately.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 11 -->
+        <exercise xml:id="ch8-examples-37-11">
+            <statement>
+                <p>
+                    A triangular area is immersed in liquid, with one side
+                    in the free surface. Prove that if it be divided into two portions
+                    by a horizontal line through the centre of pressure, the resultant
+                    pressures on these two portions are equal.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 12 -->
+        <exercise xml:id="ch8-examples-37-12">
+            <statement>
+                <p>
+                    The centre of pressure of a trapezium having one of the
+                    two parallel sides (<m>a</m>, <m>b</m>) in the surface divides the medial line in
+                    the ratio <m>a + 3b : a + b</m>, where <m>a</m> is the side which is in the surface.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 13 -->
+        <exercise xml:id="ch8-examples-37-13">
+            <statement>
+                <p>
+                    The centre of pressure of a rhombus immersed in a
+                    liquid with a diagonal vertical and one angular point in the
+                    surface is at a depth equal to <m>\tfrac{7}{12}</m> of the diagonal.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- page 301 (PDF 321) -->
+
+    <!-- Original: Art. 120 -->
+    <section xml:id="ch8-art-120">
+        <title>Mass-Centre of a Surface of Revolution</title>
+
+        <p>
+            If the axis of <m>x</m> coincide with the axis of symmetry, and
+            if <m>\delta s</m> denote an element of arc of the generating curve, and <m>y</m>
+            its ordinate, the annular element of surface will be represented
+            as in Art. 111<!-- XREF: ch7, Art. 111 --> by
+            <md>
+                <mrow>2\pi y \, \delta s.</mrow>
+            </md>
+            Hence if the surface-density be uniform, the position of the
+            mass-centre of a zone of the surface included between
+            planes perpendicular to <m>x</m> is given by
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-120-1" number="yes">\bar{x} = \frac{\int x \,.\, 2\pi y \, ds}{\int 2\pi y \, ds} = \frac{\int xy \, ds}{\int y \, ds}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the surface-density (<m>\sigma</m>) be a function of <m>x</m>, the formula
+            must be replaced by
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-120-2" number="yes">\bar{x} = \frac{\int x \,.\, \sigma \,.\, 2\pi y \, ds}{\int \sigma \,.\, 2\pi y \, ds} = \frac{\int \sigma xy \, ds}{\int \sigma y \, ds}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-120-1">
+            <p>
+                For a zone of a spherical surface, putting
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-3" number="yes">x = a \cos \theta, \quad y = a \sin \theta, \quad \delta s = a \delta\theta,</mrow>
+                </md>
+                we have
+                <!-- Original: (4), on the second line -->
+                <md>
+                    <mrow>\bar{x} \amp = a \frac{\displaystyle\int_{\alpha}^{\beta} \cos \theta \sin \theta \, d\theta}{\displaystyle\int_{\alpha}^{\beta} \sin \theta \, d\theta} = \tfrac{1}{2} a \frac{\cos^2 \alpha - \cos^2 \beta}{\cos \alpha - \cos \beta}</mrow>
+                    <mrow xml:id="ch8-eq-120-4" number="yes">\amp = \tfrac{1}{2} a (\cos \alpha + \cos \beta) = \tfrac{1}{2} (x_1 + x_2),</mrow>
+                </md>
+                if <m>\alpha</m>, <m>\beta</m> be the limits of <m>\theta</m>, and <m>x_1</m>, <m>x_2</m> the abscissæ of the bounding
+                circles. Hence the mass-centre of the zone is on the axis, half-way
+                between the planes of the bounding circles.
+            </p>
+
+            <p>
+                For example, the mass-centre of a uniform hemispherical
+                surface bisects the axial radius.
+            </p>
+
+            <p>
+                These results might also have been inferred immediately from
+                the equality of area of corresponding zones on the sphere and on
+                an enveloping cylinder (Art. 111, Ex. 1<!-- XREF: ch7, Art. 111, Ex. 1 -->).
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-120-2">
+            <p>
+                To find the mass-centre of a spherical <sq>lune,</sq> <em>i.e.</em> of
+                the area on the surface of a sphere included between two
+                meridians.
+            </p>
+
+            <p>
+                The <sq>angle of the lune</sq> is the angular distance between
+                the two bounding meridians. We shall denote it by <m>2\alpha</m>, and
+                the radius of the sphere by <m>a</m>.
+            </p>
+
+            <!-- page 302 (PDF 322) -->
+            <p>
+                Divide the lune into elementary lunes of equal infinitely small
+                angle. The mass-centre of any one of these will be at a certain
+                distance <m>x</m> from the centre of the sphere. Supposing the mass of
+                each elementary lune to be transferred to its centre of mass, we
+                obtain a uniform circular arc of radius <m>x</m>, and angle <m>2\alpha</m>. The
+                mass-centre of this is in the bisecting radius, at a distance
+                <md>
+                    <mrow>x \frac{\sin \alpha}{\alpha}</mrow>
+                </md>
+                from the centre, by <xref ref="ch8-art-117" text="custom">Art. 117</xref>. Now in the case of the hemisphere
+                (<m>\alpha = \tfrac{1}{2}\pi</m>) this distance must be equal to <m>\tfrac{1}{2} a</m>, by <xref ref="ch8-ex-120-1" text="custom">Ex. 1</xref>, above. Hence
+                <m>x = \tfrac{1}{4} \pi a</m>; and the centre of mass of the given lune is at a distance
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-5" number="yes">\tfrac{1}{4} \pi a \frac{\sin \alpha}{\alpha}</mrow>
+                </md>
+                from the centre of the sphere.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-120-3">
+            <p>
+                In the case of a thin hemispherical shell, whose
+                thickness varies as the distance (<m>x</m>) from the plane of the rim, we
+                have
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-6" number="yes">\bar{x} = \frac{\int x^2 y \, ds}{\int xy \, ds} = a \frac{\displaystyle\int_0^{\frac{1}{2}\pi} \cos^2 \theta \sin \theta \, d\theta}{\displaystyle\int_0^{\frac{1}{2}\pi} \cos \theta \sin \theta \, d\theta} = \tfrac{2}{3} a,</mrow>
+                </md>
+                where <m>a</m> is the radius.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-120-4">
+            <p>
+                A simple rule for finding the mass-centre of any
+                portion of a uniform <em>spherical</em> surface may be obtained as follows.
+            </p>
+
+            <p>
+                Let <m>\delta S</m> denote any element of the superficial area, <m>x</m> its
+                distance from a fixed plane through the centre. The distance of
+                the centre of mass from this plane will be
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-7" number="yes">\bar{x} = \lim \frac{\Sigma (x \,.\, \delta S)}{\Sigma (\delta S)}.</mrow>
+                </md>
+                Now if <m>\theta</m> be the angle which the normal to <m>\delta S</m> makes with the
+                normal to the plane of reference, we have <m>x = a \cos \theta</m>, where <m>a</m> is
+                the radius of the sphere, and therefore
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-8" number="yes">x \delta S = a \cos \theta \, \delta S = a \delta \Sigma,</mrow>
+                </md>
+                where <m>\delta \Sigma</m> is the orthogonal projection of the area <m>\delta S</m> on the plane
+                of reference. Hence
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-9" number="yes">\bar{x} = \frac{\Sigma}{S} a,</mrow>
+                </md>
+                <!-- page 303 (PDF 323) -->
+                if <m>S</m> be the total area of the portion of the spherical surface considered,
+                and <m>\Sigma</m> the area of its orthogonal projection on the plane
+                of reference.
+            </p>
+
+            <p>
+                Thus, for a hemispherical surface, projecting on the plane of
+                the bounding circle, we have <m>S = 2\pi a^2</m>, <m>\Sigma = \pi a^2</m>, and therefore
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-10" number="yes">\bar{x} = \tfrac{1}{2} a</mrow>
+                </md>
+                as before.
+            </p>
+
+            <p>
+                For a spherical lune, of angle <m>2\alpha</m>, we project on the plane
+                perpendicular to the central radius. The two bounding meridians
+                project into the two halves of an ellipse whose semi-axes are <m>a</m>
+                and <m>a \sin \alpha</m>. Hence <m>S = 4\alpha a^2</m>, <m>\Sigma = \pi a^2 \sin \alpha</m>, and therefore
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch8-eq-120-11" number="yes">\bar{x} = \tfrac{1}{4} \pi \,.\, \frac{\sin \alpha}{\alpha} \,.\, a,</mrow>
+                </md>
+                as above.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 121 -->
+    <section xml:id="ch8-art-121">
+        <title>Mass-Centre of a Solid</title>
+
+        <p>
+            In the case of a <em>homogeneous</em> solid, if the area of a section
+            by a plane perpendicular to <m>x</m> be denoted as in Art. 104<!-- XREF: ch7, Art. 104 --> by
+            <m>f(x)</m>, the <m>x</m>-coordinate of the mass-centre of the volume
+            included between two such sections is obviously given by the
+            formula
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-121-1" number="yes">\bar{x} = \frac{\int x f(x) \, dx}{\int f(x) \, dx},</mrow>
+            </md>
+            taken between the proper limits of <m>x</m>.
+        </p>
+
+        <p>
+            It will sometimes happen that the mass-centres of a
+            system of parallel sections lie in a straight line; in this case,
+            taking the straight line in question as axis of <m>x</m>, we have
+            <m>\bar{y} = 0</m>, and <m>\bar{z} = 0</m>.
+        </p>
+
+        <p>
+            In the case of a solid of revolution, taking the axis of <m>x</m>
+            coincident with the axis of symmetry, we have
+            <md>
+                <mrow>f(x) = \pi y^2,</mrow>
+            </md>
+            if <m>y</m> be the ordinate of the generating curve. Hence
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-121-2" number="yes">\bar{x} = \frac{\int x y^2 \, dx}{\int y^2 \, dx}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 304 (PDF 324) -->
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-121-1">
+            <p>
+                In the case of a right circular cone, the origin being
+                at the vertex, <m>f(x) \propto x^2</m>, so that
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-3" number="yes">\bar{x} = \frac{\displaystyle\int_0^h x^3 \, dx}{\displaystyle\int_0^h x^2 \, dx} = \tfrac{3}{4} h,</mrow>
+                </md>
+                if <m>h</m> be the altitude.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-121-2">
+            <p>
+                For the segment of an elliptic paraboloid
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-4" number="yes">2x = \frac{y^2}{p} + \frac{z^2}{q}</mrow>
+                </md>
+                cut off by a plane <m>x = h</m>, since <m>f(x) \propto x</m>, as in Art. 106, Ex. 1<!-- XREF: ch7, Art. 106, Ex. 1 -->, we
+                have
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-5" number="yes">\bar{x} = \frac{\displaystyle\int_0^h x^2 \, dx}{\displaystyle\int_0^h x \, dx} = \tfrac{2}{3} h.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-121-3">
+            <p>
+                For a hemisphere of radius <m>a</m>, putting <m>y^2 = a^2 - x^2</m>, we
+                have
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-6" number="yes">\bar{x} = \frac{\displaystyle\int_0^a x (a^2 - x^2) \, dx}{\displaystyle\int_0^a (a^2 - x^2) \, dx} = \tfrac{3}{8} a.</mrow>
+                </md>
+            </p>
+
+            <p>
+                The same formula gives the position of the mass-centre of the
+                half of the ellipsoid
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-7" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1,</mrow>
+                </md>
+                which lies on the positive side of the plane <m>yz</m>, since <m>f(x)</m> in this
+                case also varies as <m>a^2 - x^2</m>. See Art. 106, Ex. 2<!-- XREF: ch7, Art. 106, Ex. 2 -->.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-121-4">
+            <p>
+                In the case of the more general formula
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-8" number="yes">f(x) = A + B \frac{x}{h} + C \frac{x^2}{h^2},</mrow>
+                </md>
+                the <m>x</m>-coordinate of the mass-centre of the volume included between
+                the planes <m>x = 0</m> and <m>x = h</m> is, by <xref ref="ch8-eq-121-1"/>,
+                <!-- Original: (9).  An ink blot touches the C of the numerator; the letter is legible. -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-9" number="yes">\bar{x} = \frac{\frac{1}{2} A + \frac{1}{3} B + \frac{1}{4} C}{A + \frac{1}{2} B + \frac{1}{3} C} h = \frac{2A' + A''}{A + 4A' + A''} h,</mrow>
+                </md>
+                <!-- page 305 (PDF 325) -->
+                where, as in Art. 107<!-- XREF: ch7, Art. 107 -->, <m>A</m>, <m>A'</m>, <m>A''</m> denote the areas of the sections
+                <m>x = 0</m>, <m>x = \tfrac{1}{2} h</m>, <m>x = h</m>, respectively. The distance of the centre of
+                mass from the middle section is therefore
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-10" number="yes">\bar{x} - \tfrac{1}{2} h = \frac{A'' - A}{2 (A + 4A' + A'')} h.</mrow>
+                </md>
+            </p>
+
+            <p>
+                This result has the same degree of generality as that of Art.
+                107<!-- XREF: ch7, Art. 107 -->.
+            </p>
+        </example>
+
+        <p>
+            The application of the formula <xref ref="ch8-eq-121-1"/> is easily extended
+            to the case of oblique axes. Denoting by <m>f(x)</m> the area of a
+            section parallel to the plane <m>yz</m>, the appropriate element of
+            volume is
+            <md>
+                <mrow>f(x) \, \delta x \sin \lambda,</mrow>
+            </md>
+            where <m>\lambda</m> is the inclination of the axis of <m>x</m> to the plane <m>yz</m>.
+            The constant factor <m>\sin \lambda</m>, occurring both in the numerator
+            and in the denominator of the expression for <m>\bar{x}</m>, will cancel,
+            and we are left with the same form as before.
+        </p>
+
+        <!-- Original: Ex. 5 -->
+        <example xml:id="ch8-ex-121-5">
+            <p>
+                In the case of a cone, or a pyramid, on a plane base,
+                taking the origin <m>O</m> at the vertex, and the axis of <m>x</m> along the line
+                joining <m>O</m> to the mass-centre <m>G</m> of the area of the base, the area
+                of any section parallel to the base will vary as the square of its
+                intercept <m>x</m> on <m>OG</m>. We are thus led as before to the result
+                <md>
+                    <mrow>\bar{x} = \tfrac{3}{4} h,</mrow>
+                </md>
+                where <m>h</m> now <m>= OG</m>. Hence the mass-centre of the pyramid, or
+                cone, is at a point <m>H</m> in <m>OG</m>, such that <m>OH = \tfrac{3}{4} OG</m>.
+            </p>
+
+            <p>
+                In a similar manner the investigations Exs. <xref ref="ch8-ex-121-2" text="custom">2</xref>, <xref ref="ch8-ex-121-3" text="custom">3</xref>, above, can
+                be modified so as to apply to any segment of a paraboloid, and to
+                a semi-ellipsoid cut off by any diametral plane.
+            </p>
+        </example>
+
+        <p>
+            For special forms of solid other methods of decomposition
+            into elements will suggest themselves.
+        </p>
+
+        <!-- Original: Ex. 6 -->
+        <example xml:id="ch8-ex-121-6">
+            <p>
+                Thus in the case of a <sq>spherical sector,</sq> <em>i.e.</em> the
+                portion cut out of a solid sphere by a right circular cone having
+                its vertex at the centre, the volume of a thin spherical stratum
+                of radius <m>r</m> is proportional to <m>r^2 \delta r</m>. Also the distance of the
+                mass-centre of this stratum from the vertex is, by <xref ref="ch8-ex-120-1" text="custom">Art. 120,
+                Ex. 1</xref>,
+                <md>
+                    <!-- The angle is read as alpha (the semi-angle of the cone, as the next line says); the glyph is small. -->
+                    <mrow>\tfrac{1}{2} (r + r \cos \alpha), = r \cos^2 \tfrac{1}{2} \alpha,</mrow>
+                </md>
+                <!-- page 306 (PDF 326) -->
+                where <m>\alpha</m> is the semi-angle of the cone. Hence the distance of the
+                mass-centre of the sector from the vertex is
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-11" number="yes">\bar{x} = \frac{\displaystyle\int_0^a r^3 \, dr}{\displaystyle\int_0^a r^2 \, dr} \cos^2 \tfrac{1}{2} \alpha = \tfrac{3}{4} a \cos^2 \tfrac{1}{2} \alpha,</mrow>
+                </md>
+                where <m>a</m> is the external radius.
+            </p>
+
+            <p>
+                For the hemisphere we have <m>\alpha = \tfrac{1}{2} \pi</m>, and <m>\bar{x} = \tfrac{3}{8} a</m>, as in
+                <xref ref="ch8-ex-121-3" text="custom">Ex. 3</xref>, above.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 7 -->
+        <example xml:id="ch8-ex-121-7">
+            <p>
+                To find the mass-centre of a wedge cut from a solid
+                sphere by two planes meeting in a diameter.
+            </p>
+
+            <p>
+                Let <m>a</m> be the radius of the sphere, and <m>2\alpha</m> the angle between
+                the planes. Divide the wedge, by planes through the aforesaid
+                diameter, into elementary wedges of infinitely small angle, and
+                let <m>x</m> be the distance from the diameter of the mass-centre of any
+                one of these. Transferring the mass of each elementary wedge
+                to its centre of mass, we obtain, as in <xref ref="ch8-ex-120-2" text="custom">Art. 120, Ex. 2</xref>, a uniform
+                circular arc, whose centre of mass will be at a distance from the
+                centre equal to <m>(x \sin \alpha)/\alpha</m>. Since, for <m>\alpha = \tfrac{1}{2} \pi</m>, this must equal
+                <m>\tfrac{3}{8} a</m>, we infer that
+                <md>
+                    <mrow>x = \frac{3\pi}{16} a,</mrow>
+                </md>
+                in agreement with <xref ref="ch8-ex-118-6" text="custom">Art. 118, Ex. 6</xref>. Hence the distance, from
+                the edge, of the mass-centre of the given wedge of angle <m>2\alpha</m>, is
+                <!-- Original: (12) -->
+                <md>
+                    <mrow xml:id="ch8-eq-121-12" number="yes">\bar{x} = \frac{3\pi}{16} \cdot \frac{\sin \alpha}{\alpha} \,.\, a.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 122 -->
+    <section xml:id="ch8-art-122">
+        <title>Solid of Variable Density</title>
+
+        <p>
+            In a solid of variable density, if the surfaces of equal
+            density be parallel planes, and if <m>f(x)</m> be the area of the
+            section made by one of these planes, supposed expressed in
+            terms of the intercept on the axis of <m>x</m>, we have, in place of
+            <xref ref="ch8-eq-121-1" text="custom">Art. 121, (1)</xref>,
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-122-1" number="yes">\bar{x} = \frac{\int x \rho f(x) \, dx}{\int \rho f(x) \, dx}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            For example, in the case of a solid of revolution, in which
+            the surfaces of equal density are planes perpendicular to the
+            <!-- page 307 (PDF 327) -->
+            axis (<m>x</m>), we have <m>f(x) = \pi y^2</m>, where <m>y</m> refers to the generating
+            curve, and therefore
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-122-2" number="yes">\bar{x} = \frac{\int \rho x y^2 \, dx}{\int \rho y^2 \, dx}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-122-1">
+            <p>
+                Thus in the case of a hemisphere whose density <m>\rho</m>
+                varies as the distance (<m>x</m>) from the bounding plane, writing
+                <m>y^2 = a^2 - x^2</m>, we have
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch8-eq-122-3" number="yes">\bar{x} = \frac{\displaystyle\int_0^a x^2 (a^2 - x^2) \, dx}{\displaystyle\int_0^a x (a^2 - x^2) \, dx} = \tfrac{8}{15} a.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            For other laws of density, other methods of decomposition
+            may suggest themselves. For example, when the density
+            is a function of the distance from a fixed point, a decomposition
+            into concentric spherical shells is indicated.
+        </p>
+    </section>
+
+    <!-- Original: Art. 123 -->
+    <section xml:id="ch8-art-123">
+        <title>Theorems of Pappus</title>
+
+        <!-- Original: 1° (a theorem, printed without a heading) -->
+        <theorem xml:id="ch8-thm-123-1">
+            <title>1<degree/></title>
+            <statement>
+                <p>
+                    If an arc of a plane curve revolve about an axis in
+                    its plane, not intersecting it, the <em>surface</em> generated is equal to
+                    the length of the <em>arc</em> multiplied by the length of the path
+                    of its centre of mass.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let the axis of <m>x</m> coincide with the axis of rotation,
+            and let <m>y</m> be the ordinate of the generating curve. The
+            surface generated in a complete revolution is, by Art. 111<!-- XREF: ch7, Art. 111 -->,
+            equal to
+            <md>
+                <mrow>2\pi \int y \, ds,</mrow>
+            </md>
+            the integration extending over the arc. But if <m>\bar{y}</m> refer to
+            the mass-centre of the arc, we have
+            <md>
+                <mrow>\bar{y} = \frac{\int y \, ds}{\int ds},</mrow>
+            </md>
+            by <xref ref="ch8-art-117" text="custom">Art. 117</xref>. Hence
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-123-1" number="yes">2\pi \int y \, ds = 2\pi \bar{y} \times \int ds,</mrow>
+            </md>
+            which is the theorem.
+        </p>
+
+        <!-- Original: 2° (a theorem, printed without a heading) -->
+        <theorem xml:id="ch8-thm-123-2">
+            <title>2<degree/></title>
+            <statement>
+                <p>
+                    If a plane area revolve about an axis in its plane,
+                    not intersecting it, the <em>volume</em> generated is equal to the
+                    <!-- page 308 (PDF 328) -->
+                    <em>area</em> multiplied by the length of the path of its centre of
+                    mass.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If <m>\delta A</m> be an element of the area, the volume generated
+            in a complete revolution is
+            <md>
+                <mrow>\lim \Sigma (2\pi y \,.\, \delta A).</mrow>
+            </md>
+            But if <m>\bar{y}</m> refer to the centre of mass of the area, we have
+            <md>
+                <mrow>\bar{y} = \lim \frac{\Sigma (y \, \delta A)}{\Sigma (\delta A)},</mrow>
+            </md>
+            by <xref ref="ch8-art-116" text="custom">Art. 116</xref>. Hence
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-123-2" number="yes">\lim \Sigma (2\pi y \,.\, \delta A) = 2\pi \bar{y} \times \lim \Sigma (\delta A),</mrow>
+            </md>
+            which is the theorem<!-- Original: footnote * --><fn xml:id="ch8-fn-308">These theorems are contained in a treatise on Mechanics by Pappus, who flourished at Alexandria about <abbr>A.D.</abbr> 300. They were given as new by Guldinus, <pubtitle>de centro gravitatis</pubtitle> (1635<ndash/>1642). (Ball, <pubtitle>History of Mathematics</pubtitle>.)</fn>.
+        </p>
+
+        <p>
+            The revolutions have been taken to be complete, but the
+            restriction is obviously unessential.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-123-1">
+            <p>
+                The ring generated by the revolution of a circle
+                of radius <m>b</m> about a line in its own plane at a distance <m>a</m> from its
+                centre.
+            </p>
+
+            <p>
+                <md>
+                    <mrow>\amp \text{The surface is} \amp \amp 2\pi b \times 2\pi a, = 4\pi^2 ab;</mrow>
+                    <mrow>\amp \text{and the volume is} \amp \amp \pi b^2 \times 2\pi a, = 2\pi^2 ab^2.</mrow>
+                </md>
+                Cf. Art. 105, Ex. 3<!-- XREF: ch7, Art. 105, Ex. 3 -->, and Art. 111, Ex. 2<!-- XREF: ch7, Art. 111, Ex. 2 -->.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-123-2">
+            <p>
+                A segment of the parabola <m>y^2 = 4ax</m>, bounded by the
+                double ordinate <m>x = h</m>, revolves about this ordinate.
+            </p>
+
+            <p>
+                If <m>2k</m> be the length of the double ordinate, the area of the
+                segment is <m>\tfrac{4}{3} hk</m>, by Art. 98<!-- XREF: ch7, Art. 98 -->; and the distance of the centre
+                of gravity from the ordinate is <m>\tfrac{2}{5} h</m>, by <xref ref="ch8-art-118" text="custom">Art. 118</xref>. Hence the
+                volume generated is
+                <md>
+                    <mrow>\tfrac{4}{3} hk \times \tfrac{4}{5} \pi h = \tfrac{16}{15} \pi h^2 k.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            The theorems may be used, conversely, to find the mass-centre
+            of a plane arc, or of a plane area, when the surface, or
+            the volume, generated by its revolution is known independently.
+        </p>
+
+        <!-- page 309 (PDF 329) -->
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-123-3">
+            <p>
+                Thus, for a semicircular <em>arc</em> revolving about the
+                diameter joining its extremities, we have
+                <md>
+                    <mrow>\pi a \times 2\pi \bar{y} = 4\pi a^2,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\bar{y} = \frac{2}{\pi} a.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Again, for a semicircular <em>area</em> revolving about its bounding
+                diameter,
+                <md>
+                    <mrow>\tfrac{1}{2} \pi a^2 \times 2\pi \bar{y} = \tfrac{4}{3} \pi a^3,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\bar{y} = \frac{4}{3\pi} a.</mrow>
+                </md>
+                Cf. Arts. <xref ref="ch8-art-117" text="custom">117</xref>, <xref ref="ch8-art-118" text="custom">118</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 124 -->
+    <section xml:id="ch8-art-124">
+        <title>Extensions of the Theorems</title>
+
+        <p>
+            A similar calculation leads to a simple formula for the
+            volume of a prism or a cylinder (of any form of cross-section)
+            bounded by plane ends.
+        </p>
+
+        <p>
+            In the first place we will suppose that one of the ends,
+            which we will call the base, is perpendicular to the length.
+            Let <m>P</m> be any point of the base, and let <m>z</m> be the length
+            of the ordinate <m>PP'</m> drawn parallel to the length, to meet
+            the opposite end in <m>P'</m>, and let <m>\bar{z}</m> be the ordinate of the mass-centre
+            of the oblique end. If <m>\delta A</m>, <m>\delta A'</m> be corresponding
+            elements of area at <m>P</m> and <m>P'</m>, we have
+            <md>
+                <mrow>\bar{z} = \lim \frac{\Sigma (z \,.\, \delta A')}{\Sigma (\delta A')} = \lim \frac{\Sigma (z \,.\, \delta A)}{\Sigma (\delta A)},</mrow>
+            </md>
+            since <m>\delta A</m>, being the orthogonal projection of <m>\delta A'</m>, is in a
+            constant ratio to it. Hence the volume of the solid
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-124-1" number="yes">= \Sigma (z \,.\, \delta A) = \bar{z} \times \Sigma (\delta A);</mrow>
+            </md>
+            that is, it is equal to the area of the base multiplied by the
+            ordinate of the mass-centre of the opposite face. It is easily
+            seen (<xref ref="ch8-art-131" text="custom">Art. 131</xref>) that this is the same as the ordinate drawn
+            through the mass-centre of the base.
+        </p>
+
+        <p>
+            A prism or a cylinder with both ends oblique may be
+            regarded as the sum or as the difference of two prisms or
+            cylinders each having one end perpendicular to the length.
+            <!-- page 310 (PDF 330) -->
+            We infer that in all cases the volume is equal to the area
+            of the cross-section multiplied by the distance between the
+            mass-centres of the two ends.
+        </p>
+
+        <!-- Original: Ex. (unnumbered) -->
+        <example xml:id="ch8-ex-124">
+            <p>
+                The volume of the wedge-shaped solid cut off from
+                a right circular cylinder by a plane through the centre of the
+                base, making an angle <m>\alpha</m> with the plane of the base, is
+                <md>
+                    <mrow>\tfrac{1}{2} \pi a^2 \times \frac{4}{3\pi} a \tan \alpha = \tfrac{2}{3} a^3 \tan \alpha;</mrow>
+                </md>
+                cf. Art. 114, Ex. 1<!-- XREF: ch7, Art. 114, Ex. 1 -->.
+            </p>
+        </example>
+
+        <p>
+            The theorems of Pappus may be generalized in various
+            ways; but it may be sufficient here to state the following
+            extension of the second theorem.
+        </p>
+
+        <p>
+            If a plane area, constant or continuously variable, move
+            about in any manner in space, but so that consecutive
+            positions of the plane do not intersect within the area, the
+            volume generated is equal to
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-124-2" number="yes">\int S \, d\sigma,</mrow>
+            </md>
+            where <m>S</m> is the area, and <m>d\sigma</m> is the projection of an element
+            of the locus of the mass-centre of the area on the normal
+            to the plane. If <m>ds</m> denote an element of this locus, and <m>\theta</m>
+            the angle between <m>ds</m> and the normal to the plane, the
+            formula may also be written
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-124-3" number="yes">\int S \cos \theta \, ds.</mrow>
+            </md>
+            This theorem is the three-dimensional analogue of the
+            proposition of Art. 101<!-- XREF: ch7, Art. 101 -->, relating to the area swept over
+            by a moving line. It is a simple corollary from the theorem
+            above proved.
+        </p>
+    </section>
+
+    <!-- Original: Examples. XXXVIII -->
+    <exercises xml:id="ch8-examples-38">
+        <title>Examples. XXXVIII</title>
+
+        <!-- Original: 1 -->
+        <exercise xml:id="ch8-examples-38-1">
+            <statement>
+                <p>
+                    A quadrant of a circle revolves about the tangent at one
+                    extremity; prove that the distance of the mass-centre of the
+                    curved surface generated, from the vertex, is <m>.876a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 2 -->
+        <exercise xml:id="ch8-examples-38-2">
+            <statement>
+                <p>
+                    The mass-centre of either half of the surface of an
+                    anchor-ring cut off by the equatorial plane is at a distance <m>2b/\pi</m>
+                    from this plane, where <m>b</m> is the radius of the generating circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 311 (PDF 331) -->
+
+        <!-- Original: 3 -->
+        <exercise xml:id="ch8-examples-38-3">
+            <statement>
+                <p>
+                    Two equal circular holes of angular radius <m>\alpha</m> are made in
+                    a uniform thin spherical shell, and the angular distance of their
+                    centres is <m>2\beta</m>. Prove that the distance of the mass-centre of the
+                    remainder from the centre of the sphere is
+                    <md>
+                        <mrow>\tfrac{1}{2} a \sin^2 \alpha \sec \alpha \cos \beta,</mrow>
+                    </md>
+                    where <m>a</m> is the radius.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 4 -->
+        <exercise xml:id="ch8-examples-38-4">
+            <statement>
+                <p>
+                    A portion of a paraboloid of revolution is bounded
+                    by two planes perpendicular to the axis. Prove that the
+                    distance of the centre of mass of the solid thus defined from
+                    the middle point of its axis is
+                    <md>
+                        <mrow>\frac{1}{6} \frac{a^2 - b^2}{a^2 + b^2} h,</mrow>
+                    </md>
+                    where <m>h</m> is the length of the axis, and <m>a</m>, <m>b</m> are the radii of
+                    the two circular ends.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 5 -->
+        <exercise xml:id="ch8-examples-38-5">
+            <statement>
+                <p>
+                    The distances from the centre of a sphere of radius <m>a</m>
+                    of the centres of mass of the two segments into which it is
+                    divided by a plane at a distance <m>c</m> from the centre of figure are
+                    <md>
+                        <mrow>\frac{3}{4} \frac{(a \pm c)^2}{2a \pm c}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 6 -->
+        <exercise xml:id="ch8-examples-38-6">
+            <statement>
+                <p>
+                    By dividing a tetrahedron into plane laminæ parallel
+                    to a pair of opposite edges, as in Art. 104, Ex. 2<!-- XREF: ch7, Art. 104, Ex. 2 -->, prove that
+                    the mass-centre bisects the line joining the middle points of
+                    these edges.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 7 -->
+        <exercise xml:id="ch8-examples-38-7">
+            <statement>
+                <p>
+                    The figure formed by a quadrant of a circle of radius <m>a</m>
+                    and the tangents at its extremities revolves about one of these
+                    tangents; prove that the distance of the mass-centre of the
+                    solid thus generated from the vertex is <m>.869a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 8 -->
+        <exercise xml:id="ch8-examples-38-8">
+            <statement>
+                <p>
+                    A solid ogival shot has the form produced by rotating a
+                    portion <m>APN</m> of a parabolic area, where <m>A</m> is the vertex, and <m>PN</m>
+                    an ordinate, about <m>PN</m>; prove that the mass-centre divides the
+                    axis in the ratio <m>5 : 11</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 9 -->
+        <exercise xml:id="ch8-examples-38-9">
+            <statement>
+                <p>
+                    <m>AP</m> is an arc of a parabola beginning at the vertex, and
+                    <m>PN</m> is a perpendicular on the tangent at the vertex; prove that
+                    the mass-centre of the solid generated by the revolution of the
+                    figure <m>APN</m> about <m>AN</m> is at a distance from <m>A</m> equal to <m>\tfrac{5}{6} AN</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 312 (PDF 332) -->
+
+        <!-- Original: 10 -->
+        <exercise xml:id="ch8-examples-38-10">
+            <statement>
+                <p>
+                    A right circular cone is divided into two halves by
+                    a plane through the axis; prove that the distance from the axis
+                    of the mass-centre of either half is <m>a/\pi</m>, where <m>a</m> is the radius
+                    of the base.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 11 -->
+        <exercise xml:id="ch8-examples-38-11">
+            <statement>
+                <p>
+                    The mass-centre of the volume included between two
+                    equal circular cylinders, whose axes meet at right angles, and
+                    the plane of these axes, is at a distance from this plane equal to
+                    <m>\tfrac{3}{8}</m> of the common radius.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 12 -->
+        <exercise xml:id="ch8-examples-38-12">
+            <statement>
+                <p>
+                    The mass-centre of a hemispherical shell whose inner
+                    and outer radii are <m>a</m> and <m>b</m> is at a distance
+                    <md>
+                        <mrow>\frac{3}{8} \frac{(a + b)(a^2 + b^2)}{a^2 + ab + b^2}</mrow>
+                    </md>
+                    from the centre.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 13 -->
+        <exercise xml:id="ch8-examples-38-13">
+            <statement>
+                <p>
+                    The mass-centre of a hemisphere of radius <m>a</m> whose
+                    density varies as the <m>n</m>th power of the distance from the base is
+                    at a distance
+                    <md>
+                        <mrow>\frac{(n + 1)(n + 3)}{(n + 2)(n + 4)} a</mrow>
+                    </md>
+                    from the centre.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 14 -->
+        <exercise xml:id="ch8-examples-38-14">
+            <statement>
+                <p>
+                    If the ellipse
+                    <md>
+                        <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</mrow>
+                    </md>
+                    revolve about the axis of <m>x</m>, the mass-centre of the curved
+                    surface generated by either of the two halves into which the
+                    curve is divided by the axis of <m>y</m> is at a distance
+                    <md>
+                        <mrow>\frac{2}{3} \frac{a^2 + ab + b^2}{a + b} \cdot \frac{a}{b + a (\sin^{-1} e)/e}</mrow>
+                    </md>
+                    from the centre, where <m>e</m> is the eccentricity, it being supposed
+                    that <m>b \lt a</m>.
+                </p>
+
+                <p>
+                    Obtain the corresponding result when <m>b \gt a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 15 -->
+        <exercise xml:id="ch8-examples-38-15">
+            <statement>
+                <p>
+                    Apply the theorems of Pappus to find the volume and
+                    the curved surface of a right circular cone, and of a frustum of
+                    such a cone.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 16 -->
+        <exercise xml:id="ch8-examples-38-16">
+            <statement>
+                <p>
+                    A groove of semicircular section, of radius <m>b</m>, is cut
+                    round a cylinder of radius <m>a</m>; prove that the volume removed is
+                    <md>
+                        <mrow>\pi^2 ab^2 - \tfrac{4}{3} \pi b^3.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Also that the surface of the groove is
+                    <md>
+                        <mrow>2\pi^2 ab - 4\pi b^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 313 (PDF 333) -->
+
+        <!-- Original: 17 -->
+        <exercise xml:id="ch8-examples-38-17">
+            <statement>
+                <p>
+                    A screw-thread of rectangular section is cut on a cylinder
+                    of radius <m>R</m>. Prove that the volume of one turn of the thread
+                    is <m>2\pi abR + \pi ab^2</m>, where <m>a</m>, <m>b</m> are the sides of the rectangle, <m>b</m> being
+                    that side which is at right angles to the surface of the cylinder.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 18 -->
+        <exercise xml:id="ch8-examples-38-18">
+            <statement>
+                <p>
+                    The mass-centre of either half of the volume of an
+                    anchor-ring cut off by the equatorial plane is at a distance <m>4b/3\pi</m>
+                    from the plane, where <m>b</m> is the radius of the generating circle.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 125 -->
+    <section xml:id="ch8-art-125">
+        <title>Moment of Inertia. Radius of Gyration</title>
+
+        <p>
+            If in any system of particles the mass of each particle be
+            multiplied by the square of its distance from a given line,
+            the sum of the products thus obtained is called the <sq>moment
+            of inertia</sq> of the system with respect to that line. In
+            symbols, if <m>m_1</m>, <m>m_2</m>, <m>m_3</m>, <m>\ldots</m> be the masses of the several
+            particles, <m>p_1</m>, <m>p_2</m>, <m>p_3</m>, <m>\ldots</m> their distances from the line, and if <m>I</m>
+            denote the moment of inertia, we have
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-125-1" number="yes">I = m_1 {p_1}^2 + m_2 {p_2}^2 + m_3 {p_3}^2 + \ldots = \Sigma (mp^2).</mrow>
+            </md>
+        </p>
+
+        <!-- This paragraph is in small type in the original. -->
+        <p>
+            In the dynamical theory of the rotation of a solid body about
+            a fixed axis it is shewn that the moment of inertia as above
+            defined is the proper measure of the inertia of the body as regards
+            rotation, just as the mass of the body measures its inertia in
+            respect of translation. Thus if <m>M</m> be the mass of a body moving
+            in a straight line with velocity <m>u</m>, its momentum is <m>Mu</m>; and if <m>F</m>
+            be the extraneous force, we have
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-125-2" number="yes">\frac{d}{dt} (Mu) = F.</mrow>
+            </md>
+            In like manner, if <m>I</m> be the moment of inertia of a body rotating
+            about a fixed axis with angular velocity <m>\omega</m>, its angular momentum
+            is <m>I\omega</m>; and if <m>G</m> be the extraneous couple, we have
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-125-3" number="yes">\frac{d}{dt} (I\omega) = G.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The moment of inertia of a body about a given line is
+            often most conveniently specified by means of a linear
+            magnitude called the <sq>radius of gyration.</sq> This is a quantity
+            <m>k</m> such that
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch8-eq-125-4" number="yes">I = Mk^2,</mrow>
+            </md>
+            where <m>M</m> is the total mass of the system.
+        </p>
+
+        <!-- page 314 (PDF 334) -->
+        <!-- This paragraph is in small type in the original. -->
+        <p>
+            It is evident from the dynamical principles above referred to
+            that, as regards rotation about the fixed line, the body will behave
+            exactly as if its mass were concentrated into a ring of radius <m>k</m>,
+            having its axis coincident with that line<!-- Original: footnote * --><fn xml:id="ch8-fn-314">Hence the name <sq>swing-radius</sq> was proposed by Clifford, as the equivalent of <sq>radius of gyration.</sq></fn>.
+        </p>
+
+        <p>
+            The formula <xref ref="ch8-eq-125-4"/> is equivalent to
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-125-5" number="yes">k^2 = \frac{m_1 {p_1}^2 + m_2 {p_2}^2 + m_3 {p_3}^2 + \ldots}{m_1 + m_2 + m_3 + \ldots} = \frac{\Sigma (mp^2)}{\Sigma (m)}.</mrow>
+            </md>
+            Hence <m>k^2</m> may be regarded as the mean square of the
+            distances of all the particles of the system from the given
+            line. It is easily seen that in calculating <m>k^2</m> we may replace
+            any group of the particles by a single mass equal to their
+            sum and situate at a distance from the line equal to the
+            radius of gyration of the group about that line.
+        </p>
+    </section>
+
+    <!-- Original: Art. 126 -->
+    <section xml:id="ch8-art-126">
+        <title>Two-Dimensional Examples</title>
+
+        <p>
+            In the case of bodies whose mass is distributed over lines,
+            surfaces, or volumes, and not condensed into isolated points,
+            the summations in the formulæ <xref ref="ch8-eq-125-1" text="custom">(1)</xref> and <xref ref="ch8-eq-125-5" text="custom">(5)</xref> of <xref ref="ch8-art-125" text="custom">Art. 125</xref> must
+            of course be replaced by integrations. We begin with a few
+            simple examples in two dimensions.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-126-1">
+            <p>
+                To find the radius of gyration of a uniform straight
+                bar about a line through its centre perpendicular to its length.
+            </p>
+
+            <p>
+                If <m>2a</m> be the length, we have<!-- Original: footnote dagger --><fn xml:id="ch8-fn-314-2">The line-density, when constant, may be put equal to unity since, whatever its value, it appears in both numerator and denominator of the expression for <m>k^2</m>, and so cancels. A similar remark applies to many subsequent examples.</fn>
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-1" number="yes">k^2 = \frac{\displaystyle\int_{-a}^{a} x^2 \, dx}{\displaystyle\int_{-a}^{a} dx} = \tfrac{1}{3} a^2.</mrow>
+                </md>
+            </p>
+
+            <p>
+                The same result evidently holds for the radius of gyration of
+                a rectangle about a line of symmetry, if <m>2a</m> be the length
+                perpendicular to this line.
+            </p>
+        </example>
+
+        <!-- page 315 (PDF 335) -->
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-126-2">
+            <p>
+                The radius of gyration of a uniform circular wire of
+                radius <m>a</m> about its axis is evidently <m>a</m>.
+            </p>
+
+            <p>
+                To find the radius of gyration about a diameter, we have
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-2" number="yes">k^2 = \frac{4 \displaystyle\int_0^{\frac{1}{2}\pi} a^2 \sin^2 \theta \,.\, a \, d\theta}{2\pi a} = \tfrac{1}{2} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-126-3">
+            <p>
+                To find the radius of gyration of a circular plate
+                about an axis through its centre, perpendicular to its plane.
+            </p>
+
+            <p>
+                If we divide the disk into concentric annuli, the area of one
+                of these may be represented by <m>2\pi r \delta r</m>, and its radius of gyration
+                by <m>r</m>. Hence
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-3" number="yes">k^2 = \frac{\displaystyle\int_0^a r^2 \,.\, 2\pi r \, dr}{\pi a^2} = \tfrac{1}{2} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-126-4">
+            <p>
+                To find the radius of gyration of a circular disk about
+                a diameter, we make use of the result of <xref ref="ch8-ex-126-2" text="custom">Ex. 2</xref>; viz. that the
+                square of the radius of gyration of the annulus <m>2\pi r \delta r</m> is <m>\tfrac{1}{2} r^2</m>.
+                Hence the final result will be <m>\tfrac{1}{2}</m> of that in <xref ref="ch8-ex-126-3" text="custom">Ex. 3</xref>; or
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-4" number="yes">k^2 = \tfrac{1}{4} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            To find the radius of gyration, about the axis of <m>x</m>, of the
+            area included between a curve
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-126-5" number="yes">y = \phi (x),</mrow>
+            </md>
+            the axis of <m>x</m>, and two bounding ordinates, we may divide the
+            area into elementary strips <m>y \delta x</m>. The square of the radius
+            of gyration of a strip is <m>\tfrac{1}{3} y^2</m>, by <xref ref="ch8-ex-126-1" text="custom">Ex. 1</xref>, above. Hence
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ch8-eq-126-6" number="yes">k^2 = \frac{\int \frac{1}{3} y^2 \,.\, y \, dx}{\int y \, dx} = \frac{\frac{1}{3} \int y^3 \, dx}{\int y \, dx},</mrow>
+            </md>
+            the integrals being taken between the proper limits of <m>x</m>.
+        </p>
+
+        <!-- Original: Ex. 5 -->
+        <example xml:id="ch8-ex-126-5">
+            <p>
+                To find the radius of gyration of an isosceles triangular
+                area, about its line of symmetry.
+            </p>
+
+            <p>
+                Taking the origin at the vertex, and the axis of <m>x</m> along the
+                line of symmetry, the equations of the two sides will be
+                <md>
+                    <mrow>y = \pm \frac{a}{h} x,</mrow>
+                </md>
+                <!-- page 316 (PDF 336) -->
+                where <m>a</m> is half the base, and <m>h</m> the altitude. The radius of
+                gyration for the whole triangle is evidently the same as for
+                either half, whence
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-7" number="yes">k^2 = \frac{\frac{1}{3} \displaystyle\int_0^h \frac{a^3}{h^3} x^3 \, dx}{\frac{1}{2} ah} = \tfrac{1}{6} a^2.</mrow>
+                </md>
+                The same result obviously holds for the radius of gyration of a
+                rhombus about a diagonal.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 6 -->
+        <example xml:id="ch8-ex-126-6">
+            <p>
+                To find the radius of gyration of the area bounded by
+                the ellipse
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-8" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                about the axis of <m>x</m>, we have
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-9" number="yes">k^2 = \frac{\frac{1}{3} \displaystyle\int_{-a}^{a} y^3 \, dx}{\frac{1}{2} \pi ab}.</mrow>
+                </md>
+                If we put <m>x = a \cos \phi</m>, <m>y = b \sin \phi</m>, this becomes
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-10" number="yes">k^2 = \frac{4}{3\pi} b^2 \int_0^{\frac{1}{2}\pi} \sin^4 \phi \, d\phi = \tfrac{1}{4} b^2.</mrow>
+                </md>
+                Similarly, for the radius of gyration about the minor axis, we
+                should find
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="ch8-eq-126-11" number="yes">k^2 = \tfrac{1}{4} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 127 -->
+    <section xml:id="ch8-art-127">
+        <title>Three-Dimensional Problems</title>
+
+        <p>
+            <!-- A speck after "following" on the page; not transcribed. -->
+            The following problems in three dimensions are important.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-127-1">
+            <p>
+                To find the radius of gyration of a uniform thin
+                spherical shell of radius <m>a</m> about a diameter.
+            </p>
+
+            <p>
+                Take the origin at the centre, and the axis of <m>x</m> along the
+                diameter in question. If the shell be divided into narrow zones
+                by planes perpendicular to <m>x</m>, the area of any one of these may be
+                denoted by <m>2\pi a \delta x</m>, by Art. 111, Ex. 1<!-- XREF: ch7, Art. 111, Ex. 1 -->, and its radius of gyration
+                by <m>y</m>. Hence
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-1" number="yes">k^2 = \frac{\displaystyle\int_{-a}^{a} y^2 \,.\, 2\pi a \, dx}{4\pi a^2} = \frac{1}{a} \int_0^a (a^2 - x^2) \, dx = \tfrac{2}{3} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 317 (PDF 337) -->
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-127-2">
+            <p>
+                To find the radius of gyration of a uniform solid
+                sphere about a diameter.
+            </p>
+
+            <p>
+                Dividing the volume into thin concentric shells, and using the
+                result of <xref ref="ch8-ex-127-1" text="custom">Ex. 1</xref>, we have
+                <!-- Original: (2).  The exponent of the first r is worn; read 2. -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-2" number="yes">k^2 = \frac{\displaystyle\int_0^a \tfrac{2}{3} r^2 \,.\, 4\pi r^2 \, dr}{\tfrac{4}{3} \pi a^3} = \tfrac{2}{5} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            A general formula for the radius of gyration, about its
+            axis, of a uniform solid of revolution, is easily obtained.
+            Dividing the solid into circular laminæ by planes perpendicular
+            to the axis, which is taken as axis of <m>x</m>, the volume
+            of any one of these laminæ may be represented by <m>\pi y^2 \delta x</m>,
+            where <m>y</m> is the ordinate of the generating curve, and the
+            square of its radius of gyration by <m>\tfrac{1}{2} y^2</m> (see <xref ref="ch8-ex-126-3" text="custom">Art. 126, Ex. 3</xref>).
+            Hence
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-127-3" number="yes">k^2 = \frac{\int \frac{1}{2} y^2 \,.\, \pi y^2 \, dx}{\int \pi y^2 \, dx} = \frac{\frac{1}{2} \int y^4 \, dx}{\int y^2 \, dx}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-127-3">
+            <p>
+                To find the radius of gyration of a right circular cone
+                about its axis, we put
+                <md>
+                    <mrow>y = \frac{a}{h} x,</mrow>
+                </md>
+                where <m>a</m> is the radius of the base, and <m>h</m> the altitude. Thus
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-4" number="yes">k^2 = \frac{1}{2} \frac{a^2}{h^2} \frac{\displaystyle\int_0^h x^4 \, dx}{\displaystyle\int_0^h x^2 \, dx} = \tfrac{3}{10} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-127-4">
+            <p>
+                For a solid sphere of radius <m>a</m>, we have
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-5" number="yes">k^2 = \frac{\frac{1}{2} \pi \displaystyle\int_{-a}^{a} y^4 \, dx}{\frac{4}{3} \pi a^3} = \frac{3}{4a^3} \int_0^a (a^2 - x^2)^2 \, dx = \tfrac{2}{5} a^2,</mrow>
+                </md>
+                as in <xref ref="ch8-eq-127-2"/>, above. A similar result can be obtained for an ellipsoid
+                of revolution.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 5 -->
+        <example xml:id="ch8-ex-127-5">
+            <p>
+                A plane area having a line of symmetry, revolves
+                about a parallel axis in the same plane. To find the radius of
+                gyration, about the axis of rotation, of the solid generated.
+            </p>
+
+            <p>
+                Let <m>y</m> be the distance of any point of the area from the axis
+                of rotation, and let us write
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-6" number="yes">y = a + \eta,</mrow>
+                </md>
+                <!-- page 318 (PDF 338) -->
+                where <m>a</m> is the distance of the line of symmetry of the area from
+                the axis. If <m>\delta A</m> be an element of the area, and <m>k</m> the required
+                radius of gyration, we have
+                <md>
+                    <mrow>k^2 \amp = \frac{\Sigma (y^2 \,.\, 2\pi y \delta A)}{\Sigma (2\pi y \delta A)} = \frac{\Sigma (y^3 \delta A)}{\Sigma (y \delta A)}</mrow>
+                    <mrow>\amp = \frac{a^3 \Sigma (\delta A) + 3a^2 \Sigma (\eta \delta A) + 3a \Sigma (\eta^2 \delta A) + \Sigma (\eta^3 \delta A)}{a \Sigma (\delta A) + \Sigma (\eta \delta A)}.</mrow>
+                </md>
+                Now, in consequence of the assumed symmetry of the area the
+                sums <m>\Sigma (\eta \delta A)</m> and <m>\Sigma (\eta^3 \delta A)</m> must be unaltered when the sign of <m>\eta</m>
+                is reversed, and must therefore vanish. Also if <m>\kappa</m> be the radius
+                of gyration of the given area about the line of symmetry, we
+                have
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-7" number="yes">\kappa^2 = \frac{\Sigma (\eta^2 \delta A)}{\Sigma (\delta A)}.</mrow>
+                </md>
+                Hence the above formula reduces to
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-8" number="yes">k^2 = a^2 + 3\kappa^2.</mrow>
+                </md>
+            </p>
+
+            <p>
+                The same result holds whenever the generating curve has a
+                <em>centre</em>, <em>i.e.</em> a point such that any chord through it is bisected
+                there<!-- Original: footnote * --><fn xml:id="ch8-fn-318">Townsend, <pubtitle>Quart. Jour. Math.</pubtitle>, t. x. (1870), and t. xvi. (1879).</fn>.
+                The proof may be left to the reader.
+            </p>
+
+            <p>
+                For example, in the case of the solid ring whose sectional
+                area is a circle of radius <m>b</m>, we have <m>\kappa^2 = \tfrac{1}{4} b^2</m>, and therefore
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-9" number="yes">k^2 = a^2 + \tfrac{3}{4} b^2,</mrow>
+                </md>
+                a result easily verified by a direct calculation.
+            </p>
+
+            <p>
+                A similar investigation applies to the case of the <em>surface</em>
+                generated by the revolution of a plane arc, having a line of
+                symmetry, about a parallel axis in its own plane. The only
+                difference is that the element of area (<m>\delta A</m>) is now to be replaced
+                by the element of arc (<m>\delta s</m>). The result has the same form <xref ref="ch8-eq-127-8"/> as
+                before.
+            </p>
+
+            <p>
+                Thus the radius of gyration of the <em>surface</em> of the anchor-ring,
+                about the axis, is given by
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="ch8-eq-127-10" number="yes">k^2 = a^2 + \tfrac{3}{2} b^2.</mrow>
+                </md>
+                This, again, is easily verified independently.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 319 (PDF 339) -->
+
+    <!-- Original: Art. 128 -->
+    <section xml:id="ch8-art-128">
+        <title>Mean-Square of the Distances of a System of Particles from a Plane</title>
+
+        <p>
+            With a view to further calculations we may introduce
+            the conception of the mean square of the distance of the
+            mass from a given plane, or from a given point. Thus if
+            <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>\ldots</m> be the distances of the particles <m>m_1</m>, <m>m_2</m>, <m>m_3</m>, <m>\ldots</m>,
+            respectively, from a given plane we write
+            <!-- Original: (1); the footnote mark stands after the equation number -->
+            <md>
+                <mrow xml:id="ch8-eq-128-1" number="yes">\overline{x^2} = \frac{m_1 {x_1}^2 + m_2 {x_2}^2 + m_3 {x_3}^2 + \ldots}{m_1 + m_2 + m_3 + \ldots} = \frac{\Sigma (mx^2)}{\Sigma (m)},</mrow>
+            </md>
+            <!-- Original: footnote * --><fn xml:id="ch8-fn-319">The symbol <m>\overline{x^2}</m> must not be confounded with <m>\bar{x}^2</m>. For example, in the case of two equal particles we have <m>\overline{x^2} = \tfrac{1}{2} ({x_1}^2 + {x_2}^2)</m>, <m>\bar{x}^2 = \{\tfrac{1}{2} (x_1 + x_2)\}^2</m>.</fn>
+            and, if <m>r_1</m>, <m>r_2</m>, <m>r_3</m>, <m>\ldots</m> be the distances from a given point,
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-128-2" number="yes">\overline{r^2} = \frac{m_1 {r_1}^2 + m_2 {r_2}^2 + m_3 {r_3}^2 + \ldots}{m_1 + m_2 + m_3 + \ldots} = \frac{\Sigma (mr^2)}{\Sigma (m)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus, in two dimensions, if <m>k</m> denote the radius of
+            gyration about a line through the origin perpendicular to
+            the plane of the system,
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-128-3" number="yes">k^2 = \frac{\Sigma m (x^2 + y^2)}{\Sigma (m)} = \overline{x^2} + \overline{y^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-128-1">
+            <p>
+                In the case of a rectangle, taking the origin at the
+                centre, and the axes of <m>x</m>, <m>y</m> parallel to the edges (<m>2a</m>, <m>2b</m>), we have
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-4" number="yes">\overline{x^2} = \tfrac{1}{3} a^2, \quad \overline{y^2} = \tfrac{1}{3} b^2,</mrow>
+                </md>
+                by <xref ref="ch8-ex-126-1" text="custom">Art. 126, Ex. 1</xref>, and therefore
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-5" number="yes">k^2 = \tfrac{1}{3} (a^2 + b^2).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-128-2">
+            <p>
+                In the case of a circular hoop, taking the origin at
+                the centre, we have
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-6" number="yes">\overline{x^2} = \overline{y^2} = \tfrac{1}{2} k^2,</mrow>
+                </md>
+                the equality of the first two members being due to the symmetry
+                about the origin. Since <m>k</m> is evidently equal to the radius (<m>a</m>), we
+                infer that
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-7" number="yes">\overline{x^2} = \overline{y^2} = \tfrac{1}{2} a^2.</mrow>
+                </md>
+                Cf. <xref ref="ch8-ex-126-2" text="custom">Art. 126, Ex. 2</xref>.
+            </p>
+        </example>
+
+        <!-- page 320 (PDF 340) -->
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-128-3">
+            <p>
+                Similarly, in the case of a uniform circular disk, we
+                infer that
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-8" number="yes">\overline{x^2} = \overline{y^2} = \tfrac{1}{4} a^2,</mrow>
+                </md>
+                since <m>k^2 = \tfrac{1}{2} a^2</m>, by <xref ref="ch8-ex-126-3" text="custom">Art. 126, Ex. 3</xref>.
+            </p>
+        </example>
+
+        <p>
+            In three dimensions, if <m>k_x</m>, <m>k_y</m>, <m>k_z</m> be the radii of gyration
+            with respect to rectangular axes <m>Ox</m>, <m>Oy</m>, <m>Oz</m>, respectively,
+            we have
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="ch8-eq-128-9" number="yes">{k_x}^2 = \overline{y^2} + \overline{z^2}, \quad {k_y}^2 = \overline{z^2} + \overline{x^2}, \quad {k_z}^2 = \overline{x^2} + \overline{y^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, if <m>r</m> denote the distance of any particle from the
+            origin, we have
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="ch8-eq-128-10" number="yes">\overline{r^2} = \frac{\Sigma (mr^2)}{\Sigma (m)} = \frac{\Sigma m (x^2 + y^2 + z^2)}{\Sigma (m)} = \overline{x^2} + \overline{y^2} + \overline{z^2}.</mrow>
+            </md>
+            Hence, and from <xref ref="ch8-eq-128-9"/>,
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="ch8-eq-128-11" number="yes">{k_x}^2 + {k_y}^2 + {k_z}^2 = 2 \overline{r^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch8-ex-128-4">
+            <p>
+                For a rectangular parallelepiped, taking the origin at
+                the centre, and the axes of <m>x</m>, <m>y</m>, <m>z</m> parallel to the edges (<m>2a</m>, <m>2b</m>, <m>2c</m>),
+                we have by a calculation similar to that of <xref ref="ch8-ex-126-1" text="custom">Art. 126, Ex. 1</xref>,
+                <!-- Original: (12) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-12" number="yes">\overline{x^2} = \tfrac{1}{3} a^2, \quad \overline{y^2} = \tfrac{1}{3} b^2, \quad \overline{z^2} = \tfrac{1}{3} c^2,</mrow>
+                </md>
+                and therefore
+                <!-- Original: (13) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-13" number="yes">{k_x}^2 = \tfrac{1}{3} (b^2 + c^2), \quad {k_y}^2 = \tfrac{1}{3} (c^2 + a^2), \quad {k_z}^2 = \tfrac{1}{3} (a^2 + b^2).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 5 -->
+        <example xml:id="ch8-ex-128-5">
+            <p>
+                In the case of a uniform thin spherical shell of radius
+                <m>a</m>, taking the origin at the centre, we have
+                <md>
+                    <mrow>k_x = k_y = k_z,</mrow>
+                </md>
+                by symmetry, and <m>\overline{r^2} = a^2</m>, whence
+                <!-- Original: (14) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-14" number="yes">{k_x}^2 = {k_y}^2 = {k_z}^2 = \tfrac{2}{3} a^2,</mrow>
+                </md>
+                as in <xref ref="ch8-ex-127-1" text="custom">Art. 127, Ex. 1</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 6 -->
+        <example xml:id="ch8-ex-128-6">
+            <p>
+                For a uniform solid sphere, we have
+                <!-- Original: (15) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-15" number="yes">\overline{r^2} = \frac{\displaystyle\int_0^a r^2 \,.\, 4\pi r^2 \, dr}{\tfrac{4}{3} \pi a^3} = \tfrac{3}{5} a^2,</mrow>
+                </md>
+                and therefore
+                <!-- Original: (16) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-16" number="yes">{k_x}^2 = {k_y}^2 = {k_z}^2 = \tfrac{2}{5} a^2;</mrow>
+                </md>
+                cf. Art. 127, Exs. <xref ref="ch8-ex-127-2" text="custom">2</xref>, <xref ref="ch8-ex-127-4" text="custom">4</xref>.
+            </p>
+        </example>
+
+        <!-- page 321 (PDF 341) -->
+
+        <!-- Original: Ex. 7 -->
+        <example xml:id="ch8-ex-128-7">
+            <p>
+                In a uniform solid ellipsoid bounded by the surface
+                <!-- Original: (17) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-17" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1,</mrow>
+                </md>
+                since the section by a plane perpendicular to <m>x</m> is an ellipse of
+                area
+                <md>
+                    <mrow>\pi bc \left(1 - \frac{x^2}{a^2}\right),</mrow>
+                </md>
+                we have
+                <!-- Original: (18) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-18" number="yes">\overline{x^2} = \frac{\pi bc \displaystyle\int_{-a}^{a} x^2 \left(1 - \frac{x^2}{a^2}\right) dx}{\tfrac{4}{3} \pi abc} = \tfrac{1}{5} a^2,</mrow>
+                </md>
+                and similarly
+                <md>
+                    <mrow>\overline{y^2} = \tfrac{1}{5} b^2, \quad \overline{z^2} = \tfrac{1}{5} c^2.</mrow>
+                </md>
+                Hence
+                <!-- Original: (19) -->
+                <md>
+                    <mrow xml:id="ch8-eq-128-19" number="yes">{k_x}^2 = \tfrac{1}{5} (b^2 + c^2), \quad {k_y}^2 = \tfrac{1}{5} (c^2 + a^2), \quad {k_z}^2 = \tfrac{1}{5} (a^2 + b^2).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 129 -->
+    <section xml:id="ch8-art-129">
+        <title>Comparison of Moments of Inertia about Parallel Axes</title>
+
+        <p>
+            The following theorems give a simple means of comparing
+            moments of inertia about different parallel axes.
+        </p>
+
+        <!-- Original: 1° (a theorem, printed without a heading) -->
+        <theorem xml:id="ch8-thm-129-1">
+            <title>1<degree/></title>
+            <statement>
+                <p>
+                    The mean square of the distances of the particles
+                    of a system from any given plane exceeds the mean square
+                    of the distances from a parallel plane through the centre of
+                    mass by the square of the distance between these planes.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>\ldots</m> be the distances of the particles
+            <m>m_1</m>, <m>m_2</m>, <m>m_3</m>, <m>\ldots</m>, respectively, from the first-mentioned plane;
+            and let <m>\bar{x}</m> denote the distance of the centre of mass. If we
+            write
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-129-1" number="yes">x_1 = \bar{x} + \xi_1, \quad x_2 = \bar{x} + \xi_2, \quad x_3 = \bar{x} + \xi_3, \ldots,</mrow>
+            </md>
+            <!-- The printed row reads "x3 = x̄ + ξ3, ..., ...(1),": the second run of dots is taken as the leader to the number. -->
+            we have
+            <md>
+                <mrow>\overline{x^2} \amp = \frac{\Sigma (mx^2)}{\Sigma (m)} = \frac{\Sigma \{m (\bar{x} + \xi)^2\}}{\Sigma (m)}</mrow>
+                <mrow>\amp = \frac{\Sigma (m) \,.\, \bar{x}^2 + 2\bar{x} \,.\, \Sigma (m\xi) + \Sigma (m\xi^2)}{\Sigma (m)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\Sigma (m\xi) = 0</m>, by <xref ref="ch8-art-116" text="custom">Art. 116</xref>; and the fraction <m>\Sigma (m\xi^2)/\Sigma (m)</m>
+            is denoted, in accordance with our previous notation, by <m>\overline{\xi^2}</m>.
+            Hence
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-129-2" number="yes">\overline{x^2} = \overline{\xi^2} + \bar{x}^2.</mrow>
+            </md>
+        </p>
+
+        <!-- page 322 (PDF 342) -->
+
+        <!-- Original: 2° (a theorem, printed without a heading) -->
+        <theorem xml:id="ch8-thm-129-2">
+            <title>2<degree/></title>
+            <statement>
+                <p>
+                    The mean square of the distances of the particles
+                    of a system from a given line exceeds the mean square of the
+                    distances from a parallel line through the centre of mass by
+                    the square of the distance between these lines.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If the first-mentioned line be taken as axis of <m>z</m>, and if the
+            coordinates be rectangular, we have, by the preceding case,
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch8-eq-129-3" number="yes">\overline{x^2 + y^2} = \overline{x^2} + \overline{y^2} = \overline{\xi^2 + \eta^2} + (\bar{x}^2 + \bar{y}^2).</mrow>
+            </md>
+            Hence if <m>k</m> denote the radius of gyration of the system
+            about an axis through the centre of mass, and <m>k'</m> the radius
+            of gyration about any parallel axis, we have
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch8-eq-129-4" number="yes">k'^2 = k^2 + h^2,</mrow>
+            </md>
+            where <m>h</m> is the perpendicular distance between the two axes.
+        </p>
+
+        <p>
+            This is a very important result in the dynamical application
+            of the subject.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-129-1">
+            <p>
+                The radius of gyration of a rectangle about a side is
+                given by
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-129-5" number="yes">k'^2 = a^2 + \tfrac{1}{3} a^2 = \tfrac{4}{3} a^2,</mrow>
+                </md>
+                if <m>2a</m> be the length perpendicular to that side. This may be
+                easily verified by direct integration.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-129-2">
+            <p>
+                With the same notation as in <xref ref="ch8-ex-128-4" text="custom">Art. 128, Ex. 4</xref>, the
+                radius of gyration of a rectangular parallelepiped about an edge
+                (<m>2c</m>) is given by
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-129-6" number="yes">k'^2 = (a^2 + b^2) + \tfrac{1}{3} (a^2 + b^2) = \tfrac{4}{3} (a^2 + b^2).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-129-3">
+            <p>
+                The radius of gyration of a uniform circular disk of
+                radius <m>a</m> about an axis through a point on the circumference,
+                normal to the plane of the disk, is given by
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-129-7" number="yes">k'^2 = a^2 + \tfrac{1}{2} a^2 = \tfrac{3}{2} a^2.</mrow>
+                </md>
+                Similarly, the radius of gyration about a tangent line is given by
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-129-8" number="yes">k'^2 = a^2 + \tfrac{1}{4} a^2 = \tfrac{5}{4} a^2.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 130 -->
+    <section xml:id="ch8-art-130">
+        <title>Application to Distributed Stresses</title>
+
+        <p>
+            The calculations of radii of gyration of plane areas have
+            an application in the theory of stresses distributed over plane
+            areas.
+        </p>
+
+        <!-- page 323 (PDF 343) -->
+        <!-- Page 323 and the top of page 324 are in small type in the original. -->
+        <p>
+            Thus, in determining the centre of pressure of an area in
+            contact with a homogeneous liquid, if the axis of <m>y</m> be the line
+            in which the plane of the area cuts the free surface, the
+            <m>x</m>-coordinate of the centre of pressure is, by <xref ref="ch8-art-119" text="custom">Art. 119</xref>,
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-130-1" number="yes">\xi = \lim \frac{\Sigma (x^2 \delta A)}{\Sigma (x \delta A)}.</mrow>
+            </md>
+            In our present notation, we have
+            <md>
+                <mrow>\Sigma (x^2 \delta A) = \overline{x^2} \times \Sigma (\delta A), \quad \Sigma (x \delta A) = \bar{x} \times \Sigma (\delta A),</mrow>
+            </md>
+            ultimately, and therefore
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-130-2" number="yes">\xi = \frac{\overline{x^2}}{\bar{x}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. (unnumbered) -->
+        <example xml:id="ch8-ex-130">
+            <p>
+                In the case of a circular area, having its centre at a
+                distance <m>h</m> from the line in which its plane meets the surface, we
+                have
+                <md>
+                    <mrow>\overline{x^2} = h^2 + \tfrac{1}{4} a^2, \quad \bar{x} = h,</mrow>
+                </md>
+                and therefore
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch8-eq-130-3" number="yes">\xi = h + \frac{1}{4} \frac{a^2}{h}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            Again, in the theory of flexure, referred to in <xref ref="ch8-art-119" text="custom">Art. 119</xref>, the
+            intensity of the force at any point of the cross-section of a beam
+            is equal to
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch8-eq-130-4" number="yes">\frac{Ey}{R},</mrow>
+            </md>
+            where <m>y</m> is the distance from a certain line in the plane of the
+            section, called the <sq>neutral line,</sq> <m>R</m> is the radius of the curve
+            into which the beam is bent, and <m>E</m> is a certain coefficient
+            depending on the material. If <m>\delta A</m> be an element of area, the
+            total force across the section is the limit of
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-130-5" number="yes">\frac{E}{R} \Sigma (y \delta A).</mrow>
+            </md>
+            In a pure flexure, this force is, by hypothesis, zero; hence, by
+            <xref ref="ch8-art-116" text="custom">Art. 116</xref>, the neutral line will pass through the mass-centre of
+            the section.
+        </p>
+
+        <p>
+            The stresses on the cross-section now reduce to a couple.
+            The moment of this couple about the neutral line (or about any
+            line parallel to it) is got by multiplying the force on each element
+            <!-- page 324 (PDF 344) -->
+            <m>\delta A</m> by its distance from the neutral line. In this way we get, as
+            the value of the <sq>flexural couple,</sq>
+            <!-- Original: (6), (7) -->
+            <md>
+                <mrow xml:id="ch8-eq-130-6" number="yes">\amp \amp \amp \frac{E}{R} \times \lim \Sigma (y^2 \delta A),</mrow>
+                <mrow xml:id="ch8-eq-130-7" number="yes">\amp \text{or} \amp \amp EAk^2/R,</mrow>
+            </md>
+            where <m>A</m> is the area of the cross-section, and <m>k</m> is its radius of
+            gyration about the neutral line.
+        </p>
+
+        <p>
+            The ratio of the flexural couple to the curvature (<m>1/R</m>) is
+            called the <sq>flexural rigidity</sq> of the bar. For bars of the same
+            material it varies as <m>Ak^2</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 131.  The heading carries the footnote mark (*); PreTeXt allows no footnote in a title, so the note hangs on the first words of the article. -->
+    <section xml:id="ch8-art-131">
+        <title>Homogeneous Strain in Two Dimensions</title>
+
+        <p>
+            Taking first the case of two dimensions<!-- Original: footnote *, on the heading --><fn xml:id="ch8-fn-324">This is the same as Rankine's <sq>Method of Parallel Projection,</sq> <pubtitle>Applied Mechanics</pubtitle>, Arts. 61, 82, 580.</fn>, let us suppose
+            that, in any plane figure, the rectangular coordinates of a
+            point <m>(x, y)</m> are changed to <m>(x', y')</m>, where
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-131-1" number="yes">x' = \alpha x, \quad y' = \beta y,</mrow>
+            </md>
+            <m>\alpha</m> and <m>\beta</m> being given constants. The resulting deformation
+            is of the kind called <sq>homogeneous strain</sq>; the coordinate
+            axes are called the <sq>principal directions</sq> of the strain; and
+            the constants <m>\alpha</m>, <m>\beta</m> are called the <sq>principal ratios.</sq>
+        </p>
+
+        <!-- This paragraph is in small type in the original. -->
+        <p>
+            A particular case is the method of <sq>orthogonal projection.</sq> If
+            the axis of <m>x</m> be the common section of the two planes, we have
+            <m>\alpha = 1</m>, <m>\beta = \cos \theta</m>, where <m>\theta</m> is the inclination of the plane of the
+            original figure to the plane of projection.
+        </p>
+
+        <p>
+            Since the substitution <xref ref="ch8-eq-131-1"/> is of the first degree, it follows
+            that straight lines will transform into straight lines. Also,
+            since infinitely distant points transform into infinitely distant
+            points, parallel straight lines will transform into parallel lines,
+            and therefore parallelograms into parallelograms. Hence,
+            further, equal and parallel straight lines will transform into
+            equal and parallel straight lines; so that lines having originally
+            any given direction are altered in a constant ratio, the ratio
+            varying however (in general) with the direction. The new
+            direction of a straight line is of course in general different
+            from the original direction.
+        </p>
+
+        <!-- page 325 (PDF 345) -->
+        <p>
+            Again, any algebraic curve whatever transforms into a
+            curve of the same degree. In particular, a circle
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-131-2" number="yes">x^2 + y^2 = a^2,</mrow>
+            </md>
+            transforms into an ellipse
+            <!-- Original: (3); a comma is printed both before the leader and after the number -->
+            <md>
+                <mrow xml:id="ch8-eq-131-3" number="yes">\frac{x'^2}{a'^2} + \frac{y'^2}{b'^2} = 1,</mrow>
+            </md>
+            where
+            <!-- Original: (4); printed "b' = βa; ......(4)," with a comma after the number as well -->
+            <md>
+                <mrow xml:id="ch8-eq-131-4" number="yes">a' = \alpha a, \quad b' = \beta a;</mrow>
+            </md>
+            <!-- page 326 (PDF 346) -->
+            and it is evident that by a proper choice of the ratios <m>\alpha</m>, <m>\beta</m> a
+            circle can be transformed into an ellipse of any given dimensions,
+            and <em>vice versâ</em>. Also since a system of parallel chords,
+            and the diameter bisecting them, transform into a system of
+            parallel chords, and the diameter bisecting them, it is evident
+            that perpendicular diameters of the circle transform into
+            conjugate diameters of the ellipse.
+        </p>
+
+        <!-- Original: Fig. 73 (PDF 345, between equations (2) and (3)) -->
+        <figure xml:id="ch8-figure-73">
+            <caption/>
+            <image source="ch8-figure-1" width="68%">
+                <description>
+                    <p>
+                        Two drawings, one above the other. The upper one is a square divided by
+                        equally spaced horizontal and vertical lines into a ten-by-ten grid of small
+                        squares, with a circle inscribed in the square, touching the middle of each side.
+                    </p>
+                    <p>
+                        The lower one is the same figure after a homogeneous strain: the square has
+                        become a rectangle wider than it is high, still divided into a ten-by-ten grid,
+                        now of small rectangles, and the circle has become an ellipse inscribed in the
+                        rectangle, its major axis horizontal, touching the middle of each side.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Further, areas are altered by transformation in the
+            constant ratio <m>\alpha\beta</m>. For this is evidently true of any rectangle
+            having its sides parallel to the principal directions
+            of the strain; and any area whatever can be approximated
+            to as closely as we please by the sum of a system of rectangles
+            of this type.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-131-1">
+            <p>
+                Thus, the area of the ellipse <xref ref="ch8-eq-131-3"/> is <m>\alpha\beta</m> times that of the
+                circle <xref ref="ch8-eq-131-2"/>; and so
+                <md>
+                    <mrow>= \alpha\beta \,.\, \pi a^2 = \pi \,.\, \alpha a \,.\, \beta a = \pi a' b'.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Again, a chord cutting off a segment of constant area from a
+                circle touches a fixed concentric circle. Hence, a chord cutting
+                off a segment of constant area from an ellipse touches a similar,
+                similarly situated, and concentric ellipse.
+            </p>
+        </example>
+
+        <p>
+            Again, centres of mass of <em>areas</em>, considered as sheets of
+            matter of uniform surface-density, transform into centres of
+            mass. For, if <m>\delta A</m>, <m>\delta A'</m> be corresponding elements of area, we
+            have
+            <md>
+                <mrow>\overline{x'} = \lim \frac{\Sigma (x' \delta A')}{\Sigma (\delta A')} = \alpha \times \lim \frac{\Sigma (x \delta A)}{\Sigma (\delta A)},</mrow>
+            </md>
+            since
+            <md>
+                <mrow>\delta A' = \alpha\beta \, \delta A.</mrow>
+            </md>
+            Hence, and by similar reasoning,
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch8-eq-131-5" number="yes">\overline{x'} = \alpha \bar{x}, \quad \overline{y'} = \beta \bar{y}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-131-2">
+            <p>
+                The centre of mass of a semicircular area is on the
+                radius perpendicular to the bounding diameter, at a distance <m>4/3\pi</m>
+                of its length from the centre. Hence, the mass-centre of a
+                semi-ellipse, bounded by any diameter, lies on the conjugate
+                semi-diameter, at a distance of <m>4/3\pi</m> of its length from the centre.
+            </p>
+        </example>
+
+        <!-- page 327 (PDF 347) -->
+        <p>
+            Finally, mean squares of distances from the axes of <m>x</m>, <m>y</m>
+            transform into mean squares of distances. Thus
+            <md>
+                <mrow>\overline{x'^2} = \lim \frac{\Sigma (x'^2 \delta A')}{\Sigma (\delta A')} = \alpha^2 \times \lim \frac{\Sigma (x^2 \delta A)}{\Sigma (\delta A)}.</mrow>
+            </md>
+            Hence, and by similar reasoning,
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ch8-eq-131-6" number="yes">\overline{x'^2} = \alpha^2 \overline{x^2}, \quad \overline{y'^2} = \beta^2 \overline{y^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-131-3">
+            <p>
+                The mean squares of the distances of points within
+                the circle <xref ref="ch8-eq-131-2"/> from the coordinate axes are
+                <md>
+                    <!-- The bar over the second y^2 is broken to a short mark over the y; read as the mean-square bar. -->
+                    <mrow>\overline{x^2} = \tfrac{1}{4} a^2, \quad \overline{y^2} = \tfrac{1}{4} a^2.</mrow>
+                </md>
+                Hence, for the ellipse <xref ref="ch8-eq-131-3"/>,
+                <!-- Original: (7).  The left-hand sides are printed without primes. -->
+                <md>
+                    <mrow xml:id="ch8-eq-131-7" number="yes">\overline{x^2} = \tfrac{1}{4} \alpha^2 a^2 = \tfrac{1}{4} a'^2, \quad \overline{y^2} = \tfrac{1}{4} \beta^2 a^2 = \tfrac{1}{4} b'^2.</mrow>
+                </md>
+                The radius of gyration of an elliptic area about a line through
+                the centre normal to the plane of the area is therefore given by
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="ch8-eq-131-8" number="yes">k^2 = \tfrac{1}{4} (a'^2 + b'^2),</mrow>
+                </md>
+                where <m>a'</m>, <m>b'</m> are the principal semi-axes.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 132 -->
+    <section xml:id="ch8-art-132">
+        <title>Homogeneous Strain in Three Dimensions</title>
+
+        <p>
+            There is a similar method of transformation in three
+            dimensions, the formulæ of transformation being now
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch8-eq-132-1" number="yes">x' = \alpha x, \quad y' = \beta y, \quad z' = \gamma z,</mrow>
+            </md>
+            where the axes are supposed rectangular.
+        </p>
+
+        <p>
+            It is easily seen that parallel planes transform into parallel
+            planes; and equal and parallel straight lines into equal and
+            parallel straight lines.
+        </p>
+
+        <p>
+            Also, the sphere
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ch8-eq-132-2" number="yes">x^2 + y^2 + z^2 = a^2,</mrow>
+            </md>
+            transforms into the ellipsoid
+            <!-- Original: (3).  The numerators are printed without primes. -->
+            <md>
+                <mrow xml:id="ch8-eq-132-3" number="yes">\frac{x^2}{a'^2} + \frac{y^2}{b'^2} + \frac{z^2}{c'^2} = 1,</mrow>
+            </md>
+            where
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ch8-eq-132-4" number="yes">a' = \alpha a, \quad b' = \beta a, \quad c' = \gamma a;</mrow>
+            </md>
+            and a set of three mutually perpendicular diameters of the
+            sphere transform into a set of conjugate diameters of the
+            ellipsoid.
+        </p>
+
+        <!-- page 328 (PDF 348) -->
+        <p>
+            Again, volumes are altered by the transformation in the
+            constant ratio <m>\alpha\beta\gamma</m>. For this is obviously true of any
+            rectangular parallelepiped having its edges parallel to the
+            coordinate axes; and any volume whatever can be approximated
+            to as closely as we please by the sum of a system of
+            such parallelepipeds.
+        </p>
+
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch8-ex-132-1">
+            <p>
+                The volume of the ellipsoid <xref ref="ch8-eq-132-3"/> is
+                <md>
+                    <mrow>\alpha\beta\gamma \,.\, \tfrac{4}{3} \pi a^3 = \tfrac{4}{3} \pi a' b' c'.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Again, a plane cutting off a segment of constant volume from
+                an ellipsoid touches a similar, similarly situated, and concentric
+                ellipsoid.
+            </p>
+        </example>
+
+        <p>
+            By reasoning similar to that employed in the preceding
+            Art., we learn that centres of mass of <em>volumes</em>, considered as
+            occupied by matter of uniform density, transform into centres
+            of mass.
+        </p>
+
+        <p>
+            Also that mean squares of distances from the coordinate
+            planes transform into mean squares of distances.
+        </p>
+
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch8-ex-132-2">
+            <p>
+                The mass-centre of a uniform solid hemisphere is on
+                the radius perpendicular to the bounding plane, at a distance of
+                <m>\tfrac{3}{8}</m> of its length from the centre. Hence the mass-centre of
+                a semi-ellipsoid cut off by any diametral plane is on the radius
+                conjugate to that plane, at a distance of <m>\tfrac{3}{8}</m> of its length from the
+                centre.
+            </p>
+        </example>
+
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch8-ex-132-3">
+            <p>
+                The mean squares of the distances of points within
+                the sphere <xref ref="ch8-eq-132-2"/> from the coordinate planes being assumed to be
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="ch8-eq-132-5" number="yes">\overline{x^2} = \tfrac{1}{5} a^2, \quad \overline{y^2} = \tfrac{1}{5} a^2, \quad \overline{z^2} = \tfrac{1}{5} a^2,</mrow>
+                </md>
+                it follows that, for the ellipsoid <xref ref="ch8-eq-132-3"/>,
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="ch8-eq-132-6" number="yes">\overline{x^2} = \tfrac{1}{5} a'^2, \quad \overline{y^2} = \tfrac{1}{5} b'^2, \quad \overline{z^2} = \tfrac{1}{5} c'^2.</mrow>
+                </md>
+                The radii of gyration about the principal axes of the ellipsoid
+                are therefore given by
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="ch8-eq-132-7" number="yes">{k_x}^2 = \tfrac{1}{5} (b'^2 + c'^2), \quad {k_y}^2 = \tfrac{1}{5} (c'^2 + a'^2), \quad {k_z}^2 = \tfrac{1}{5} (a'^2 + b'^2).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 329 (PDF 349) -->
+
+    <!-- Original: Examples. XXXIX -->
+    <exercises xml:id="ch8-examples-39">
+        <title>Examples. XXXIX</title>
+
+        <!-- Original: 1 -->
+        <exercise xml:id="ch8-examples-39-1">
+            <statement>
+                <p>
+                    The squares of the radii of gyration of a rhombus about
+                    its diagonals, and about an axis through its centre normal to its
+                    plane are
+                    <md>
+                        <mrow>\tfrac{1}{6} b^2, \quad \tfrac{1}{6} a^2, \quad \tfrac{1}{6} (a^2 + b^2),</mrow>
+                    </md>
+                    respectively, where <m>2a</m>, <m>2b</m> are the lengths of the diagonals.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 2 -->
+        <exercise xml:id="ch8-examples-39-2">
+            <statement>
+                <p>
+                    The radius of gyration, about the axis, of the area of a
+                    parabolic segment cut off by a double ordinate <m>2b</m>, is given by
+                    <md>
+                        <mrow>k^2 = \tfrac{1}{5} b^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 3 -->
+        <exercise xml:id="ch8-examples-39-3">
+            <statement>
+                <p>
+                    The radius of gyration of the same segment about the
+                    tangent at the vertex is given by
+                    <md>
+                        <mrow>k^2 = \tfrac{3}{7} h^2,</mrow>
+                    </md>
+                    where <m>h</m> is the length of the axis of the segment.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 4 -->
+        <exercise xml:id="ch8-examples-39-4">
+            <statement>
+                <p>
+                    The square of the radius of gyration of a semicircular
+                    area of radius <m>a</m>, about an axis through its centre of mass
+                    perpendicular to its plane, is
+                    <md>
+                        <mrow>\left(\tfrac{1}{2} - \frac{16}{9\pi^2}\right) a^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 5 -->
+        <exercise xml:id="ch8-examples-39-5">
+            <statement>
+                <p>
+                    The radius of gyration, about the axis, of a segment of a
+                    paraboloid of revolution, cut off by a plane perpendicular to the
+                    axis, is given by
+                    <md>
+                        <mrow>k^2 = \tfrac{1}{3} b^2,</mrow>
+                    </md>
+                    where <m>b</m> is the radius of the base.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 6 -->
+        <exercise xml:id="ch8-examples-39-6">
+            <statement>
+                <p>
+                    Find by direct calculation the radii of gyration of the
+                    volume and surface of an anchor-ring about its axis.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 7 -->
+        <exercise xml:id="ch8-examples-39-7">
+            <statement>
+                <p>
+                    The square of the radius of gyration of a uniform circular
+                    arc of radius <m>a</m> and angle <m>2\alpha</m>, about the middle radius, is
+                    <md>
+                        <mrow>\tfrac{1}{2} a^2 \left(1 - \frac{\sin 2\alpha}{2\alpha}\right).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 8 -->
+        <exercise xml:id="ch8-examples-39-8">
+            <statement>
+                <p>
+                    The radius of gyration of a uniform circular arc of radius
+                    <m>a</m> and angle <m>2\alpha</m> about an axis through the centre of mass, perpendicular
+                    to the plane of the arc, is given by
+                    <md>
+                        <!-- The denominator is read as alpha squared (same glyph as in sin^2 alpha); the factor in front is italic a. -->
+                        <mrow>k^2 = a^2 \left(1 - \frac{\sin^2 \alpha}{\alpha^2}\right);</mrow>
+                    </md>
+                    <!-- page 330 (PDF 350) -->
+                    and the radius of gyration about a parallel axis through the
+                    middle point of the arc is given by
+                    <md>
+                        <mrow>k^2 = 2a^2 \left(1 - \frac{\sin \alpha}{\alpha}\right).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 9 -->
+        <exercise xml:id="ch8-examples-39-9">
+            <statement>
+                <p>
+                    The square of the radius of gyration, about the axis, of a
+                    solid ring whose section is a rectangle with the sides parallel and
+                    perpendicular to the axis, is
+                    <md>
+                        <mrow>\tfrac{1}{2} (a^2 + b^2),</mrow>
+                    </md>
+                    where <m>a</m>, <m>b</m> are the inner and outer radii.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 10 -->
+        <exercise xml:id="ch8-examples-39-10">
+            <statement>
+                <p>
+                    The mean square of the distance, from the centre, of
+                    points within an ellipse of semi-axes <m>a</m>, <m>b</m>, is
+                    <md>
+                        <mrow>\tfrac{1}{4} (a^2 + b^2).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 11 -->
+        <exercise xml:id="ch8-examples-39-11">
+            <statement>
+                <p>
+                    The mean square of the distance, from the centre, of
+                    points within an ellipsoid of semi-axes <m>a</m>, <m>b</m>, <m>c</m>, is
+                    <md>
+                        <mrow>\tfrac{1}{5} (a^2 + b^2 + c^2).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 12 -->
+        <exercise xml:id="ch8-examples-39-12">
+            <statement>
+                <p>
+                    <!-- A speck after the comma following "distance"; not transcribed. -->
+                    The mean square of the distance, from an equatorial
+                    plane, of the surface of an anchor-ring is <m>\tfrac{1}{2} b^2</m>, where <m>b</m> is the
+                    radius of the generating circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 13 -->
+        <exercise xml:id="ch8-examples-39-13">
+            <statement>
+                <p>
+                    The mean square of the distance, from the same plane, of
+                    the volume of the ring, is <m>\tfrac{1}{4} b^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 14 -->
+        <exercise xml:id="ch8-examples-39-14">
+            <statement>
+                <p>
+                    Explain how the method of homogeneous strain can be
+                    applied to simplify the determination of centres of pressure in
+                    certain cases; and employ it to find the centre of pressure of a
+                    semi-ellipse, bounded by a principal axis, when this axis is in the
+                    surface of a liquid.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 15 -->
+        <exercise xml:id="ch8-examples-39-15">
+            <statement>
+                <p>
+                    The centre of pressure of an elliptic area is in the
+                    diameter <m>P'CP</m> which bisects the horizontal chords, and is at a
+                    distance
+                    <md>
+                        <mrow>\tfrac{1}{4} CP^2/CH</mrow>
+                    </md>
+                    from the centre <m>C</m>, where <m>H</m> is the point in which <m>PP'</m> produced
+                    meets the surface of the liquid.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 331 (PDF 351) -->
+
+        <!-- Original: 16 -->
+        <exercise xml:id="ch8-examples-39-16">
+            <statement>
+                <p>
+                    The flexural rigidity of a beam of rectangular section
+                    varies as the breadth and as the cube of the depth.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 17 -->
+        <exercise xml:id="ch8-examples-39-17">
+            <statement>
+                <p>
+                    The flexural rigidity of a beam of circular section is to
+                    that of a beam of square section as <m>3 : \pi</m>, if the areas of the
+                    sections be equal.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 18 -->
+        <exercise xml:id="ch8-examples-39-18">
+            <statement>
+                <p>
+                    If the thickness of a semi-circular lamina of radius <m>a</m> vary
+                    as the distance from the bounding diameter, the square of the
+                    radius of gyration with respect to this diameter is <m>\tfrac{2}{5} a^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: 19 -->
+        <exercise xml:id="ch8-examples-39-19">
+            <statement>
+                <p>
+                    If <m>ds</m> be an element of arc of an ellipse, and <m>\beta</m> the
+                    parallel semi-diameter, the value of the integral
+                    <md>
+                        <mrow>\int \frac{ds}{\beta},</mrow>
+                    </md>
+                    taken round the curve, is <m>2\pi</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
