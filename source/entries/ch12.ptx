@@ -506,7 +506,7 @@
         <title>Equations with one Variable absent</title>
         <!-- Original: Art. 184, 1° -->
         <p xml:id="ch12-art-184-1">
-            1<degree/>.If the <em>dependent</em> variable do not appear explicitly, the equation being of the type
+            1<degree/>. If the <em>dependent</em> variable do not appear explicitly, the equation being of the type
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch12-eq-184-1" number="yes">\phi\left(\frac{d^2y}{dx^2},\ \frac{dy}{dx},\ x\right) = 0,</mrow>
@@ -591,7 +591,7 @@
         </example>
         <!-- Original: Art. 184, 2° -->
         <p xml:id="ch12-art-184-2">
-            2<degree/>.If the <em>independent</em> variable do not appear explicitly, the type being
+            2<degree/>. If the <em>independent</em> variable do not appear explicitly, the type being
             <md>
                 <!-- Original: (12) -->
                 <mrow xml:id="ch12-eq-184-12" number="yes">\phi\left(\frac{d^2y}{dx^2},\ \frac{dy}{dx},\ y\right) = 0,</mrow>
@@ -682,7 +682,7 @@
         <!-- page 502 (PDF 522) -->
         <!-- Original: Art. 185, 1° -->
         <p xml:id="ch12-art-185-1">
-            1<degree/>.The complete solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref> may be written
+            1<degree/>. The complete solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref> may be written
             <md>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch12-eq-185-2" number="yes">y = u + w,</mrow>
@@ -716,7 +716,7 @@
         </p>
         <!-- Original: Art. 185, 2° -->
         <p xml:id="ch12-art-185-2">
-            2<degree/>.If <m>u_1</m>, <m>u_2</m> be any two solutions of <xref ref="ch12-eq-185-3" text="custom">(3)</xref>, the equation will also be satisfied by
+            2<degree/>. If <m>u_1</m>, <m>u_2</m> be any two solutions of <xref ref="ch12-eq-185-3" text="custom">(3)</xref>, the equation will also be satisfied by
             <md>
                 <!-- Original: (6) -->
                 <mrow xml:id="ch12-eq-185-6" number="yes">y = C_1u_1 + C_2u_2,</mrow>
@@ -729,7 +729,7 @@
         <!-- page 503 (PDF 523) -->
         <!-- Original: Art. 185, 3° -->
         <p xml:id="ch12-art-185-3">
-            3<degree/>.If a particular integral (<m>v</m>) of the equation <xref ref="ch12-eq-185-3" text="custom">(3)</xref> be known, the complete solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref> is reduced by the substitution
+            3<degree/>. If a particular integral (<m>v</m>) of the equation <xref ref="ch12-eq-185-3" text="custom">(3)</xref> be known, the complete solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref> is reduced by the substitution
             <md>
                 <!-- Original: (7) -->
                 <mrow xml:id="ch12-eq-185-7" number="yes">y = zv,</mrow>

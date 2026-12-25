@@ -1,0 +1,18 @@
+entry: ch12
+decisions:
+  - pdf_page: 519
+    pdf_pages: [519, 520, 522, 523]
+    where: "Art. 184, 1° and 2°; Art. 185, 1°, 2° and 3°"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints a space after '1°.', '2°.', '3°.'; the transcription had none in these five places ('1°.If'). Space added, matching Arts. 187, 188 and 190."
+  - pdf_page: 557
+    where: "Examples LII, Ex. 14, right-hand side"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The right-hand side is a zero cast in a wrong or damaged fount (upright, crossed, unlike the book's italic theta); the equation and its printed solution need 0. The transcription already reads 0 and carries a comment saying what the page shows, which is how a mark that does not change the sense is to be kept. Printing a Θ would give a meaningless equation."
+summary: "Five numbered paragraphs in Arts. 184–185 lacked the space after '1°.' etc.; fixed. The wrong-fount zero in Ex. 14 of LII is rightly read as 0 with its existing comment."
