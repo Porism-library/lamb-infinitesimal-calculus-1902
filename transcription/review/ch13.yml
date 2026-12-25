@@ -1,0 +1,10 @@
+entry: ch13
+decisions:
+  - pdf_page: 583
+    where: "Art. 200, display (5)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints 'A_0, ...(5).': the three dots are a short leader running into the equation number, and the full stop after (5) ends the sentence. The leader had been kept as a mathematical \\ldots and the full stop lost; now 'A_0.', as leaders are dropped elsewhere in the entry (e.g. Art. 199 (4)), with a comment recording the printed form."
+summary: "One finding, confirmed on the scan: the leader after equation (5) of Art. 200 had been set as \\ldots and the closing full stop dropped; corrected to end in 'A_0.'."
