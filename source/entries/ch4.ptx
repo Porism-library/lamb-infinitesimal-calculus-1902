@@ -1146,12 +1146,12 @@
                 </md>
                 and is therefore quite insensible from the stand-point of a seven-figure table.
             </p>
-
-            <p>
-                It appears from <xref ref="ch4-eq-67-4" text="custom">(4)</xref> that the method may be expected to fail whenever <m>\phi''(x)</m> is large.
-                The differences are then said to be <sq>irregular.</sq>
-            </p>
         </example>
+
+        <p>
+            It appears from <xref ref="ch4-eq-67-4" text="custom">(4)</xref> that the method may be expected to fail whenever <m>\phi''(x)</m> is large.
+            The differences are then said to be <sq>irregular.</sq>
+        </p>
 
         <!-- Original: Art. 67, Ex. 2 -->
         <example xml:id="ch4-art-67-ex-2">
