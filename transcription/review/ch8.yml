@@ -1,0 +1,3 @@
+entry: ch8
+decisions: []
+summary: "The single reviewer (claude) checked PDF pages 308-351 and reported no findings, and there were no checks findings; no decisions were needed and source/entries/ch8.ptx is unchanged. No independent re-check of the scan was made in this pass, as the scan commands could not be run (shell access denied)."
