@@ -25,7 +25,7 @@
         He is of course assumed to be familiar with the elements of Geometry, Algebra, and Trigonometry, and with the fundamental ideas of Analytical Geometry, but not necessarily with such things as the theory of Infinite Series, or the detailed theory of the Conic Sections<fn xml:id="preface-fn-1">Except, to some extent, in the latter part of the book, where the curvature and related properties of special curves are investigated.</fn>.
         <!-- The footnote mark 1 is printed faintly in the note itself (a speck); the mark in the text is clear. -->
         Imaginary quantities are nowhere employed in the book.
-        The <xref ref="ch1" text="custom">introductory Chapter</xref> will supply what is required outside the above range<fn xml:id="preface-fn-2">In particular, the hyperbolic functions, direct and inverse, whose systematic employment in the Calculus Prof. Greenhill has done so much to promote, are here introduced and studied.</fn>; but its main object is to establish carefully the fundamental notions of continuity, and of limiting values, on the basis of the geometrical conception of magnitude.
+        The introductory Chapter<!-- XREF: ch1, Chapter I --> will supply what is required outside the above range<fn xml:id="preface-fn-2">In particular, the hyperbolic functions, direct and inverse, whose systematic employment in the Calculus Prof. Greenhill has done so much to promote, are here introduced and studied.</fn>; but its main object is to establish carefully the fundamental notions of continuity, and of limiting values, on the basis of the geometrical conception of magnitude.
         <!-- "promote": the page shows a speck over the second o, not an accent. -->
     </p>
     <p>

@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 10
+    where: "4th paragraph, \"The introductory Chapter will supply ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The reference to the introductory Chapter was an xref to ch1, an id in another entry; conventions.md requires the printed words followed by an XREF comment. Now \"introductory Chapter<!-- XREF: ch1, Chapter I -->\"."
+summary: "The one finding was right: the cross-entry xref to ch1 is now plain printed text with an XREF comment, as the conventions require. The page text otherwise matches the transcription."
