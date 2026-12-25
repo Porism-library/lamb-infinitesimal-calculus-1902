@@ -2,7 +2,3368 @@
 <!-- Original: XII. Differential equations of the second order -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Differential equations of the second order</title>
-    <p>
-        Not yet transcribed (printed pages 490-540).
-    </p>
+    <!-- page 490 (PDF 510) -->
+    <!-- Printed heading: CHAPTER XII. / DIFFERENTIAL EQUATIONS OF THE SECOND ORDER. -->
+
+    <!-- Original: Art. 181 -->
+    <section xml:id="ch12-art-181">
+        <title>Equations of the Type <m>d^2y/dx^2 = f(x)</m></title>
+        <p>
+            This chapter is devoted principally to differential equations of the second order, and especially to such types as are of most frequent occurrence in the geometrical and physical applications of the Calculus. Occasionally, the methods will admit of extension to equations of higher order.
+        </p>
+        <p>
+            We begin by the consideration of a few special types, and afterwards proceed to the study of the linear equation, and in particular of the linear equation with constant coefficients.
+        </p>
+        <p>
+            We take, first, the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-181-1" number="yes">\frac{d^2y}{dx^2} = f(x).</mrow>
+            </md>
+            This requires merely two ordinary integrations with respect to <m>x</m>; thus
+            <md>
+                <mrow>\frac{dy}{dx} = \int f(x)\,dx + A,</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-181-2" number="yes">y = \int\left\{\int f(x)\,dx\right\}dx + Ax + B,</mrow>
+            </md>
+            where the constants <m>A</m>, <m>B</m> are arbitrary.
+        </p>
+        <!-- page 491 (PDF 511) -->
+        <!-- Original: Art. 181, Ex. 1 -->
+        <example xml:id="ch12-ex-181-1">
+            <p>
+                The dynamical equation
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch12-eq-181-3" number="yes">\frac{d^2x}{dt^2} = f(t),</mrow>
+                </md>
+                which determines the motion of a particle in a straight line under a force which is a given function of the time, is of the above type, with merely a difference of notation.
+            </p>
+            <p>
+                In the case of a particle subject to a constant acceleration <m>g</m> we have
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch12-eq-181-4" number="yes">\frac{d^2x}{dt^2} = g,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\frac{dx}{dt} = gt + A,</mrow>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch12-eq-181-5" number="yes">x = \tfrac{1}{2}gt^2 + At + B.</mrow>
+                </md>
+                Again, if
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch12-eq-181-6" number="yes">\frac{d^2x}{dt^2} = f\sin nt,</mrow>
+                </md>
+                the force varying as a simple-harmonic function of the time, we have
+                <md>
+                    <mrow>\frac{dx}{dt} = -\frac{f}{n}\cos nt + A,</mrow>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch12-eq-181-7" number="yes">x = -\frac{f}{n^2}\sin nt + At + B.</mrow>
+                </md>
+            </p>
+            <p>
+                The constants <m>A</m>, <m>B</m> which occur in these problems may be adjusted so that at any chosen instant the particle shall be in a given position and have a given velocity.
+            </p>
+        </example>
+        <!-- Original: Art. 181, Ex. 2 -->
+        <example xml:id="ch12-ex-181-2">
+            <p>
+                To solve the equation
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch12-eq-181-8" number="yes">\mathfrak{B}\frac{d^2y}{dx^2} - W(l - x) = 0,</mrow>
+                </md>
+                subject to the conditions that <m>y = 0</m> and <m>dy/dx = 0</m> for <m>x = 0</m>. This is the problem of determining the flexure of a bar which is clamped in a horizontal position at one end (<m>x = 0</m>) and supports a given weight (<m>W</m>) at the other end (<m>x = l</m>).
+            </p>
+            <p>
+                Two successive integrations of <xref ref="ch12-eq-181-8" text="custom">(8)</xref> give
+                <md>
+                    <mrow>\mathfrak{B}\frac{dy}{dx} = W(lx - \tfrac{1}{2}x^2) + A,</mrow>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch12-eq-181-9" number="yes">\mathfrak{B}y = W(\tfrac{1}{2}lx^2 - \tfrac{1}{6}x^3) + Ax + B,</mrow>
+                </md>
+                <!-- page 492 (PDF 512) -->
+                where <m>A</m>, <m>B</m> are arbitrary. The terminal conditions require that <m>A = 0</m>, <m>B = 0</m>, whence
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch12-eq-181-10" number="yes">y = \frac{1}{2}\frac{W}{\mathfrak{B}}x^2(l - \tfrac{1}{3}x).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 182 -->
+    <section xml:id="ch12-art-182">
+        <title>Equations of the Type <m>d^2y/dx^2 = f(y)</m></title>
+        <p>
+            If the equation be of the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-182-1" number="yes">\frac{d^2y}{dx^2} = f(y),</mrow>
+            </md>
+            a first integral may be obtained in two ways.
+        </p>
+        <p>
+            In one of these we multiply both sides by <m>dy/dx</m>, and then integrate with respect to <m>x</m>; thus
+            <md>
+                <mrow>\frac{dy}{dx}\frac{d^2y}{dx^2} = f(y)\frac{dy}{dx},</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-182-2" number="yes">\tfrac{1}{2}\left(\frac{dy}{dx}\right)^2 = \int f(y)\frac{dy}{dx}\,dx + A = \int f(y)\,dy + A.</mrow>
+            </md>
+        </p>
+        <p>
+            The second method is to introduce a special symbol (<m>p</m>) for <m>dy/dx</m>. Since this makes
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-182-3" number="yes">\frac{d^2y}{dx^2} = \frac{dp}{dx} = \frac{dp}{dy}\frac{dy}{dx} = p\frac{dp}{dy},</mrow>
+            </md>
+            we have, in place of <xref ref="ch12-eq-182-1" text="custom">(1)</xref>,
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-182-4" number="yes">p\frac{dp}{dy} = f(y),</mrow>
+            </md>
+            which may be regarded as an equation of the first order, with <m>p</m> as dependent, and <m>y</m> as independent, variable. Integrating <xref ref="ch12-eq-182-3" text="custom">(3)</xref> with respect to <m>y</m>, we have
+            <!-- As printed: "(3)"; the equation integrated is (4). -->
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-182-5" number="yes">\tfrac{1}{2}p^2 = \int f(y)\,dy + A,</mrow>
+            </md>
+            which is equivalent to <xref ref="ch12-eq-182-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            To complete the solution, we write <xref ref="ch12-eq-182-2" text="custom">(2)</xref> in the form
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-182-6" number="yes">\frac{dy}{\sqrt{\{2\int f(y)\,dy + 2A\}}} = \pm dx.</mrow>
+            </md>
+            <!-- page 493 (PDF 513) -->
+            The variables are here separated (Art. 173<!-- XREF: ch11, Art. 173 -->); but on account mainly of the occurrence of the radical the further integration is often impracticable, even with comparatively simple forms of the function <m>f(y)</m>.
+        </p>
+        <p>
+            A very important case is where <m>f(y)</m> is a linear function of <m>y</m>, so that the equation takes the shape
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-182-7" number="yes">\frac{d^2y}{dx^2} + ay = b.</mrow>
+            </md>
+            By a change of dependent variable, writing <m>y_1 + b/a</m> for <m>y</m>, and afterwards omitting the suffix, this is reduced to the somewhat simpler form
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-182-8" number="yes">\frac{d^2y}{dx^2} + ay = 0.</mrow>
+            </md>
+            The first integral of this is
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch12-eq-182-9" number="yes">\left(\frac{dy}{dx}\right)^2 + ay^2 = C.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>a</m> be positive, we may write
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch12-eq-182-10" number="yes">m = \sqrt{a}, \quad C = m^2\alpha^2,</mrow>
+            </md>
+            it being evident that, if we are concerned solely with real quantities, <m>C</m> must be positive. Thus
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch12-eq-182-11" number="yes">\frac{dy}{\sqrt{(\alpha^2 - y^2)}} = \pm m\,dx,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\cos^{-1}\frac{y}{\alpha} = \pm(mx + \epsilon),</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-182-12" number="yes">y = \alpha\cos(mx + \epsilon).</mrow>
+            </md>
+        </p>
+        <p>
+            This is the complete solution of <xref ref="ch12-eq-182-8" text="custom">(8)</xref>, and involves the two arbitrary constants <m>\alpha</m>, <m>\epsilon</m>. If we put
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch12-eq-182-13" number="yes">A = \alpha\cos\epsilon, \quad B = -\alpha\sin\epsilon,</mrow>
+            </md>
+            we obtain the equivalent form
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-182-14" number="yes">y = A\cos mx + B\sin mx.</mrow>
+            </md>
+        </p>
+        <p>
+            These results are exceedingly important, and should be remembered.
+        </p>
+        <!-- page 494 (PDF 514) -->
+        <p>
+            The case where <m>a</m> is negative, <m>= -m^2</m>, say, can be treated in a similar manner, and we should find, as the complete solution
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-182-15" number="yes">y = A\cosh mx + B\sinh mx,</mrow>
+            </md>
+            where <m>m = \sqrt{(-a)}</m>. A simpler method of treating this case will however be given later.
+        </p>
+        <!-- From here to the end of Art. 182 (PDF 514-516) the page is set in small type. -->
+        <p>
+            The type <xref ref="ch12-eq-182-1" text="custom">(1)</xref> is of very great importance in Dynamics. Thus, the equation of rectilinear motion of a particle subject to a force which is a given function of the distance from the origin is of the form
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-182-16" number="yes">\frac{d^2x}{dt^2} = f(x),</mrow>
+            </md>
+            which is identical with <xref ref="ch12-eq-182-1" text="custom">(1)</xref>, if regard be had to the difference of notation.
+        </p>
+        <p>
+            The first method of integration consists in multiplying both sides by <m>dx/dt</m>, thus
+            <md>
+                <mrow>\frac{dx}{dt}\frac{d^2x}{dt^2} = f(x)\frac{dx}{dt},</mrow>
+            </md>
+            and integrating both sides with respect to <m>t</m>. In this way we obtain
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch12-eq-182-17" number="yes">\tfrac{1}{2}\left(\frac{dx}{dt}\right)^2 = \int f(x)\frac{dx}{dt}\,dt + C = \int f(x)\,dx + C,</mrow>
+            </md>
+            which is the <sq>equation of energy.</sq>
+        </p>
+        <p>
+            The second method consists in writing <m>v</m> for <m>dx/dt</m>, and therefore <m>v\,dv/dx</m> for <m>d^2x/dt^2</m>; cf. Art. 39<!-- XREF: ch2, Art. 39 -->. Thus
+            <md>
+                <mrow>v\frac{dv}{dx} = f(x).</mrow>
+            </md>
+            Hence, integrating with respect to <m>x</m>, we have
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch12-eq-182-18" number="yes">\tfrac{1}{2}v^2 = \int f(x)\,dx + C,</mrow>
+            </md>
+            in agreement with <xref ref="ch12-eq-182-17" text="custom">(17)</xref>.
+        </p>
+        <!-- Original: Art. 182, Ex. 1 -->
+        <example xml:id="ch12-ex-182-1">
+            <p>
+                If a particle be attracted to the origin with a force varying as the distance, the equation of motion is
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch12-eq-182-19" number="yes">\frac{d^2x}{dt^2} = -\mu x.</mrow>
+                </md>
+            </p>
+            <p>
+                This is of the special type <xref ref="ch12-eq-182-8" text="custom">(8)</xref>, and the solution is
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch12-eq-182-20" number="yes">x = a\cos(\sqrt{\mu}t + \epsilon).</mrow>
+                </md>
+                <!-- page 495 (PDF 515) -->
+                This represents a <sq>simple-harmonic</sq> motion. The values of <m>x</m> and <m>dx/dt</m> both recur whenever <m>\sqrt{\mu}t</m> increases by <m>2\pi</m>; the period of oscillation is therefore <m>2\pi/\sqrt{\mu}</m>. The arbitrary constants <m>a</m> and <m>\epsilon</m> are in this problem known as the <sq>amplitude</sq> and the <sq>epoch,</sq> respectively.
+            </p>
+            <p>
+                The equation of motion of <em>any</em> <sq>conservative</sq> dynamical system having one degree of freedom, when slightly disturbed from a position of stable equilibrium, is also of the type <xref ref="ch12-eq-182-19" text="custom">(19)</xref>. For example, the accurate equation of motion of a pendulum is
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch12-eq-182-21" number="yes">l\frac{d^2\theta}{dt^2} = -g\sin\theta,</mrow>
+                </md>
+                where <m>g</m> is the acceleration of gravity, and <m>l</m> is a certain length depending on the structure of the pendulum. In the case of a <sq>simple</sq> pendulum <m>l</m> is the length of the string. If the extreme angular deviation from the equilibrium position be small, we may write <m>\theta</m> for <m>\sin\theta</m>, thus
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch12-eq-182-22" number="yes">\frac{d^2\theta}{dt^2} = -\frac{g}{l}\theta.</mrow>
+                </md>
+                The solution of this equation is
+                <md>
+                    <!-- Original: (23) -->
+                    <mrow xml:id="ch12-eq-182-23" number="yes">\theta = a\cos\left(\sqrt{\frac{g}{l}}\cdot t + \epsilon\right),</mrow>
+                </md>
+                and the period is therefore <m>2\pi\sqrt{(l/g)}</m>.
+            </p>
+            <p>
+                The accurate equation <xref ref="ch12-eq-182-21" text="custom">(21)</xref> can be integrated once by the method above explained; we thus find
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch12-eq-182-24" number="yes">\tfrac{1}{2}l\left(\frac{d\theta}{dt}\right)^2 = g\cos\theta + C,</mrow>
+                </md>
+                but the second integration cannot be effected (except in the particular case of <m>C = 0</m>) without the introduction of elliptic functions.
+            </p>
+        </example>
+        <!-- Original: Art. 182, Ex. 2 -->
+        <example xml:id="ch12-ex-182-2">
+            <p>
+                If a particle move in a straight line under an attraction varying as the inverse square of the distance from the origin, we have
+                <md>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch12-eq-182-25" number="yes">\frac{d^2x}{dt^2} = -\frac{\mu}{x^2},</mrow>
+                </md>
+                whence, as in Art. 173, Ex. 3<!-- XREF: ch11, Art. 173, Ex. 3 -->,
+                <md>
+                    <!-- Original: (26) -->
+                    <mrow xml:id="ch12-eq-182-26" number="yes">\tfrac{1}{2}\left(\frac{dx}{dt}\right)^2 = \frac{\mu}{x} + C.</mrow>
+                </md>
+                <!-- page 496 (PDF 516) -->
+                If the particle start from rest at the distance <m>a</m>, we have <m>C = -\mu/a</m>, and
+                <md>
+                    <!-- Original: (27) -->
+                    <mrow xml:id="ch12-eq-182-27" number="yes">\frac{dx}{dt} = -\left(\frac{2\mu}{a}\right)^{\frac{1}{2}} \cdot \left(\frac{a - x}{x}\right)^{\frac{1}{2}},</mrow>
+                </md>
+                the <em>minus</em> sign being taken since the velocity is towards the origin. The second integration is facilitated by the substitution
+                <md>
+                    <!-- Original: (28) -->
+                    <mrow xml:id="ch12-eq-182-28" number="yes">x = a\cos^2\theta.</mrow>
+                </md>
+                Separating the variables, we find
+                <md>
+                    <!-- Original: (29) -->
+                    <mrow xml:id="ch12-eq-182-29" number="yes">(1 + \cos 2\theta)\,d\theta = \left(\frac{2\mu}{a^3}\right)^{\frac{1}{2}}dt,</mrow>
+                    <!-- Original: (30) -->
+                    <mrow xml:id="ch12-eq-182-30" number="yes">\theta + \tfrac{1}{2}\sin 2\theta = \left(\frac{2\mu}{a^3}\right)^{\frac{1}{2}}t + C.</mrow>
+                </md>
+            </p>
+            <p>
+                As <m>x</m> diminishes from <m>a</m> to <m>0</m>, <m>\theta</m> increases from <m>0</m> to <m>\tfrac{1}{2}\pi</m>. Hence the time (<m>t_1</m>) of falling from rest at the distance <m>a</m> into the centre of force is given by
+                <md>
+                    <!-- Original: (31) -->
+                    <mrow xml:id="ch12-eq-182-31" number="yes">t_1 = \frac{\pi}{2\sqrt{2}}\frac{a^{\frac{3}{2}}}{\sqrt{\mu}}.</mrow>
+                </md>
+            </p>
+            <p>
+                The time (<m>t_0</m>) in which a particle would describe a circular orbit of radius <m>a</m> about the same centre of force is
+                <md>
+                    <!-- Original: (32) -->
+                    <mrow xml:id="ch12-eq-182-32" number="yes">t_0 = \frac{2\pi a^{\frac{3}{2}}}{\sqrt{\mu}}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (33) -->
+                    <mrow xml:id="ch12-eq-182-33" number="yes">\frac{t_1}{t_0} = \frac{1}{4\sqrt{2}} = .177.</mrow>
+                </md>
+                We infer that if the orbital motion of a planet (or of a planet's satellite) were suddenly arrested, the planet (or the satellite) would fall into the sun (or into the primary) in about .177 of its period of revolution.
+            </p>
+        </example>
+        <!-- End of the small type. -->
+    </section>
+
+    <!-- Original: Art. 183 -->
+    <section xml:id="ch12-art-183">
+        <title>Equations involving only the First and Second Derivatives</title>
+        <p>
+            If the equation be of the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-183-1" number="yes">\phi\left(\frac{d^2y}{dx^2},\ \frac{dy}{dx}\right) = 0,</mrow>
+            </md>
+            <ie/> the variables <m>x</m>, <m>y</m> do not appear (explicitly), then, writing <m>p</m> for <m>dy/dx</m>, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-183-2" number="yes">\phi\left(\frac{dp}{dx},\ p\right) = 0,</mrow>
+            </md>
+            <!-- page 497 (PDF 517) -->
+            which is an equation of the first order with <m>p</m> as dependent variable.
+        </p>
+        <!-- Original: Art. 183, Ex. 1 -->
+        <example xml:id="ch12-ex-183-1">
+            <p>
+                To find the curves whose radius of curvature is constant (<m>= a</m>, say).
+            </p>
+            <p>
+                By Art. 152<!-- XREF: ch10, Art. 152 --> we have
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch12-eq-183-3" number="yes">\frac{\dfrac{d^2y}{dx^2}}{\left\{1 + \left(\dfrac{dy}{dx}\right)^2\right\}^{\frac{3}{2}}} = \pm\frac{1}{a},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch12-eq-183-4" number="yes">\frac{dp}{(1 + p^2)^{\frac{3}{2}}} = \pm\frac{dx}{a}.</mrow>
+                </md>
+                Integrating this we have (Art. 76 (13)<!-- XREF: ch5, Art. 76, equation (13) -->)
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch12-eq-183-5" number="yes">\frac{p}{(1 + p^2)^{\frac{1}{2}}} = \pm\frac{x - \alpha}{a},</mrow>
+                </md>
+                where <m>\alpha</m> is an arbitrary constant. This gives
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch12-eq-183-6" number="yes">\frac{dy}{dx} = p = \pm\frac{x - \alpha}{\sqrt{\{a^2 - (x - \alpha)^2\}}},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch12-eq-183-7" number="yes">y - \beta = \pm\sqrt{\{a^2 - (x - \alpha)^2\}},</mrow>
+                </md>
+                if <m>\beta</m> be the arbitrary constant introduced by this last integration. The result may be written
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch12-eq-183-8" number="yes">(x - \alpha)^2 + (y - \beta)^2 = a^2,</mrow>
+                </md>
+                and so represents a family of circles of radius <m>a</m>.
+            </p>
+            <p>
+                This investigation is given merely as an example of the general method; the problem itself can be solved more easily in other ways.
+            </p>
+        </example>
+        <!-- Original: Art. 183, Ex. 2 -->
+        <example xml:id="ch12-ex-183-2">
+            <p>
+                To determine the rectilinear motion of a particle subject to a force which is a given function of the velocity.
+            </p>
+            <p>
+                The equation of motion is of the form
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch12-eq-183-9" number="yes">\frac{d^2x}{dt^2} = f\left(\frac{dx}{dt}\right),</mrow>
+                </md>
+                which evidently comes under the type <xref ref="ch12-eq-183-1" text="custom">(1)</xref>. Writing <m>v</m> for <m>dx/dt</m>, we have
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch12-eq-183-10" number="yes">\frac{dv}{dt} = f(v), \qquad \frac{dv}{f(v)} = dt, \qquad \int\frac{dv}{f(v)} = t + C.</mrow>
+                </md>
+            </p>
+            <!-- page 498 (PDF 518) -->
+            <p>
+                For example, if the particle be subject solely to a resistance varying as the velocity, we have
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch12-eq-183-11" number="yes">\frac{dv}{dt} = -kv,</mrow>
+                </md>
+                whence, by Art. 176<!-- XREF: ch11, Art. 176 -->,
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch12-eq-183-12" number="yes">\frac{dx}{dt} = v = Ae^{-kt}, \qquad x = -\frac{1}{k}Ae^{-kt} + B.</mrow>
+                </md>
+                Hence, whatever the circumstances of projection, <m>x</m> will approach asymptotically, as <m>t</m> increases, to a constant value (<m>B</m>).
+            </p>
+            <p>
+                Again, if the resistance vary as the square of the velocity, we have
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch12-eq-183-13" number="yes">\frac{dv}{dt} = -kv^2, \qquad -\frac{dv}{v^2} = k\,dt, \qquad \frac{1}{v} = kt + A.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch12-eq-183-14" number="yes">\frac{dx}{dt} = v = \frac{1}{kt + A}, \quad \text{and} \quad x = \frac{1}{k}\log(kt + A) + B.</mrow>
+                </md>
+                We see that, although <m>v</m> tends asymptotically to zero, there is now no limit to the space described.
+            </p>
+        </example>
+        <p>
+            The equation <xref ref="ch12-eq-183-1" text="custom">(1)</xref> may also be reduced to an equation of the first order, with <m>y</m> as independent variable, by writing as in Art. <xref ref="ch12-art-182" text="custom">182</xref>
+            <md>
+                <mrow>p\frac{dp}{dy} \quad \text{for} \quad \frac{d^2y}{dx^2};</mrow>
+            </md>
+            thus
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-183-15" number="yes">\phi\left(p\frac{dp}{dy},\ p\right) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            For example, in the dynamical example just given, the equation <xref ref="ch12-eq-183-9" text="custom">(9)</xref> may be replaced by
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-183-16" number="yes">v\frac{dv}{dx} = f(v).</mrow>
+            </md>
+        </p>
+        <p>
+            Thus, in the case of resistance varying as the velocity, we get
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch12-eq-183-17" number="yes">\frac{dv}{dx} = -k, \qquad v = -kx + C.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch12-eq-183-18" number="yes">\frac{dx}{dt} + kx = C,</mrow>
+            </md>
+            and therefore, by Art. 176<!-- XREF: ch11, Art. 176 -->,
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="ch12-eq-183-19" number="yes">x = \frac{C}{k} + De^{-kt},</mrow>
+            </md>
+            where <m>C</m>, <m>D</m> are arbitrary constants. This agrees with <xref ref="ch12-eq-183-12" text="custom">(12)</xref>.
+        </p>
+        <!-- page 499 (PDF 519) -->
+        <p>
+            Again, if the resistance vary as the square of the velocity, we have
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch12-eq-183-20" number="yes">\frac{dv}{dx} = -kv, \qquad v = Ce^{-kx}.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch12-eq-183-21" number="yes">e^{kx}\frac{dx}{dt} = C, \qquad \frac{1}{k}e^{kx} = Ct + D</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch12-eq-183-22" number="yes">kx = \log(kCt + kD),</mrow>
+            </md>
+            a form not really distinct from <xref ref="ch12-eq-183-14" text="custom">(14)</xref>, as may be verified by putting
+            <md>
+                <mrow>A = kD/C, \quad kB = \log C.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 184 -->
+    <section xml:id="ch12-art-184">
+        <title>Equations with one Variable absent</title>
+        <!-- Original: Art. 184, 1° -->
+        <p xml:id="ch12-art-184-1">
+            1<degree/>.If the <em>dependent</em> variable do not appear explicitly, the equation being of the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-184-1" number="yes">\phi\left(\frac{d^2y}{dx^2},\ \frac{dy}{dx},\ x\right) = 0,</mrow>
+            </md>
+            then, writing <m>p</m> for <m>dy/dx</m>, we have an equation of the first order in <m>p</m>; viz.
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-184-2" number="yes">\phi\left(p,\ \frac{dp}{dx},\ x\right) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            If the solution of this be put in the form
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-184-3" number="yes">p = f(x,\ A),</mrow>
+            </md>
+            where <m>A</m> is the arbitrary constant, a second integration gives
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-184-4" number="yes">y = \int f(x,\ A)\,dx + B.</mrow>
+            </md>
+        </p>
+        <p>
+            That one of the arbitrary constants would occur as an addition to <m>y</m> might have been anticipated <em>à priori</em>, since the equation <xref ref="ch12-eq-184-1" text="custom">(1)</xref> is unaltered when we write <m>y + C</m> for <m>y</m>.
+        </p>
+        <!-- Original: Art. 184, Ex. 1 -->
+        <example xml:id="ch12-ex-184-1">
+            <p>
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch12-eq-184-5" number="yes">(1 - x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = 0.</mrow>
+                </md>
+                Writing this in the form
+                <md>
+                    <mrow>\frac{1}{p}\frac{dp}{dx} = \frac{x}{1 - x^2},</mrow>
+                </md>
+                we find
+                <md>
+                    <mrow>\log p = -\tfrac{1}{2}\log(1 - x^2) + \text{const.},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch12-eq-184-6" number="yes">\frac{dy}{dx} = p = \frac{A}{\sqrt{(1 - x^2)}}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch12-eq-184-7" number="yes">y = A\sin^{-1}x + B.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 500 (PDF 520) -->
+        <!-- Original: Art. 184, Ex. 2 -->
+        <example xml:id="ch12-ex-184-2">
+            <p>
+                In the theory of the potential we meet with the equation
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch12-eq-184-8" number="yes">\frac{d^2V}{dr^2} + \frac{2}{r}\frac{dV}{dr} = 0.</mrow>
+                </md>
+                Regarding <m>dV/dr</m> as the dependent variable, we have
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch12-eq-184-9" number="yes">\frac{\dfrac{d^2V}{dr^2}}{\dfrac{dV}{dr}} + \frac{2}{r} = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\log\frac{dV}{dr} + 2\log r = \text{const.},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch12-eq-184-10" number="yes">\frac{dV}{dr} = \frac{A}{r^2}.</mrow>
+                </md>
+                Integrating again, we find
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch12-eq-184-11" number="yes">V = -\frac{A}{r} + B.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 184, 2° -->
+        <p xml:id="ch12-art-184-2">
+            2<degree/>.If the <em>independent</em> variable do not appear explicitly, the type being
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-184-12" number="yes">\phi\left(\frac{d^2y}{dx^2},\ \frac{dy}{dx},\ y\right) = 0,</mrow>
+            </md>
+            we write as in <xref ref="ch12-eq-182-3" text="custom">Art. 182 (3)</xref>
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch12-eq-184-13" number="yes">\frac{dy}{dx} = p, \quad \frac{d^2y}{dx^2} = p\frac{dp}{dy},</mrow>
+            </md>
+            and obtain
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-184-14" number="yes">\phi\left(p\frac{dp}{dy},\ p,\ y\right) = 0,</mrow>
+            </md>
+            an equation of the first order between <m>p</m> and <m>y</m>.
+        </p>
+        <p>
+            If the solution of this can be put in the form
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-184-15" number="yes">p = f(y,\ A),</mrow>
+            </md>
+            the next integration gives
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-184-16" number="yes">\int\frac{dy}{f(y,\ A)} = x + B.</mrow>
+            </md>
+        </p>
+        <p>
+            Here, again, it might have been anticipated from the form of the given equation <xref ref="ch12-eq-184-12" text="custom">(12)</xref> that one of the arbitrary constants would consist in an addition to <m>x</m>.
+        </p>
+        <!-- page 501 (PDF 521) -->
+        <!-- Original: Art. 184, Ex. 3 -->
+        <example xml:id="ch12-ex-184-3">
+            <p>
+                To find the curves in which the radius of curvature is equal to the normal, but lies on the opposite side of the curve.
+            </p>
+            <p>
+                Referring to Arts. 53, 152<!-- XREF: ch3, Art. 53; ch10, Art. 152 -->, we see that the expression of the above condition is
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch12-eq-184-17" number="yes">\frac{\left\{1 + \left(\dfrac{dy}{dx}\right)^2\right\}^{\frac{3}{2}}}{\dfrac{d^2y}{dx^2}} = y\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}}.</mrow>
+                </md>
+                Simplifying, and making the substitutions <xref ref="ch12-eq-184-13" text="custom">(13)</xref>, we find
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch12-eq-184-18" number="yes">\frac{p}{1 + p^2}\frac{dp}{dy} = \frac{1}{y}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch12-eq-184-19" number="yes">\tfrac{1}{2}\log(1 + p^2) = \log y + \text{const.}, \qquad 1 + p^2 = \frac{y^2}{c^2},</mrow>
+                </md>
+                where <m>c^2</m> is written for the arbitrary constant, which must evidently be positive. This gives
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch12-eq-184-20" number="yes">\frac{dy}{dx} = p = \pm\frac{\sqrt{(y^2 - c^2)}}{c}.</mrow>
+                </md>
+                Separating the variables, we have
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch12-eq-184-21" number="yes">\frac{dy}{\sqrt{(y^2 - c^2)}} = \pm\frac{dx}{c}, \qquad \cosh^{-1}\frac{y}{c} = \pm\frac{(x - \alpha)}{c},</mrow>
+                </md>
+                where <m>\alpha</m> is the second arbitrary constant. Hence, finally,
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch12-eq-184-22" number="yes">y = c\cosh\frac{x - \alpha}{c},</mrow>
+                </md>
+                a family of catenaries. Cf. Art. 151, Ex. 1<!-- XREF: ch10, Art. 151, Ex. 1 -->.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 185 -->
+    <section xml:id="ch12-art-185">
+        <title>Linear Equation of the Second Order</title>
+        <p>
+            A linear equation of the <m>n</m>th order is one which involves the dependent variable and its first <m>n</m> derivatives in the first degree only, without products. Thus, the general linear equation of the second order may be written
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-185-1" number="yes">\frac{d^2y}{dx^2} + P\frac{dy}{dx} + Qy = V,</mrow>
+            </md>
+            where <m>P</m>, <m>Q</m>, <m>V</m> are given functions of <m>x</m>.
+        </p>
+        <p>
+            There are several important properties common to all linear equations. We give the proofs for the equation of the second order, but the generalization will be evident.
+        </p>
+        <!-- page 502 (PDF 522) -->
+        <!-- Original: Art. 185, 1° -->
+        <p xml:id="ch12-art-185-1">
+            1<degree/>.The complete solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref> may be written
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-185-2" number="yes">y = u + w,</mrow>
+            </md>
+            where <m>w</m> is any function whatever which satisfies <xref ref="ch12-eq-185-1" text="custom">(1)</xref> as it stands, and <m>u</m> is the general solution of the equation
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-185-3" number="yes">\frac{d^2y}{dx^2} + P\frac{dy}{dx} + Qy = 0,</mrow>
+            </md>
+            which differs from <xref ref="ch12-eq-185-1" text="custom">(1)</xref> by the absence of the right-hand member.
+        </p>
+        <p>
+            For, assuming that <m>y = u + w</m>, where <m>w</m> satisfies <xref ref="ch12-eq-185-1" text="custom">(1)</xref>, and <m>u</m> is to be determined, we find, on substitution in <xref ref="ch12-eq-185-1" text="custom">(1)</xref>,
+            <md>
+                <mrow>\frac{d^2u}{dx^2} + P\frac{du}{dx} + Qu + \frac{d^2w}{dx^2} + P\frac{dw}{dx} + Qw = V,</mrow>
+            </md>
+            or, since
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-185-4" number="yes">\frac{d^2w}{dx^2} + P\frac{dw}{dx} + Qw = V,</mrow>
+            </md>
+            by hypothesis,
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-185-5" number="yes">\frac{d^2u}{dx^2} + P\frac{du}{dx} + Qu = 0;</mrow>
+            </md>
+            <ie/>, the function <m>u</m> must satisfy <xref ref="ch12-eq-185-3" text="custom">(3)</xref>.
+        </p>
+        <p>
+            The two parts which make up the general solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref>, viz. <m>w</m> and <m>u</m>, are called the <sq>particular integral,</sq> and the <sq>complementary function,</sq> respectively. It is to be observed that the particular integral may be any solution whatever of the original equation; the simpler it is, the better. The complementary function must be the most general solution of <xref ref="ch12-eq-185-3" text="custom">(3)</xref>, and will involve two arbitrary constants.
+        </p>
+        <!-- Original: Art. 185, 2° -->
+        <p xml:id="ch12-art-185-2">
+            2<degree/>.If <m>u_1</m>, <m>u_2</m> be any two solutions of <xref ref="ch12-eq-185-3" text="custom">(3)</xref>, the equation will also be satisfied by
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-185-6" number="yes">y = C_1u_1 + C_2u_2,</mrow>
+            </md>
+            where <m>C_1</m>, <m>C_2</m> are arbitrary constants. This is easily verified by substitution.
+        </p>
+        <p>
+            Hence if the functions <m>u_1</m>, <m>u_2</m> are <sq>independent,</sq> <ie/> one is not merely a constant multiple of the other, the formula <xref ref="ch12-eq-185-6" text="custom">(6)</xref> gives a solution of <xref ref="ch12-eq-185-3" text="custom">(3)</xref> involving two arbitrary constants.
+        </p>
+        <!-- page 503 (PDF 523) -->
+        <!-- Original: Art. 185, 3° -->
+        <p xml:id="ch12-art-185-3">
+            3<degree/>.If a particular integral (<m>v</m>) of the equation <xref ref="ch12-eq-185-3" text="custom">(3)</xref> be known, the complete solution of <xref ref="ch12-eq-185-1" text="custom">(1)</xref> is reduced by the substitution
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-185-7" number="yes">y = zv,</mrow>
+            </md>
+            to the integration of an equation of the first order in <m>dz/dx</m>. For <xref ref="ch12-eq-185-1" text="custom">(1)</xref> becomes
+            <md>
+                <mrow>v\frac{d^2z}{dx^2} + \left(2\frac{dv}{dx} + Pv\right)\frac{dz}{dx} + \left(\frac{d^2v}{dx^2} + P\frac{dv}{dx} + Qv\right)z = V,</mrow>
+            </md>
+            which reduces, in virtue of the hypothesis, to
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-185-8" number="yes">v\frac{d^2z}{dx^2} + \left(2\frac{dv}{dx} + Pv\right)\frac{dz}{dx} = V.</mrow>
+            </md>
+            This is linear, of the first order, with <m>dz/dx</m> as the dependent variable.
+        </p>
+        <p>
+            In particular, if <m>V = 0</m>, we have
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch12-eq-185-9" number="yes">\frac{\dfrac{d^2z}{dx^2}}{\dfrac{dz}{dx}} + \frac{2}{v}\frac{dv}{dx} + P = 0,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\log\frac{dz}{dx} + 2\log v + \int P\,dx = \text{const.},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch12-eq-185-10" number="yes">\frac{dz}{dx} = \frac{A}{v^2}e^{-\int P\,dx}.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch12-eq-185-11" number="yes">z = A\int\frac{e^{-\int P\,dx}}{v^2}\,dx + B.</mrow>
+            </md>
+        </p>
+        <p>
+            The complete solution of <xref ref="ch12-eq-185-3" text="custom">(3)</xref> is therefore
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-185-12" number="yes">y = Av\int\frac{e^{-\int P\,dx}}{v^2}\,dx + Bv.</mrow>
+            </md>
+        </p>
+        <p>
+            We add a few examples of the integration of linear equations, by various artifices. The method of integration by series will be noticed in the next Chapter.
+        </p>
+        <!-- Original: Art. 185, Ex. 1 -->
+        <example xml:id="ch12-ex-185-1">
+            <p>
+                In the theory of Sound, and in other branches of Mathematical Physics, we meet with the equation
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch12-eq-185-13" number="yes">\frac{d^2\phi}{dr^2} + \frac{2}{r}\frac{d\phi}{dr} + k^2\phi = 0.</mrow>
+                </md>
+                <!-- page 504 (PDF 524) -->
+                If we multiply by <m>r</m>, this is seen to be equivalent to
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch12-eq-185-14" number="yes">\frac{d^2(r\phi)}{dr^2} + k^2(r\phi) = 0.</mrow>
+                </md>
+                Hence, by Art. <xref ref="ch12-art-182" text="custom">182</xref>,
+                <md>
+                    <mrow>r\phi = A\cos kr + B\sin kr,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch12-eq-185-15" number="yes">\phi = \frac{A\cos kr + B\sin kr}{r}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 185, Ex. 2 -->
+        <example xml:id="ch12-ex-185-2">
+            <p>
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch12-eq-185-16" number="yes">(1 - x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} + y = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                A particular solution is obviously <m>y = x</m>. We therefore put
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch12-eq-185-17" number="yes">y = xz,</mrow>
+                </md>
+                which leads to
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch12-eq-185-18" number="yes">x(1 - x^2)\frac{d^2z}{dx^2} + (2 - 3x^2)\frac{dz}{dx} = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Separating the variables, we have
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch12-eq-185-19" number="yes">\frac{\dfrac{d^2z}{dx^2}}{\dfrac{dz}{dx}} + \frac{2}{x} - \frac{x}{1 - x^2} = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch12-eq-185-20" number="yes">\frac{dz}{dx} = \frac{A}{x^2\sqrt{(1 - x^2)}},</mrow>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch12-eq-185-21" number="yes">z = -A\frac{\sqrt{(1 - x^2)}}{x} + B.</mrow>
+                </md>
+                The complete solution of <xref ref="ch12-eq-185-16" text="custom">(16)</xref> is therefore
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch12-eq-185-22" number="yes">y = A\sqrt{(1 - x^2)} + Bx.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 185, Ex. 3 -->
+        <example xml:id="ch12-ex-185-3">
+            <p>
+                <md>
+                    <!-- Original: (23) -->
+                    <mrow xml:id="ch12-eq-185-23" number="yes">(1 + x^2)\frac{d^2y}{dx^2} + 3x\frac{dy}{dx} + y = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                This happens to be an <sq>exact equation,</sq> <ie/> the left-hand side is the exact differential coefficient of a function of <m>x</m>, <m>y</m>, and <m>dy/dx</m>, for it may be written
+                <md>
+                    <mrow>\left\{(1 + x^2)\frac{d^2y}{dx^2} + 2x\frac{dy}{dx}\right\} + \left\{x\frac{dy}{dx} + y\right\} = 0.</mrow>
+                </md>
+                The integral is
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch12-eq-185-24" number="yes">(1 + x^2)\frac{dy}{dx} + xy = A.</mrow>
+                </md>
+                <!-- page 505 (PDF 525) -->
+                This is linear, of the first order, and the integrating factor is seen to be <m>1/\sqrt{(1 + x^2)}</m>. We thus find
+                <md>
+                    <mrow>\frac{d}{dx}\{\sqrt{(1 + x^2)} \cdot y\} = \frac{A}{\sqrt{(1 + x^2)}},</mrow>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch12-eq-185-25" number="yes">\sqrt{(1 + x^2)} \cdot y = A\sinh^{-1}x + B.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples LI -->
+    <exercises xml:id="ch12-examples-li">
+        <title>Examples. LI</title>
+        <!-- Answers printed in square brackets at the right are kept where the page sets them: in the display's row when they share its line, at the end of the paragraph when they end a line of text, as a display of their own when they stand alone on a line. -->
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch12-li-1">
+            <p>
+                <md>
+                    <mrow>x\frac{d^2y}{dx^2} = 1. \qquad [y = x\log x + Ax + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch12-li-2">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} = xe^x. \qquad [y = (x - 2)e^x + Ax + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch12-li-3">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^2y}{dx^2} = a. \qquad \left[y = a\log\frac{a}{x} + Ax + B.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch12-li-4">
+            <p>
+                The differential equation for the deflection of a horizontal beam subject only to its weight and to the pressures of its supports is
+                <md>
+                    <mrow>\mathfrak{B}\frac{d^4y}{dx^4} = w,</mrow>
+                </md>
+                where <m>w</m> is the weight per unit length. Integrate this, on the supposition that <m>w</m> is constant, and determine the constants so that <m>y = 0</m>, <m>d^2y/dx^2 = 0</m> both for <m>x = 0</m> and for <m>x = l</m>. (This is the case of a uniform beam of length <m>l</m> supported at its ends.)
+                <md>
+                    <mrow>[\mathfrak{B}y = \tfrac{1}{24}wx(l - x)(l^2 + lx - x^2).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch12-li-5">
+            <p>
+                Solve the same equation subject to the conditions that <m>y = 0</m>, <m>dy/dx = 0</m> for <m>x = 0</m> and <m>x = l</m>. (This is the case of a beam clamped at both ends.) [<m>\mathfrak{B}y = \tfrac{1}{24}wx^2(l - x)^2.</m>]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch12-li-6">
+            <p>
+                Solve the equation of Ex. <xref ref="ch12-li-4" text="custom">4</xref>, subject to the conditions that <m>y = 0</m>, <m>dy/dx = 0</m> for <m>x = 0</m>, and <m>d^2y/dx^2 = 0</m>, <m>d^3y/dx^3 = 0</m> for <m>x = l</m>. (This is the case of a beam clamped at one end and free at the other.) [<m>\mathfrak{B}y = \tfrac{1}{24}wx^2(6l^2 - 4lx + x^2).</m>]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch12-li-7">
+            <p>
+                Solve the equation
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = -\mu x + f,</mrow>
+                </md>
+                and interpret the result. [<m>x = f/\mu + \alpha\cos(\sqrt{\mu}t + \epsilon).</m>]
+            </p>
+        </exercise>
+        <!-- page 506 (PDF 526) -->
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch12-li-8">
+            <p>
+                Shew that the solution of the equation of motion of a particle moving in a straight line under a force of repulsion varying as the distance, viz.
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = \mu x,</mrow>
+                </md>
+                is of one or other of the types:
+                <md>
+                    <mrow>x = a\cosh(\sqrt{\mu}t + \epsilon), \quad x = a\sinh(\sqrt{\mu}t + \epsilon), \quad x = ae^{\pm\sqrt{\mu}t + \epsilon};</mrow>
+                </md>
+                and interpret these results.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch12-li-9">
+            <p>
+                A particle moves from rest at a distance <m>a</m> towards a centre of force whose accelerative effect is <m>\mu \times (\text{dist.})^{-3}</m>. Prove that the time of falling to the centre is <m>a^2/\sqrt{\mu}</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch12-li-10">
+            <p>
+                Obtain a first integral of the general differential equation of central orbits, viz.
+                <md>
+                    <mrow>\frac{d^2u}{d\theta^2} + u = \frac{P}{h^2u^2},</mrow>
+                </md>
+                where <m>P</m> is a given function of <m>u</m>. <m>\left[\left(\dfrac{du}{d\theta}\right)^2 + u^2 = 2\displaystyle\int\frac{P}{h^2u^2}\,du + C.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch12-li-11">
+            <p>
+                Solve the equation
+                <md>
+                    <mrow>\frac{d^2r}{dt^2} = \frac{\mu}{r^3},</mrow>
+                </md>
+                and shew that the solution is equivalent to
+                <md>
+                    <mrow>r^2 = A + 2Bt + Ct^2,</mrow>
+                </md>
+                where <m>A</m>, <m>B</m>, <m>C</m> are connected by the relation
+                <md>
+                    <mrow>AC - B^2 = \mu.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch12-li-12">
+            <p>
+                <md>
+                    <mrow>a\frac{d^2y}{dx^2} = \frac{dy}{dx}. \qquad [y = A + Be^{x/a}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch12-li-13">
+            <p>
+                <!-- A speck stands over the "=" sign; read as "=". -->
+                <md>
+                    <mrow>2a\frac{dy}{dx}\frac{d^2y}{dx^2} = 1. \qquad [a(y - \beta)^2 = \tfrac{4}{9}(x - \alpha)^3.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch12-li-14">
+            <p>
+                <md>
+                    <mrow>a\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^2 = 0. \qquad \left[y = a\log\frac{x - \alpha}{\beta}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch12-li-15">
+            <p>
+                <md>
+                    <mrow>a\frac{d^2y}{dx^2} = \left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}}. \qquad \left[y - \beta = a\cosh\frac{x - \alpha}{a}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch12-li-16">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^2 + 1 = 0. \qquad [y = \beta + \log\cos(x - \alpha).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 507 (PDF 527) -->
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch12-li-17">
+            <p>
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} = \frac{d^2y}{dx^2}. \qquad [y = A + Bx + Ce^x + De^{-x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch12-li-18">
+            <p>
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} + \frac{d^2y}{dx^2} = 0. \qquad [y = A + Bx + C\cos x + D\sin x.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch12-li-19">
+            <p>
+                <md>
+                    <mrow>\frac{d^2V}{dr^2} + \frac{1}{r}\frac{dV}{dr} = 0. \qquad [V = A\log r + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch12-li-20">
+            <p>
+                <md>
+                    <mrow>x\frac{d^2y}{dx^2} = \frac{dy}{dx}. \qquad [y = Ax^2 + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch12-li-21">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + y\frac{dy}{dx} = 0. \qquad [y = 2\beta\tanh\beta(x - \alpha).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch12-li-22">
+            <p>
+                <md>
+                    <mrow>(1 + x^2)\frac{d^2y}{dx^2} + 1 + \left(\frac{dy}{dx}\right)^2 = 0.</mrow>
+                    <mrow>\left[y = \beta + \left(1 + \frac{1}{\alpha^2}\right)\log(1 + \alpha x) - \frac{x}{\alpha}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch12-li-23">
+            <p>
+                <md>
+                    <mrow>(1 + x^2)\frac{d^2y}{dx^2} + x\frac{dy}{dx} = 0. \qquad [y = A + B\sinh^{-1}x.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch12-li-24">
+            <p>
+                <md>
+                    <mrow>(x^2 - 1)\frac{d^2y}{dx^2} + x\frac{dy}{dx} = 0. \qquad [y = A + B\cosh^{-1}x.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch12-li-25">
+            <p>
+                <md>
+                    <mrow>(1 + x^2)\frac{d^2y}{dx^2} + 2x\frac{dy}{dx} = 0. \qquad [y = A\tan^{-1}x + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch12-li-26">
+            <p>
+                <md>
+                    <mrow>(1 - y)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 = 0. \qquad \left[y = \frac{x + A}{x + B}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch12-li-27">
+            <p>
+                <md>
+                    <mrow>y\frac{d^2y}{dx^2} = 2\left(\frac{dy}{dx}\right)^2. \qquad \left[y = \frac{A}{x + B}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 28 -->
+        <exercise xml:id="ch12-li-28">
+            <p>
+                <md>
+                    <mrow>y\frac{d^2y}{dx^2} = 1 - \left(\frac{dy}{dx}\right)^2. \qquad [y^2 = x^2 + Ax + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 29 -->
+        <exercise xml:id="ch12-li-29">
+            <p>
+                <md>
+                    <mrow>(1 - x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = 2. \qquad [y = (\sin^{-1}x)^2 + A\sin^{-1}x + B.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 30 -->
+        <exercise xml:id="ch12-li-30">
+            <p>
+                <md>
+                    <mrow>\frac{d}{d\mu}\left\{(1 - \mu^2)\frac{du}{d\mu}\right\} = 0. \qquad [u = A + B\tanh^{-1}\mu.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 508 (PDF 528) -->
+        <!-- Original: Ex. 31 -->
+        <exercise xml:id="ch12-li-31">
+            <p>
+                <md>
+                    <mrow>\frac{d}{d\mu}\left\{(1 - \mu^2)\frac{du}{d\mu}\right\} + 2u = 0. \qquad [u = A\mu + B(1 - \mu\tanh^{-1}\mu).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 32 -->
+        <exercise xml:id="ch12-li-32">
+            <p>
+                Find the curves in which the radius of curvature is equal to the normal, on the same side of the curve.
+            </p>
+            <p>
+                [The circles <m>(x - \alpha)^2 + y^2 = \beta^2</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 33 -->
+        <exercise xml:id="ch12-li-33">
+            <p>
+                Find the curves in which the radius of curvature is double the normal, on the opposite side of the curve.
+            </p>
+            <p>
+                [The parabolas <m>(x - \alpha)^2 = 4\beta(y - \beta)</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 34 -->
+        <exercise xml:id="ch12-li-34">
+            <p>
+                Find the curves in which the projection of the radius of curvature on the axis of <m>y</m> has a given constant value (<m>a</m>).
+                <md>
+                    <mrow>\left[y = \beta\log\sec\frac{x - \alpha}{a}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 35 -->
+        <exercise xml:id="ch12-li-35">
+            <p>
+                Find the curves in which the radius of curvature varies as the cube of the normal.
+            </p>
+            <p>
+                [Conics having the axis of <m>x</m> as an axis of symmetry.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 36 -->
+        <exercise xml:id="ch12-li-36">
+            <p>
+                <!-- As printed: no exponent on the bracket (dy/dx), with a gap before the "=" sign (PDF 528, checked at 600 dpi). The answer requires (dy/dx)^2. -->
+                <md>
+                    <mrow>(1 + x)\frac{d^2y}{dx^2} + x\left(\frac{dy}{dx}\right) = \frac{dy}{dx}.</mrow>
+                    <mrow>\left[y = \beta + \log(x^2 - \alpha^2) - \frac{1}{\alpha}\log\frac{x + \alpha}{x - \alpha}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 37 -->
+        <exercise xml:id="ch12-li-37">
+            <p>
+                <md>
+                    <mrow>(1 - x^2)\frac{d^2y}{dx^2} - \frac{1}{x}\frac{dy}{dx} + x^2 = 0.</mrow>
+                    <mrow>[y = A + B\sqrt{(1 - x^2)} + \tfrac{1}{2}x^2.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 38 -->
+        <exercise xml:id="ch12-li-38">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + P\frac{dy}{dx} + \frac{dP}{dx}y = 0. \qquad [y = e^{-\int P\,dx}(A\int e^{\int P\,dx}\,dx + B).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 39 -->
+        <exercise xml:id="ch12-li-39">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + \frac{2}{x}\frac{dy}{dx} - y = 0. \qquad \left[y = \frac{Ae^x + Be^{-x}}{x}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 40 -->
+        <exercise xml:id="ch12-li-40">
+            <p>
+                <md>
+                    <mrow>(1 + x^2)\frac{d^2y}{dx^2} - 2x\frac{dy}{dx} + 2y = 0. \qquad [y = Ax + B(1 - x^2).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 41 -->
+        <exercise xml:id="ch12-li-41">
+            <p>
+                <md>
+                    <mrow>(1 + x^2)\frac{d^2y}{dx^2} + x\frac{dy}{dx} = y. \qquad [y = Ax + B\sqrt{(1 + x^2)}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 42 -->
+        <exercise xml:id="ch12-li-42">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + 2n\cot nx\frac{dy}{dx} + (m^2 - n^2)y = 0.</mrow>
+                    <mrow>\left[y = \frac{A\cos mx + B\sin mx}{\sin nx}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 509 (PDF 529) -->
+        <!-- Original: Ex. 43 -->
+        <exercise xml:id="ch12-li-43">
+            <p>
+                <md>
+                    <mrow>(1 - x^2)\frac{d^2y}{dx^2} - 3x\frac{dy}{dx} - y = 0. \qquad \left[y = \frac{A\sin^{-1}x + B}{\sqrt{(1 - x^2)}}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 44 -->
+        <exercise xml:id="ch12-li-44">
+            <p>
+                <md>
+                    <mrow>x^2y\frac{d^2y}{dx^2} + \left(y - x\frac{dy}{dx}\right)^2 = 0.</mrow>
+                    <mrow>[y^2 = Ax + Bx^2.]</mrow>
+                </md>
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 186 -->
+    <section xml:id="ch12-art-186">
+        <title>Linear Equation of the Second Order with Constant Coefficients. Complementary Function</title>
+        <p>
+            A special variety is the linear equation with constant coefficients. The treatment of this is much facilitated by the use of a few simple properties of the operator <m>D</m>, or <m>d/dx</m>, where <m>x</m> is the independent variable.
+        </p>
+        <p>
+            It has been shewn in Art. 36<!-- XREF: ch2, Art. 36 --> that the operation indicated by <m>D</m> is <sq>distributive,</sq> viz. <m>u</m>, <m>v</m> being any functions of <m>x</m>, we have
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-186-1" number="yes">D(u + v) = Du + Dv.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, if <m>a</m> be a constant, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-186-2" number="yes">(D + a)u = \frac{du}{dx} + au = au + \frac{du}{dx} = (a + D)u,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-186-3" number="yes">D(au) = a\frac{du}{dx} = aDu;</mrow>
+            </md>
+            so that the operator <m>D</m>, in conjunction with constant multipliers, obeys the <sq>commutative</sq> laws.
+        </p>
+        <p>
+            Further, the symbol <m>D</m> is subject to the <sq>index-law,</sq> viz.
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-186-4" number="yes">D^mD^nu = D^{m+n}u.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence the operator <m>D</m>, both by itself, and in conjunction with constant multipliers, is subject to the fundamental laws of ordinary Algebra. We can therefore assume at once, so far as they have a meaning in the present application, all the results which in Algebra follow from these laws.
+        </p>
+        <!-- page 510 (PDF 530) -->
+        <p>
+            For example, if <m>\lambda_1</m>, <m>\lambda_2</m> be any constants, we have
+            <md>
+                <mrow>(D - \lambda_1)(D - \lambda_2)u \amp = (D - \lambda_1)\left(\frac{du}{dx} - \lambda_2u\right)</mrow>
+                <mrow>\amp = \frac{d}{dx}\left(\frac{du}{dx} - \lambda_2u\right) - \lambda_1\left(\frac{du}{dx} - \lambda_2u\right)</mrow>
+                <mrow>\amp = \frac{d^2u}{dx^2} - (\lambda_1 + \lambda_2)\frac{du}{dx} + \lambda_1\lambda_2u</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-186-5" number="yes">\amp = \{D^2 - (\lambda_1 + \lambda_2)D + \lambda_1\lambda_2\}u.</mrow>
+            </md>
+        </p>
+        <p>
+            We proceed to the equation of the second order, which occurs very frequently in dynamical problems. To find the complementary function, we have to solve an equation of the form
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-186-6" number="yes">\frac{d^2y}{dx^2} + a\frac{dy}{dx} + by = 0,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-186-7" number="yes">(D^2 + aD + b)y = 0.</mrow>
+            </md>
+            If <m>\tfrac{1}{4}a^2 \gt b</m>, this is equivalent to
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-186-8" number="yes">(D - \lambda_1)(D - \lambda_2)y = 0,</mrow>
+            </md>
+            where <m>\lambda_1</m>, <m>\lambda_2</m> are the roots of
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch12-eq-186-9" number="yes">\lambda^2 + a\lambda + b = 0,</mrow>
+            </md>
+            viz.
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch12-eq-186-10" number="yes">\left.\begin{array}{l}\lambda_1\\ \lambda_2\end{array}\right\} = -\tfrac{1}{2}a \pm \sqrt{(\tfrac{1}{4}a^2 - b)}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we write
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch12-eq-186-11" number="yes">(D - \lambda_2)y = z,</mrow>
+            </md>
+            the equation <xref ref="ch12-eq-186-8" text="custom">(8)</xref> becomes
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-186-12" number="yes">(D - \lambda_1)z = 0,</mrow>
+            </md>
+            a linear equation of the first order. The solution of this is, by Art. 176<!-- XREF: ch11, Art. 176 -->,
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch12-eq-186-13" number="yes">z = Ae^{\lambda_1x}.</mrow>
+            </md>
+            Substituting in <xref ref="ch12-eq-186-11" text="custom">(11)</xref>, we have
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-186-14" number="yes">(D - \lambda_2)y = Ae^{\lambda_1x},</mrow>
+            </md>
+            whence, by Art. 176, 1<degree/><!-- XREF: ch11, Art. 176, 1° -->,
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-186-15" number="yes">y = C_1e^{\lambda_1x} + C_2e^{\lambda_2x},</mrow>
+            </md>
+            <!-- page 511 (PDF 531) -->
+            if <m>C_1 = A/(\lambda_1 - \lambda_2)</m>. Since <m>A</m> is arbitrary, the constants <m>C_1</m>, <m>C_2</m> are both arbitrary; and the process shews that <xref ref="ch12-eq-186-15" text="custom">(15)</xref> is the most general solution of the proposed equation <xref ref="ch12-eq-186-6" text="custom">(6)</xref>.
+        </p>
+        <p>
+            If <m>\tfrac{1}{4}a^2 = b</m>, the roots of the equation <xref ref="ch12-eq-186-9" text="custom">(9)</xref> in <m>\lambda</m> are coincident, and the equation <xref ref="ch12-eq-186-14" text="custom">(14)</xref> becomes
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-186-16" number="yes">(D - \lambda_1)y = Ae^{\lambda_1x}.</mrow>
+            </md>
+            The general solution of this, as found in Art. 176, 2<degree/><!-- XREF: ch11, Art. 176, 2° -->, is
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch12-eq-186-17" number="yes">y = (Ax + B)e^{\lambda_1x}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\tfrac{1}{4}a^2 \lt b</m>, the values of <m>\lambda_1</m>, <m>\lambda_2</m> are imaginary, but we can still obtain, by the foregoing process, a symbolical solution involving <m>\sqrt{(-1)}</m>. Into the question as to what meaning can be attributed to such a result it is not necessary to enter here, as the difficulty can be evaded in the following manner.
+        </p>
+        <p>
+            If we write
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch12-eq-186-18" number="yes">y = e^{-\frac{1}{2}ax}z,</mrow>
+            </md>
+            we find
+            <md>
+                <mrow>Dy = e^{-\frac{1}{2}ax}(D - \tfrac{1}{2}a)z, \quad D^2y = e^{-\frac{1}{2}ax}(D^2 - aD + \tfrac{1}{4}a^2)z,</mrow>
+            </md>
+            so that the equation <xref ref="ch12-eq-186-6" text="custom">(6)</xref> becomes
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="ch12-eq-186-19" number="yes">\frac{d^2z}{dx^2} + (b - \tfrac{1}{4}a^2)z = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The solution of this, when <m>b \gt \tfrac{1}{4}a^2</m>, has been shewn in Art. <xref ref="ch12-art-182" text="custom">182</xref> to be
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch12-eq-186-20" number="yes">z = A\cos\beta x + B\sin\beta x,</mrow>
+            </md>
+            where
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch12-eq-186-21" number="yes">\beta = \sqrt{(b - \tfrac{1}{4}a^2)}.</mrow>
+            </md>
+            Hence the solution of <xref ref="ch12-eq-186-6" text="custom">(6)</xref>, in the present case, is
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch12-eq-186-22" number="yes">y = e^{-\frac{1}{2}ax}(A\cos\beta x + B\sin\beta x).</mrow>
+            </md>
+            This is also equivalent to
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="ch12-eq-186-23" number="yes">y = Ce^{-\frac{1}{2}ax}\cos(\beta x + \epsilon),</mrow>
+            </md>
+            where the constants <m>C</m>, <m>\epsilon</m> are arbitrary.
+        </p>
+        <p>
+            To summarize our results:
+            <ol marker="(a)">
+                <li>
+                    <p>
+                        If <m>\tfrac{1}{4}a^2 \gt b</m>, the solution of <xref ref="ch12-eq-186-6" text="custom">(6)</xref> is
+                        <md>
+                            <mrow>y = C_1e^{\lambda_1x} + C_2e^{\lambda_2x},</mrow>
+                        </md>
+                        <!-- page 512 (PDF 532) -->
+                        where <m>\lambda_1</m>, <m>\lambda_2</m> are the roots of
+                        <md>
+                            <mrow>\lambda^2 + a\lambda + b = 0;</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>\tfrac{1}{4}a^2 = b</m>, the solution is
+                        <md>
+                            <mrow>y = (Ax + B)e^{-\frac{1}{2}ax};</mrow>
+                        </md>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>\tfrac{1}{4}a^2 \lt b</m>, the solution is
+                        <md>
+                            <mrow>y = e^{-\frac{1}{2}ax}(A\cos\beta x + B\sin\beta x),</mrow>
+                        </md>
+                        if
+                        <md>
+                            <mrow>\beta^2 = b - \tfrac{1}{4}a^2.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <!-- Original: Art. 186, Ex. 1 -->
+        <example xml:id="ch12-ex-186-1">
+            <p>
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch12-eq-186-24" number="yes">\frac{d^2y}{dx^2} + \frac{dy}{dx} - 6y = 0.</mrow>
+                </md>
+                The equation in <m>\lambda</m> is
+                <md>
+                    <mrow>\lambda^2 + \lambda - 6 = 0, \quad \text{whence} \quad \lambda = 2, \quad \text{or} \quad -3.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch12-eq-186-25" number="yes">y = Ae^{2x} + Be^{-3x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 186, Ex. 2 -->
+        <example xml:id="ch12-ex-186-2">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + 4\frac{dy}{dx} + 4y = 0.</mrow>
+                </md>
+                The equation in <m>\lambda</m>, viz.
+                <md>
+                    <mrow>(\lambda + 2)^2 = 0,</mrow>
+                </md>
+                has the double root <m>-2</m>. Hence
+                <md>
+                    <!-- Original: (26) -->
+                    <mrow xml:id="ch12-eq-186-26" number="yes">y = (Ax + B)e^{-2x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 186, Ex. 3 -->
+        <example xml:id="ch12-ex-186-3">
+            <p>
+                The free oscillations of a pendulum in a medium whose resistance varies as the velocity are determined by an equation of the form
+                <md>
+                    <!-- Original: (27) -->
+                    <mrow xml:id="ch12-eq-186-27" number="yes">\frac{d^2x}{dt^2} + k\frac{dx}{dt} + \mu x = 0,</mrow>
+                </md>
+                where <m>k</m> is a coefficient of friction. The same equation also serves to represent the motion of a galvanometer-needle as affected by the viscosity of the air and by the electro-magnetic action of the currents induced by its motion in neighbouring masses of metal.
+            </p>
+            <p>
+                When regard is had to the difference of notation, the solution of <xref ref="ch12-eq-186-27" text="custom">(27)</xref>, when the friction falls below a certain limit, is
+                <md>
+                    <!-- Original: (28) -->
+                    <mrow xml:id="ch12-eq-186-28" number="yes">x = Ce^{-\frac{1}{2}kt}\cos(n_1t + \epsilon),</mrow>
+                </md>
+                where
+                <md>
+                    <!-- Original: (29) -->
+                    <mrow xml:id="ch12-eq-186-29" number="yes">n_1 = \sqrt{(\mu - \tfrac{1}{4}k^2)}.</mrow>
+                </md>
+                The motion represented by <xref ref="ch12-eq-186-28" text="custom">(28)</xref> may be described as a simple-harmonic vibration of period <m>2\pi/n_1</m>, whose amplitude diminishes asymptotically to zero according to the law <m>e^{-\frac{1}{2}kt}</m>.
+            </p>
+            <!-- page 513 (PDF 533) -->
+            <p>
+                The solution <xref ref="ch12-eq-186-28" text="custom">(28)</xref> assumes that <m>k^2 \lt 4\mu</m>. When <m>k^2 \gt 4\mu</m>, the proper form is
+                <md>
+                    <!-- Original: (30) -->
+                    <mrow xml:id="ch12-eq-186-30" number="yes">x = Ae^{\lambda_1t} + Be^{\lambda_2t},</mrow>
+                </md>
+                where <m>\lambda_1</m>, <m>\lambda_2</m> are the roots of
+                <md>
+                    <!-- Original: (31) -->
+                    <mrow xml:id="ch12-eq-186-31" number="yes">\lambda^2 + k\lambda + \mu = 0.</mrow>
+                </md>
+                By hypothesis, these roots are real. Since their product (<m>\mu</m>) is positive they have the same sign; and since their sum (<m>-k</m>) is negative, the sign is <em>minus</em>. Hence the displacement <m>x</m> sinks asymptotically to zero after passing once (at most) through this value. This case is realized in a <sq>dead-beat</sq> galvanometer, or in a pendulum swinging in a very viscous fluid.
+            </p>
+            <p>
+                In the critical case of <m>k^2 = 4\mu</m>, we have
+                <md>
+                    <!-- Original: (32) -->
+                    <mrow xml:id="ch12-eq-186-32" number="yes">x = (A + Bt)e^{-\frac{1}{2}kt}.</mrow>
+                </md>
+                The first factor increases (in absolute value) indefinitely with <m>t</m>, whilst the second diminishes. The decrease of the second factor prevails however over the increase of the first, and the limiting value of the product, for <m>t = \infty</m>, is zero. Cf. Art. 28, Ex. 3<!-- XREF: ch1, Art. 28, Ex. 3 -->.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 187 -->
+    <section xml:id="ch12-art-187">
+        <title>Determination of Particular Integrals</title>
+        <p>
+            We have next to consider the problem of finding a particular integral of the linear equation of the second order with constant coefficients, when this equation has a right-hand member, thus:
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-187-1" number="yes">(D^2 + aD + b)y = V,</mrow>
+            </md>
+            where <m>V</m> is a given function of <m>x</m>. As already remarked, <em>any</em> particular integral, however obtained, will serve the purpose. Thus, we may omit from the particular integral any terms which occur in the complementary function, since these will contribute nothing to the left-hand side of <xref ref="ch12-eq-187-1" text="custom">(1)</xref>. Conversely, if for any purpose it is convenient to do so, we may add to the particular integral any groups of terms taken from the complementary function.
+        </p>
+        <p>
+            Again, if <m>V</m> be composed of a series of terms, the problem consists in finding values of <m>y</m> which, when substituted on the left-hand side of <xref ref="ch12-eq-187-1" text="custom">(1)</xref> will reproduce the several terms, and adding the results.
+        </p>
+        <p>
+            It will be sufficient here to notice the most useful cases.
+        </p>
+        <!-- page 514 (PDF 534) -->
+        <!-- Original: Art. 187, 1° -->
+        <p xml:id="ch12-art-187-1">
+            1<degree/>. If <m>V</m> contains a term
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-187-2" number="yes">He^{\alpha x}</mrow>
+            </md>
+            the corresponding term of the particular integral is
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-187-3" number="yes">y = \frac{H}{\alpha^2 + a\alpha + b}e^{\alpha x}.</mrow>
+            </md>
+            For if we perform the operation <m>D^2 + aD + b</m> on the right-hand side of this, we reproduce <xref ref="ch12-eq-187-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            This rule fails if <m>\alpha^2 + a\alpha + b = 0</m>, <ie/> if <m>e^{\alpha x}</m> be one of the terms which occur in the complementary function. Using the notation of the preceding <xref ref="ch12-art-186" text="custom">Art.</xref>, we will suppose that <m>\alpha = \lambda_1</m>, so that the equation to be solved is
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-187-4" number="yes">(D - \lambda_1)(D - \lambda_2)y = He^{\lambda_1x}.</mrow>
+            </md>
+            If we write, for a moment,
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-187-5" number="yes">(D - \lambda_2)y = z,</mrow>
+            </md>
+            this takes the form
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-187-6" number="yes">(D - \lambda_1)z = He^{\lambda_1x}.</mrow>
+            </md>
+            It was found in Art. 176, 2<degree/><!-- XREF: ch11, Art. 176, 2° -->, that a particular solution of <xref ref="ch12-eq-187-6" text="custom">(6)</xref> is
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-187-7" number="yes">z = Hxe^{\lambda_1x}.</mrow>
+            </md>
+            It remains only to solve
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-187-8" number="yes">(D - \lambda_2)y = Hxe^{\lambda_1x}.</mrow>
+            </md>
+            The integrating factor is <m>e^{-\lambda_2x}</m>; thus
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch12-eq-187-9" number="yes">D(ye^{-\lambda_2x}) = Hxe^{(\lambda_1 - \lambda_2)x}.</mrow>
+            </md>
+            Integrating the right-hand member by parts, and omitting a term already included in the complementary function, we find
+            <md>
+                <mrow>ye^{-\lambda_2x} = \frac{H}{\lambda_1 - \lambda_2}xe^{(\lambda_1 - \lambda_2)x},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch12-eq-187-10" number="yes">y = \frac{H}{\lambda_1 - \lambda_2}xe^{\lambda_1x}.</mrow>
+            </md>
+        </p>
+        <p>
+            A further modification is necessary if <m>\alpha</m> be a <em>double</em> root of the equation <m>D^2 + aD + b = 0</m>. The equation to be solved has now the form
+            <md>
+                <!-- Original: (11) -->
+                <!-- The "e" is broken in the print; read as e. -->
+                <mrow xml:id="ch12-eq-187-11" number="yes">(D - \lambda)^2y = He^{\lambda x}.</mrow>
+            </md>
+            <!-- page 515 (PDF 535) -->
+            The first step is as before, but in place of <xref ref="ch12-eq-187-8" text="custom">(8)</xref> we have
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-187-12" number="yes">(D - \lambda)y = Hxe^{\lambda x}.</mrow>
+            </md>
+            We found in Art. 176, 3<degree/><!-- XREF: ch11, Art. 176, 3° -->, that a particular integral of this is
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch12-eq-187-13" number="yes">y = \tfrac{1}{2}Hx^2e^{\lambda x}.</mrow>
+            </md>
+        </p>
+        <p>
+            The <em>forms</em> of these results being once established, the student will probably find it the easiest and safest course to assume
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-187-14" number="yes">y = Ce^{\alpha x}, \quad y = Cxe^{\alpha x}, \quad \text{or } y = Cx^2e^{\alpha x},</mrow>
+            </md>
+            as the case may be, and to determine the value of <m>C</m> by actual substitution in the equation
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-187-15" number="yes">(D^2 + aD + b)y = He^{\alpha x}.</mrow>
+            </md>
+            The work is facilitated by formulæ to be given in Art. <xref ref="ch12-art-188" text="custom">188</xref>.
+        </p>
+        <!-- Original: Art. 187, Ex. 1 -->
+        <example xml:id="ch12-ex-187-1">
+            <p>
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch12-eq-187-16" number="yes">\frac{d^2y}{dx^2} + \frac{dy}{dx} - 6y = e^{3x} + e^{-3x}.</mrow>
+                </md>
+            </p>
+            <p>
+                As in <xref ref="ch12-ex-186-1" text="custom">Art. 186, Ex. 1</xref>, the complementary function is
+                <md>
+                    <mrow>y = Ae^{2x} + Be^{-3x}.</mrow>
+                </md>
+                If we assume <m>y = Ce^{3x}</m>, we find on substitution that the first term on the right-hand side of <xref ref="ch12-eq-187-16" text="custom">(16)</xref> is reproduced provided <m>C = \frac{1}{6}</m>. The second term comes under one of the exceptional cases above discussed, since <m>-3</m> is a root of <m>\lambda^2 + \lambda - 6 = 0</m>. If we assume <m>y = Cxe^{-3x}</m>, we find that the term in question is reproduced, provided <m>C = -\frac{1}{5}</m>.
+            </p>
+            <p>
+                The complete solution of <xref ref="ch12-eq-187-16" text="custom">(16)</xref> is therefore
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch12-eq-187-17" number="yes">y = Ae^{2x} + Be^{-3x} + \tfrac{1}{6}e^{3x} - \tfrac{1}{5}xe^{-3x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 187, Ex. 2 -->
+        <example xml:id="ch12-ex-187-2">
+            <p>
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch12-eq-187-18" number="yes">\frac{d^2y}{dx^2} + 4\frac{dy}{dx} + 4y = e^{2x} + e^{-2x}.</mrow>
+                </md>
+            </p>
+            <p>
+                The complementary function has been found in <xref ref="ch12-ex-186-2" text="custom">Art. 186, Ex. 2</xref>, to be
+                <md>
+                    <mrow>y = (Ax + B)e^{-2x}.</mrow>
+                </md>
+                To reproduce the first term on the right hand, we assume <m>y = Ce^{2x}</m>, and find <m>C = \frac{1}{16}</m>. The second term corresponds to a double root in the equation for <m>\lambda</m>; assuming, therefore, <m>y = Cx^2e^{-2x}</m>, we find <m>C = \frac{1}{2}</m>.
+            </p>
+            <p>
+                Hence the complete solution of <xref ref="ch12-eq-187-18" text="custom">(18)</xref> is
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch12-eq-187-19" number="yes">y = (Ax + B)e^{-2x} + \tfrac{1}{16}e^{2x} + \tfrac{1}{2}x^2e^{-2x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 516 (PDF 536) -->
+        <!-- Original: Art. 187, 2° -->
+        <p xml:id="ch12-art-187-2">
+            2<degree/>. If <m>V</m> contains terms of the form
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch12-eq-187-20" number="yes">H\cos\alpha x + K\sin\alpha x,</mrow>
+            </md>
+            we may assume
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch12-eq-187-21" number="yes">y = A\cos\alpha x + B\sin\alpha x.</mrow>
+            </md>
+            Substituting in <xref ref="ch12-eq-187-1" text="custom">(1)</xref>, we obtain, on the left-hand side,
+            <md>
+                <mrow>(-\alpha^2A + a\alpha B + bA)\cos\alpha x + (-\alpha^2B - a\alpha A + bB)\sin\alpha x.</mrow>
+            </md>
+            Hence the terms <xref ref="ch12-eq-187-20" text="custom">(20)</xref> are reproduced, provided
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch12-eq-187-22" number="yes">(-\alpha^2 + b)A + a\alpha B = H, \quad -a\alpha A + (-\alpha^2 + b)B = K.</mrow>
+            </md>
+        </p>
+        <p>
+            Except in the particular case where <m>a = 0</m>, <m>\alpha^2 = b</m>, which will be considered presently, these equations determine <m>A</m> and <m>B</m>; thus
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="ch12-eq-187-23" number="yes">A = \frac{(-\alpha^2 + b)H - a\alpha K}{(\alpha^2 - b)^2 + a^2\alpha^2}, \quad B = \frac{a\alpha H + (-\alpha^2 + b)K}{(\alpha^2 - b)^2 + a^2\alpha^2}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 187, Ex. 3 -->
+        <example xml:id="ch12-ex-187-3">
+            <p>
+                To find a particular integral of
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch12-eq-187-24" number="yes">\frac{d^2x}{dt^2} + k\frac{dx}{dt} + \mu x = f\cos(pt + \epsilon).</mrow>
+                </md>
+                This is the equation of motion of a pendulum subject to a resistance varying as the velocity, and acted on by a force which is a simple-harmonic function of the time.
+            </p>
+            <p>
+                We assume
+                <md>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch12-eq-187-25" number="yes">x = A\cos(pt + \epsilon) + B\sin(pt + \epsilon),</mrow>
+                </md>
+                and find, on substitution,
+                <md>
+                    <!-- Original: (26) -->
+                    <mrow xml:id="ch12-eq-187-26" number="yes">\left.\begin{array}{l} -p^2A + kpB + \mu A = f, \\ -p^2B - kpA + \mu B = 0 \end{array}\right\},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (27) -->
+                    <mrow xml:id="ch12-eq-187-27" number="yes">A = \frac{\mu - p^2}{(\mu - p^2)^2 + k^2p^2}f, \quad B = \frac{kp}{(\mu - p^2)^2 + k^2p^2}f.</mrow>
+                </md>
+                If we put
+                <md>
+                    <!-- Original: (28) -->
+                    <mrow xml:id="ch12-eq-187-28" number="yes">A = R\cos\epsilon_1, \quad B = R\sin\epsilon_1,</mrow>
+                </md>
+                the solution <xref ref="ch12-eq-187-25" text="custom">(25)</xref> takes the form
+                <md>
+                    <!-- Original: (29) -->
+                    <mrow xml:id="ch12-eq-187-29" number="yes">x = R\cos(pt + \epsilon - \epsilon_1),</mrow>
+                </md>
+                where
+                <md>
+                    <!-- Original: (30) -->
+                    <mrow xml:id="ch12-eq-187-30" number="yes">R = \frac{f}{\sqrt{\{(\mu - p^2)^2 + k^2p^2\}}}, \quad \epsilon_1 = \tan^{-1}\frac{kp}{\mu - p^2}.</mrow>
+                </md>
+                We have thus determined the <sq>forced oscillations</sq> due to the given periodic force. The <sq>free oscillations,</sq> which are in general
+                <!-- page 517 (PDF 537) -->
+                superposed on these, are given by the complementary function (<xref ref="ch12-ex-186-3" text="custom">Art. 186, Ex. 3</xref>). Unless <m>k = 0</m> they gradually die out as <m>t</m> increases.
+            </p>
+        </example>
+        <p>
+            The foregoing results simplify when the coefficient <m>a</m> in the differential equation is zero; a particular integral of
+            <md>
+                <!-- Original: (31) -->
+                <mrow xml:id="ch12-eq-187-31" number="yes">\frac{d^2y}{dx^2} + by = H\cos\alpha x + K\sin\alpha x</mrow>
+            </md>
+            being obviously
+            <md>
+                <!-- Original: (32) -->
+                <mrow xml:id="ch12-eq-187-32" number="yes">y = \frac{H}{b - \alpha^2}\cos\alpha x + \frac{K}{b - \alpha^2}\sin\alpha x.</mrow>
+            </md>
+        </p>
+        <p>
+            A singularity arises, however, when <m>\alpha^2 = b</m>. To find the proper form in this case we may assume
+            <md>
+                <!-- Original: (33) -->
+                <mrow xml:id="ch12-eq-187-33" number="yes">y = u\cos\alpha x + v\sin\alpha x.</mrow>
+            </md>
+            This makes
+            <md>
+                <!-- Original: (34) -->
+                <mrow xml:id="ch12-eq-187-34" number="yes">\frac{d^2y}{dx^2} + \alpha^2y = (2\alpha Dv + D^2u)\cos\alpha x + (-2\alpha Du + D^2v)\sin\alpha x.</mrow>
+            </md>
+            Hence <xref ref="ch12-eq-187-31" text="custom">(31)</xref> will be satisfied in this case, provided
+            <md>
+                <mrow>Du = -K/2\alpha, \quad Dv = H/2\alpha,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (35) -->
+                <mrow xml:id="ch12-eq-187-35" number="yes">u = -\frac{Kx}{2\alpha}, \quad v = \frac{Hx}{2\alpha}.</mrow>
+            </md>
+            A particular integral is, therefore,
+            <md>
+                <!-- Original: (36) -->
+                <mrow xml:id="ch12-eq-187-36" number="yes">y = \frac{H}{2\alpha}x\sin\alpha x - \frac{K}{2\alpha}x\cos\alpha x.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 187, Ex. 4 -->
+        <example xml:id="ch12-ex-187-4">
+            <p>
+                For the forced oscillations of an unresisted pendulum we have
+                <md>
+                    <!-- Original: (37) -->
+                    <mrow xml:id="ch12-eq-187-37" number="yes">\frac{d^2x}{dt^2} + n^2x = f\cos(pt + \epsilon).</mrow>
+                </md>
+            </p>
+            <p>
+                A particular integral is
+                <md>
+                    <!-- Original: (38) -->
+                    <mrow xml:id="ch12-eq-187-38" number="yes">x = \frac{f}{n^2 - p^2}\cos(pt + \epsilon).</mrow>
+                </md>
+                This fails when <m>p = n</m>. Assuming that in this case
+                <md>
+                    <!-- Original: (39) -->
+                    <mrow xml:id="ch12-eq-187-39" number="yes">x = Ct\sin(nt + \epsilon),</mrow>
+                </md>
+                <!-- page 518 (PDF 538) -->
+                we find on substitution that <xref ref="ch12-eq-187-37" text="custom">(37)</xref> is satisfied provided
+                <md>
+                    <!-- Original: (40) -->
+                    <mrow xml:id="ch12-eq-187-40" number="yes">2nC = f, \quad \text{or} \quad C = f/2n.</mrow>
+                </md>
+                The interpretation of <xref ref="ch12-eq-187-39" text="custom">(39)</xref> is that, if an unresisted pendulum be acted on by a periodic force whose period coincides with that natural to the pendulum, the amplitude of the forced oscillations will at first<!-- Original: footnote * --><fn xml:id="ch12-fn-518">Usually, in the physical applications, the equation <xref ref="ch12-eq-187-37" text="custom">(37)</xref> is approximate only, being obtained by the neglect of powers of <m>x</m> higher than the first. Hence when the amplitude increases beyond a certain limit, the equation ceases to apply, even approximately, to the subsequent motion.</fn> increase proportionally to the time.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 188 -->
+    <section xml:id="ch12-art-188">
+        <title>Properties of the Operator <m>D</m></title>
+        <p>
+            The methods of Arts. <xref ref="ch12-art-186" text="custom">186</xref>, <xref ref="ch12-art-187" text="custom">187</xref> admit of extension to the general linear equation with constant coefficients
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-188-1" number="yes">\frac{d^ny}{dx^n} + A_1\frac{d^{n-1}y}{dx^{n-1}} + A_2\frac{d^{n-2}y}{dx^{n-2}} + \dots + A_{n-1}\frac{dy}{dx} + A_ny = V,</mrow>
+            </md>
+            or, as we may write it for shortness,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-188-2" number="yes">f(D)y = V,</mrow>
+            </md>
+            <m>f(D)</m> denoting a rational integral function of <m>D</m>. We shall however content ourselves with indicating how a solution of <xref ref="ch12-eq-188-1" text="custom">(1)</xref>, involving <m>n</m> distinct arbitrary constants, can be obtained when <m>V = 0</m>, and how a particular integral can be found for certain forms of <m>V</m>. The proof that the solution thus arrived at is the most general which the equation admits of is omitted; but from the point of view of practical applications it is sufficient to have at our disposal the proper number of arbitrary constants required to satisfy the remaining conditions of the problem.
+        </p>
+        <p>
+            The following properties of the operator <m>D</m> will be useful.
+        </p>
+        <!-- Original: Art. 188, 1° -->
+        <p xml:id="ch12-art-188-1">
+            1<degree/>. If <m>\psi(D)</m> be any rational integral function of <m>D</m>, say
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-188-3" number="yes">\psi(D) \equiv A_0D^n + A_1D^{n-1} + A_2D^{n-2} + \dots + A_{n-1}D + A_n,</mrow>
+            </md>
+            then
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-188-4" number="yes">\psi(D)e^{\lambda x} = \psi(\lambda)e^{\lambda x}.</mrow>
+            </md>
+            For
+            <md>
+                <mrow>D^re^{\lambda x} = \lambda^re^{\lambda x},</mrow>
+            </md>
+            and thus the several terms of <m>\psi(D)</m> give rise to the several terms of <m>\psi(\lambda)</m> as factors of <m>e^{\lambda x}</m>.
+        </p>
+        <!-- page 519 (PDF 539) -->
+        <!-- Original: Art. 188, 2° -->
+        <p xml:id="ch12-art-188-2">
+            2<degree/>. With the same meaning of <m>\psi(D)</m>, if <m>u</m> be any function of <m>x</m>, then
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-188-5" number="yes">\psi(D) \cdot e^{\lambda x}u = e^{\lambda x} \cdot \psi(D + \lambda)u.</mrow>
+            </md>
+            For we find in succession
+            <md>
+                <mrow>D \cdot e^{\lambda x}u \amp = e^{\lambda x}(D + \lambda)u,</mrow>
+                <mrow>D^2 \cdot e^{\lambda x}u \amp = D\{e^{\lambda x}(D + \lambda)u\} = e^{\lambda x}(D + \lambda)(D + \lambda)u</mrow>
+                <mrow>\amp = e^{\lambda x}(D + \lambda)^2u,</mrow>
+            </md>
+            and so on; the general result being
+            <md>
+                <mrow>D^r \cdot e^{\lambda x}u = e^{\lambda x}(D + \lambda)^ru.</mrow>
+            </md>
+            Hence the several terms of the operator <m>\psi(D)</m> give rise to the several terms of the result given in <xref ref="ch12-eq-188-5" text="custom">(5)</xref>.
+        </p>
+        <!-- Original: Art. 188, 3° -->
+        <p xml:id="ch12-art-188-3">
+            3<degree/>. If <m>\psi(D)</m> contain only even powers of <m>D</m>, it may be denoted by <m>\phi(D^2)</m>. It appears from Art. 63<!-- XREF: ch4, Art. 63 --> that if
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-188-6" number="yes">u = A\cos\alpha x + B\sin\alpha x,</mrow>
+            </md>
+            then
+            <md>
+                <mrow>D^2u = -\alpha^2u,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-188-7" number="yes">\phi(D^2)u = \phi(-\alpha^2)u.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 189 -->
+    <section xml:id="ch12-art-189">
+        <title>General Linear Equation with Constant Coefficients. Complementary Function</title>
+        <p>
+            To obtain solutions of the equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-189-1" number="yes">f(D)y = 0,</mrow>
+            </md>
+            we remark that if <m>f(D)</m> be resolved into any two rational integral factors, thus
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-189-2" number="yes">f(D) \equiv \phi(D) \cdot \psi(D),</mrow>
+            </md>
+            the equation <xref ref="ch12-eq-189-1" text="custom">(1)</xref> is obviously satisfied by any solution of
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-189-3" number="yes">\psi(D)y = 0.</mrow>
+            </md>
+            And since the factors are commutative (Art. <xref ref="ch12-art-186" text="custom">186</xref>), it is also satisfied by any solution of
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-189-4" number="yes">\phi(D)y = 0.</mrow>
+            </md>
+            Hence <xref ref="ch12-eq-189-1" text="custom">(1)</xref> is satisfied by the sum of any solutions of <xref ref="ch12-eq-189-3" text="custom">(3)</xref> and <xref ref="ch12-eq-189-4" text="custom">(4)</xref>. Continuing the resolution we see that if
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-189-5" number="yes">f(D) \equiv \phi_1(D) \cdot \phi_2(D) \cdot \phi_3(D) \dots,</mrow>
+            </md>
+            <!-- page 520 (PDF 540) -->
+            the equation <xref ref="ch12-eq-189-1" text="custom">(1)</xref> will be satisfied by the sum of the several solutions of
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-189-6" number="yes">\phi_1(D)y = 0, \quad \phi_2(D)y = 0, \quad \phi_3(D)y = 0, \dots.</mrow>
+            </md>
+        </p>
+        <p>
+            By a theorem of Algebra, already referred to in Art. 84<!-- XREF: ch5, Art. 84 -->, the function <m>f(D)</m> can be resolved (if its coefficients be real) into real factors of the first and second degrees, the sum of the degrees of the several factors being equal to the degree (<m>n</m>, say) of the function. Moreover the factors of the first degree are of the forms
+            <md>
+                <mrow>D - \lambda_1, \quad D - \lambda_2, \quad D - \lambda_3, \dots</mrow>
+            </md>
+            where <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>, <m>\dots</m> are the real roots of
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-189-7" number="yes">f(\lambda) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\lambda</m> be a simple root of <xref ref="ch12-eq-189-7" text="custom">(7)</xref>, one of the equations <xref ref="ch12-eq-189-6" text="custom">(6)</xref> is of the form
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-189-8" number="yes">(D - \lambda)y = 0,</mrow>
+            </md>
+            the integral of which is known to be
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch12-eq-189-9" number="yes">y = Ce^{\lambda x}.</mrow>
+            </md>
+            And if the roots of <xref ref="ch12-eq-189-7" text="custom">(7)</xref> be all real, say they are <m>\lambda_1, \lambda_2, \dots \lambda_n</m>, a solution of <xref ref="ch12-eq-189-1" text="custom">(1)</xref> involving <m>n</m> arbitrary constants is
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch12-eq-189-10" number="yes">y = C_1e^{\lambda_1x} + C_2e^{\lambda_2x} + \dots + C_ne^{\lambda_nx};</mrow>
+            </md>
+            cf. <xref ref="ch12-eq-186-15" text="custom">Art. 186 (15)</xref>.
+        </p>
+        <p>
+            If the equation <xref ref="ch12-eq-189-7" text="custom">(7)</xref> has a multiple root, two or more of the terms on the right hand of <xref ref="ch12-eq-189-10" text="custom">(10)</xref> coalesce, and the number of distinct solutions thus obtained is less than <m>n</m>. To supply the deficiency, we remark that, if <m>\lambda</m> be an <m>r</m>-fold root of <xref ref="ch12-eq-189-7" text="custom">(7)</xref>, <m>f(D)</m> contains a factor <m>(D - \lambda)^r</m>. To solve
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch12-eq-189-11" number="yes">(D - \lambda)^ry = 0,</mrow>
+            </md>
+            we assume
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-189-12" number="yes">y = e^{\lambda x}z,</mrow>
+            </md>
+            which makes
+            <md>
+                <mrow>(D - \lambda)^ry = (D - \lambda)^r \cdot e^{\lambda x}z = e^{\lambda x}D^rz,</mrow>
+            </md>
+            by <xref ref="ch12-art-188-2" text="custom">Art. 188, 2<degree/></xref>., and the solution of <m>D^rz = 0</m> is obviously
+            <md>
+                <mrow>z = B_0 + B_1x + B_2x^2 + \dots + B_{r-1}x^{r-1},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (13) -->
+                <!-- As printed: "B_1" without the factor x (PDF 540); compare the line above. -->
+                <mrow xml:id="ch12-eq-189-13" number="yes">y = (B_0 + B_1 + B_2x^2 + \dots + B_{r-1}x^{r-1})e^{\lambda x}.</mrow>
+            </md>
+            <!-- page 521 (PDF 541) -->
+            We have here <m>r</m> arbitrary constants, corresponding to the <m>r</m>-fold factor of <m>f(D)</m>. Cf. <xref ref="ch12-eq-186-17" text="custom">Art. 186 (17)</xref>.
+        </p>
+        <p>
+            If <m>f(D)</m> contains, once only, an irreducible quadratic factor <m>D^2 + aD + b</m>, where <m>\tfrac{1}{4}a^2 \lt b</m>, then part of the solution of <xref ref="ch12-eq-189-1" text="custom">(1)</xref> consists of the solution of
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-189-14" number="yes">(D^2 + aD + b)y = 0.</mrow>
+            </md>
+            If we put
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-189-15" number="yes">y = e^{-\frac{1}{2}ax}z, \quad \beta^2 = b - \tfrac{1}{4}a^2.</mrow>
+            </md>
+            we have, by <xref ref="ch12-eq-188-5" text="custom">Art. 188 (5)</xref>,
+            <md>
+                <mrow>(D^2 + aD + b)y \amp = \{(D + \tfrac{1}{2}a)^2 + \beta^2\}e^{-\frac{1}{2}ax}z</mrow>
+                <mrow>\amp = e^{-\frac{1}{2}ax}(D^2 + \beta^2)z.</mrow>
+            </md>
+            And the solution of
+            <md>
+                <mrow>(D^2 + \beta^2)z = 0,</mrow>
+            </md>
+            is
+            <md>
+                <mrow>z = E\cos\beta x + F\sin\beta x.</mrow>
+            </md>
+            We thus find
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-189-16" number="yes">y = e^{-\frac{1}{2}ax}(E\cos\beta x + F\sin\beta x),</mrow>
+            </md>
+            as in <xref ref="ch12-eq-186-22" text="custom">Art. 186 (22)</xref>. Hence for every distinct quadratic factor of <m>f(D)</m> we obtain a solution involving two arbitrary constants.
+        </p>
+        <p>
+            Finally, if <m>f(D)</m> contains an irreducible quadratic factor which occurs <m>r</m> times, we have to solve
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch12-eq-189-17" number="yes">(D^2 + aD + b)^ry = 0,</mrow>
+            </md>
+            or, making the substitutions <xref ref="ch12-eq-189-15" text="custom">(15)</xref>, as before,
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch12-eq-189-18" number="yes">(D^2 + \beta^2)^rz = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            To solve this, we assume
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="ch12-eq-189-19" number="yes">z = u\cos\beta x + v\sin\beta x.</mrow>
+            </md>
+            Now, by actual differentiation, we find
+            <md>
+                <mrow>(D^2 + \beta^2) \cdot u\cos\beta x = 2\beta \cdot Du \cdot \cos(\beta x + \tfrac{1}{2}\pi) + \dots,</mrow>
+                <mrow>(D^2 + \beta^2)^2 \cdot u\cos\beta x = (2\beta)^2 \cdot D^2u \cdot \cos(\beta x + \pi) + \dots,</mrow>
+            </md>
+            and, generally,
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch12-eq-189-20" number="yes">(D^2 + \beta^2)^r \cdot u\cos\beta x = (2\beta)^r \cdot D^ru \cdot \cos(\beta x + \tfrac{1}{2}r\pi) + \dots,</mrow>
+            </md>
+            where only the terms of lowest order in the derivatives of <m>u</m> are expressed. Similarly
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch12-eq-189-21" number="yes">(D^2 + \beta^2)^r \cdot v\sin\beta x = (2\beta)^r \cdot D^rv \cdot \sin(\beta x + \tfrac{1}{2}r\pi) + \dots.</mrow>
+            </md>
+            <!-- page 522 (PDF 542) -->
+            Hence the equation <xref ref="ch12-eq-189-18" text="custom">(18)</xref> is satisfied, provided
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch12-eq-189-22" number="yes">D^ru = 0, \quad D^rv = 0,</mrow>
+            </md>
+            <ie/>
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="ch12-eq-189-23" number="yes">\left.\begin{array}{l} u = E_0 + E_1x + E_2x^2 + \dots + E_{r-1}x^{r-1} \\ v = F_0 + F_1x + F_2x^2 + \dots + F_{r-1}x^{r-1} \end{array}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            The complete solution of <xref ref="ch12-eq-189-17" text="custom">(17)</xref> is therefore
+            <md>
+                <mrow>y = (E_0 + E_1x + E_2x^2 + \dots + E_{r-1}x^{r-1})e^{-\frac{1}{2}ax}\cos\beta x</mrow>
+                <!-- Original: (24) -->
+                <mrow xml:id="ch12-eq-189-24" number="yes">{} + (F_0 + F_1x + F_2x^2 + \dots + F_{r-1}x^{r-1})e^{-\frac{1}{2}ax}\sin\beta x,</mrow>
+            </md>
+            involving <m>2r</m> arbitrary constants.
+        </p>
+        <!-- Original: Art. 189, Ex. 1 -->
+        <example xml:id="ch12-ex-189-1">
+            <p>
+                <md>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch12-eq-189-25" number="yes">\frac{d^3y}{dx^3} = \frac{d^2y}{dx^2}.</mrow>
+                </md>
+                This may be written
+                <md>
+                    <mrow>D^2(D - 1)y = 0,</mrow>
+                </md>
+                and the complete solution is accordingly made up of the solutions of <m>D^2y = 0</m>, <m>(D - 1)y = 0</m>, thus
+                <md>
+                    <!-- Original: (26) -->
+                    <mrow xml:id="ch12-eq-189-26" number="yes">y = A + Bx + Ce^x.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 189, Ex. 2 -->
+        <example xml:id="ch12-ex-189-2">
+            <p>
+                <md>
+                    <!-- Original: (27) -->
+                    <mrow xml:id="ch12-eq-189-27" number="yes">\frac{d^4y}{dx^4} = m^4y.</mrow>
+                </md>
+                This may be written
+                <md>
+                    <mrow>(D - m)(D + m)(D^2 + m^2)y = 0.</mrow>
+                </md>
+                Adding together the solutions of
+                <md>
+                    <mrow>(D - m)y = 0, \quad (D + m)y = 0, \quad (D^2 + m^2)y = 0,</mrow>
+                </md>
+                we obtain
+                <md>
+                    <!-- Original: (28) -->
+                    <mrow xml:id="ch12-eq-189-28" number="yes">y = Ae^{mx} + Be^{-mx} + E\cos mx + F\sin mx.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 189, Ex. 3 -->
+        <example xml:id="ch12-ex-189-3">
+            <p>
+                <md>
+                    <!-- Original: (29) -->
+                    <mrow xml:id="ch12-eq-189-29" number="yes">\frac{d^4y}{dx^4} + \frac{d^2y}{dx^2} + y = 0.</mrow>
+                </md>
+                This is equivalent to
+                <md>
+                    <mrow>(D^2 + D + 1)(D^2 - D + 1)y = 0.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (30) -->
+                    <mrow xml:id="ch12-eq-189-30" number="yes">y = e^{-\frac{1}{2}x}\left(A\cos\frac{\sqrt{3}}{2}x + B\sin\frac{\sqrt{3}}{2}x\right) + e^{\frac{1}{2}x}\left(A'\cos\frac{\sqrt{3}}{2}x + B'\sin\frac{\sqrt{3}}{2}x\right).</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 189, Ex. 4 -->
+        <example xml:id="ch12-ex-189-4">
+            <p>
+                <md>
+                    <!-- Original: (31) -->
+                    <mrow xml:id="ch12-eq-189-31" number="yes">\frac{d^4y}{dx^4} + 2m^2\frac{d^2y}{dx^2} + m^4y = 0.</mrow>
+                </md>
+                Writing this in the form
+                <md>
+                    <mrow>(D^2 + m^2)^2y = 0,</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: (32) -->
+                    <mrow xml:id="ch12-eq-189-32" number="yes">y = (E_0 + E_1x)\cos mx + (F_0 + F_1x)\sin mx.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 523 (PDF 543) -->
+    <!-- Original: Art. 190 -->
+    <section xml:id="ch12-art-190">
+        <title>Particular Integrals</title>
+        <p>
+            We proceed to the determination of a particular integral of the equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-190-1" number="yes">f(D)y = V,</mrow>
+            </md>
+            in the two most important cases.
+        </p>
+        <!-- Original: Art. 190, 1° -->
+        <p xml:id="ch12-art-190-1">
+            1<degree/>. If <m>V</m> contain a term
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-190-2" number="yes">He^{\alpha x},</mrow>
+            </md>
+            the corresponding term in the particular integral is
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-190-3" number="yes">y = \frac{H}{f(\alpha)}e^{\alpha x},</mrow>
+            </md>
+            for this makes
+            <md>
+                <mrow>f(D)y = \frac{H}{f(\alpha)}f(D)e^{\alpha x} = He^{\alpha x},</mrow>
+            </md>
+            by <xref ref="ch12-eq-188-4" text="custom">Art. 188 (4)</xref>.
+        </p>
+        <p>
+            The rule fails when <m>\alpha</m> is a root of
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-190-4" number="yes">f(D) = 0.</mrow>
+            </md>
+            If it be a simple root, we may write
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-190-5" number="yes">f(D) \equiv \phi(D)(D - \alpha),</mrow>
+            </md>
+            where <m>\phi(D)</m> does not contain the factor <m>D - \alpha</m>. The equation
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-190-6" number="yes">\phi(D)(D - \alpha)y = He^{\alpha x},</mrow>
+            </md>
+            is satisfied provided
+            <md>
+                <mrow>(D - \alpha)y = \frac{H}{\phi(\alpha)}e^{\alpha x},</mrow>
+            </md>
+            and we have seen, in Art. 176, 2<degree/><!-- XREF: ch11, Art. 176, 2° -->, that a particular integral of this is
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-190-7" number="yes">y = \frac{H}{\phi(\alpha)}xe^{\alpha x}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\alpha</m> be an <m>r</m>-fold root of <xref ref="ch12-eq-190-4" text="custom">(4)</xref>, we may write
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-190-8" number="yes">f(D) \equiv \phi(D)(D - \alpha)^r,</mrow>
+            </md>
+            where <m>\phi(D)</m> does not contain <m>D - \alpha</m> as a factor. The equation
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch12-eq-190-9" number="yes">\phi(D)(D - \alpha)^ry = He^{\alpha x},</mrow>
+            </md>
+            is satisfied, provided
+            <md>
+                <mrow>(D - \alpha)^ry = \frac{H}{\phi(\alpha)}e^{\alpha x}.</mrow>
+            </md>
+            Now if we put
+            <md>
+                <mrow>y = e^{\alpha x}z,</mrow>
+            </md>
+            <!-- page 524 (PDF 544) -->
+            we have, by <xref ref="ch12-eq-188-5" text="custom">Art. 188 (5)</xref>,
+            <md>
+                <mrow>(D - \alpha)^ry = e^{\alpha x}D^rz,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>D^rz = \frac{H}{\phi(\alpha)}.</mrow>
+            </md>
+            This is evidently satisfied by
+            <md>
+                <mrow>z = \frac{H}{r!\,\phi(\alpha)}x^r.</mrow>
+            </md>
+            A particular integral of <xref ref="ch12-eq-190-9" text="custom">(9)</xref> is therefore
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch12-eq-190-10" number="yes">y = \frac{H}{r!\,\phi(\alpha)}x^re^{\alpha x}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 190, 2° -->
+        <p xml:id="ch12-art-190-2">
+            2<degree/>. Let <m>V</m> contain terms of the type
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch12-eq-190-11" number="yes">H\cos\alpha x + K\sin\alpha x.</mrow>
+            </md>
+            Since the operation <m>f(D)</m>, performed on
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch12-eq-190-12" number="yes">y = A\cos\alpha x + B\sin\alpha x,</mrow>
+            </md>
+            must result in an expression of the same form with altered coefficients, a particular integral can in general be found by substituting this value of <m>y</m> in the equation
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch12-eq-190-13" number="yes">f(D)y = H\cos\alpha x + K\sin\alpha x,</mrow>
+            </md>
+            and determining <m>A</m> and <m>B</m> by equating coefficients of <m>\cos\alpha x</m> and <m>\sin\alpha x</m>.
+        </p>
+        <p>
+            In one very frequent case, the values of <m>A</m> and <m>B</m> can be written down at once, viz. when the equation is of the type
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-190-14" number="yes">\phi(D^2)y = H\cos\alpha x + K\sin\alpha x,</mrow>
+            </md>
+            <ie/> <m>f(D)</m> contains only even powers of <m>D</m>. We have, then, by <xref ref="ch12-art-188-3" text="custom">Art. 188, 3<degree/></xref>
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-190-15" number="yes">y = \frac{H}{\phi(-\alpha^2)}\cos\alpha x + \frac{K}{\phi(-\alpha^2)}\sin\alpha x.</mrow>
+            </md>
+        </p>
+        <p>
+            This result fails if <m>\phi(-\alpha^2) = 0</m>, <ie/> if <m>\phi(D^2)</m> contain <m>D^2 + \alpha^2</m> as a factor, in which case terms of the type <xref ref="ch12-eq-190-11" text="custom">(11)</xref> occur in the complementary function. If the factor <m>D^2 + \alpha^2</m> occur once only, we write
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-190-16" number="yes">\phi(D^2) \equiv \chi(D^2)(D^2 + \alpha^2).</mrow>
+            </md>
+            Now the equation
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch12-eq-190-17" number="yes">\chi(D^2)(D^2 + \alpha^2)y = H\cos\alpha x + K\sin\alpha x,</mrow>
+            </md>
+            <!-- page 525 (PDF 545) -->
+            will be satisfied if
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch12-eq-190-18" number="yes">(D^2 + \alpha^2)y = \frac{H}{\chi(-\alpha^2)}\cos\alpha x + \frac{K}{\chi(-\alpha^2)}\sin\alpha x.</mrow>
+            </md>
+            The problem is thus reduced to one already solved under <xref ref="ch12-art-187-2" text="custom">Art. 187, 2<degree/></xref>, viz. we have the particular integral
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="ch12-eq-190-19" number="yes">y = \frac{H}{2\alpha\chi(-\alpha^2)}x\sin\alpha x - \frac{K}{2\alpha\chi(-\alpha^2)}x\cos\alpha x.</mrow>
+            </md>
+        </p>
+        <p>
+            If the factor <m>D^2 + \alpha^2</m> occur <m>r</m> times in <m>\phi(D^2)</m>, we write
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch12-eq-190-20" number="yes">\phi(D^2) \equiv \chi(D^2)(D^2 + \alpha^2)^r,</mrow>
+            </md>
+            and the problem is reduced to finding a particular integral of
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch12-eq-190-21" number="yes">(D^2 + \alpha^2)^ry = \frac{H}{\chi(-\alpha^2)}\cos\alpha x + \frac{K}{\chi(-\alpha^2)}\sin\alpha x.</mrow>
+            </md>
+            If we assume
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch12-eq-190-22" number="yes">y = u\cos(\alpha x - \tfrac{1}{2}r\pi) + v\sin(\alpha x - \tfrac{1}{2}r\pi),</mrow>
+            </md>
+            <!-- The page prints the footnote mark * after the equation number, "(22)*,". -->
+            <!-- Original: footnote * --><fn xml:id="ch12-fn-525">The assumption <m>y = u\cos\alpha x + v\sin\alpha x</m> would serve equally well, but the form in the text enables us to write the final result in a more compact manner.</fn>
+            we find
+            <md>
+                <mrow>(D^2 + \alpha^2)^ry = (2\alpha)^r \cdot D^ru \cdot \cos\alpha x + (2\alpha)^r \cdot D^rv \cdot \sin\alpha x + \dots</mrow>
+            </md>
+            by <xref ref="ch12-eq-189-20" text="custom">Art. 189 (20)</xref>, <xref ref="ch12-eq-189-21" text="custom">(21)</xref>. Hence <xref ref="ch12-eq-190-21" text="custom">(21)</xref> is satisfied provided
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="ch12-eq-190-23" number="yes">D^ru = \frac{H}{(2\alpha)^r\chi(-\alpha^2)}, \quad D^rv = \frac{K}{(2\alpha)^r\chi(-\alpha^2)},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (24) -->
+                <mrow xml:id="ch12-eq-190-24" number="yes">u = \frac{Hx^r}{r!\,(2\alpha)^r\chi(-\alpha^2)}, \quad v = \frac{Kx^r}{r!\,(2\alpha)^r\chi(-\alpha^2)}.</mrow>
+            </md>
+            A particular integral is therefore
+            <md>
+                <!-- Original: (25) -->
+                <mrow xml:id="ch12-eq-190-25" number="yes">y = \frac{x^r}{r!\,(2\alpha)^r\chi(-\alpha^2)}\{H\cos(\alpha x - \tfrac{1}{2}r\pi) + K\sin(\alpha x - \tfrac{1}{2}r\pi)\}.</mrow>
+            </md>
+        </p>
+        <p>
+            In the general case, where <m>f(D)</m> contains both odd and even powers of <m>D</m>, the assumption <xref ref="ch12-eq-190-12" text="custom">(12)</xref> fails in like manner if, and only if, <m>f(D)</m> contains the factor <m>D^2 + \alpha^2</m>. Writing
+            <md>
+                <!-- Original: (26) -->
+                <mrow xml:id="ch12-eq-190-26" number="yes">f(D) = \chi(D)(D^2 + \alpha^2)^r,</mrow>
+            </md>
+            <!-- page 526 (PDF 546) -->
+            where <m>\chi(D)</m> does not contain the factor <m>D^2 + \alpha^2</m>, we first obtain a particular integral of the equation
+            <md>
+                <!-- Original: (27) -->
+                <mrow xml:id="ch12-eq-190-27" number="yes">\chi(D)y = H\cos\alpha x + K\sin\alpha x,</mrow>
+            </md>
+            in the form
+            <md>
+                <!-- Original: (28) -->
+                <mrow xml:id="ch12-eq-190-28" number="yes">y = H_1\cos\alpha x + K_1\sin\alpha x.</mrow>
+            </md>
+            It then remains only to solve
+            <md>
+                <!-- Original: (29) -->
+                <mrow xml:id="ch12-eq-190-29" number="yes">(D^2 + \alpha^2)^ry = H_1\cos\alpha x + K_1\sin\alpha x.</mrow>
+            </md>
+            This has been treated above.
+        </p>
+        <!-- The following paragraph is set in small type. -->
+        <p>
+            Another case where a particular integral can be obtained is that of
+            <md>
+                <!-- Original: (30) -->
+                <mrow xml:id="ch12-eq-190-30" number="yes">f(D)y = X,</mrow>
+            </md>
+            where <m>X</m> is a rational integral function, of (say) degree <m>r</m>. We put <m>y = x^mv</m>, where <m>m</m> is the lowest index of <m>D</m> which occurs in <m>f(D)</m>, and <m>v</m> is a rational integral function of <m>x</m>, of degree <m>r</m>. The coefficients in <m>v</m> are then determined by substitution.
+        </p>
+    </section>
+
+    <!-- Original: Art. 191 -->
+    <section xml:id="ch12-art-191">
+        <title>Homogeneous Linear Equation</title>
+        <p>
+            An equation of the type
+            <md>
+                <mrow>x^n\frac{d^ny}{dx^n} + A_1x^{n-1}\frac{d^{n-1}y}{dx^{n-1}} + \dots + A_rx^r\frac{d^ry}{dx^r} + \dots</mrow>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch12-eq-191-1" number="yes">{} + A_{n-1}x\frac{dy}{dx} + A_ny = V,</mrow>
+            </md>
+            is sometimes called a <sq>homogeneous linear equation.</sq> The complementary function in this case consists in general of a series of terms of the form <m>Cx^m</m>, where <m>C</m> is arbitrary, and the values of <m>m</m> are to be found by substitution on the left-hand side. Moreover, if <m>V</m> contains a term <m>Hx^p</m>, the corresponding term in the particular integral will in general be <m>Bx^p</m>, provided <m>B</m> be properly determined.
+        </p>
+        <p>
+            To see the truth of these statements we may take the homogeneous linear equation of the second order. To solve
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch12-eq-191-2" number="yes">x^2\frac{d^2y}{dx^2} + ax\frac{dy}{dx} + by = 0,</mrow>
+            </md>
+            we assume
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch12-eq-191-3" number="yes">y = Cx^m.</mrow>
+            </md>
+            This will satisfy the equation provided
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch12-eq-191-4" number="yes">\{m(m - 1) + am + b\}Cx^m = 0.</mrow>
+            </md>
+            <!-- page 527 (PDF 547) -->
+            Equating to zero the expression in <m>\{\ \}</m>, we have a quadratic in <m>m</m>. If <m>m_1</m>, <m>m_2</m> be the roots of this, the solution is
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch12-eq-191-5" number="yes">y = C_1x^{m_1} + C_2x^{m_2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, a particular integral of the equation
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch12-eq-191-6" number="yes">x^2\frac{d^2y}{dx^2} + ax\frac{dy}{dx} + by = Hx^p,</mrow>
+            </md>
+            will be
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch12-eq-191-7" number="yes">y = Bx^p,</mrow>
+            </md>
+            provided
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch12-eq-191-8" number="yes">\{p(p - 1) + ap + b\}B = H.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 191, Ex. 1 -->
+        <example xml:id="ch12-ex-191-1">
+            <p>
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch12-eq-191-9" number="yes">\frac{d^2V}{dr^2} + \frac{2}{r}\frac{dV}{dr} = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                If we multiply by <m>r^2</m> this comes under the form <xref ref="ch12-eq-191-1" text="custom">(1)</xref>; thus
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch12-eq-191-10" number="yes">r^2\frac{d^2V}{dr^2} + 2r\frac{dV}{dr} = 0.</mrow>
+                </md>
+                Assuming
+                <md>
+                    <mrow>V = Cr^m,</mrow>
+                </md>
+                we find
+                <md>
+                    <mrow>m(m - 1) + 2m = 0, \quad \text{or} \quad m(m + 1) = 0.</mrow>
+                </md>
+                The admissible values of <m>m</m> are <m>0</m> and <m>-1</m>; and the solution is therefore
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch12-eq-191-11" number="yes">V = A + \frac{B}{r}.</mrow>
+                </md>
+                Cf. <xref ref="ch12-ex-184-2" text="custom">Art. 184, Ex. 2</xref>.
+            </p>
+        </example>
+        <!-- Original: Art. 191, Ex. 2 -->
+        <example xml:id="ch12-ex-191-2">
+            <p>
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch12-eq-191-12" number="yes">x^2\frac{d^2y}{dx^2} + 2x\frac{dy}{dx} - 2y = x^2.</mrow>
+                </md>
+                To find the complementary function, we assume <m>y = Cx^m</m>, and obtain
+                <md>
+                    <mrow>m(m - 1) + 2m - 2 = 0, \quad \text{or} \quad (m - 1)(m + 2) = 0,</mrow>
+                </md>
+                whence <m>m = 1</m> or <m>-2</m>. Again, a particular integral is <m>y = Cx^2</m>, provided
+                <md>
+                    <mrow>(2 - 1)(2 + 2)C = 1, \quad \text{or} \quad C = \tfrac{1}{4}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch12-eq-191-13" number="yes">y = Ax + \frac{B}{x^2} + \tfrac{1}{4}x^2.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            Complications arise when the equation in <m>m</m> has imaginary roots, or when it has coincident roots; there are, further, difficulties in connection with the particular integral when <m>V</m> contains terms of the type <m>x^p</m>, where <m>p</m> is a root of the equation in <m>m</m>. To avoid special investigation, we shew how
+            <!-- page 528 (PDF 548) -->
+            the equation <xref ref="ch12-eq-191-1" text="custom">(1)</xref> can always, by a change of independent variable, be transformed into a linear equation with constant coefficients.
+        </p>
+        <p>
+            If we put
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch12-eq-191-14" number="yes">x = e^\theta,</mrow>
+            </md>
+            then, <m>u</m> being any function whatever of <m>x</m>, we have
+            <md>
+                <mrow>\frac{du}{dx} = \frac{du}{d\theta} \div \frac{dx}{d\theta} = e^{-\theta}\frac{du}{d\theta},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch12-eq-191-15" number="yes">x\frac{du}{dx} = \frac{du}{d\theta}.</mrow>
+            </md>
+            We will denote the operator <m>d/d\theta</m>, which is seen to be equivalent to <m>x\,d/dx</m>, by <m>\vartheta</m>. Then, <m>D</m> standing as usual for <m>d/dx</m>, we have
+            <md>
+                <mrow>xD(x^mD^mu) = x^{m+1}D^{m+1}u + mx^mD^mu,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch12-eq-191-16" number="yes">x^{m+1}D^{m+1}u = (xD - m)(x^mD^mu) = (\vartheta - m)(x^mD^mu).</mrow>
+            </md>
+        </p>
+        <p>
+            Putting <m>m = 0, 1, 2, \dots</m> in this formula we can express
+            <md>
+                <mrow>xDu, \quad x^2D^2u, \quad x^3D^3u, \dots</mrow>
+            </md>
+            in succession in terms of <m>\vartheta u, \vartheta^2u, \vartheta^3u, \dots</m>. Thus, since the operator <m>\vartheta</m>, <m>= d/d\theta</m>, is commutative,
+            <md>
+                <mrow>xDu \amp = \vartheta u,</mrow>
+                <mrow>x^2D^2u \amp = \vartheta(\vartheta - 1)u,</mrow>
+                <mrow>x^3D^3u \amp = \vartheta(\vartheta - 1)(\vartheta - 2)u,</mrow>
+            </md>
+            and so on, the general formula being
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch12-eq-191-17" number="yes">x^rD^ru = \vartheta(\vartheta - 1)(\vartheta - 2)\dots(\vartheta - r + 1)u.</mrow>
+            </md>
+        </p>
+        <p>
+            If we substitute for the several terms of <xref ref="ch12-eq-191-1" text="custom">(1)</xref> their values as given by <xref ref="ch12-eq-191-17" text="custom">(17)</xref>, we get a linear equation with constant coefficients, of the form
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch12-eq-191-18" number="yes">f(\vartheta)y = V, \quad \text{or} \quad f\left(\frac{d}{d\theta}\right)y = V.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 191, Ex. 3 -->
+        <example xml:id="ch12-ex-191-3">
+            <p>
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch12-eq-191-19" number="yes">x^2\frac{d^2y}{dx^2} - x\frac{dy}{dx} + y = x.</mrow>
+                </md>
+                This becomes
+                <md>
+                    <mrow>\{\vartheta(\vartheta - 1) - \vartheta + 1\}y = e^\theta,</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>(\vartheta - 1)^2y = e^\theta.</mrow>
+                </md>
+                <!-- page 529 (PDF 549) -->
+                Allowing for the difference of notation, the solution of this is, by Art. <xref ref="ch12-art-186" text="custom">186</xref>,
+                <md>
+                    <mrow>y = (A + B\theta)e^\theta + \tfrac{1}{2}\theta^2e^\theta,</mrow>
+                </md>
+                or, in terms of <m>x</m>,
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch12-eq-191-20" number="yes">y = (A + B\log x)x + \tfrac{1}{2}x(\log x)^2.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 191, Ex. 4 -->
+        <example xml:id="ch12-ex-191-4">
+            <p>
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch12-eq-191-21" number="yes">x^2\frac{d^2y}{dx^2} + x\frac{dy}{dx} + y = x^3.</mrow>
+                </md>
+                This gives
+                <md>
+                    <mrow>(\vartheta^2 + 1)y = e^{3\theta},</mrow>
+                </md>
+                <md>
+                    <mrow>y \amp = A\cos\theta + B\sin\theta + \tfrac{1}{10}e^{3\theta}</mrow>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch12-eq-191-22" number="yes">\amp = A\cos(\log x) + B\sin(\log x) + \tfrac{1}{10}x^3.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 192 -->
+    <section xml:id="ch12-art-192">
+        <title>Simultaneous Differential Equations</title>
+        <p>
+            In dynamical and other problems we often meet with systems of simultaneous differential equations, involving two or more functions of a single independent variable, and their derivatives, the number of equations being always equal to that of the dependent variables. We may denote the dependent variables by the letters <m>x</m>, <m>y</m>, <m>\dots</m>, and the independent variable by <m>t</m>.
+        </p>
+        <p>
+            Without entering into questions of general theory, it will be sufficient here to give a few examples exhibiting the methods which are most generally useful.
+        </p>
+        <p>
+            In the first place, it may happen that each of the given equations involves only one of the dependent variables, and so can be treated separately.
+        </p>
+        <!-- Original: Art. 192, Ex. 1 -->
+        <example xml:id="ch12-ex-192-1">
+            <p>
+                In the case of a projectile under gravity, if the axes of <m>x</m> and <m>y</m> be horizontal and vertical, we have
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch12-eq-192-1" number="yes">\frac{d^2x}{dt^2} = 0, \quad \frac{d^2y}{dt^2} = -g.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch12-eq-192-2" number="yes">x = A + A't, \quad y = B + B't - \tfrac{1}{2}gt^2.</mrow>
+                </md>
+                The arbitrary constants <m>A</m>, <m>A'</m>, <m>B</m>, <m>B'</m> enable us to satisfy the initial conditions as to position and velocity.
+            </p>
+        </example>
+        <!-- Original: Art. 192, Ex. 2 -->
+        <example xml:id="ch12-ex-192-2">
+            <p>
+                In the case of a particle attracted to a fixed centre (the origin) with a force varying as the distance, we have
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch12-eq-192-3" number="yes">\frac{d^2x}{dt^2} = -\mu x, \quad \frac{d^2y}{dt^2} = -\mu y,</mrow>
+                </md>
+                <!-- page 530 (PDF 550) -->
+                whence
+                <md>
+                    <mrow>x = A_1\cos\sqrt{\mu}t + A_2\sin\sqrt{\mu}t, \quad y = B_1\cos\sqrt{\mu}t + B_2\sin\sqrt{\mu}t.</mrow>
+                </md>
+                If we eliminate <m>t</m>, we find
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch12-eq-192-4" number="yes">(B_1x - A_1y)^2 + (B_2x - A_2y)^2 = (A_1B_2 - A_2B_1)^2,</mrow>
+                </md>
+                which shews that the path is an ellipse.
+            </p>
+        </example>
+        <p>
+            If the given equations, which we will suppose to be <m>n</m> in number, are not of this simple type, then by differentiations, and algebraical combinations, we may eliminate all the dependent variables <m>x, y, z \dots</m>, save one (say <m>x</m>). If we substitute the general value of <m>x</m>, hence derived, in the original system, we shall find that this now reduces to <m>n - 1</m> equations involving the <m>n - 1</m> dependent variables <m>y, z, \dots</m>. The process can be repeated until each dependent variable in turn has been determined as a function of <m>t</m> and of arbitrary constants.
+        </p>
+        <p>
+            In particular cases various modifications of the above method may suggest themselves. We shall content ourselves with a few illustrations taken from physical problems.
+        </p>
+        <!-- Original: Art. 192, Ex. 3 -->
+        <example xml:id="ch12-ex-192-3">
+            <p>
+                If <m>x</m>, <m>y</m> be the coordinates of any point in a rigid plane which is rotating with angular velocity <m>n</m> about the origin, we have the equations
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch12-eq-192-5" number="yes">\frac{dx}{dt} = -ny, \quad \frac{dy}{dt} = nx.</mrow>
+                </md>
+                Eliminating <m>y</m>, we have
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = -n\frac{dy}{dt} = -n^2x,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch12-eq-192-6" number="yes">x = a\cos(nt + \epsilon),</mrow>
+                </md>
+                the constants <m>a</m> and <m>\epsilon</m> being arbitrary. Substituting in the first of the equations <xref ref="ch12-eq-192-5" text="custom">(5)</xref>, we find
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch12-eq-192-7" number="yes">y = a\sin(nt + \epsilon).</mrow>
+                </md>
+                The results <xref ref="ch12-eq-192-6" text="custom">(6)</xref> and <xref ref="ch12-eq-192-7" text="custom">(7)</xref> shew that each point describes a circle about the origin with angular velocity <m>n</m>.
+            </p>
+        </example>
+        <!-- Original: Art. 192, Ex. 4 -->
+        <example xml:id="ch12-ex-192-4">
+            <p>
+                In the theory of electro-magnetic induction we meet with the equations
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch12-eq-192-8" number="yes">\left.\begin{array}{l} L\dfrac{dx}{dt} + M\dfrac{dy}{dt} + Rx = E, \\[2ex] M\dfrac{dx}{dt} + N\dfrac{dy}{dt} + Sy = F \end{array}\right\}.</mrow>
+                </md>
+                <!-- page 531 (PDF 551) -->
+                Here <m>x</m> and <m>y</m> denote the currents in two circuits subject to mutual influence; <m>R</m> and <m>S</m> are the resistances of the circuits, <m>L</m> and <m>N</m> the coefficients of self-induction, <m>M</m> that of mutual induction, and <m>E</m>, <m>F</m> are the extraneous electro-motive forces.
+            </p>
+            <p>
+                Let us first suppose that <m>E = 0</m>, <m>F = 0</m>. The equations are then satisfied by
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch12-eq-192-9" number="yes">x = Ae^{\lambda t}, \quad y = Be^{\lambda t},</mrow>
+                </md>
+                provided
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch12-eq-192-10" number="yes">\left.\begin{array}{l} (L\lambda + R)A + M\lambda B = 0, \\ M\lambda A + (N\lambda + S)B = 0 \end{array}\right\}.</mrow>
+                </md>
+                Eliminating the ratio <m>A : B</m>, we have
+                <md>
+                    <mrow>(L\lambda + R)(N\lambda + S) - M^2\lambda^2 = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch12-eq-192-11" number="yes">(LN - M^2)\lambda^2 + (LS + NR)\lambda + RS = 0.</mrow>
+                </md>
+                Since
+                <md>
+                    <mrow>(LS + NR)^2 - 4RS(LN - M^2) \amp</mrow>
+                    <mrow>\amp = (LS - NR)^2 + 4M^2RS,</mrow>
+                </md>
+                a positive quantity, it appears that the roots of the quadratic <xref ref="ch12-eq-192-11" text="custom">(11)</xref> are always real. Again, for physical reasons, <m>LN</m> is necessarily greater than <m>M^2</m>. Hence <xref ref="ch12-eq-192-11" text="custom">(11)</xref> shews that the two values of <m>\lambda</m> must have the same sign (since their product is positive), and further that this sign must be negative (since the sum is negative). Hence, denoting the roots by <m>-\lambda_1</m>, <m>-\lambda_2</m>, we have the solutions
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch12-eq-192-12" number="yes">\left.\begin{array}{rl} \amp x = A_1e^{-\lambda_1t}, \quad y = B_1e^{-\lambda_1t}, \\ \text{and} \amp x = A_2e^{-\lambda_2t}, \quad y = B_2e^{-\lambda_2t} \end{array}\right\},</mrow>
+                </md>
+                where the relation between <m>A_1</m> and <m>B_1</m>, or <m>A_2</m> and <m>B_2</m>, is given by either of equations <xref ref="ch12-eq-192-10" text="custom">(10)</xref> with <m>-\lambda_1</m> or <m>-\lambda_2</m> written for <m>\lambda</m>. On account of their linear character, the equations <xref ref="ch12-eq-192-8" text="custom">(8)</xref>, with <m>E = F = 0</m>, are satisfied by the sums of the above values of <m>x</m> and <m>y</m>, respectively.
+            </p>
+            <p>
+                If <m>E</m> and <m>F</m> are not zero, but given constants, a particular integral of <xref ref="ch12-eq-192-8" text="custom">(8)</xref> is evidently
+                <md>
+                    <mrow>x = \frac{E}{R}, \quad y = \frac{F}{S};</mrow>
+                </md>
+                and the complete solution is
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch12-eq-192-13" number="yes">\left.\begin{array}{l} x = \dfrac{E}{R} + A_1e^{-\lambda_1t} + A_2e^{-\lambda_2t}, \\[2ex] y = \dfrac{F}{S} + B_1e^{-\lambda_1t} + B_2e^{-\lambda_2t} \end{array}\right\},</mrow>
+                </md>
+                <!-- page 532 (PDF 552) -->
+                where the relations between <m>A_1</m> and <m>B_1</m>, and between <m>A_2</m> and <m>B_2</m> are as above indicated.
+            </p>
+            <p>
+                The first terms in these values of <m>x</m> and <m>y</m> represent the steady currents due to the given electro-motive forces; the remaining terms represent the effects of induction. Since we have, virtually, two arbitrary constants, these can be determined so as to make the actual currents have any given initial values.
+            </p>
+            <p>
+                Another important case is where <m>E</m> is a simple-harmonic function of the time, and <m>F</m> is zero. Putting, then,
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch12-eq-192-14" number="yes">E = E_0\cos pt, \quad F = 0,</mrow>
+                </md>
+                a particular integral of the equations <xref ref="ch12-eq-192-8" text="custom">(8)</xref> may be found by assuming
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch12-eq-192-15" number="yes">\left.\begin{array}{l} x = A\cos pt + A'\sin pt, \\ y = B\cos pt + B'\sin pt \end{array}\right\}.</mrow>
+                </md>
+                On substitution we find, equating separately the coefficients of <m>\cos pt</m> and <m>\sin pt</m>,
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch12-eq-192-16" number="yes">\left.\begin{array}{r} pLA' + pMB' + RA = E_0, \\ -pLA - pMB + RA' = 0, \\ pMA' + pNB' + SB = 0, \\ -pMA - pNB + SB' = 0 \end{array}\right\}.</mrow>
+                </md>
+                These formulæ give <m>A</m>, <m>A'</m>, <m>B</m>, <m>B'</m>, and so determine the electrical oscillations in the two circuits due to the given periodic electro-motive force. The free currents are given by terms of the same form as in <xref ref="ch12-eq-192-12" text="custom">(12)</xref> Their values depend on the initial circumstances, and in any case they die out as <m>t</m> increases.
+                <!-- As printed: no full stop after "(12)" (PDF 552). -->
+            </p>
+        </example>
+        <!-- Original: Art. 192, Ex. 5 -->
+        <example xml:id="ch12-ex-192-5">
+            <p>
+                As a final example, we take the equations
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch12-eq-192-17" number="yes">\left.\begin{array}{l} A\dfrac{d^2x}{dt^2} + H\dfrac{d^2y}{dt^2} + ax + hy = X, \\[2ex] H\dfrac{d^2x}{dt^2} + B\dfrac{d^2y}{dt^2} + hx + by = Y \end{array}\right\},</mrow>
+                </md>
+                which determine the motion of any <sq>conservative</sq> dynamical system, having two degrees of freedom, in the neighbourhood of a position of equilibrium.
+            </p>
+            <p>
+                To find the free motion, we put <m>X = 0</m>, <m>Y = 0</m>, and assume
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch12-eq-192-18" number="yes">x = Fe^{\lambda t}, \quad y = Ge^{\lambda t}.</mrow>
+                </md>
+                <!-- page 533 (PDF 553) -->
+                We thus get
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch12-eq-192-19" number="yes">\left.\begin{array}{l} (A\lambda^2 + a)F + (H\lambda^2 + h)G = 0, \\ (H\lambda^2 + h)F + (B\lambda^2 + b)G = 0 \end{array}\right\}.</mrow>
+                </md>
+                Eliminating the ratio <m>F : G</m>, we have
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch12-eq-192-20" number="yes">(A\lambda^2 + a)(B\lambda^2 + b) - (H\lambda^2 + h)^2 = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch12-eq-192-21" number="yes">(AB - H^2)\lambda^4 + (Ab + Ba - 2Hh)\lambda^2 + (ab - h^2) = 0.</mrow>
+                </md>
+                This is a quadratic in <m>\lambda^2</m>.
+            </p>
+            <p>
+                The expressions
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch12-eq-192-22" number="yes">\tfrac{1}{2}\left\{A\left(\frac{dx}{dt}\right)^2 + 2H\frac{dx}{dt}\frac{dy}{dt} + B\left(\frac{dy}{dt}\right)^2\right\},</mrow>
+                </md>
+                and
+                <md>
+                    <!-- Original: (23) -->
+                    <mrow xml:id="ch12-eq-192-23" number="yes">\tfrac{1}{2}(ax^2 + 2hxy + by^2),</mrow>
+                </md>
+                represent the kinetic and potential energies of the system. The former is essentially positive; hence <m>A</m>, <m>B</m> are positive and <m>AB \gt H^2</m>. It follows that the left-hand side of <xref ref="ch12-eq-192-20" text="custom">(20)</xref> or <xref ref="ch12-eq-192-21" text="custom">(21)</xref> will be positive both for <m>\lambda^2 = +\infty</m> and for <m>\lambda^2 = -\infty</m>, whilst for <m>\lambda^2 = 0</m> the sign is that of <m>ab - h^2</m>. Also, from <xref ref="ch12-eq-192-20" text="custom">(20)</xref>, it appears that the left-hand member is negative for <m>\lambda^2 = -a/A</m> and for <m>\lambda^2 = -b/B</m>.
+            </p>
+            <p>
+                Hence if the expression <xref ref="ch12-eq-192-23" text="custom">(23)</xref> be essentially negative, so that <m>a</m>, <m>b</m> are negative, whilst <m>ab - h^2</m> is positive, the equation <xref ref="ch12-eq-192-21" text="custom">(21)</xref> is satisfied by two positive values of <m>\lambda^2</m>, one of which is greater, and the other less, than either of the quantities <m>-a/A</m>, <m>-B/b</m>. Denoting these roots by <m>\lambda_1^2</m>, <m>\lambda_2^2</m>, we have the solutions
+                <!-- As printed: "-B/b" (PDF 553); elsewhere the quantity is -b/B. -->
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch12-eq-192-24" number="yes">\left.\begin{array}{l} x = F_1e^{\lambda_1t} + F_1'e^{-\lambda_1t} + F_2e^{\lambda_2t} + F_2'e^{-\lambda_2t}, \\ y = G_1e^{\lambda_1t} + G_1'e^{-\lambda_1t} + G_2e^{\lambda_2t} + G_2'e^{-\lambda_2t} \end{array}\right\}.</mrow>
+                </md>
+                Of the eight coefficients, only four are arbitrary. The ratio <m>F_1 : G_1</m>, which is the same as <m>F_1' : G_1'</m>, is determined by <xref ref="ch12-eq-192-19" text="custom">(19)</xref>, with <m>\lambda_1^2</m> written for <m>\lambda^2</m>. Similarly, the ratio <m>F_2 : G_2</m> or <m>F_2' : G_2'</m> is determined by the same equations, with <m>\lambda_2^2</m> written for <m>\lambda^2</m>. The four arbitrary constants which remain may be utilized to give any prescribed initial values to <m>x</m>, <m>y</m>, <m>dx/dt</m>, <m>dy/dt</m>. It appears that <m>x</m> and <m>y</m> will increase indefinitely with <m>t</m>, unless the initial circumstances be specially adjusted to make <m>F_1</m> and <m>F_2</m> vanish. Hence if the potential energy in the equilibrium position be greater than in any neighbouring position, an arbitrarily started disturbance will in general increase indefinitely; so that the equilibrium position is unstable.
+            </p>
+            <p>
+                If, on the other hand, the expression <xref ref="ch12-eq-192-23" text="custom">(23)</xref> be essentially positive, so that <m>a</m>, <m>b</m>, <m>ab - h^2</m> are positive, the roots of the quadratic in <m>\lambda^2</m> will both be negative, viz. one will lie between
+                <!-- page 534 (PDF 554) -->
+                <m>0</m> and the numerically smaller of the two quantities <m>-a/A</m>, <m>-b/B</m>, and the other will lie between the numerically greater of these quantities and <m>-\infty</m>. This indicates that in place of <xref ref="ch12-eq-192-18" text="custom">(18)</xref> the proper assumption now is
+                <md>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch12-eq-192-25" number="yes">x = F\cos pt + F'\sin pt, \quad y = G\cos pt + G'\sin pt.</mrow>
+                </md>
+                This leads to equations of the forms <xref ref="ch12-eq-192-19" text="custom">(19)</xref> and <xref ref="ch12-eq-192-21" text="custom">(21)</xref>, with <m>-p^2</m> written for <m>\lambda^2</m>. It follows that the two roots of the quadratic in <m>p^2</m> will be real and positive; denoting them by <m>p_1^2</m> and <m>p_2^2</m>, we get the solutions
+                <!-- As printed (PDF 554, checked at 433 dpi): the second row has G_2' in its second term and "cos p_2 t" in its last term. -->
+                <md>
+                    <!-- Original: (26) -->
+                    <mrow xml:id="ch12-eq-192-26" number="yes">\left.\begin{array}{l} x = F_1\cos p_1t + F_1'\sin p_1t + F_2\cos p_2t + F_2'\sin p_2t, \\ y = G_1\cos p_1t + G_2'\sin p_1t + G_2\cos p_2t + G_2'\cos p_2t \end{array}\right\},</mrow>
+                </md>
+                where the ratios <m>F_1/G_1</m>, <m>F_1'/G_1'</m>, <m>F_2/G_2</m>, <m>F_2'/G_2'</m> are determined in the same manner as before. Since <m>F_1'/G_1' = F_1/G_1</m>, and <m>F_2'/G_2' = F_2/G_2</m>, the results may also be written
+                <md>
+                    <!-- Original: (27) -->
+                    <mrow xml:id="ch12-eq-192-27" number="yes">\left.\begin{array}{l} x = F_1\cos(p_1t + \epsilon_1) + F_2\cos(p_2t + \epsilon_2), \\ y = G_1\cos(p_1t + \epsilon_1) + G_2\cos(p_2t + \epsilon_2) \end{array}\right\},</mrow>
+                </md>
+                where <m>F_1/G_1</m> and <m>F_2/G_2</m> are determinate. Hence when the potential energy in the equilibrium position is less than in any neighbouring position, a slight disturbance will merely cause the system to oscillate about the equilibrium position, which is therefore stable.
+            </p>
+            <p>
+                The two roots of the quadratic in <m>\lambda^2</m> (or in <m>p^2</m>) have been assumed to be distinct. It may be proved that they cannot be equal unless <m>a/A = b/B = h/H</m>; and that if these conditions be fulfilled the solution is of one or other of the two types:
+                <md>
+                    <!-- Original: (28) -->
+                    <mrow xml:id="ch12-eq-192-28" number="yes">x = Fe^{\lambda t} + F'e^{-\lambda t}, \quad y = Ge^{\lambda t} + G'e^{-\lambda t},</mrow>
+                    <!-- Original: (29) -->
+                    <!-- As printed: "G' cos pt" in the last term (PDF 554). -->
+                    <mrow xml:id="ch12-eq-192-29" number="yes">x = F\cos pt + F'\sin pt, \quad y = G\cos pt + G'\cos pt,</mrow>
+                </md>
+                where the four constants are in each case independent.
+            </p>
+            <p>
+                Finally, we have the case where the expression <xref ref="ch12-eq-192-23" text="custom">(23)</xref> for the potential energy may be sometimes positive and sometimes negative. In this case <m>ab - h^2</m> is negative, and one root of the quadratic in <m>\lambda^2</m> is positive, the other negative. The complete solution is now of the type
+                <md>
+                    <!-- Original: (30) -->
+                    <mrow xml:id="ch12-eq-192-30" number="yes">\left.\begin{array}{l} x = Fe^{\lambda t} + F'e^{-\lambda t} + F''\cos pt + F'''\sin pt, \\ y = Ge^{\lambda t} + G'e^{-\lambda t} + G''\cos pt + G'''\sin pt \end{array}\right\}.</mrow>
+                </md>
+                It is clear that an arbitrary disturbance will in general increase indefinitely, so that the equilibrium position must be reckoned as unstable.
+            </p>
+            <!-- page 535 (PDF 555) -->
+            <p>
+                A slightly different method of treating the question is to assume
+                <md>
+                    <!-- Original: (31) -->
+                    <mrow xml:id="ch12-eq-192-31" number="yes">y = \mu x.</mrow>
+                </md>
+                The equations to be solved now take the form
+                <md>
+                    <!-- Original: (32) -->
+                    <mrow xml:id="ch12-eq-192-32" number="yes">\left.\begin{array}{l} (A + \mu H)\dfrac{d^2x}{dt^2} + (a + \mu h)x = 0, \\[2ex] (H + \mu B)\dfrac{d^2x}{dt^2} + (h + \mu b)x = 0 \end{array}\right\}.</mrow>
+                </md>
+                These are both satisfied by
+                <md>
+                    <!-- Original: (33) -->
+                    <mrow xml:id="ch12-eq-192-33" number="yes">x = Fe^{\lambda t},</mrow>
+                </md>
+                provided
+                <md>
+                    <!-- Original: (34) -->
+                    <mrow xml:id="ch12-eq-192-34" number="yes">\frac{A + \mu H}{a + \mu h} = \frac{H + \mu B}{h + \mu b} = -\frac{1}{\lambda^2}.</mrow>
+                </md>
+                Hence <m>\mu</m> is determined by the quadratic
+                <md>
+                    <!-- Original: (35) -->
+                    <mrow xml:id="ch12-eq-192-35" number="yes">(Hb - Bh)\mu^2 + (Ab - Ba)\mu + (Ah - Ha) = 0.</mrow>
+                </md>
+                If <m>\mu_1</m>, <m>\mu_2</m> be the roots of this, the corresponding values of <m>\lambda^2</m> are given by <xref ref="ch12-eq-192-34" text="custom">(34)</xref>. In this way we obtain two solutions, which, on account of the linearity of the differential equations, we may superpose.
+            </p>
+            <p>
+                It may be shewn that if we eliminate <m>\mu</m> from <xref ref="ch12-eq-192-34" text="custom">(34)</xref>, we get the same quadratic to determine <m>\lambda^2</m> as before. Hence the condition for the reality of the roots of <xref ref="ch12-eq-192-35" text="custom">(35)</xref> must be the same as in the case of the quadratic <xref ref="ch12-eq-192-21" text="custom">(21)</xref>. This is easily verified.
+            </p>
+            <p>
+                If <m>\lambda^2</m> be negative, the solutions are of the types
+                <md>
+                    <!-- Original: (36) -->
+                    <mrow xml:id="ch12-eq-192-36" number="yes">\left.\begin{array}{l} x = F_1\cos(p_1t + \epsilon_1), \quad y = \mu_1F_1\cos(p_1t + \epsilon_1), \\ x = F_2\cos(p_2t + \epsilon_2), \quad y = \mu_2F_2\cos(p_2t + \epsilon_2) \end{array}\right\},</mrow>
+                </md>
+                where <m>F_1</m>, <m>F_2</m>, <m>\epsilon_1</m>, <m>\epsilon_2</m> are arbitrary. Either of these by itself represents what is called a <sq>normal mode</sq> of vibration of the system.
+            </p>
+            <p>
+                To find the <em>forced</em> oscillations when the extraneous forces <m>X</m>, <m>Y</m> are of the type
+                <md>
+                    <!-- Original: (37) -->
+                    <mrow xml:id="ch12-eq-192-37" number="yes">X = \alpha\cos(nt + \epsilon), \quad Y = \beta\sin(nt + \epsilon),</mrow>
+                </md>
+                we may assume
+                <md>
+                    <!-- Original: (38) -->
+                    <!-- As printed: capital "Y" in the second equation (PDF 555). -->
+                    <mrow xml:id="ch12-eq-192-38" number="yes">x = F\cos(nt + \epsilon), \quad Y = G\sin(nt + \epsilon),</mrow>
+                </md>
+                and determine the coefficients <m>F</m>, <m>G</m> by substitution in <xref ref="ch12-eq-192-17" text="custom">(17)</xref>. A case of failure may arise, when the expression <xref ref="ch12-eq-192-23" text="custom">(23)</xref> is essentially positive, owing to <m>n^2</m> coinciding with one of the roots of the quadratic in <m>p^2</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 536 (PDF 556) -->
+    <!-- Original: Examples LII -->
+    <exercises xml:id="ch12-examples-lii">
+        <title>Examples. LII</title>
+        <!-- Answers in square brackets are placed as in Examples LI. -->
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch12-lii-1">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + \frac{dy}{dx} = 0. \qquad [y = A + Be^{-x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch12-lii-2">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - 3\frac{dy}{dx} - 10y = 0. \qquad [y = Ae^{5x} + Be^{-2x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch12-lii-3">
+            <p>
+                <md>
+                    <mrow>2\frac{d^2y}{dx^2} - 3\frac{dy}{dx} + y = 0. \qquad [y = Ae^x + Be^{\frac{1}{2}x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch12-lii-4">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - 6\frac{d^2y}{dx^2} + 11\frac{dy}{dx} - 6y = 0. \qquad [y = Ae^x + Be^{2x} + Ce^{3x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch12-lii-5">
+            <p>
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} = m^4y. \qquad [y = Ae^{mx} + Be^{-mx} + C\cos mx + D\sin mx.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch12-lii-6">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - \frac{d^2y}{dx^2} + \frac{dy}{dx} - y = 0. \qquad [y = Ae^x + B\cos x + C\sin x.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch12-lii-7">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - 2m\frac{dy}{dx} + (m^2 + n^2)y = 0.</mrow>
+                    <mrow>[y = e^{mx}(A\cos nx + B\sin nx).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch12-lii-8">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - 4\frac{dy}{dx} + 13y = 0. \qquad [y = e^{2x}(A\cos 3x + B\sin 3x).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch12-lii-9">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0. \qquad [y = e^{-x}(A\cos 2x + B\sin 2x).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch12-lii-10">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - 6\frac{dy}{dx} + 13y = 0. \qquad [y = e^{3x}(A\cos 2x + B\sin 2x).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch12-lii-11">
+            <p>
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} + m^4y = 0.</mrow>
+                    <mrow>\left[y = \left(A\cosh\frac{mx}{\sqrt{2}} + B\sinh\frac{mx}{\sqrt{2}}\right)\cos\frac{mx}{\sqrt{2}}\right.</mrow>
+                    <mrow>\left.{} + \left(A'\cosh\frac{mx}{\sqrt{2}} + B'\sinh\frac{mx}{\sqrt{2}}\right)\sin\frac{mx}{\sqrt{2}}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch12-lii-12">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} + \frac{d^2y}{dx^2} - \frac{dy}{dx} - y = 0. \qquad [y = Ae^x + (B + Cx)e^{-x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 537 (PDF 557) -->
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch12-lii-13">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - \frac{d^2y}{dx^2} - \frac{dy}{dx} + y = 0. \qquad [y = (A + Bx)e^x + Ce^{-x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch12-lii-14">
+            <p>
+                <!-- The right-hand side is printed as an upright crossed glyph like a theta (PDF 557, checked at 600 dpi), not the book's italic theta; read as a zero in a wrong or damaged fount. -->
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - 3\frac{d^2y}{dx^2} + 4y = 0. \qquad [y = (A + Bx)e^{2x} + Ce^{-x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch12-lii-15">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - 3\frac{dy}{dx} + 2y = 0. \qquad [y = (A + Bx)e^x + Ce^{-2x}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch12-lii-16">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - 3\frac{d^2y}{dx^2} + 3\frac{dy}{dx} - y = 0. \qquad [y = (A + Bx + Cx^2)e^x.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch12-lii-17">
+            <p>
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} + (m^2 + n^2)\frac{d^2y}{dx^2} + m^2n^2y = 0.</mrow>
+                    <mrow>[y = A\cos(mx + \alpha) + B\cos(nx + \beta).]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch12-lii-18">
+            <p>
+                Shew that the solution of the equation
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} + k\frac{dx}{dt} - \mu x = 0</mrow>
+                </md>
+                is of the form
+                <md>
+                    <mrow>x = Ae^{-\alpha t} + Be^{\beta t},</mrow>
+                </md>
+                where <m>\alpha</m>, <m>\beta</m> are both positive (if <m>k</m> and <m>\mu</m> are positive) and <m>\alpha \gt \beta</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch12-lii-19">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - 2m\frac{dy}{dx} + m^2y = \sin nx.</mrow>
+                    <mrow>\left[y = \frac{(m^2 - n^2)\sin nx + 2mn\cos nx}{(m^2 + n^2)^2} + \text{\&amp;c.}\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch12-lii-20">
+            <p>
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} - \frac{d^2y}{dx^2} - \frac{dy}{dx} + y = \cosh x. \qquad [y = \tfrac{1}{8}x^2e^x + \tfrac{1}{8}xe^{-x} + \text{\&amp;c.}]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch12-lii-21">
+            <p>
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} + \frac{dy}{dx} = 1 + \cosh x. \qquad [y = x + \tfrac{1}{4}e^x - \tfrac{1}{2}xe^{-x} + \text{\&amp;c.}]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch12-lii-22">
+            <p>
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} - m^4y = \cos kx + \cosh kx.</mrow>
+                    <mrow>\left[y = \frac{1}{k^4 - m^4}(\cos kx + \cosh kx) + \text{\&amp;c.}\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch12-lii-23">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^3y}{dx^3} + x\frac{d^2y}{dx^2} - 4\frac{dy}{dx} = 0. \qquad \left[y = A + \frac{B}{x} + Cx^3.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch12-lii-24">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2V}{dr^2} + \frac{1}{r}\frac{dV}{dr} = 0</mrow>
+                </md>
+                as a homogeneous linear equation. [<m>V = A\log r + B.</m>]
+            </p>
+        </exercise>
+        <!-- page 538 (PDF 558) -->
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch12-lii-25">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^3y}{dx^3} - 2\frac{dy}{dx} = 0. \qquad [y = A + B\log x + Cx^3.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch12-lii-26">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^2y}{dx^2} - 2y = x. \qquad \left[y = Ax^2 + \frac{B}{x} - \tfrac{1}{2}x.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch12-lii-27">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^2y}{dx^2} + 4x\frac{dy}{dx} + 2y = \frac{1}{x}. \qquad \left[y = \frac{A}{x} + \frac{B}{x^2} + \frac{\log x}{x}.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 28 -->
+        <exercise xml:id="ch12-lii-28">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^2y}{dx^2} + x\frac{dy}{dx} - y = x^3. \qquad \left[y = Ax + \frac{B}{x} + \tfrac{1}{8}x^3.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 29 -->
+        <exercise xml:id="ch12-lii-29">
+            <p>
+                <md>
+                    <mrow>x^2\frac{d^2y}{dx^2} - 3x\frac{dy}{dx} + 4y = x^3. \qquad [y = (A + B\log x)x^2 + x^3.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 30 -->
+        <exercise xml:id="ch12-lii-30">
+            <p>
+                <md>
+                    <mrow>\left(\frac{d^2}{dr^2} - \frac{2}{r^2}\right)^2f(r) = 0. \qquad \left[f(r) = \frac{A}{r} + Br + Cr^2 + Dr^4.\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 31 -->
+        <exercise xml:id="ch12-lii-31">
+            <p>
+                Prove that
+                <md>
+                    <mrow>f\left(x\frac{d}{dx}\right)x^mu = x^mf\left(x\frac{d}{dx} + m\right)u.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 32 -->
+        <exercise xml:id="ch12-lii-32">
+            <p>
+                Prove that
+                <md>
+                    <mrow>f\left(x\frac{d}{dx}\right)x^m\log x = x^m\{f(m)\log x + f'(m)\}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 33 -->
+        <exercise xml:id="ch12-lii-33">
+            <p>
+                <md>
+                    <mrow>\frac{dx}{dt} + 7x - y = 0, \qquad \frac{dy}{dt} + 2x + 5y = 0.</mrow>
+                    <mrow>[x = \tfrac{1}{2}\{(A + B)\sin t + (A - B)\cos t\}e^{-6t},</mrow>
+                    <mrow>y = (A\cos t + B\sin t)e^{-6t}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 34 -->
+        <exercise xml:id="ch12-lii-34">
+            <p>
+                <md>
+                    <mrow>\frac{dx}{dt} = 3x - y, \qquad \frac{dy}{dt} = x + y.</mrow>
+                    <mrow>[x = (A + Bt)e^{2t}, \quad y = (A - B + Bt)e^{2t}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 35 -->
+        <exercise xml:id="ch12-lii-35">
+            <p>
+                <md>
+                    <mrow>\frac{dx}{dt} + 5x + y = e^t, \qquad \frac{dy}{dt} + 3y - x = e^{2t}.</mrow>
+                    <mrow>[x = (A + Bt)e^{-4t} + \tfrac{4}{25}e^t - \tfrac{1}{36}e^{2t},</mrow>
+                    <mrow>y = -(A + B + Bt)e^{-4t} + \tfrac{1}{25}e^t + \tfrac{7}{36}e^{2t}.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 36 -->
+        <exercise xml:id="ch12-lii-36">
+            <p>
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} + 3x - 4y + 3 = 0, \qquad \frac{d^2y}{dt^2} + x - y + 5 = 0.</mrow>
+                    <mrow>[x = (A + Bt)\cos t + (A' + B't)\sin t - 17,</mrow>
+                    <mrow>y = \tfrac{1}{2}(A + B' + Bt)\cos t + \tfrac{1}{2}(A' - B + B't)\sin t - 12.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 539 (PDF 559) -->
+        <!-- Original: Ex. 37 -->
+        <exercise xml:id="ch12-lii-37">
+            <p>
+                Determine the constants in the solution of the simultaneous equations
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = \mu x, \qquad \frac{d^2y}{dt^2} = \mu y</mrow>
+                </md>
+                so that, for <m>t = 0</m>,
+                <md>
+                    <mrow>x = a, \quad y = 0, \quad \frac{dx}{dt} = 0, \quad \frac{dy}{dt} = V.</mrow>
+                    <mrow>[x = a\cosh\sqrt{\mu}t, \quad y = V/\sqrt{\mu} \cdot \sinh\sqrt{\mu}t.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 38 -->
+        <exercise xml:id="ch12-lii-38">
+            <p>
+                The equations of motion of electricity in a circuit of self-induction <m>L</m>, and resistance <m>R</m>, which is interrupted by a condenser of capacity <m>C</m>, are
+                <md>
+                    <mrow>L\frac{dx}{dt} + Rx = -\frac{q}{C}, \qquad \frac{dq}{dt} = x,</mrow>
+                </md>
+                where <m>x</m> is the current, and <m>q</m> the charge of the condenser. Find the condition that the discharge should be oscillatory. [<m>L \gt \tfrac{1}{4}R^2C.</m>]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 39 -->
+        <exercise xml:id="ch12-lii-39">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = 0, \qquad \frac{d^2y}{dt^2} = -\frac{\mu}{y^3},</mrow>
+                </md>
+                and shew that the solution represents a conic symmetrical with respect to the axis of <m>x</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 40 -->
+        <exercise xml:id="ch12-lii-40">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = 0, \qquad \frac{d^2y}{dt^2} = \mu y^3,</mrow>
+                </md>
+                and prove that the curves represented by the solution include a family of hyperbolas.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 41 -->
+        <exercise xml:id="ch12-lii-41">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = -n\frac{dy}{dt} + f, \qquad \frac{d^2y}{dt^2} = n\frac{dx}{dt}.</mrow>
+                    <mrow>\left[x = \alpha + a\cos(nt + \epsilon), \quad y = \beta + \frac{f}{n}t + a\sin(nt + \epsilon).\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 42 -->
+        <exercise xml:id="ch12-lii-42">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} - 2n\frac{dy}{dt} + m^2x = 0,</mrow>
+                    <mrow>\frac{d^2y}{dt^2} + 2n\frac{dx}{dt} + m^2y = 0.</mrow>
+                    <mrow>[x = A\cos(pt + \epsilon) + A'\cos(p't + \epsilon'),</mrow>
+                    <mrow>y = -A\sin(pt + \epsilon) + A'\sin(p't + \epsilon'),</mrow>
+                    <mrow>\text{where } \left.\begin{array}{l} p \\ p' \end{array}\right\} = \sqrt{(m^2 + n^2)} \pm n].</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 540 (PDF 560) -->
+        <!-- Original: Ex. 43 -->
+        <exercise xml:id="ch12-lii-43">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} + m^2y = 0, \qquad \frac{d^2y}{dt^2} - m^2x = 0.</mrow>
+                    <mrow>\left[x = Ae^{\frac{mt}{\sqrt{2}}}\cos\left(\frac{mt}{\sqrt{2}} + \alpha\right) + Be^{-\frac{mt}{\sqrt{2}}}\cos\left(\frac{mt}{\sqrt{2}} + \beta\right),\right.</mrow>
+                    <mrow>\left.y = Ae^{\frac{mt}{\sqrt{2}}}\sin\left(\frac{mt}{\sqrt{2}} + \alpha\right) - Be^{-\frac{mt}{\sqrt{2}}}\sin\left(\frac{mt}{\sqrt{2}} + \beta\right).\right]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 44 -->
+        <exercise xml:id="ch12-lii-44">
+            <p>
+                Shew that the integrals of
+                <md>
+                    <mrow>\frac{dx}{dt} = ax + hy, \qquad \frac{dy}{dt} = hx + by,</mrow>
+                </md>
+                are
+                <md>
+                    <mrow>x = A_1e^{\lambda_1t} + A_2e^{\lambda_2t}, \qquad y = \mu_1A_1e^{\lambda_1t} + \mu_2A_2e^{\lambda_2t},</mrow>
+                </md>
+                where <m>\mu_1</m>, <m>\mu_2</m> are the roots of
+                <md>
+                    <mrow>\mu^2 + \frac{a - b}{h}\mu - 1 = 0,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\lambda_1 = a + h\mu_1, \qquad \lambda_2 = a + h\mu_2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 45 -->
+        <exercise xml:id="ch12-lii-45">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} = ax + hy, \qquad \frac{d^2y}{dt^2} = hx + by.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 46 -->
+        <exercise xml:id="ch12-lii-46">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} + m^2x - n^2y = 0, \qquad \frac{d^2y}{dt^2} + m^2y - n^2x = 0.</mrow>
+                    <mrow>[x + y = A\cos\sqrt{(m^2 - n^2)}\,t + A'\sin\sqrt{(m^2 - n^2)}\,t,</mrow>
+                    <mrow>x - y = B\cos\sqrt{(m^2 + n^2)}\,t + B'\sin\sqrt{(m^2 + n^2)}\,t.]</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 47 -->
+        <exercise xml:id="ch12-lii-47">
+            <p>
+                Solve
+                <md>
+                    <mrow>\left.\begin{array}{r} \dfrac{d^2x}{dt^2} + (\mu + 1)\dfrac{g}{a}x - \mu\dfrac{g}{b}y = 0, \\[2ex] \dfrac{d^2x}{dt^2} + \dfrac{d^2y}{dt^2} + \dfrac{g}{b}y = 0 \end{array}\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                (The equations of motion of a double pendulum, the lengths of the upper and lower strings being <m>a</m> and <m>b</m>, and <m>\mu</m> being the ratio of the mass of the lower to that of the upper particle.)
+            </p>
+            <p>
+                Prove that the periods of the normal vibrations are <m>2\pi/p_1</m>, <m>2\pi/p_2</m>, if <m>p_1^2</m>, <m>p_2^2</m> be the roots of
+                <md>
+                    <mrow>p^4 - (1 + \mu)g\left(\frac{1}{a} + \frac{1}{b}\right)p^2 + (1 + \mu)\frac{g^2}{ab} = 0.</mrow>
+                </md>
+                Shew that the roots of this quadratic in <m>p^2</m> are real, positive, and distinct.
+            </p>
+        </exercise>
+    </exercises>
+
 </chapter>
