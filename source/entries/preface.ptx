@@ -1,7 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Preface to the second edition</title>
+    <title>Preface to the Second Edition</title>
+    <!-- page v (PDF 9) -->
+    <!-- Printed heading: "PREFACE TO THE SECOND EDITION." -->
     <p>
-        Not yet transcribed (printed pages v-vi).
+        This book attempts to teach those portions of the Calculus which are of primary importance in the application to such subjects as Physics and Engineering.
+        Purely analytical developments, and processes, however ingenious, which are seldom useful in practice, are for the most part omitted.
+    </p>
+    <p>
+        Although the author has had in view the needs of a special class of students, he has not scrupled to discuss questions of theoretical interest when these appeared to him to be at once simple and relevant.
+        He trusts therefore that the book may be acceptable also to mathematical students who desire to take a general survey of the subject before involving themselves deeply in any of its more elaborate developments.
+    </p>
+    <p>
+        The arrangement is substantially that which has been adopted for a long series of years in lectures at the Owens College.
+        As far as possible, priority is given to the simpler and more generally useful parts of the subject; in particular, the Integral Calculus is introduced at an early period.
+        An attempt is made, as each stage in the subject is reached, to bring in applications of the theory to questions of interest.
+        Thus, after the rules for differentiation come the applications of the derived function to problems of Maxima and Minima, and to Geometry; the rules for integration are followed by
+        <!-- page vi (PDF 10) -->
+        the application to areas, volumes, &amp;c.; and so on.
+        Moreover, in the exposition of the theory, dynamical and physical, as well as geometrical, illustrations have been freely employed.
+    </p>
+    <p>
+        The demands made on the previous knowledge of the student are not extensive.
+        He is of course assumed to be familiar with the elements of Geometry, Algebra, and Trigonometry, and with the fundamental ideas of Analytical Geometry, but not necessarily with such things as the theory of Infinite Series, or the detailed theory of the Conic Sections<fn xml:id="preface-fn-1">Except, to some extent, in the latter part of the book, where the curvature and related properties of special curves are investigated.</fn>.
+        <!-- The footnote mark 1 is printed faintly in the note itself (a speck); the mark in the text is clear. -->
+        Imaginary quantities are nowhere employed in the book.
+        The <xref ref="ch1" text="custom">introductory Chapter</xref> will supply what is required outside the above range<fn xml:id="preface-fn-2">In particular, the hyperbolic functions, direct and inverse, whose systematic employment in the Calculus Prof. Greenhill has done so much to promote, are here introduced and studied.</fn>; but its main object is to establish carefully the fundamental notions of continuity, and of limiting values, on the basis of the geometrical conception of magnitude.
+        <!-- "promote": the page shows a speck over the second o, not an accent. -->
+    </p>
+    <p>
+        In this edition the book has been carefully revised, and a number of errors have been corrected, principally in the Examples.
+        A few paragraphs in the latter portion of the book, relating to Infinite Series, have been amplified.
+    </p>
+    <p>
+        The author is much indebted to various friends, and in particular to Professor W. F. Osgood, who have kindly favoured him with criticisms and corrections.
+    </p>
+    <p>
+        <em>September</em>, 1902.
     </p>
 </preface>
