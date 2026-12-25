@@ -1,0 +1,10 @@
+entry: ch4
+decisions:
+  - pdf_page: 177
+    where: "Art. 67, remark between Ex. 1 and Ex. 2 (\"It appears from (4) that the method may be expected to fail ...\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "The remark is set in the larger body type, not the small type of the examples; moved out of example ch4-art-67-ex-1 to stand as a paragraph of Art. 67 between Ex. 1 and Ex. 2."
+summary: "The single finding was confirmed on the scan: a body-type remark of Art. 67 (PDF 177) was nested inside Ex. 1 and has been moved out as a section paragraph. No other changes."
