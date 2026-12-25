@@ -2463,7 +2463,7 @@
                 <mrow xml:id="ch1-eq-22-4" number="yes">\text{Hence} \amp \amp y\log_e 10 = \log_e x, \quad \text{or} \quad \log_{10} x \amp = \mu\log_e x,</mrow>
                 <!-- Original: Art. 22 (5) -->
                 <mrow xml:id="ch1-eq-22-5" number="yes">\text{where} \amp \amp \mu \amp = \frac{1}{\log_e 10} = .43429\dots.</mrow>
-            </md><!-- Original: footnote *, its mark printed after ".43429..." in display (5) --><fn>The mode of calculating this quantity will be indicated in <xref ref="ch13" text="custom">Chapter XIII</xref>.</fn>
+            </md><!-- Original: footnote *, its mark printed after ".43429..." in display (5) --><fn>The mode of calculating this quantity will be indicated in Chapter XIII.<!-- XREF: ch13, Chapter XIII --></fn>
             Hence the graph of the function <m>\log_{10} x</m> is obtained from that of <m>\log_e x</m>
             by diminishing the ordinates in the constant ratio <m>\mu</m>.
             See the dotted line in the figure.
@@ -2730,7 +2730,8 @@
         <!-- Original: Examples III, 8 -->
         <exercise xml:id="ch1-examples-3-8">
             <statement>
-                <p>
+                <p><fn xml:id="ch1-reading-1">In Example 8 the exponent in the denominator looks like a 3 in the scan, which would make it <m>x^3 + 1</m>. We read <m>\tanh^{-1}\frac{x^2-1}{x^2+1} = \log x</m>, since <m>\tanh(\log x) = \frac{x^2-1}{x^2+1}</m>. <url href="https://github.com/Porism-library/lamb-infinitesimal-calculus-1902/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                    <!-- The scan's denominator exponent looks like a 3 (rounded base, like the 3 of cosh^3 u in Ex. 12); kept as x^2, which the identity needs -->
                     <md>
                         <mrow>\tanh^{-1}\frac{x^2 - 1}{x^2 + 1} = \log x.</mrow>
                     </md>
