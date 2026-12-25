@@ -1,8 +1,2760 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VII. Geometrical applications -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Geometrical applications</title>
-    <p>
-        Not yet transcribed (printed pages 241-287).
-    </p>
+    <title>Geometrical Applications</title>
+
+    <!-- page 241 (PDF 261) -->
+    <!-- Original: Art. 97 -->
+    <section xml:id="ch7-art-97">
+        <title>Definition of an Area</title>
+
+        <p>
+            In Euclid's <pubtitle>Elements</pubtitle><!-- Printed in roman type; marked as a book title. --> a system of propositions is developed by means of which we are able to give a precise meaning to the term <sq>area,</sq> as applied to any figure bounded wholly by straight lines.
+            In particular it is shewn that a rectangle can be constructed equal to the given figure, and having any given base, say the (arbitrarily chosen) unit of length.
+            The <sq>area</sq> of the figure in question is then measured by the ratio of this rectangle to the square on the unit length.
+        </p>
+
+        <p>
+            This process obviously does not apply to a figure bounded, in whole or in part, by <em>curved</em> lines, and we require therefore a definition of what is to be understood by the <sq>area</sq> in such a case.<!-- A small star-shaped speck follows "case." on the page; no footnote belongs to it, and it is taken for a blemish. -->
+            To supply this, we imagine two rectilinear figures to be constructed, one including, and the other included by, the given curved figure.
+            There is an upper limit to the area of the inscribed figure, and a lower limit to that of the circumscribed figure, and these limits can be proved to be identical.
+            The common limiting value is adopted, by definition, as the measure of the <sq>area</sq> of the given curvilinear figure.
+        </p>
+
+        <p>
+            Thus, in the case of a circle, if, in Fig. 4, p. 7<!-- XREF: ch1, Fig. 4, page 7 (PDF 27) -->, <m>PQ</m> be the side of an inscribed polygon, the area of the polygon will be <m>\tfrac{1}{2}\Sigma(ON \cdotPQ)</m>.
+            Now <m>ON</m> is less than the radius, and <m>\Sigma(PQ)</m> is less than the perimeter, of the circle.
+            Hence the upper limit to the area of an inscribed polygon cannot exceed
+            <!-- page 242 (PDF 262) -->
+            <m>\tfrac{1}{2}a \times 2\pi a</m>, or <m>\pi a^2</m>, where <m>a</m> is the radius.
+            Similarly we may shew that the lower limit to the area of a circumscribed polygon cannot be less than <m>\pi a^2</m>.
+            Moreover, the difference between the area of an inscribed polygon, and that of the corresponding circumscribed polygon, is represented by <m>\Sigma(PN \cdotNT)</m>, and is therefore less than <m>\Sigma(PN) \cdot\epsilon</m>, where <m>\epsilon</m> is the greatest value of <m>NT</m>.
+            Since this can be made as small as we please, the upper and lower limits aforesaid must be equal, and each is therefore equal to <m>\pi a^2</m>.
+        </p>
+
+        <p>
+            In the same way we may prove that the area of any sector of a circle of radius <m>a</m> is <m>\tfrac{1}{2}a^2\theta</m>, where <m>\theta</m> is the angle of the sector.
+        </p>
+    </section>
+
+    <!-- Original: Art. 98 -->
+    <section xml:id="ch7-art-98">
+        <title>Formula for an Area, in Cartesian Coordinates</title>
+
+        <p>
+            If the equation of a curve in rectangular coordinates be
+            <md>
+                <!-- Original: Art. 98 (1) -->
+                <mrow xml:id="ch7-eq-98-1" number="yes">y = \phi(x),</mrow>
+            </md>
+            the area included between the curve, the axis of <m>x</m>, and the ordinates <m>x = a</m>, <m>x = b</m>, is
+            <md>
+                <!-- Original: Art. 98 (2) -->
+                <mrow xml:id="ch7-eq-98-2" number="yes">\int_a^b \phi(x)\, dx \quad\text{or}\quad \int_a^b y\, dx,</mrow>
+            </md>
+            it being assumed that <m>\phi(x)</m> is a function of the type contemplated in Art. 87.<!-- XREF: ch6, Art. 87 -->
+        </p>
+
+        <p>
+            This follows at once from the definition of the preceding Art. and the investigations of Art. 87.<!-- XREF: ch6, Art. 87 --><!-- A speck in the right margin after this line is not a mark of the text. -->
+        </p>
+
+        <!-- Original: Art. 98, Ex. 1 -->
+        <example xml:id="ch7-art-98-ex-1">
+            <p>
+                To find the area included between the curve
+                <md>
+                    <!-- Original: Art. 98 (3) -->
+                    <mrow xml:id="ch7-eq-98-3" number="yes">y = Ax^m,</mrow>
+                </md>
+                the axis of <m>x</m>, and the ordinate <m>x = \alpha</m>; we have
+                <md>
+                    <mrow>\int_0^\alpha y\, dx \amp = A\left[\frac{x^{m+1}}{m + 1}\right]_0^\alpha = \frac{A\alpha^{m+1}}{m + 1}</mrow>
+                    <!-- Original: Art. 98 (4) -->
+                    <mrow xml:id="ch7-eq-98-4" number="yes">\amp = \frac{1}{m + 1}\alpha\beta,</mrow>
+                </md>
+                where <m>\beta</m> is the length of the extreme ordinate.
+                The area in
+                <!-- page 243 (PDF 263) -->
+                question is therefore equal to the fraction <m>1/(m + 1)</m> of the area of the rectangle contained by the extreme ordinate and its abscissa.
+            </p>
+
+            <p>
+                In the case of the parabola
+                <md>
+                    <!-- Original: Art. 98 (5) -->
+                    <mrow xml:id="ch7-eq-98-5" number="yes">y^2 = 4ax,</mrow>
+                </md>
+                we have <m>m = \tfrac{1}{2}</m>, and the ratio is <m>\tfrac{2}{3}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 98, Ex. 2 -->
+        <example xml:id="ch7-art-98-ex-2">
+            <p>
+                The area of a quadrant of the ellipse
+                <md>
+                    <!-- Original: Art. 98 (6) -->
+                    <mrow xml:id="ch7-eq-98-6" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</mrow>
+                </md>
+                is given by
+                <md>
+                    <mrow>\int_0^a y\, dx = \frac{b}{a}\int_0^a \sqrt{(a^2 - x^2)}\, dx.</mrow>
+                </md>
+                The value of the definite integral was found in Art. 94<!-- XREF: ch6, Art. 94 --> to be <m>\tfrac{1}{4}\pi a^2</m>.
+                Hence the whole area of the ellipse is <m>\pi ab</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 98, Ex. 3 -->
+        <example xml:id="ch7-art-98-ex-3">
+            <p>
+                In the rectangular hyperbola
+                <md>
+                    <!-- Original: Art. 98 (7) -->
+                    <mrow xml:id="ch7-eq-98-7" number="yes">x^2 - y^2 = 1,</mrow>
+                </md>
+                we may put, for the positive branch,
+                <md>
+                    <!-- Original: Art. 98 (8) -->
+                    <mrow xml:id="ch7-eq-98-8" number="yes">x = \cosh u, \quad y = \sinh u,</mrow>
+                </md>
+                since these satisfy <xref ref="ch7-eq-98-7"/>, and give the required range of values of <m>x</m> and <m>y</m>.
+            </p>
+
+            <p>
+                The area included between the curve, the axis of <m>x</m>, and the ordinate defined by the variable <m>u</m>, is
+                <md>
+                    <mrow>\int_1^x y\, dx \amp = \int_0^u \sinh^2 u\, du = \tfrac{1}{2}\int_0^u (\cosh 2u - 1)\, du</mrow>
+                    <!-- Original: Art. 98 (9) -->
+                    <mrow xml:id="ch7-eq-98-9" number="yes">\amp = \tfrac{1}{4}\sinh 2u - \tfrac{1}{2}u.</mrow>
+                </md>
+            </p>
+
+            <!-- Original: Fig. 56 -->
+            <figure xml:id="ch7-fig-56">
+                <caption/>
+                <sidebyside widths="60% 30%" valign="bottom">
+                    <image source="ch7-figure-56a">
+                        <description>
+                            <p>
+                                Axes <m>OX</m> and <m>OY</m>, with the positive branch of the rectangular hyperbola rising from its vertex <m>A</m> on the axis of <m>x</m> towards the upper right.
+                                <m>P</m> is a point of the branch and <m>PN</m> its ordinate.
+                                The sector <m>AOP</m>, bounded by the line <m>OP</m>, the arc <m>AP</m> and the line <m>OA</m>, is shaded.
+                            </p>
+                        </description>
+                    </image>
+                    <image source="ch7-figure-56b">
+                        <description>
+                            <p>
+                                Axes <m>OX</m> and <m>OY</m>, with a quadrant of the circle of centre <m>O</m> meeting the axis of <m>x</m> at <m>A</m>.
+                                <m>P</m> is a point of the arc and <m>PN</m> its ordinate.
+                                The circular sector <m>AOP</m> is shaded.
+                            </p>
+                        </description>
+                    </image>
+                </sidebyside>
+            </figure>
+
+            <!-- page 244 (PDF 264) -->
+            <p>
+                This gives the area <m>PAN</m> in the left-hand figure.
+                Hence the area of the hyperbolic sector <m>AOP</m> is
+                <md>
+                    <!-- Original: Art. 98 (10) -->
+                    <mrow xml:id="ch7-eq-98-10" number="yes">\tfrac{1}{2}PN \cdotON - \text{area } PAN = \tfrac{1}{2}u.</mrow>
+                </md>
+            </p>
+
+            <p>
+                We have here an analogy between the <sq>amplitude</sq> (<m>u</m>) of the hyperbolic functions <m>\cosh u</m>, <m>\sinh u</m>, &amp;c., and the amplitude (<m>\theta</m>) of the circular functions <m>\cos\theta</m>, <m>\sin\theta</m>, &amp;c.; viz. the independent variable in each case represents twice the sectorial area <m>AOP</m> corresponding to the point <m>P</m> whose coordinates are (<m>\cosh u</m>, <m>\sinh u</m>), or (<m>\cos\theta</m>, <m>\sin\theta</m>), respectively.
+            </p>
+
+            <p>
+                In the case of the general hyperbola
+                <md>
+                    <!-- Original: Art. 98 (11) -->
+                    <mrow xml:id="ch7-eq-98-11" number="yes">\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                the coordinates of any point on the positive branch may be represented by
+                <md>
+                    <!-- Original: Art. 98 (12); the "2" of the label is broken in the print. -->
+                    <mrow xml:id="ch7-eq-98-12" number="yes">x = a\cosh u, \quad y = b\sinh u,</mrow>
+                </md>
+                and the sectorial area is <m>\tfrac{1}{2}ab\,u</m>.
+            </p>
+        </example>
+
+        <!-- The next paragraph is set in the body type (the examples around it are in small type). -->
+        <p>
+            If the axes of coordinates be oblique, making (say) an angle <m>\omega</m> with one another, the elementary rectangles <m>y\,\delta x</m> which occur in the sum, of which the area is the limit, are replaced by elementary parallelograms <m>y\,\delta x\sin\omega</m>; the area included between the curve, the axis of <m>x</m>, and two bounding ordinates is therefore given by
+            <md>
+                <!-- Original: Art. 98 (13); the "3" of the label is broken in the print. -->
+                <mrow xml:id="ch7-eq-98-13" number="yes">\sin\omega \int y\, dx</mrow>
+            </md>
+            taken between the proper limits.
+        </p>
+
+        <!-- Original: Fig. 57 -->
+        <figure xml:id="ch7-fig-57">
+            <caption/>
+            <image source="ch7-figure-57" width="61%">
+                <description>
+                    <p>
+                        Oblique axes: <m>OX</m> horizontal and <m>OY</m> leaning to the right.
+                        A rising curve lies above the axis of <m>x</m>, and the area under it is divided by equally spaced ordinates, all parallel to <m>OY</m>, into narrow parallelograms whose upper sides cross the curve.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 245 (PDF 265) -->
+        <!-- Original: Art. 98, Ex. 4 -->
+        <example xml:id="ch7-art-98-ex-4">
+            <p>
+                The equation of a parabola, referred to any diameter and the tangent at its extremity, is
+                <md>
+                    <!-- Original: Art. 98 (14) -->
+                    <mrow xml:id="ch7-eq-98-14" number="yes">y^2 = 4a'x.</mrow>
+                </md>
+                The area of the segment cut off by the chord <m>x = \alpha</m> is therefore
+                <md>
+                    <mrow>2\sin\omega \int_0^\alpha y\, dx \amp = 4a'^{\frac{1}{2}}\sin\omega \int_0^\alpha x^{\frac{1}{2}}\, dx = \tfrac{8}{3}a'^{\frac{1}{2}}\alpha^{\frac{3}{2}}\sin\omega</mrow>
+                    <!-- Original: Art. 98 (15) -->
+                    <mrow xml:id="ch7-eq-98-15" number="yes">\amp = \tfrac{4}{3}\alpha\beta\sin\omega.</mrow>
+                </md>
+                Hence the area of any segment of a parabola is two-thirds the rectangle contained by the intercept (<m>\alpha</m>) of the chord on its diameter and the projection (<m>2\beta\sin\omega</m>) of the chord on the directrix.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 99 -->
+    <section xml:id="ch7-art-99">
+        <title>On the Sign to be attributed to an Area</title>
+
+        <p>
+            It was tacitly implied in <xref ref="ch7-art-98" text="custom">Art. 98</xref> that <m>b \gt a</m>, and that the ordinate <m>\phi(x)</m> is positive throughout the range of integration.
+            If we drop these restrictions, it is easily seen that the integral
+            <md>
+                <!-- Original: Art. 99 (1) -->
+                <mrow xml:id="ch7-eq-99-1" number="yes">\int_a^b \phi(x)\, dx</mrow>
+            </md>
+            is equal to <m>\pm S</m>, where <m>S</m> is the area included between the curve, the axis of <m>x</m>, and the extreme ordinates; the sign being <m>+</m> or <m>-</m> according as the area in question lies to the right or left of the curve, supposed described in the direction from <m>P</m> to <m>Q</m>, where <m>PA</m>, <m>QB</m> are the ordinates corresponding to <m>x = a</m>, <m>x = b</m>, respectively<!-- Original: footnote * --><fn xml:id="ch7-fn-1">It is assumed here that the axes of <m>x</m> and <m>y</m> have the relative directions shewn in the figures. In the opposite case, the words <sq>right</sq> and <sq>left</sq> must be interchanged.</fn>.
+            If the curve cuts the axis of <m>x</m> between <m>A</m> and <m>B</m>, the integral gives the excess (positive or
+            <!-- page 246 (PDF 266) -->
+            negative) of the area which lies to the right over that which lies to the left.
+        </p>
+
+        <!-- Original: Fig. 58 -->
+        <!-- The crop keeps a sliver of the top of the printed label "Fig. 58.", which lies level with the point Q. -->
+        <figure xml:id="ch7-fig-58">
+            <caption/>
+            <image source="ch7-figure-58" width="64%">
+                <description>
+                    <p>
+                        Axes <m>OX</m> and <m>OY</m>.
+                        A curve runs from <m>P</m>, above the point <m>A</m> of the axis of <m>x</m>, down across the axis to <m>Q</m>, below the point <m>B</m>; arrows along it point from <m>P</m> towards <m>Q</m>.
+                        <m>PA</m> and <m>QB</m> are the extreme ordinates.
+                        The area above the axis, on the right of the curve as it is described, is marked <m>+</m>; the area below the axis, on its left, is marked <m>-</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Even with these generalizations, the formula
+            <md>
+                <!-- Original: Art. 99 (2) -->
+                <mrow xml:id="ch7-eq-99-2" number="yes">\int_a^b \phi(x)\, dx = \pm S</mrow>
+            </md>
+            still applies in strictness only when there is a unique value of <m>y</m>, or <m>\phi(x)</m>, for each value of <m>x</m> within the range <m>b - a</m>.
+            If however we replace <m>x</m>, as independent variable, by a quantity <m>t</m> such that, as <m>t</m> increases, the corresponding point <m>P</m> moves in a continuous manner along the curve<!-- Original: footnote * --><fn xml:id="ch7-fn-2">For instance, we may take as the new variable the arc <m>s</m> of the curve, measured from some fixed point on it.</fn>, the formula
+            <md>
+                <!-- Original: Art. 99 (3) -->
+                <mrow xml:id="ch7-eq-99-3" number="yes">\int_{t_0}^{t_1} y\frac{dx}{dt}\, dt</mrow>
+            </md>
+            will give in a generalized sense the area included between the curve, the axis of <m>x</m>, and the ordinates of the points <m>P_0</m>, <m>P_1</m> for which <m>t = t_0</m>, <m>t = t_1</m>, respectively, viz. it will give the excess of those portions of the area swept over by the ordinate <m>y</m> as it moves to the right over those swept over as it moves to the left, or <em>vice versâ</em>, according as <m>y</m> is positive or negative.
+        </p>
+
+        <!-- Original: Fig. 59 -->
+        <figure xml:id="ch7-fig-59">
+            <caption/>
+            <sidebyside widths="33% 28% 33%" valign="bottom">
+                <image source="ch7-figure-59a">
+                    <description>
+                        <p>
+                            Axes <m>OX</m> and <m>OY</m>.
+                            A curve described from left to right (arrows) doubles back on itself in an S-shaped bend, so that over part of the range there are three values of <m>y</m>.
+                            Ordinates are drawn at the ends and at the two turning points.
+                            The areas under the lower and upper branches are marked <m>+</m>, and the region inside the bend, swept over twice, is marked <m>\pm</m>.
+                        </p>
+                    </description>
+                </image>
+                <image source="ch7-figure-59b">
+                    <description>
+                        <p>
+                            Axes <m>OX</m> and <m>OY</m>.
+                            A closed oval described in the sense of the arrows (clockwise), with vertical tangent ordinates drawn at its extreme left and right points.
+                            The inside of the oval is marked <m>+</m>, and the region between the oval and the axis of <m>x</m> is marked <m>\pm</m>.
+                        </p>
+                    </description>
+                </image>
+                <image source="ch7-figure-59c">
+                    <description>
+                        <p>
+                            Axes <m>OX</m> and <m>OY</m>.
+                            A closed figure-of-eight curve that cuts itself, described in the sense of the arrows.
+                            The larger upper loop is marked <m>+</m> and the smaller lower loop <m>-</m>.
+                        </p>
+                    </description>
+                </image>
+            </sidebyside>
+        </figure>
+
+        <p>
+            If, for a certain value of <m>t</m>, <m>P</m> return to its former position, having described a closed curve, the integral
+            <md>
+                <!-- Original: Art. 99 (4) -->
+                <mrow xml:id="ch7-eq-99-4" number="yes">\int y\frac{dx}{dt}\, dt,</mrow>
+            </md>
+            taken between proper limits of <m>t</m>, will give the area included by the curve, with the sign <m>+</m> or <m>-</m>, according as the area lies to the right or left of <m>P</m>, when this point describes the curve in
+            <!-- page 247 (PDF 267) -->
+            accordance with the variation of <m>t</m><!-- Original: footnote * --><fn xml:id="ch7-fn-3">Thus, in the indicator-diagrams referred to on p. 211<!-- XREF: ch6, page 211 (PDF 231), the indicator-diagrams -->, the area enclosed by the curve gives the excess of the work done by the steam on the piston during the forward stroke over the work done by the piston in expelling the steam during the back stroke, and so represents the net energy communicated to the piston in a complete stroke.</fn>.
+            If the curve cut itself, the formula <xref ref="ch7-eq-99-4"/> gives the excess of those portions of the included area which lie to the right over those which lie to the left.
+            (See <xref ref="ch7-fig-59" text="custom">Fig. 59</xref>.)
+        </p>
+
+        <!-- The next two paragraphs are set in small type. -->
+        <p>
+            It is sometimes convenient, in finding the area of a curve, to use <m>y</m> as independent variable, instead of <m>x</m>.
+            The area included between the curve, the axis of <m>y</m>, and the lines <m>y = h</m>, <m>y = k</m>, is evidently given, with the same kind of qualification as before, by
+            <md>
+                <!-- Original: Art. 99 (5) -->
+                <mrow xml:id="ch7-eq-99-5" number="yes">\int_h^k x\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The more general formula, analogous to <xref ref="ch7-eq-99-3"/>, is
+            <md>
+                <!-- Original: Art. 99 (6) -->
+                <mrow xml:id="ch7-eq-99-6" number="yes">\int_{t_0}^{t_1} x\frac{dy}{dt}\, dt,</mrow>
+            </md>
+            but it will be found on examination that the words <sq>left</sq> and <sq>right</sq> must now be interchanged in the rule of signs.
+        </p>
+    </section>
+
+    <!-- Original: Art. 100 -->
+    <section xml:id="ch7-art-100">
+        <title>Areas referred to Polar Coordinates</title>
+
+        <p>
+            If the equation of a curve in polar coordinates be
+            <md>
+                <!-- Original: Art. 100 (1) -->
+                <mrow xml:id="ch7-eq-100-1" number="yes">r = \phi(\theta),</mrow>
+            </md>
+            the area included between the curve and any two radii vectores <m>\theta = \alpha</m>, <m>\theta = \beta</m> is given by the formula
+            <md>
+                <!-- Original: Art. 100 (2) -->
+                <mrow xml:id="ch7-eq-100-2" number="yes">\tfrac{1}{2}\int_\alpha^\beta r^2 d\theta \quad\text{or}\quad \tfrac{1}{2}\int_\alpha^\beta \{\phi(\theta)\}^2\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 60 -->
+        <figure xml:id="ch7-fig-60">
+            <caption/>
+            <image source="ch7-figure-60" width="36%">
+                <description>
+                    <p>
+                        Radii drawn from a pole <m>O</m> at the lower left cut an arc of a curve.
+                        On each angle between consecutive radii two circular sectors with centre <m>O</m> are drawn, one reaching beyond the curve and one falling short of it, so that the arc lies between a stepped outer figure and a stepped inner figure made of sectors.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            For we can construct, in the manner indicated by the figure, an including area <m>S</m>, and an included area <m>S'</m>, each built up of sectors of circles.
+            The area of any one of these sectors is equal to <m>\tfrac{1}{2}r^2\delta\theta</m>, where <m>r</m> is its radius, and <m>\delta\theta</m> its angle, and the sum of either series of sectors is therefore given by a series of the type
+            <md>
+                <!-- Original: Art. 100 (3) -->
+                <mrow xml:id="ch7-eq-100-3" number="yes">\tfrac{1}{2}\Sigma_\alpha^\beta r^2\delta\theta.</mrow>
+            </md>
+            <!-- page 248 (PDF 268) -->
+            Hence either series has the unique limit denoted by <xref ref="ch7-eq-100-2"/>.
+        </p>
+
+        <p>
+            It is here assumed that <m>\beta \gt \alpha</m> and that each radius vector through the origin intersects the arc considered in one point only.
+            If however we introduce a new independent variable <m>t</m>, such that, as <m>t</m> increases, the corresponding point <m>P</m> moves in a continuous manner along the curve, the expression
+            <md>
+                <!-- Original: Art. 100 (4) -->
+                <mrow xml:id="ch7-eq-100-4" number="yes">\tfrac{1}{2}\int_{t_0}^{t_1} r^2\frac{d\theta}{dt}\, dt</mrow>
+            </md>
+            will give the net area swept over by the radius vector as <m>t</m> varies from <m>t_0</m> to <m>t_1</m>, <em>i.e.</em> the (positive or negative) excess of those parts which are swept over in the direction of <m>\theta</m> increasing over those swept over in the contrary direction.
+            Moreover if, as <m>t</m> increases, <m>P</m> at length returns to its original position, having described a closed curve, the expression
+            <md>
+                <!-- Original: Art. 100 (5) -->
+                <mrow xml:id="ch7-eq-100-5" number="yes">\tfrac{1}{2}\int r^2\frac{d\theta}{dt}\, dt,</mrow>
+            </md>
+            taken between suitable limits of <m>t</m>, gives in a generalized sense the area enclosed by the curve; viz., it represents the excess of that part of the area which lies to the left of <m>P</m> (as it describes the curve in accordance with the variation of <m>t</m>) over that part which lies to the right.
+            Cf. <xref ref="ch7-art-99" text="custom">Art. 99</xref>.
+        </p>
+
+        <!-- Original: Art. 100, Ex. 1 -->
+        <example xml:id="ch7-art-100-ex-1">
+            <p>
+                The area of the circle
+                <md>
+                    <!-- Original: Art. 100 (6) -->
+                    <mrow xml:id="ch7-eq-100-6" number="yes">r = 2a\sin\theta</mrow>
+                </md>
+                (see Fig. 39, p. 126<!-- XREF: ch3, Fig. 39, page 126 (PDF 146) -->) is given by
+                <md>
+                    <!-- Original: Art. 100 (7); the "a" of "πa²" is damaged in the print. -->
+                    <mrow xml:id="ch7-eq-100-7" number="yes">\tfrac{1}{2}\int_0^\pi r^2 d\theta = 2a^2\int_0^\pi \sin^2\theta\, d\theta = \pi a^2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 100, Ex. 2 -->
+        <example xml:id="ch7-art-100-ex-2">
+            <p>
+                The equation of an ellipse in polar coordinates, the centre being pole, is
+                <md>
+                    <!-- Original: Art. 100 (8); the "2" of the last "b²" is damaged in the print. -->
+                    <mrow xml:id="ch7-eq-100-8" number="yes">\frac{1}{r^2} = \frac{\cos^2\theta}{a^2} + \frac{\sin^2\theta}{b^2}.</mrow>
+                </md>
+                Hence the area is
+                <md>
+                    <!-- Original: Art. 100 (9) -->
+                    <mrow xml:id="ch7-eq-100-9" number="yes">\tfrac{1}{2}\int_0^{2\pi} \frac{a^2b^2}{a^2\sin^2\theta + b^2\cos^2\theta}\, d\theta = 2a^2b^2\int_0^{\frac{1}{2}\pi} \frac{d\theta}{a^2\sin^2\theta + b^2\cos^2\theta}.</mrow>
+                </md>
+                <!-- page 249 (PDF 269) -->
+                The value of the latter integral has been found in Art. 94<!-- XREF: ch6, Art. 94 --> to be <m>\tfrac{1}{2}\pi/(ab)</m>.
+                Hence the required area is <m>\pi ab</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 101 -->
+    <section xml:id="ch7-art-101">
+        <title>Area swept over by a Moving Line</title>
+
+        <p>
+            The area swept over by a moving line, of constant or variable length, may be calculated as follows.
+        </p>
+
+        <p>
+            Let <m>PQ</m>, <m>P'Q'</m> be two consecutive positions of the line, and let their directions meet in <m>C</m>.
+            Let <m>R</m>, <m>R'</m> be the middle points of <m>PQ</m>, <m>P'Q'</m>, and let <m>RS</m> be an arc of a circle with centre <m>C</m>.
+            Then if the angle <m>PCP'</m> be denoted by <m>\delta\theta</m>, we have, ultimately,
+            <md>
+                <mrow>\text{area } PQQ'P' \amp = \triangle QCQ' - \triangle PCP'</mrow>
+                <mrow>\amp = \tfrac{1}{2}CQ^2 \cdot\delta\theta - \tfrac{1}{2}CP^2 \cdot\delta\theta</mrow>
+                <mrow>\amp = PQ \cdot\tfrac{1}{2}(CP + CQ)\,\delta\theta</mrow>
+                <mrow>\amp = PQ \cdotCR \cdot\delta\theta = PQ \cdotRS.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 61 -->
+        <figure xml:id="ch7-fig-61">
+            <caption/>
+            <image source="ch7-figure-61" width="72%">
+                <description>
+                    <p>
+                        Two lines meet at a point <m>C</m> on the left at a small angle.
+                        On the lower line lie <m>P</m>, <m>R</m> and <m>Q</m>; on the upper line lie <m>P'</m>, <m>S</m>, <m>R'</m> and <m>Q'</m>.
+                        <m>PQ</m> and <m>P'Q'</m> are consecutive positions of the moving line, with middle points <m>R</m> and <m>R'</m>; <m>PP'</m> and <m>QQ'</m> join their ends, and the short arc <m>RS</m> has centre <m>C</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Hence, if we denote the length <m>PQ</m> by <m>u</m>, and the elementary displacement of <m>R</m>, estimated in the direction perpendicular to the moving line, by <m>\delta\sigma</m>, the area swept over may be represented by
+            <md>
+                <!-- Original: Art. 101 (1) -->
+                <mrow xml:id="ch7-eq-101-1" number="yes">\int u\, d\sigma.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type. -->
+        <p>
+            The student will notice that the formulæ of Arts. <xref ref="ch7-art-98" text="custom">98</xref>, <xref ref="ch7-art-100" text="custom">100</xref> are particular cases of this result.
+            Thus in the case of <xref ref="ch7-eq-98-13" text="custom">Art. 98 (13)</xref> we have <m>u = y</m>, <m>\delta\sigma = \delta x \cdot\sin\omega</m>.
+        </p>
+
+        <p>
+            It is tacitly assumed, in the foregoing proof, that the areas are swept over always in the same direction.
+            It is easy to see, however, that the formula <xref ref="ch7-eq-101-1"/> will apply without any such restriction, provided areas be reckoned positive or negative according as they are swept over towards the side of the line <m>PQ</m> on which <m>\delta\sigma</m> is reckoned positive, or the reverse.
+            <!-- page 250 (PDF 270) -->
+            For example, the area swept over by a straight line whose middle point is fixed is on this reckoning zero.
+        </p>
+
+        <p>
+            We will suppose, for definiteness, that <m>\delta\sigma</m> is positive when the motion of <m>R</m> is to the <em>left</em> of <m>PQ</m> as regards a spectator looking along the straight line in the direction from <m>P</m> to <m>Q</m>.
+            If <m>PQ</m> return finally to its original position, its extremities <m>P</m>, <m>Q</m> having described closed curves, the integral <xref ref="ch7-eq-101-1"/> will, on the above convention, represent the excess of the area enclosed by the path of <m>Q</m> over that enclosed by the path of <m>P</m>, provided the signs attributed to these areas be in accordance with the rule of <xref ref="ch7-art-100" text="custom">Art. 100</xref>.
+        </p>
+
+        <!-- Original: Fig. 62 -->
+        <figure xml:id="ch7-fig-62">
+            <caption/>
+            <image source="ch7-figure-62" width="80%">
+                <description>
+                    <p>
+                        A large closed oval on the left and a smaller one on the lower right, each with an arrow showing the sense in which it is described, both anticlockwise.
+                        Several positions of a straight line are drawn joining a point of one oval to a point of the other; short arrows across the lines show the direction in which they are moving.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: Art. 102 -->
+    <section xml:id="ch7-art-102">
+        <title>Theory of Amsler's Planimeter</title>
+
+        <p>
+            A <sq>planimeter</sq> is an instrument by which the area of any figure drawn on paper is measured mechanically.
+        </p>
+
+        <!-- Small type from here to the end of the article. -->
+        <p>
+            Many such instruments have been devised<!-- Original: footnote * --><fn xml:id="ch7-fn-4">See Henrici, <sq>Report on Planimeters,</sq> <pubtitle>Brit. Ass. Rep.</pubtitle>, 1894, p. 496.</fn>, but the simplest and most popular is the one invented by Amsler, of Schaffhausen, in 1854.
+            This consists of two bars <m>OP</m>, <m>PQ</m>, freely jointed at <m>P</m>, the former of which can rotate about a fixed point at <m>O</m>.
+            If a tracing point attached to the bar <m>PQ</m> at <m>Q</m> be carried round any closed curve, <m>P</m> will oscillate to and fro along an arc of a circle, describing (as it were) a contour of zero area.
+            Hence by the
+            <!-- page 251 (PDF 271) -->
+            theorem stated at the end of <xref ref="ch7-art-101" text="custom">Art. 101</xref>, the area of the curve described by <m>Q</m> will be equal to
+            <md>
+                <!-- Original: Art. 102 (1) -->
+                <mrow xml:id="ch7-eq-102-1" number="yes">\int l\, d\sigma,</mrow>
+            </md>
+            where <m>l</m> is the length <m>PQ</m>, and <m>\int d\sigma</m> represents the integral motion of <m>R</m>, the middle point of <m>PQ</m>, estimated always in the direction perpendicular to <m>PQ</m><!-- Original: footnote * --><fn xml:id="ch7-fn-5">This is of course <em>not</em> in general the same thing as the length of the path of <m>R</m>.</fn>.
+        </p>
+
+        <!-- Original: Fig. 63 -->
+        <figure xml:id="ch7-fig-63">
+            <caption/>
+            <image source="ch7-figure-63" width="53%">
+                <description>
+                    <p>
+                        Amsler's planimeter.
+                        A bar <m>OP</m> turns about the fixed point <m>O</m> at the lower left and is jointed at <m>P</m> to a second bar whose end <m>Q</m> traces a closed curve.
+                        <m>R</m> is the middle point of <m>PQ</m>, and <m>R'</m> a point on <m>QP</m> produced beyond <m>P</m>.
+                        A dotted arc through <m>P</m>, with centre <m>O</m>, shows the path along which <m>P</m> moves.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Now if, as is generally the case in the actual use of the instrument, <m>PQ</m> return to its original position without making a complete revolution, the <em>integral</em> motion of <m>R</m> at right angles to <m>PQ</m> is the same as that of any other point <m>R'</m> in the line <m>PQ</m>.
+            For if <m>\delta\sigma</m>, <m>\delta\sigma'</m> be corresponding elements of the paths of <m>R</m>, <m>R'</m>, estimated as aforesaid, we have
+            <md>
+                <mrow>\delta\sigma - \delta\sigma' = R'R \cdot\delta\theta,</mrow>
+            </md>
+            where <m>\delta\theta</m> is the angle between the consecutive positions of <m>R'R</m>.
+            Hence
+            <md>
+                <mrow>\int d\sigma \amp = \int d\sigma' + R'R\int d\theta</mrow>
+                <!-- Original: Art. 102 (2) -->
+                <mrow xml:id="ch7-eq-102-2" number="yes">\amp = \int d\sigma',</mrow>
+            </md>
+            since, under the circumstances supposed, we have <m>\int d\theta = 0</m>.
+        </p>
+
+        <!-- Original: Fig. 64 -->
+        <figure xml:id="ch7-fig-64">
+            <caption/>
+            <image source="ch7-figure-64" width="72%">
+                <description>
+                    <p>
+                        Two consecutive positions of the bar, meeting at a point on the left at the small angle <m>\delta\theta</m>.
+                        The points <m>R'</m> and <m>R</m> lie on the lower position, and short arcs from them to the upper position, centred at the meeting point, show the displacements perpendicular to the bar.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 252 (PDF 272) -->
+        <p>
+            In the instrument, as actually constructed, the integral motion normal to the bar of a point <m>R'</m> in <m>QP</m> produced backwards, is recorded by means of a small wheel having its axis in the direction <m>PQ</m>.
+            As <m>Q</m> describes any curve, the wheel partly rolls and partly slides over the plane of the paper on which the curve is drawn, and the rotation of the wheel is in exact proportion to the displacement of <m>R'</m> perpendicular to its axis.
+            The wheel is graduated, and has a fixed index for the record of partial revolutions; the whole revolutions are recorded by a dial and counter.
+        </p>
+
+        <p>
+            There is also an arrangement for varying the length <m>PQ</m>; this merely alters the <em>scale</em> of the record.
+        </p>
+    </section>
+
+    <!-- Original: Examples XXXII; the footnote on the heading ("EXAMPLES*.") is hung on the first words of Ex. 1, since a title holds no footnote. -->
+    <exercises xml:id="ch7-examples-32">
+        <title>Examples. XXXII</title>
+
+        <!-- Original: Examples XXXII, 1 -->
+        <exercise xml:id="ch7-examples-32-1">
+            <statement>
+                <p>
+                    If a curve<!-- Original: footnote * (on the heading) --><fn xml:id="ch7-fn-6">Some further Examples for practice will be found in the Chapter (<xref ref="ch9" text="custom">IX</xref>) on <q>Special Curves.</q></fn> be such that
+                    <md>
+                        <!-- The sign is the book's "varies as", printed in a form like ∞; written \propto. -->
+                        <mrow>y^m \propto x^n,</mrow>
+                    </md>
+                    the rectangle enclosed between the coordinate axes and lines drawn parallel to them through any point on the curve is divided by the curve into two portions whose areas are as <m>m : n</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 2 -->
+        <exercise xml:id="ch7-examples-32-2">
+            <statement>
+                <p>
+                    The area included between the hyperbola
+                    <md>
+                        <mrow>xy = k^2,</mrow>
+                    </md>
+                    the axis of <m>x</m>, and the lines <m>x = a</m>, <m>x = b</m>, is
+                    <md>
+                        <mrow>k^2\log b/a.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 3 -->
+        <exercise xml:id="ch7-examples-32-3">
+            <statement>
+                <p>
+                    The area included between the axis of <m>x</m> and one semi-undulation of the curve
+                    <md>
+                        <mrow>y = b\sin x/a</mrow>
+                    </md>
+                    is <m>2ab</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 4 -->
+        <exercise xml:id="ch7-examples-32-4">
+            <statement>
+                <p>
+                    The area included between the catenary
+                    <md>
+                        <mrow>y = c\cosh x/c,</mrow>
+                    </md>
+                    the axis of <m>x</m>, and the lines <m>x = 0</m>, <m>x = x_1</m>, is
+                    <md>
+                        <mrow>c^2\sinh x_1/c.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 5 -->
+        <exercise xml:id="ch7-examples-32-5">
+            <statement>
+                <p>
+                    The curve
+                    <md>
+                        <mrow>a^2y = x^2(x + a)</mrow>
+                    </md>
+                    includes, with the axis of <m>x</m>, an area <m>\tfrac{1}{12}a^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 253 (PDF 273) -->
+        <!-- Original: Examples XXXII, 6 -->
+        <exercise xml:id="ch7-examples-32-6">
+            <statement>
+                <p>
+                    The areas included between the axis of <m>x</m> and successive semi-undulations of the curve
+                    <md>
+                        <mrow>y = e^{-\alpha x}\sin\beta x</mrow>
+                    </md>
+                    form a descending geometric series, the common ratio being <m>e^{-\pi\alpha/\beta}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 7 -->
+        <exercise xml:id="ch7-examples-32-7">
+            <statement>
+                <p>
+                    The area included between the positive branch of the curve
+                    <md>
+                        <mrow>y = b\tanh x/a,</mrow>
+                    </md>
+                    its asymptote, and the axis of <m>y</m>, is <m>ab\log 2</m>.
+                    (See Fig. 22, p. 43.<!-- XREF: ch1, Fig. 22, page 43 (PDF 63) -->)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 8 -->
+        <exercise xml:id="ch7-examples-32-8">
+            <statement>
+                <p>
+                    The area included between the coordinate axes and the parabola
+                    <md>
+                        <mrow>\left(\frac{x}{a}\right)^{\frac{1}{2}} + \left(\frac{y}{b}\right)^{\frac{1}{2}} = 1</mrow>
+                    </md>
+                    is <m>\tfrac{1}{6}ab\sin\omega</m>, where <m>\omega</m> is the inclination of the axes.
+                </p>
+                <p>
+                    [Put <m>x = a\sin^4\theta</m>, <m>y = b\cos^4\theta</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 9 -->
+        <exercise xml:id="ch7-examples-32-9">
+            <statement>
+                <p>
+                    The area swept over by the radius vector of the parabola
+                    <md>
+                        <mrow>r = \frac{2a}{1 + \cos\theta}</mrow>
+                    </md>
+                    is equal to the difference between the initial and final values of
+                    <md>
+                        <mrow>a^2(\tan\tfrac{1}{2}\theta + \tfrac{1}{3}\tan^3\tfrac{1}{2}\theta).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 10 -->
+        <exercise xml:id="ch7-examples-32-10">
+            <statement>
+                <p>
+                    A curve <m>AB</m> is traced on a lamina which turns in its own plane about a fixed point <m>O</m> through an angle <m>\theta</m>.
+                    Prove that the area swept over by the curve is
+                    <md>
+                        <mrow>\tfrac{1}{2}(OA^2 \sim OB^2)\,\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 11 -->
+        <exercise xml:id="ch7-examples-32-11">
+            <statement>
+                <p>
+                    Prove that, with a proper convention as to sign, the area of a closed curve is given by
+                    <md>
+                        <mrow>\tfrac{1}{2}\int\left(x\frac{dy}{dt} - y\frac{dx}{dt}\right) dt,</mrow>
+                    </md>
+                    provided the total variation of <m>t</m> corresponds to a complete circuit of the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 12 -->
+        <exercise xml:id="ch7-examples-32-12">
+            <statement>
+                <p>
+                    The formula (Art. 79 (2)<!-- XREF: ch5, Art. 79 (2) -->) for integration by parts may be written
+                    <md>
+                        <mrow>\int u\, dv = uv - \int v\, du;</mrow>
+                    </md>
+                    interpret this geometrically in terms of areas.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 254 (PDF 274) -->
+        <!-- Original: Examples XXXII, 13 -->
+        <exercise xml:id="ch7-examples-32-13">
+            <statement>
+                <p>
+                    The area common to the two ellipses
+                    <md>
+                        <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1, \quad \frac{x^2}{b^2} + \frac{y^2}{a^2} = 1</mrow>
+                    </md>
+                    is <m>4ab\tan^{-1} b/a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 14 -->
+        <exercise xml:id="ch7-examples-32-14">
+            <statement>
+                <p>
+                    The area common to the two parabolas
+                    <md>
+                        <mrow>y^2 = 4ax, \quad x^2 = 4ay</mrow>
+                    </md>
+                    is <m>\tfrac{16}{3}a^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 15 -->
+        <exercise xml:id="ch7-examples-32-15">
+            <statement>
+                <p>
+                    Prove by integration that the area of an ellipse is
+                    <md>
+                        <mrow>\pi\alpha\beta\sin\omega,</mrow>
+                    </md>
+                    where <m>\alpha</m>, <m>\beta</m> are the lengths of any pair of conjugate semi-diameters, and <m>\omega</m> is the angle between these.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 16 -->
+        <exercise xml:id="ch7-examples-32-16">
+            <statement>
+                <p>
+                    Prove by transformation to polar coordinates that the area of the ellipse
+                    <md>
+                        <mrow>Ax^2 + 2Hxy + By^2 = 1</mrow>
+                    </md>
+                    is <m>\pi/\sqrt{(AB - H^2)}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 17 -->
+        <exercise xml:id="ch7-examples-32-17">
+            <statement>
+                <p>
+                    A weightless string of length <m>l</m>, attached to a fixed point <m>O</m>, passes through a small ring which can slide along a horizontal rod <m>AB</m> in the same vertical plane with <m>O</m>, and the lower portion hangs vertically, carrying a small weight <m>P</m>.
+                    Find the locus of <m>P</m>, and prove that the area between this locus and <m>AB</m> is
+                    <md>
+                        <mrow>l\sqrt{(l^2 - h^2)} - h^2\cosh^{-1} l/h,</mrow>
+                    </md>
+                    where <m>h</m> is the depth of <m>AB</m> below <m>O</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 18 -->
+        <exercise xml:id="ch7-examples-32-18">
+            <statement>
+                <p>
+                    Prove directly from geometrical considerations that the area included between two focal radii of a parabola and the curve is half that included between the curve, the corresponding perpendiculars on the directrix, and the directrix.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 19 -->
+        <exercise xml:id="ch7-examples-32-19">
+            <statement>
+                <p>
+                    What is indicated by the record of the wheel in Amsler's Planimeter when the bar <m>PQ</m> (<xref ref="ch7-fig-63" text="custom">Fig. 63</xref>) makes a complete revolution whilst the point <m>Q</m> traces out the closed curve?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 20 -->
+        <exercise xml:id="ch7-examples-32-20">
+            <statement>
+                <p>
+                    If <m>S_A</m>, <m>S_B</m>, <m>S_C</m> be the areas of the closed curves described by three points <m>A</m>, <m>B</m>, <m>C</m> on a bar which moves in one plane, and returns to its original position without performing a complete revolution, prove that
+                    <md>
+                        <mrow>BC \cdotS_A + CA \cdotS_B + AB \cdotS_C = 0,</mrow>
+                    </md>
+                    <!-- page 255 (PDF 275) -->
+                    where the lines <m>BC</m>, <m>CA</m>, <m>AB</m> have signs attributed to them according to their directions, and the signs of <m>S_A</m>, <m>S_B</m>, <m>S_C</m> are determined by the rule of <xref ref="ch7-art-99" text="custom">Art. 99</xref>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 21 -->
+        <exercise xml:id="ch7-examples-32-21">
+            <statement>
+                <p>
+                    If <m>P</m> be a point on a bar <m>AB</m> which moves in one plane, and returns to its original position after accomplishing one revolution, prove that
+                    <md>
+                        <mrow>S_P = \frac{aS_B + bS_A}{a + b} - \pi ab,</mrow>
+                    </md>
+                    where <m>a = AP</m>, <m>b = PB</m>, and the meanings of <m>S_A</m>, <m>S_B</m>, <m>S_P</m> are as in the preceding question.
+                </p>
+                <p>
+                    Hence shew that if the extremities <m>A</m>, <m>B</m> of the bar move on a closed oval curve
+                    <md>
+                        <mrow>S_A - S_P = \pi ab. \qquad \text{(Holditch.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXII, 22 -->
+        <exercise xml:id="ch7-examples-32-22">
+            <statement>
+                <p>
+                    If a straight line <m>AB</m> of constant length move with its extremities on two fixed intersecting straight lines, any point <m>P</m> on it describes an ellipse of area <m>\pi \cdotAP \cdotPB</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 103 -->
+    <section xml:id="ch7-art-103">
+        <title>Volumes of Solids</title>
+
+        <p>
+            It is impossible to give a general definition of the <sq>volume,</sq> even of a solid bounded wholly by plane faces, without introducing, in one form or another, the notion of a <sq>limiting value.</sq>
+        </p>
+
+        <p>
+            It may, indeed, be proved by Euclidean methods that two rectangular parallelepipeds are to one another in the ratio compounded of the ratios, each to each, of three concurrent edges of the one to three concurrent edges of the other; and, more generally, that two <em>prisms</em> are to one another in the ratio compounded of the ratio of their altitudes and the ratio of their bases.
+            In this way we may define the ratio of any prism to that of the unit cube.
+        </p>
+
+        <p>
+            But it is not in general possible to dissect a given polyhedron into a finite number of <em>prisms</em>.
+            The simplest general mode of dissection is into <em>pyramids</em> having a common vertex at some internal point <m>O</m>, and the faces of the polyhedron as their bases.
+            And the volume of a pyramid cannot be compared with that of a prism without having recourse to the notion of a limiting value.
+            A triangular prism may, indeed,
+            <!-- page 256 (PDF 276) -->
+            be dissected into three pyramids of equal altitude standing on equal bases (Euc. XII. 7); but we cannot prove these pyramids equal to one another except by a process which involves the consideration of infinitesimal elements (Euc. XII. 5).
+        </p>
+
+        <p>
+            A general definition of the volume of a solid bounded by any surfaces, plane or curved, may be framed similar to that of the area of a plane figure (<xref ref="ch7-art-97" text="custom">Art. 97</xref>).
+            It is always possible to construct two figures, built up of prisms, such that one figure includes, and the other is included by, the given solid, and that the difference between their volumes admits of being made as small as we please.
+            The limiting value to which the volume of either of these figures tends, as the difference between them is indefinitely diminished, is adopted as the definition of the <sq>volume</sq> of the given solid.
+            We may easily satisfy ourselves, as before, that this limiting value is unique.
+        </p>
+
+        <p>
+            The volume of any cylinder (right or oblique), with plane parallel ends, is equal to the product of the area of either end into the perpendicular distance between the two ends.
+            For we may construct an including, and also an included, prismatic figure, whose bases are polygons respectively including, and included by, the base of the cylinder.
+            The above statement is true of each of these figures, and therefore in the limit it is true of the cylinder.
+            Thus the volume of a circular cylinder is <m>\pi a^2h</m>, where <m>a</m> is the radius of the base, and <m>h</m> is the altitude.
+        </p>
+
+        <p>
+            Having found the volume of a cylinder with parallel plane ends, we are at liberty, if we find it convenient, to use such cylinders, in place of prisms, to build up the accessory figures employed in the general definition given above.
+            The limit finally obtained in either way must evidently be the same.
+        </p>
+    </section>
+
+    <!-- Original: Art. 104 -->
+    <section xml:id="ch7-art-104">
+        <title>General expression for the Volume of any Solid</title>
+
+        <p>
+            The axis of <m>x</m> being drawn in any convenient direction, let the area of the section of the solid by a plane perpendicular to this axis, at a distance <m>x</m> from the origin, be <m>f(x)</m>.
+            <!-- page 257 (PDF 277) -->
+            If we draw a system of planes perpendicular to <m>x</m>, at intervals <m>\delta x</m>, it is evident that the required volume will be the limit of the sum
+            <md>
+                <!-- Original: Art. 104 (1) -->
+                <mrow xml:id="ch7-eq-104-1" number="yes">\Sigma f(x)\,\delta x,</mrow>
+            </md>
+            since each element of this sum represents the volume of a cylinder of height <m>\delta x</m> and base <m>f(x)</m>.
+            Hence the volume will be given by
+            <md>
+                <!-- Original: Art. 104 (2) -->
+                <mrow xml:id="ch7-eq-104-2" number="yes">\int f(x)\, dx,</mrow>
+            </md>
+            taken between suitable limits of <m>x</m>.
+        </p>
+
+        <!-- Original: Art. 104, Ex. 1 -->
+        <example xml:id="ch7-art-104-ex-1">
+            <p>
+                Thus, in the case of a cone (or a pyramid), right or oblique, on any base, we take the origin <m>O</m> at the vertex, and the axis of <m>x</m> perpendicular to the base.
+                If <m>A</m> be the area of the base, and <m>h</m> the altitude, the area of a section at a distance <m>x</m> from <m>O</m> will be
+                <md>
+                    <!-- Original: Art. 104 (3) -->
+                    <mrow xml:id="ch7-eq-104-3" number="yes">f(x) = \left(\frac{x}{h}\right)^2 \cdotA,</mrow>
+                </md>
+                since similar areas are proportional to the squares on corresponding lines.
+                Hence the volume, being equal to
+                <md>
+                    <!-- Original: Art. 104 (4) -->
+                    <mrow xml:id="ch7-eq-104-4" number="yes">\frac{1}{h^2}A\int_0^h x^2 dx, \quad\text{or}\quad \tfrac{1}{3}hA,</mrow>
+                </md>
+                is one-third the altitude into the area of the base.
+            </p>
+        </example>
+
+        <!-- Original: Art. 104, Ex. 2 -->
+        <example xml:id="ch7-art-104-ex-2">
+            <p>
+                The volume of a tetrahedron is
+                <md>
+                    <!-- Original: Art. 104 (5) -->
+                    <mrow xml:id="ch7-eq-104-5" number="yes">\tfrac{1}{6}haa'\sin\alpha,</mrow>
+                </md>
+                where <m>a</m>, <m>a'</m> are any pair of opposite edges, <m>h</m> their shortest distance, and <m>\alpha</m> the angle between their directions.
+            </p>
+
+            <p>
+                Divide the tetrahedron into laminæ by planes parallel to the edges <m>a</m>, <m>a'</m>, and therefore perpendicular to the shortest distance <m>h</m>.
+                It is evident, on reference to <xref ref="ch7-fig-65" text="custom">Fig. 65</xref>, that the section made by a plane of the system at a distance <m>x</m> from the edge <m>a</m> is a parallelogram whose sides are
+                <md>
+                    <mrow>\frac{x}{h} \cdota' \quad\text{and}\quad \frac{h - x}{h}a,</mrow>
+                </md>
+                and whose area is therefore
+                <md>
+                    <!-- The final letter is broken in the print; read as α, the angle of (5). -->
+                    <mrow>\frac{aa'}{h^2}x(h - x)\sin\alpha.</mrow>
+                </md>
+                Hence the volume
+                <md>
+                    <!-- As printed: "aa" in the numerator, without the prime of the line above (checked at 600 dpi). -->
+                    <mrow>= \frac{aa}{h^2}\sin\alpha\int_0^h x(h - x)\, dx,</mrow>
+                </md>
+                which reduces to the value given above.
+            </p>
+        </example>
+
+        <!-- page 258 (PDF 278) -->
+        <!-- Original: Fig. 65 -->
+        <figure xml:id="ch7-fig-65">
+            <caption/>
+            <image source="ch7-figure-65" width="59%">
+                <description>
+                    <p>
+                        A tetrahedron with the edge <m>a</m> at the top and the opposite edge <m>a'</m> at the bottom; hidden edges are dotted.
+                        A plane parallel to both edges cuts the tetrahedron in a parallelogram, drawn partly solid and partly dotted.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: Art. 105 -->
+    <section xml:id="ch7-art-105">
+        <title>Solids of Revolution</title>
+
+        <p>
+            Let the equation of the generating curve be
+            <md>
+                <!-- Original: Art. 105 (1) -->
+                <mrow xml:id="ch7-eq-105-1" number="yes">y = \phi(x),</mrow>
+            </md>
+            the axis of <m>x</m> being that of symmetry, and let the solid be bounded by plane ends perpendicular to <m>x</m>.
+            In this case, the area <m>f(x)</m>, being that of a circle of radius <m>y</m>, is <m>\pi y^2</m>.
+            Hence the required volume is
+            <md>
+                <!-- Original: Art. 105 (2) -->
+                <mrow xml:id="ch7-eq-105-2" number="yes">\int \pi y^2 dx,</mrow>
+            </md>
+            taken between proper limits.
+            Each element of the sum, of which this integral is the limit, represents, in fact, the volume of a circular plate of thickness <m>\delta x</m> and area <m>\pi y^2</m>.
+        </p>
+
+        <!-- Original: Art. 105, Ex. 1 -->
+        <example xml:id="ch7-art-105-ex-1">
+            <p>
+                The equation of a circle, referred to a point on its circumference as origin, is
+                <md>
+                    <!-- Original: Art. 105 (3) -->
+                    <mrow xml:id="ch7-eq-105-3" number="yes">y^2 = x(2a - x).</mrow>
+                </md>
+                Hence the volume of a segment of a sphere, of height <m>h</m>, is
+                <md>
+                    <mrow>\pi\int_0^h x(2a - x)\, dx \amp = \pi\left[ax^2 - \tfrac{1}{3}x^3\right]_0^h</mrow>
+                    <!-- Original: Art. 105 (4) -->
+                    <mrow xml:id="ch7-eq-105-4" number="yes">\amp = \pi h^2(a - \tfrac{1}{3}h),</mrow>
+                </md>
+                <!-- page 259 (PDF 279) -->
+                <m>a</m> being the radius of the sphere.
+                For the complete sphere, we have <m>h = 2a</m>, and the volume is <m>\tfrac{4}{3}\pi a^3</m>, or two-thirds the volume (<m>\pi a^2 \times 2a</m>) of the circumscribed circular cylinder.
+            </p>
+        </example>
+
+        <!-- Original: Art. 105, Ex. 2 -->
+        <example xml:id="ch7-art-105-ex-2">
+            <p>
+                The volume of a segment, of height <m>h</m>, of the paraboloid generated by the revolution of the curve
+                <md>
+                    <!-- Original: Art. 105 (5) -->
+                    <mrow xml:id="ch7-eq-105-5" number="yes">y^2 = 4ax</mrow>
+                </md>
+                about the axis of <m>x</m>, is
+                <md>
+                    <!-- Original: Art. 105 (6) -->
+                    <mrow xml:id="ch7-eq-105-6" number="yes">\pi\int_0^h y^2 dx = 4\pi a\left[\tfrac{1}{2}x^2\right]_0^h = 2\pi ah^2.</mrow>
+                </md>
+                If <m>b</m> be the radius of the base, we have <m>b^2 = 4ah</m>.
+                Hence the volume is <m>\tfrac{1}{2}\pi b^2 \cdoth</m>, or one-half that of the cylinder of the same height on the same base.
+            </p>
+        </example>
+
+        <!-- Original: Art. 105, Ex. 3 -->
+        <example xml:id="ch7-art-105-ex-3">
+            <p>
+                To find the volume of the <sq>anchor-ring,</sq> or <sq>tore,</sq> generated by the revolution of the circle
+                <md>
+                    <!-- Original: Art. 105 (7) -->
+                    <mrow xml:id="ch7-eq-105-7" number="yes">x^2 + (y - a)^2 = b^2</mrow>
+                </md>
+                about the axis of <m>x</m> [<m>a \gt b</m>].
+                See <xref ref="ch7-fig-70" text="custom">Fig. 70, p. 272</xref>.
+            </p>
+
+            <p>
+                For each value of <m>x</m> (<m>\lt b</m>) we have two values of <m>y</m>, say <m>y_1</m>, <m>y_2</m>; viz.
+                <md>
+                    <!-- Original: Art. 105 (8) -->
+                    <mrow xml:id="ch7-eq-105-8" number="yes">y_1 = a + \sqrt{(b^2 - x^2)}, \quad y_2 = a - \sqrt{(b^2 - x^2)}.</mrow>
+                </md>
+                The area of a section of the ring by a plane perpendicular to <m>x</m> is therefore
+                <md>
+                    <!-- Original: Art. 105 (9) -->
+                    <mrow xml:id="ch7-eq-105-9" number="yes">\pi{y_1}^2 - \pi{y_2}^2 = 4\pi a\sqrt{(b^2 - x^2)}</mrow>
+                </md>
+                and the required volume is
+                <md>
+                    <!-- Original: Art. 105 (10) -->
+                    <mrow xml:id="ch7-eq-105-10" number="yes">4\pi a\int_{-b}^b \sqrt{(b^2 - x^2)}\, dx = 2\pi^2ab^2;</mrow>
+                </md>
+                by Art. 94, Ex. 5.<!-- XREF: ch6, Art. 94, Ex. 5 -->
+            </p>
+
+            <p>
+                This is the same as the volume of a cylinder whose section (<m>\pi b^2</m>) is equal to that of the ring, and whose length (<m>2\pi a</m>) is equal to the circumference of the circle described by the centre of the generating circle.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 106 -->
+    <section xml:id="ch7-art-106">
+        <title>Some other Cases</title>
+
+        <p>
+            We give some further examples of the general formula <xref ref="ch7-eq-104-2" text="custom">(2) of Art. 104</xref>.
+        </p>
+
+        <!-- page 260 (PDF 280) -->
+        <!-- Original: Art. 106, Ex. 1 -->
+        <example xml:id="ch7-art-106-ex-1">
+            <p>
+                The section of the elliptic paraboloid
+                <md>
+                    <!-- Original: Art. 106 (1) -->
+                    <mrow xml:id="ch7-eq-106-1" number="yes">2x = \frac{y^2}{p} + \frac{z^2}{q}</mrow>
+                </md>
+                by a plane <m>x = \text{const.}</m> is an ellipse of semi-axes <m>\sqrt{(2px)}</m> and <m>\sqrt{(2qx)}</m>, and therefore of area <m>2\pi\sqrt{(pq)}\,x</m>.
+                Hence the volume of the segment cut off by the plane <m>x = h</m> is
+                <md>
+                    <!-- Original: Art. 106 (2) -->
+                    <mrow xml:id="ch7-eq-106-2" number="yes">2\pi\sqrt{(pq)}\int_0^h x\, dx = \pi\sqrt{(pq)}\,h^2.</mrow>
+                </md>
+                This is one-half the volume of a cylinder of the same height <m>h</m> on the same elliptic base.
+            </p>
+        </example>
+
+        <!-- Original: Art. 106, Ex. 2 -->
+        <example xml:id="ch7-art-106-ex-2">
+            <p>
+                In the ellipsoid
+                <md>
+                    <!-- Original: Art. 106 (3) -->
+                    <mrow xml:id="ch7-eq-106-3" number="yes">\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1,</mrow>
+                </md>
+                the section by a plane <m>x = \text{const.}</m> is an ellipse of semi-axes
+                <md>
+                    <!-- Original: Art. 106 (4) -->
+                    <mrow xml:id="ch7-eq-106-4" number="yes">b\sqrt{\left(1 - \frac{x^2}{a^2}\right)} \quad\text{and}\quad c\sqrt{\left(1 - \frac{x^2}{a^2}\right)},</mrow>
+                </md>
+                and therefore of area
+                <md>
+                    <!-- Original: Art. 106 (5) -->
+                    <mrow xml:id="ch7-eq-106-5" number="yes">\pi bc\left(1 - \frac{x^2}{a^2}\right).</mrow>
+                </md>
+                The volume included between any two planes perpendicular to <m>x</m> therefore
+                <md>
+                    <!-- Original: Art. 106 (6) -->
+                    <mrow xml:id="ch7-eq-106-6" number="yes">= \pi bc\int\left(1 - \frac{x^2}{a^2}\right) dx,</mrow>
+                </md>
+                taken between the proper limits of <m>x</m>.
+                For the whole volume the limits of <m>x</m> are <m>\pm a</m>, and the result is <m>\tfrac{4}{3}\pi abc</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 107 -->
+    <section xml:id="ch7-art-107">
+        <title>Simpson's Rule</title>
+
+        <p>
+            Most of the preceding results are virtually included in a general formula applicable to all cases where the area of the section by a plane perpendicular to <m>x</m> is a quadratic function of <m>x</m>, say
+            <md>
+                <!-- Original: Art. 107 (1) -->
+                <mrow xml:id="ch7-eq-107-1" number="yes">f(x) = A + B\frac{x}{h} + C\frac{x^2}{h^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Integrating this between the limits <m>0</m> and <m>h</m>, we find
+            <md>
+                <!-- Original: Art. 107 (2) -->
+                <mrow xml:id="ch7-eq-107-2" number="yes">\int_0^h f(x) dx = h(A + \tfrac{1}{2}B + \tfrac{1}{3}C).</mrow>
+            </md>
+            <!-- page 261 (PDF 281) -->
+            Now <m>A</m> is evidently the area of the section <m>x = 0</m>; and denoting the areas of the sections <m>x = \tfrac{1}{2}h</m>, and <m>x = h</m>, respectively, by <m>A'</m> and <m>A''</m>, we have
+            <md>
+                <!-- Original: Art. 107 (3) -->
+                <mrow xml:id="ch7-eq-107-3" number="yes">A + \tfrac{1}{2}B + \tfrac{1}{4}C = A', \quad A + B + C = A'',</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: Art. 107 (4) -->
+                <mrow xml:id="ch7-eq-107-4" number="yes">\int_0^h f(x)\, dx = \tfrac{1}{6}h(A + 4A' + A'').</mrow>
+            </md>
+        </p>
+
+        <p>
+            This gives the volume included between two parallel sections, in terms of the areas of these sections and of the section half-way between them.
+        </p>
+
+        <!-- Small type to the end of the article. -->
+        <p>
+            The formula <xref ref="ch7-eq-107-1"/> is obviously applicable to the case of a cone, pyramid, or sphere, and also to the case of a paraboloid, ellipsoid, or hyperboloid, provided the bounding sections be perpendicular to a principal axis.
+            The student who is familiar with the theory of surfaces of the second degree will easily convince himself, moreover, that the latter condition is not essential.
+        </p>
+
+        <p>
+            Another case coming under the present rule is that of a solid bounded by two parallel plane polygonal faces and by plane lateral faces which are triangles or trapeziums.
+            We may even include the case where some or all of the lateral faces are curved surfaces (hyperbolic paraboloids) generated by straight lines moving parallel to the planes of the polygons, and each intersecting two straight lines each of which joins a vertex of one polygon to a vertex of the other (see <xref ref="ch7-fig-67" text="custom">Fig. 67</xref>).
+            And since the number of sides in each polygon may be increased indefinitely, the rule will also apply to a solid bounded by any two plane
+            <!-- page 262 (PDF 282) -->
+            parallel faces and by a curved surface generated by a straight line which meets always the perimeters of those faces.
+        </p>
+
+        <!-- Original: Fig. 66 -->
+        <figure xml:id="ch7-fig-66">
+            <caption/>
+            <image source="ch7-figure-66" width="53%">
+                <description>
+                    <p>
+                        A solid seen from above: two parallel polygonal faces, one at the top and one at the bottom of the drawing, joined by plane triangular lateral faces whose edges zig-zag between the vertices of the two polygons.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 67 -->
+        <figure xml:id="ch7-fig-67">
+            <caption/>
+            <image source="ch7-figure-67" width="66%">
+                <description>
+                    <p>
+                        A large quadrilateral face and a smaller one inside it, seen from above, their vertices joined by straight edges.
+                        Each lateral face between them is ruled with straight lines parallel to the sides of the two faces, showing a curved surface generated by a line moving parallel to the planes of the ends.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: Examples XXXIII; the footnote on the heading ("EXAMPLES*.") is hung on the first words of Ex. 1. -->
+    <exercises xml:id="ch7-examples-33">
+        <title>Examples. XXXIII</title>
+
+        <!-- Original: Examples XXXIII, 1 -->
+        <exercise xml:id="ch7-examples-33-1">
+            <statement>
+                <p>
+                    The volume<!-- Original: footnote * (on the heading) --><fn xml:id="ch7-fn-7">See the footnote on <xref ref="ch7-fn-6" text="custom">p. 252</xref>.</fn> generated by the revolution of one semi-undulation of the curve
+                    <md>
+                        <mrow>y = b\sin x/a,</mrow>
+                    </md>
+                    about the axis of <m>x</m> is one-half that of the circumscribing cylinder.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 2 -->
+        <exercise xml:id="ch7-examples-33-2">
+            <statement>
+                <p>
+                    The volume of a frustum of any cone, with parallel ends, is
+                    <md>
+                        <mrow>\tfrac{1}{3}h\{A_1 + \sqrt{(A_1A_2)} + A_2\},</mrow>
+                    </md>
+                    where <m>A_1</m>, <m>A_2</m> are the areas of the two ends, and <m>h</m> is the perpendicular distance between them.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 3 -->
+        <exercise xml:id="ch7-examples-33-3">
+            <statement>
+                <p>
+                    In the solid generated by the revolution of the rectangular hyperbola
+                    <md>
+                        <mrow>x^2 - y^2 = a^2</mrow>
+                    </md>
+                    about the axis of <m>x</m>, the volume of a segment of height <m>a</m>, measured from the vertex, is equal to that of a sphere of radius <m>a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 263 (PDF 283) -->
+        <!-- Original: Examples XXXIII, 4 -->
+        <exercise xml:id="ch7-examples-33-4">
+            <statement>
+                <p>
+                    The volume of a segment of a sphere bounded by two parallel planes at a distance <m>h</m> apart exceeds that of a cylinder of height <m>h</m> and sectional area equal to the arithmetic mean of the areas of the plane ends, by the volume of a sphere of diameter <m>h</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 5 -->
+        <exercise xml:id="ch7-examples-33-5">
+            <statement>
+                <p>
+                    If a segment of a parabola revolve about the ordinate, the volume generated is <m>\tfrac{8}{15}</m> of that of the circumscribing cylinder.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 6 -->
+        <exercise xml:id="ch7-examples-33-6">
+            <statement>
+                <p>
+                    The volume of the solid generated by the revolution of a parabola about the tangent at the vertex is <m>\tfrac{1}{5}</m> that of the circumscribing cylinder.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 7 -->
+        <exercise xml:id="ch7-examples-33-7">
+            <statement>
+                <p>
+                    The volume of a frustum of a triangular prism cut off by any two planes is
+                    <md>
+                        <mrow>\tfrac{1}{3}(h_1 + h_2 + h_3)A,</mrow>
+                    </md>
+                    where <m>h_1</m>, <m>h_2</m>, <m>h_3</m> are the lengths of the three parallel edges, and <m>A</m> is the area of the section perpendicular to these edges.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 8 -->
+        <exercise xml:id="ch7-examples-33-8">
+            <statement>
+                <p>
+                    If <m>b</m> be the radius of the middle section of a cask, and <m>a</m> the radius of either end, prove that the volume of the cask is
+                    <md>
+                        <mrow>\tfrac{1}{15}\pi(3a^2 + 4ab + 8b^2)h,</mrow>
+                    </md>
+                    where <m>h</m> is the length, it being assumed that the generating curve is an arc of a parabola.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 9 -->
+        <exercise xml:id="ch7-examples-33-9">
+            <statement>
+                <p>
+                    An arc of a circle revolves about its chord; prove that the volume of the solid generated is
+                    <md>
+                        <mrow>\tfrac{4}{3}\pi a^3\sin\alpha + \tfrac{2}{3}\pi a^3\sin\alpha\cos^2\alpha - 2\pi a^3\alpha\cos\alpha,</mrow>
+                    </md>
+                    where <m>a</m> is the radius, and <m>2\alpha</m> is the angular measure of the arc.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 10 -->
+        <exercise xml:id="ch7-examples-33-10">
+            <statement>
+                <p>
+                    The figure bounded by a quadrant of a circle of radius <m>a</m>, and the tangents at its extremities, revolves about one of these tangents; prove that the volume of the solid thus generated is
+                    <md>
+                        <mrow>\left(\frac{5}{3} - \frac{\pi}{2}\right)\pi a^3.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 11 -->
+        <exercise xml:id="ch7-examples-33-11">
+            <statement>
+                <p>
+                    The axis of a right circular cylinder of radius <m>b</m> passes through the centre of a sphere of radius <m>a</m> (<m>\gt b</m>); prove that the volume of that portion of the sphere which is external to the cylinder is
+                    <md>
+                        <mrow>\tfrac{4}{3}\pi(a^2 - b^2)^{\frac{3}{2}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 264 (PDF 284) -->
+        <!-- Original: Examples XXXIII, 12 -->
+        <exercise xml:id="ch7-examples-33-12">
+            <statement>
+                <p>
+                    The volume enclosed by two right circular cylinders of equal radius <m>a</m>, whose axes intersect at right angles, is <m>\tfrac{16}{3}a^3</m>.
+                </p>
+                <p>
+                    If the axes intersect at an angle <m>\alpha</m>, the volume is <m>\tfrac{16}{3}a^3\operatorname{cosec}\alpha</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 13 -->
+        <exercise xml:id="ch7-examples-33-13">
+            <statement>
+                <p>
+                    If the hyperbola
+                    <md>
+                        <mrow>\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1</mrow>
+                    </md>
+                    revolve about the axis of <m>x</m>, the volume included between the surface thus generated, the cone generated by the asymptotes, and two planes perpendicular to <m>x</m>, at a distance <m>h</m> apart, is equal to that of a circular cylinder of height <m>h</m> and radius <m>b</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIII, 14 -->
+        <exercise xml:id="ch7-examples-33-14">
+            <statement>
+                <p>
+                    <!-- The letter of the semi-angle is broken in the print; read as α, the letter of the answer. -->
+                    A right circular cone of semi-angle <m>\alpha</m> has its vertex on the surface of a sphere of radius <m>a</m>, and its axis passes through the centre.
+                    Prove that the volume of the portion of the sphere which is exterior to the cone is <m>\tfrac{4}{3}\pi a^3\cos^4\alpha</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 108 -->
+    <section xml:id="ch7-art-108">
+        <title>Rectification of Curved Lines</title>
+
+        <p>
+            The perimeter of a <em>rectilinear</em> figure is the length obtained by placing end to end in succession, in a straight line, lengths equal to the respective sides of the figure.
+        </p>
+
+        <p>
+            But since a <em>curved</em> line, however short, cannot be superposed on any portion of a straight line, we require some definition of what is to be understood by the <sq>length</sq> of a curve.
+            The definition usually adopted is that it is the limit to which the perimeter of an inscribed polygon tends as the lengths of the sides are indefinitely diminished.
+            It will appear that, under proper conditions, this limit is unique; and it can also be shewn that it coincides with the corresponding limit for a circumscribed polygon.
+        </p>
+
+        <p>
+            If <m>(x, y)</m> and <m>(x + \delta x, y + \delta y)</m> be the rectangular coordinates of two adjacent points <m>P</m>, <m>Q</m> on a curve, the length of the chord <m>PQ</m> is
+            <md>
+                <mrow>\sqrt{\{(\delta x)^2 + (\delta y)^2\}}.</mrow>
+            </md>
+            It has been shewn, in Art. 56,<!-- XREF: ch3, Art. 56 --> that if <m>y</m> and <m>dy/dx</m> be finite and continuous, the ratio <m>\delta y/\delta x</m> is equal to the value of the derived function <m>dy/dx</m> for <em>some</em> point of the curve between <m>P</m> and <m>Q</m>.
+            Hence, with a properly chosen value of <m>dy/dx</m>, we have
+            <md>
+                <mrow>PQ = \sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\,\delta x.</mrow>
+            </md>
+            <!-- page 265 (PDF 285) -->
+            The limiting value of the perimeter of the inscribed polygon is therefore
+            <md>
+                <!-- Original: Art. 108 (1) -->
+                <mrow xml:id="ch7-eq-108-1" number="yes">\int\sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\, dx,</mrow>
+            </md>
+            taken between proper limits of <m>x</m>.
+            The fact that this limiting value is unique has been established in Art. 87.<!-- XREF: ch6, Art. 87 -->
+        </p>
+
+        <p>
+            If <m>x</m> be regarded as a function of <m>y</m>, the corresponding formula is
+            <md>
+                <!-- Original: Art. 108 (2) -->
+                <mrow xml:id="ch7-eq-108-2" number="yes">\int\sqrt{\left\{1 + \left(\frac{dx}{dy}\right)^2\right\}}\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we denote by <m>s</m> the arc of the curve measured from some arbitrary point (<m>x_0</m>), and if as in Art. 53,<!-- XREF: ch3, Art. 53 --> we put <m>dy/dx = \tan\psi</m>, the formula <xref ref="ch7-eq-108-1"/> becomes
+            <md>
+                <!-- Original: Art. 108 (3) -->
+                <mrow xml:id="ch7-eq-108-3" number="yes">s = \int_{x_0}^x \sec\psi\, dx.</mrow>
+            </md>
+            There is of course a similar transformation of the formula <xref ref="ch7-eq-108-2"/>.
+        </p>
+
+        <!-- Original: Art. 108, Ex. 1 -->
+        <example xml:id="ch7-art-108-ex-1">
+            <p>
+                In the catenary
+                <md>
+                    <!-- Original: Art. 108 (4) -->
+                    <mrow xml:id="ch7-eq-108-4" number="yes">y = c\cosh\frac{x}{c},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\int\sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\, dx \amp = \int\sqrt{\left(1 + \sinh^2\frac{x}{c}\right)}\, dx</mrow>
+                    <mrow>\amp = \int\cosh\frac{x}{c}\, dx = c\sinh\frac{x}{c}.</mrow>
+                </md>
+                Since this vanishes with <m>x</m>, the arc (<m>s</m>) measured from the lowest point is given by
+                <md>
+                    <!-- Original: Art. 108 (5) -->
+                    <mrow xml:id="ch7-eq-108-5" number="yes">s = c\sinh\frac{x}{c}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 108, Ex. 2 -->
+        <example xml:id="ch7-art-108-ex-2">
+            <p>
+                In the parabola
+                <md>
+                    <!-- Original: Art. 108 (6) -->
+                    <mrow xml:id="ch7-eq-108-6" number="yes">y^2 = 4ax,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 108 (7) -->
+                    <mrow xml:id="ch7-eq-108-7" number="yes">\int\sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\, dx = \int\sqrt{\left(\frac{x + a}{x}\right)}\, dx.</mrow>
+                </md>
+                This may be integrated by the method of Art. 75,<!-- XREF: ch5, Art. 75 --> first rationalizing the numerator, or we may put
+                <md>
+                    <mrow>x = a\sinh^2 u,</mrow>
+                </md>
+                <!-- page 266 (PDF 286) -->
+                and obtain
+                <md>
+                    <mrow>2a\int\cosh^2 u\, du \amp = a\int(1 + \cosh 2u)\, du</mrow>
+                    <!-- Original: Art. 108 (8) -->
+                    <mrow xml:id="ch7-eq-108-8" number="yes">\amp = a(u + \tfrac{1}{2}\sinh 2u).</mrow>
+                </md>
+                Since <m>u</m> vanishes with <m>x</m>, this gives the length of the arc measured from the vertex.
+            </p>
+
+            <p>
+                For example, at the end of the latus-rectum we have
+                <md>
+                    <mrow>\sinh u = 1, \quad \cosh u = \sqrt{2}, \quad u = \log(1 + \sqrt{2}),</mrow>
+                </md>
+                whence we find that the length of the arc up to this point is
+                <md>
+                    <mrow>a\{\log(1 + \sqrt{2}) + \sqrt{2}\} = 2.296a.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 109 -->
+    <section xml:id="ch7-art-109">
+        <title>Generalized Formulæ</title>
+
+        <p>
+            It is a consequence of the definition above given that any infinitely small arc <m>PQ</m> of a curve is ultimately in a ratio of equality to the chord <m>PQ</m>.
+        </p>
+
+        <p>
+            This may be verified immediately by differentiating the formula <xref ref="ch7-eq-108-3" text="custom">(3) of the preceding Art.</xref> with respect to the upper limit (<m>x</m>) of the integral.
+            We thus find
+            <md>
+                <!-- Original: Art. 109 (1) -->
+                <mrow xml:id="ch7-eq-109-1" number="yes">\lim\frac{\delta s}{\delta x} = \sec\psi.</mrow>
+            </md>
+            Since, when <m>Q</m> is taken infinitely near to <m>P</m>, <m>\sec\psi</m> is the limiting value of the ratio of the chord <m>PQ</m> to <m>\delta x</m>, we have, ultimately,
+            <md>
+                <!-- Original: Art. 109 (2) -->
+                <mrow xml:id="ch7-eq-109-2" number="yes">\lim\frac{\delta s}{PQ} = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This leads to several important formulæ.
+            In the first place, if the coordinates <m>x</m>, <m>y</m> of any point <m>P</m> on the curve be regarded as functions of the arc <m>s</m>, we have, in Fig. 26, p. 66,<!-- XREF: ch2, Fig. 26, page 66 (PDF 86) -->
+            <md>
+                <mrow>\cos QPR = \frac{PR}{PQ} = \frac{\delta x}{\delta s} \cdot \frac{\delta s}{PQ}, \quad \sin QPR = \frac{QR}{PQ} = \frac{\delta y}{\delta s} \cdot \frac{\delta s}{PQ},</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 109 (3) -->
+                <mrow xml:id="ch7-eq-109-3" number="yes">\cos\psi = \frac{dx}{ds}, \quad \sin\psi = \frac{dy}{ds}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The former of these results might have been written down at once from <xref ref="ch7-eq-109-1"/>.
+            It follows that
+            <md>
+                <!-- Original: Art. 109 (4) -->
+                <mrow xml:id="ch7-eq-109-4" number="yes">\left(\frac{dx}{ds}\right)^2 + \left(\frac{dy}{ds}\right)^2 = 1.</mrow>
+            </md>
+        </p>
+
+        <!-- page 267 (PDF 287) -->
+        <p>
+            Again, if <m>x</m>, <m>y</m> be functions of any other variable <m>t</m>, we have
+            <md>
+                <mrow>PQ = \sqrt{\left\{\left(\frac{\delta x}{\delta t}\right)^2 + \left(\frac{\delta y}{\delta t}\right)^2\right\}}\,\delta t,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\lim\frac{PQ}{\delta t} = \sqrt{\left\{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right\}},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: Art. 109 (5) -->
+                <mrow xml:id="ch7-eq-109-5" number="yes">\frac{ds}{dt} = \sqrt{\left\{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right\}}.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: Art. 109 (6) -->
+                <mrow xml:id="ch7-eq-109-6" number="yes">s = \int\sqrt{\left\{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right\}}\, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type from here to the end of the article. -->
+        <p>
+            This may be regarded as a generalization of <xref ref="ch7-eq-108-1" text="custom">Art. 108 (1)</xref>.
+            The formula referred to was obtained on the supposition that there is only one value of <m>y</m> for each value of <m>x</m>, within the arc considered.
+            The result <xref ref="ch7-eq-109-6"/> is free from this restriction; all that is essential is that as <m>t</m> increases, the point <m>P</m> should describe the curve continuously.
+        </p>
+
+        <p>
+            In the same way, the formulæ <xref ref="ch7-eq-109-3"/> may be taken to apply to any rectifiable curve, provided we understand by <m>\psi</m> the angle which the tangent, drawn in the direction of <m>s</m> increasing, makes with the positive direction of the axis of <m>x</m>.
+        </p>
+
+        <p>
+            The formulæ <xref ref="ch7-eq-109-5"/> and <xref ref="ch7-eq-109-6"/> have an obvious interpretation in Dynamics.
+            If <m>x</m>, <m>y</m> be the rectangular coordinates of a moving point, regarded as functions of the time <m>t</m>, then <m>dx/dt</m> and <m>dy/dt</m> are the component velocities parallel to the coordinate axes, and if <m>v</m> be the actual velocity, we have
+            <md>
+                <!-- Original: Art. 109 (7) -->
+                <mrow xml:id="ch7-eq-109-7" number="yes">v = \sqrt{\left\{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right\}}.</mrow>
+            </md>
+            The formulæ <xref ref="ch7-eq-109-5"/>, <xref ref="ch7-eq-109-6"/> are thus equivalent to
+            <md>
+                <!-- Original: Art. 109 (8) -->
+                <mrow xml:id="ch7-eq-109-8" number="yes">\frac{ds}{dt} = v, \quad s = \int v\, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 109, Ex. -->
+        <example xml:id="ch7-art-109-ex">
+            <p>
+                In the ellipse
+                <md>
+                    <!-- Original: Art. 109 (9) -->
+                    <mrow xml:id="ch7-eq-109-9" number="yes">x = a\sin\phi, \quad y = b\cos\phi</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\left(\frac{ds}{d\phi}\right)^2 = \left(\frac{dx}{d\phi}\right)^2 + \left(\frac{dy}{d\phi}\right)^2 \amp = a^2\cos^2\phi + b^2\sin^2\phi</mrow>
+                    <mrow>\amp = a^2(1 - e^2\sin^2\phi),</mrow>
+                </md>
+                <!-- page 268 (PDF 288) -->
+                where <m>e</m> is the eccentricity.
+                Hence the arc <m>s</m>, measured from the extremity of the minor axis, is
+                <md>
+                    <!-- Original: Art. 109 (10) -->
+                    <mrow xml:id="ch7-eq-109-10" number="yes">s = a\int_0^\phi \sqrt{(1 - e^2\sin^2\phi)}\, d\phi.</mrow>
+                </md>
+            </p>
+
+            <p>
+                This cannot be expressed (in a finite form) in terms of the ordinary functions of Mathematics.
+                The integral is called an <sq>elliptic integral of the second kind,</sq> and is denoted by <m>E(e, \phi)</m>.
+                It may be regarded as a known function, having been tabulated by Legendre<!-- Original: footnote * --><fn xml:id="ch7-fn-8"><pubtitle>Traité des Fonctions Elliptiques</pubtitle>, t. ii. (1826).</fn>.
+                The whole perimeter of the ellipse is expressed by
+                <md>
+                    <!-- Original: Art. 109 (11) -->
+                    <mrow xml:id="ch7-eq-109-11" number="yes">4a\int_0^{\frac{1}{2}\pi} \sqrt{(1 - e^2\sin^2\phi)}\, d\phi.</mrow>
+                </md>
+                The integral in this expression is denoted by <m>E(e, \tfrac{1}{2}\pi)</m>, or more shortly by <m>E_1(e)</m>.
+                It is called a <sq>complete</sq> elliptic integral of the second kind<!-- Original: footnote † --><fn xml:id="ch7-fn-9">The elliptic integral of the <sq>first kind</sq> is <m>\displaystyle\int_0^\phi \frac{d\phi}{\sqrt{(1 - e^2\sin^2\phi)}}</m><!-- Set on its own line in the original; a footnote holds no display, so it is written inline in display style. --> and is denoted by <m>F(e, \phi)</m>. The corresponding <sq>complete</sq> integral (with <m>\tfrac{1}{2}\pi</m> as the upper limit) is denoted by <m>F_1(e)</m>.</fn>.
+                The quantity <m>e</m> is called the <sq>modulus</sq> of the integral.
+            </p>
+
+            <p>
+                The calculation of the integral <xref ref="ch7-eq-109-11"/> by means of a series will be treated in Chap. <xref ref="ch13" text="custom">XIII</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 110 -->
+    <section xml:id="ch7-art-110">
+        <title>Arcs referred to Polar Coordinates</title>
+
+        <p>
+            Let <m>OP</m>, <m>OP'</m> be two consecutive radii of the curve, and let <m>PN</m> be drawn perpendicular to <m>OP'</m>.
+            If we write
+            <md>
+                <mrow>OP = r, \quad OP' = r + \delta r, \quad \angle POP' = \delta\theta,</mrow>
+            </md>
+            then, as in Art. 55,<!-- XREF: ch3, Art. 55 --> <m>PN</m> will differ from <m>r\,\delta\theta</m>, and <m>NP'</m> from <m>\delta r</m>, by quantities which are infinitely small in comparison with <m>PN</m>, <m>NP'</m> respectively.
+            Hence <m>PP'</m>, or <m>\sqrt{(PN^2 + NP'^2)}</m>, is ultimately in a ratio of equality to
+            <md>
+                <mrow>\sqrt{\{r^2(\delta\theta)^2 + (\delta r)^2\}}.</mrow>
+            </md>
+            It follows that, if <m>\theta</m> be the independent variable,
+            <md>
+                <!-- Original: Art. 110 (1) -->
+                <mrow xml:id="ch7-eq-110-1" number="yes">\frac{ds}{d\theta} = \lim\frac{PP'}{\delta\theta} = \sqrt{\left\{r^2 + \left(\frac{dr}{d\theta}\right)^2\right\}},</mrow>
+            </md>
+            <!-- page 269 (PDF 289) -->
+            and therefore
+            <md>
+                <!-- Original: Art. 110 (2) -->
+                <mrow xml:id="ch7-eq-110-2" number="yes">s = \int\sqrt{\left\{r^2 + \left(\frac{dr}{d\theta}\right)^2\right\}}\, d\theta,</mrow>
+            </md>
+            provided the integral be taken between the appropriate limits of <m>\theta</m>.
+        </p>
+
+        <!-- Original: Fig. 68 -->
+        <figure xml:id="ch7-fig-68">
+            <caption/>
+            <image source="ch7-figure-68" width="51%">
+                <description>
+                    <p>
+                        From a pole <m>O</m> at the lower left, two radii <m>OP</m> and <m>OP'</m> run to neighbouring points of an arc of a curve at the upper right.
+                        <m>PN</m> is drawn from <m>P</m> perpendicular to <m>OP'</m>, and the chord <m>PP'</m> and the tangent at <m>P</m> are drawn.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If <m>r</m> and <m>\theta</m> be given as functions of an independent variable <m>t</m>, we have
+            <md>
+                <!-- Original: Art. 110 (3) -->
+                <mrow xml:id="ch7-eq-110-3" number="yes">\frac{ds}{dt} = \lim\frac{PP'}{\delta t} = \sqrt{\left\{\left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2\right\}},</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 110 (4) -->
+                <mrow xml:id="ch7-eq-110-4" number="yes">s = \int\sqrt{\left\{\left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2\right\}}\, dt,</mrow>
+            </md>
+            which includes <xref ref="ch7-eq-110-2"/> as a particular case.
+        </p>
+
+        <!-- Original: Art. 110, Ex. -->
+        <example xml:id="ch7-art-110-ex">
+            <p>
+                In the circle
+                <md>
+                    <!-- Original: Art. 110 (5) -->
+                    <mrow xml:id="ch7-eq-110-5" number="yes">r = 2a\sin\theta,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>r^2 + \left(\frac{dr}{d\theta}\right)^2 = 4a^2,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: Art. 110 (6) -->
+                    <mrow xml:id="ch7-eq-110-6" number="yes">\frac{ds}{d\theta} = 2a, \quad s = 2a\theta + \text{const.},</mrow>
+                </md>
+                as is otherwise obvious.
+                See Fig. 39, p. 126.<!-- XREF: ch3, Fig. 39, page 126 (PDF 146) -->
+            </p>
+        </example>
+
+        <p>
+            Again, if <m>r</m>, <m>\theta</m> be regarded as functions of the arc <m>s</m>, and if <m>\phi</m> denote the angle which the positive direction of the
+            <!-- page 270 (PDF 290) -->
+            radius vector makes with the tangent-line, drawn in the direction of <m>s</m> increasing, we have
+            <md>
+                <mrow>\cos NP'P = \frac{NP'}{PP'}, \quad \sin NP'P = \frac{PN}{PP'},</mrow>
+            </md>
+            and therefore, in the limit,
+            <md>
+                <!-- Original: Art. 110 (7) -->
+                <mrow xml:id="ch7-eq-110-7" number="yes">\cos\phi = \frac{dr}{ds}, \quad \sin\phi = r\frac{d\theta}{ds}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type to the end of the article. -->
+        <p>
+            These results, again, have a dynamical illustration.
+            If <m>v</m> denote the velocity of a moving point, the component velocities along and transverse to the radius are
+            <md>
+                <!-- Original: Art. 110 (8) -->
+                <mrow xml:id="ch7-eq-110-8" number="yes">\left.\begin{aligned} v\cos\phi \amp = \frac{dr}{ds}\frac{ds}{dt} = \frac{dr}{dt}, \\ \text{and}\qquad v\sin\phi \amp = \frac{r\,d\theta}{ds}\frac{ds}{dt} = \frac{r\,d\theta}{dt} \end{aligned}\right\},</mrow>
+            </md>
+            respectively; and the formula <xref ref="ch7-eq-110-4"/> is equivalent to
+            <md>
+                <!-- Original: Art. 110 (9) -->
+                <mrow xml:id="ch7-eq-110-9" number="yes">s = \int v\, dt,</mrow>
+            </md>
+            as before.
+        </p>
+    </section>
+
+    <!-- Original: Art. 111 -->
+    <section xml:id="ch7-art-111">
+        <title>Areas of Surfaces of Revolution</title>
+
+        <p>
+            To frame a general definition of the area of a curved surface, and to prove that the area so defined has a determinate value, is a matter of some nicety.
+            We shall here only consider the case of a surface of revolution limited (if at all) by planes perpendicular to the axis.
+        </p>
+
+        <p>
+            We begin with the case of a circular cylinder.
+            The curved surface may be defined as the limiting value of the sum of the lateral faces of an inscribed prism.
+            These faces have all the same length, and their sum is equal to this common length multiplied by the perimeter of the cross-section of the prism.
+            In the limit this perimeter becomes the perimeter of the cylinder.
+            Hence the curved surface of a right cylinder of radius <m>a</m> and height <m>h</m> is <m>2\pi ah</m>.
+        </p>
+
+        <p>
+            Take next the surface of a right cone included between two planes perpendicular to the axis.
+            We can inscribe in this a frustum of a pyramid, whose bases are similar and
+            <!-- page 271 (PDF 291) -->
+            similarly situated regular polygons, inscribed in the two bounding circles.
+            The curved surface in question may be defined as the limit of the lateral area of this frustum.
+            This area is made up of a number of trapeziums having a common altitude, viz. the perpendicular distance between their parallel sides, and is therefore equal to this common altitude multiplied by the arithmetic mean of the perimeters of the two polygons.
+            In the limit, these perimeters become the circumferences of the bounding circles, and the common altitude becomes the length of a generating line of the cone included between these circles.
+            In other words, the curved surface generated by the revolution of a straight line <m>PQ</m> about any axis in the same plane with it is equal to <m>PQ</m> multiplied by the arithmetic mean of the circumferences of the circles described by <m>P</m> and <m>Q</m>.
+            This is the same as the product of <m>PQ</m> into the circumference of the circle described by its middle point.
+        </p>
+
+        <!-- Original: Fig. 69 -->
+        <figure xml:id="ch7-fig-69">
+            <caption/>
+            <image source="ch7-figure-69" width="48%">
+                <description>
+                    <p>
+                        A frustum of a cone generated by the revolution of the line <m>PQ</m> about a horizontal axis: <m>P</m> and <m>P'</m> on the smaller circle at the left, <m>Q</m> and <m>Q'</m> on the larger circle at the right.
+                        A dotted circle midway between the ends is the one described by the middle point of <m>PQ</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Next consider the surface generated by the revolution of any arc of a curve
+            <md>
+                <!-- Original: Art. 111 (1) -->
+                <mrow xml:id="ch7-eq-111-1" number="yes">y = \phi(x),</mrow>
+            </md>
+            about the axis of <m>x</m>.
+            Taking any number of points in this arc, and joining them by straight lines, we obtain an open polygon; the curved surface is then defined as the limiting value to which the sum of the areas described by the sides of the polygon tends, when the lengths of the sides are indefinitely diminished.
+            Hence if <m>PQ</m> be the chord of any element <m>\delta s</m> of the generating curve, and <m>y</m> the ordinate of the middle point of <m>PQ</m>, the curved surface is the limiting value of the sum <m>\Sigma(2\pi y \cdotPQ)</m>.
+            Ultimately, <m>PQ</m> is in a ratio of equality to <m>\delta s</m>, and <m>y</m> may be taken to be the ordinate of
+            <!-- page 272 (PDF 292) -->
+            the curve; the surface is then equal to the limiting value of <m>2\pi\Sigma(y \cdot\delta s)</m>, that is, to
+            <md>
+                <!-- Original: Art. 111 (2) -->
+                <mrow xml:id="ch7-eq-111-2" number="yes">2\pi\int y\, ds,</mrow>
+            </md>
+            taken over the proper range of <m>s</m>.
+        </p>
+
+        <!-- Original: Art. 111, Ex. 1 -->
+        <example xml:id="ch7-art-111-ex-1">
+            <p>
+                In the case of the sphere the coordinates of any point of the generating curve may be written
+                <md>
+                    <!-- Original: Art. 111 (3) -->
+                    <mrow xml:id="ch7-eq-111-3" number="yes">x = a\cos\theta, \quad y = a\sin\theta,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 111 (4) -->
+                    <mrow xml:id="ch7-eq-111-4" number="yes">ds/d\theta = a.</mrow>
+                </md>
+                Hence the surface of a zone bounded by planes perpendicular to <m>x</m> is
+                <md>
+                    <mrow>2\pi a^2\int_{\theta_1}^{\theta_2} \sin\theta\, d\theta \amp = 2\pi a^2(\cos\theta_1 - \cos\theta_2)</mrow>
+                    <!-- Original: Art. 111 (5) -->
+                    <mrow xml:id="ch7-eq-111-5" number="yes">\amp = 2\pi a(x_1 - x_2).</mrow>
+                </md>
+                where the suffixes refer to the bounding circles.
+                Hence the zone is equal in area to the corresponding zone of a circumscribing cylinder having its axis perpendicular to the planes of the bounding circles.
+                In particular, the whole surface of the sphere is <m>2\pi a \cdot2a</m>, or <m>4\pi a^2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 111, Ex. 2 -->
+        <example xml:id="ch7-art-111-ex-2">
+            <p>
+                To find the surface of the ring generated by the revolution of a circle of radius <m>b</m> about a line in its plane at a distance <m>a</m> from its centre, we may put
+                <md>
+                    <!-- Original: Art. 111 (6) -->
+                    <mrow xml:id="ch7-eq-111-6" number="yes">x = b\sin\theta, \quad y = a - b\cos\theta, \quad ds/d\theta = b,</mrow>
+                </md>
+                <!-- page 273 (PDF 293) -->
+                and obtain
+                <md>
+                    <!-- Original: Art. 111 (7) -->
+                    <mrow xml:id="ch7-eq-111-7" number="yes">2\pi\int y\, ds = 2\pi b\int(a - b\cos\theta)\, d\theta.</mrow>
+                </md>
+                The limits of <m>\theta</m> being <m>0</m> and <m>2\pi</m>, the result is <m>2\pi b \times 2\pi a</m>, which is equal to the curved surface of a right cylinder of radius <m>b</m> and length (<m>2\pi a</m>) equal to the circumference described by the centre of the generating circle.
+            </p>
+        </example>
+
+        <!-- Original: Fig. 70 (printed on p. 272, at the end of Ex. 2's first paragraph) -->
+        <figure xml:id="ch7-fig-70">
+            <caption/>
+            <image source="ch7-figure-70" width="53%">
+                <description>
+                    <p>
+                        A circle of radius <m>b</m> above the axis <m>X'OX</m>, its centre vertically above <m>O</m>.
+                        A radius makes the angle <m>\theta</m> with the downward vertical through the centre, and from its end on the circle the ordinate <m>y</m> is dropped to the axis.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Art. 111, Ex. 3 -->
+        <example xml:id="ch7-art-111-ex-3">
+            <p>
+                To find the surface generated by the revolution of the ellipse
+                <md>
+                    <!-- Original: Art. 111 (8) -->
+                    <mrow xml:id="ch7-eq-111-8" number="yes">x = a\sin\phi, \quad y = b\cos\phi</mrow>
+                </md>
+                about the <em>major</em> axis, we have
+                <md>
+                    <mrow>2\pi\int y\, ds \amp = 2\pi\int y\frac{ds}{d\phi}\, d\phi</mrow>
+                    <!-- Original: Art. 111 (9) -->
+                    <mrow xml:id="ch7-eq-111-9" number="yes">\amp = 2\pi ab\int\sqrt{(1 - e^2\sin^2\phi)}\, d(\sin\phi),</mrow>
+                </md>
+                by <xref ref="ch7-art-109" text="custom">Art. 109</xref>.
+                If we put
+                <md>
+                    <!-- Original: Art. 111 (10) -->
+                    <mrow xml:id="ch7-eq-111-10" number="yes">e\sin\phi = \sin\theta,</mrow>
+                </md>
+                this
+                <md>
+                    <!-- Original: Art. 111 (11) -->
+                    <mrow xml:id="ch7-eq-111-11" number="yes">= \frac{2\pi ab}{e}\int\cos^2\theta\, d\theta = \frac{\pi ab}{e}[\theta + \sin\theta\cos\theta].</mrow>
+                </md>
+                To find the whole surface we take this between the limits <m>\phi = \mp\tfrac{1}{2}\pi</m>, or <m>\theta = \mp\sin^{-1} e</m>.
+                The result is
+                <md>
+                    <!-- The denominator "e" is broken in the print. -->
+                    <mrow>\frac{2\pi ab}{e}\{\sin^{-1} e + e\sqrt{(1 - e^2)}\},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: Art. 111 (12) -->
+                    <mrow xml:id="ch7-eq-111-12" number="yes">2\pi b^2 + 2\pi ab\frac{\sin^{-1} e}{e}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                By a similar process we find, for the surface generated by the revolution of the ellipse about its <em>minor</em> axis, the value
+                <md>
+                    <mrow>\frac{2\pi ab}{e'}\{\sinh^{-1} e' + e'\sqrt{(1 + e'^2)}\},</mrow>
+                </md>
+                where <m>e' = \sqrt{(a^2 - b^2)}/b</m>, or
+                <md>
+                    <!-- Original: Art. 111 (13) -->
+                    <mrow xml:id="ch7-eq-111-13" number="yes">2\pi a^2 + 2\pi ab\frac{\sinh^{-1} e'}{e'}.</mrow>
+                </md>
+                This may also be put into the form
+                <md>
+                    <!-- Original: Art. 111 (14) -->
+                    <mrow xml:id="ch7-eq-111-14" number="yes">2\pi a^2 + \pi b^2 \cdot\frac{1}{e}\log\frac{1 + e}{1 - e}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 274 (PDF 294) -->
+    <!-- Original: Examples XXXIV; the footnote on the heading ("EXAMPLES*.") is hung on the first words of Ex. 1. -->
+    <exercises xml:id="ch7-examples-34">
+        <title>Examples. XXXIV</title>
+
+        <!-- Original: Examples XXXIV, 1 -->
+        <exercise xml:id="ch7-examples-34-1">
+            <statement>
+                <p>
+                    The length<!-- Original: footnote * (on the heading) --><fn xml:id="ch7-fn-10">See the footnote on <xref ref="ch7-fn-6" text="custom">p. 252</xref>.</fn> of a complete undulation of the curve of sines
+                    <md>
+                        <mrow>y = b\sin x/a</mrow>
+                    </md>
+                    is equal to the perimeter of an ellipse whose semi-axes are <m>\sqrt{(a^2 + b^2)}</m> and <m>a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 2 -->
+        <exercise xml:id="ch7-examples-34-2">
+            <statement>
+                <p>
+                    Prove the following formula for the length of the perpendicular (<m>p</m>) from the origin on any tangent to a curve.
+                    <md>
+                        <mrow>p = x\frac{dy}{ds} - y\frac{dx}{ds}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Also prove that the orthogonal projection of the radius vector on the tangent is
+                    <md>
+                        <mrow>x\frac{dx}{ds} + y\frac{dy}{ds} \quad\text{or}\quad r\frac{dr}{ds}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 3 -->
+        <exercise xml:id="ch7-examples-34-3">
+            <statement>
+                <p>
+                    The surface generated by the revolution about the directrix of an arc of the catenary
+                    <md>
+                        <mrow>y = c\cosh x/c,</mrow>
+                    </md>
+                    commencing at the vertex, is
+                    <md>
+                        <mrow>\pi(cx + ys),</mrow>
+                    </md>
+                    where <m>x</m>, <m>y</m>, <m>s</m> refer to the extremity of the arc.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 4 -->
+        <exercise xml:id="ch7-examples-34-4">
+            <statement>
+                <p>
+                    The curved surface cut off from a paraboloid of revolution by a plane perpendicular to the axis is
+                    <md>
+                        <mrow>\tfrac{1}{6}\frac{\pi b}{h^2}\{(4h^2 + b^2)^{\frac{3}{2}} - b^3\},</mrow>
+                    </md>
+                    where <m>h</m> is the length of the axis, and <m>b</m> the radius of the bounding circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 5 -->
+        <exercise xml:id="ch7-examples-34-5">
+            <statement>
+                <p>
+                    The curved surface generated by the revolution about the axis of <m>x</m> of the portion of the parabola <m>y^2 = 4ax</m> included between the origin and the ordinate <m>x = 3a</m> is <m>\tfrac{56}{3}\pi a^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 6 -->
+        <exercise xml:id="ch7-examples-34-6">
+            <statement>
+                <p>
+                    The segment of a parabola included between the vertex and the latus-rectum revolves about the axis; prove that the curved surface of the figure generated is <m>1.219</m> times the area of its base.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 275 (PDF 295) -->
+        <!-- Original: Examples XXXIV, 7 -->
+        <exercise xml:id="ch7-examples-34-7">
+            <statement>
+                <p>
+                    A circular arc revolves about its chord; prove that the surface generated is
+                    <md>
+                        <mrow>4\pi a^2(\sin\alpha - \alpha\cos\alpha),</mrow>
+                    </md>
+                    where <m>a</m> is the radius, and <m>2\alpha</m> the angular measure of the arc.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 8 -->
+        <exercise xml:id="ch7-examples-34-8">
+            <statement>
+                <p>
+                    A quadrant of a circle of radius <m>a</m> revolves about the tangent at one extremity; prove that the area of the curved surface generated is <m>\pi(\pi - 2)a^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXIV, 9 -->
+        <exercise xml:id="ch7-examples-34-9">
+            <statement>
+                <p>
+                    A variable sphere of radius <m>r</m> is described with its centre on the surface of a fixed sphere of radius <m>a</m>; prove that the area of its surface intercepted by the fixed sphere is a maximum when <m>r = \tfrac{4}{3}a</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 112 -->
+    <section xml:id="ch7-art-112">
+        <title>Approximate Integration</title>
+
+        <p>
+            Various methods have been devised for finding an approximate value of a definite integral, when the indefinite integral of the function involved cannot be obtained.
+            For brevity of statement, we will consider the problem in its geometrical form; viz. it is required to find an approximate value of the area included between a given curve, the axis of <m>x</m>, and two given ordinates.
+        </p>
+
+        <p>
+            The methods referred to all consist in substituting, for the actual curve, another which shall follow the same course more or less closely, whilst it is represented by a function of an easily integrable character.
+        </p>
+
+        <p>
+            The simplest, and roughest, mode is to draw <m>n</m> equidistant ordinates of the curve, and to join their extremities by straight lines.
+            The required area is thus replaced by the sum of a series of trapeziums.
+            If <m>h</m> be the distance between consecutive ordinates, and <m>y_1, y_2, \ldots, y_n</m> the lengths of the ordinates, the sum of the trapeziums is
+            <md>
+                <mrow>\amp \tfrac{1}{2}(y_1 + y_2)h + \tfrac{1}{2}(y_2 + y_3)h + \ldots + \tfrac{1}{2}(y_{n-2} + y_{n-1})h + \tfrac{1}{2}(y_{n-1} + y_n)h</mrow>
+                <!-- Original: Art. 112 (1) -->
+                <mrow xml:id="ch7-eq-112-1" number="yes">\amp \qquad = (\tfrac{1}{2}y_1 + y_2 + y_3 + \ldots + y_{n-2} + y_{n-1} + \tfrac{1}{2}y_n)h;</mrow>
+            </md>
+            that is, we add to the arithmetic mean of the first and last ordinates the sum of the intervening ordinates, and multiply the result by the common interval <m>h</m>.
+        </p>
+
+        <!-- page 276 (PDF 296) -->
+        <p>
+            The value thus obtained will obviously be in excess if the curve is convex to the axis of <m>x</m>, and in defect in the opposite case.
+        </p>
+
+        <!-- Original: Fig. 71 -->
+        <figure xml:id="ch7-fig-71">
+            <caption/>
+            <image source="ch7-figure-71" width="78%">
+                <description>
+                    <p>
+                        Axes <m>OX</m> and <m>OY</m>.
+                        A curve, rising and then falling slightly, stands above the axis of <m>x</m>; eleven equidistant ordinates divide the area under it into strips, and the tops of consecutive ordinates are joined by straight chords.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Another method, originally given by Newton and Cotes<!-- Original: footnote * --><fn xml:id="ch7-fn-11">See the latter's tract <pubtitle>De Methodo Differentiali</pubtitle>, printed as a supplement to the <pubtitle>Harmonia Mensurarum</pubtitle>, Cambridge, 1722.</fn>, is to assume for <m>y</m> a rational integral expression of degree <m>n - 1</m>, thus
+            <md>
+                <!-- Original: Art. 112 (2) -->
+                <mrow xml:id="ch7-eq-112-2" number="yes">y = A_0 + A_1x + A_2x^2 + \ldots + A_{n-1}x^{n-1},</mrow>
+            </md>
+            and to determine the coefficients <m>A_1, A_2, \ldots A_{n-1}</m> so that, for the <m>n</m> equidistant values of <m>x</m>, <m>y</m> shall have the prescribed values <m>y_1, y_2, \ldots, y_n</m>.
+            The area is then given by
+            <md>
+                <!-- Original: Art. 112 (3); the comma before "=" is printed. -->
+                <mrow xml:id="ch7-eq-112-3" number="yes">\int y\, dx, = A_0x + \tfrac{1}{2}A_1x^2 + \tfrac{1}{3}A_2x^3 + \ldots + \frac{1}{n}A_{n-1}x^n,</mrow>
+            </md>
+            taken between proper limits of <m>x</m>.
+        </p>
+
+        <p>
+            Thus, in the case of <em>three</em> equidistant ordinates, taking the origin at the foot of the middle ordinate, we assume
+            <md>
+                <!-- Original: Art. 112 (4) -->
+                <mrow xml:id="ch7-eq-112-4" number="yes">y = A_0 + A_1\frac{x}{h} + A_2\left(\frac{x}{h}\right)^2,</mrow>
+            </md>
+            <!-- page 277 (PDF 297) -->
+            with the conditions that
+            <md>
+                <!-- Original: Art. 112 (5) -->
+                <mrow xml:id="ch7-eq-112-5" number="yes">\left.\begin{array}{rccc} y = \amp y_1, \amp y_2, \amp y_3, \\ \text{for}\qquad x = \amp -h, \amp 0, \amp h, \end{array}\right\}</mrow>
+            </md>
+            respectively.
+            These give
+            <md>
+                <!-- Original: Art. 112 (6) -->
+                <mrow xml:id="ch7-eq-112-6" number="yes">A_0 - A_1 + A_2 = y_1, \quad A_0 = y_2, \quad A_0 + A_1 + A_2 = y_3,</mrow>
+            </md>
+            so that
+            <md>
+                <!-- Original: Art. 112 (7) -->
+                <mrow xml:id="ch7-eq-112-7" number="yes">A_0 = y_2, \quad A_1 = \tfrac{1}{2}(y_3 - y_1), \quad A_2 = \tfrac{1}{2}(y_1 + y_3 - 2y_2).</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\int_{-h}^h y\, dx \amp = 2(A_0 + \tfrac{1}{3}A_2)h</mrow>
+                <!-- Original: Art. 112 (8) -->
+                <mrow xml:id="ch7-eq-112-8" number="yes">\amp = \tfrac{1}{3}(y_1 + 4y_2 + y_3)h.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type. -->
+        <p>
+            The method here employed is equivalent to replacing the actual curve by an arc of a parabola having its axis vertical; and the result represents the difference between the trapezium
+            <md>
+                <mrow>\tfrac{1}{2}(y_1 + y_3) \cdot2h</mrow>
+            </md>
+            and the parabolic segment
+            <md>
+                <mrow>\tfrac{2}{3} \cdot\{\tfrac{1}{2}(y_1 + y_3) - y_2\} \cdot2h;</mrow>
+            </md>
+            see <xref ref="ch7-art-98-ex-4" text="custom">Art. 98, Ex. 4</xref>.
+        </p>
+
+        <p>
+            In the case of <em>four</em> equidistant ordinates a similar process leads to the formula
+            <md>
+                <!-- Original: Art. 112 (9) -->
+                <mrow xml:id="ch7-eq-112-9" number="yes">\tfrac{3}{8}(y_1 + 3y_2 + 3y_3 + y_4)h,</mrow>
+            </md>
+            whilst for <em>five</em> ordinates we get
+            <md>
+                <!-- Original: Art. 112 (10) -->
+                <mrow xml:id="ch7-eq-112-10" number="yes">\tfrac{2}{45}(7y_1 + 32y_2 + 12y_3 + 32y_4 + 7y_5)h.</mrow>
+            </md>
+        </p>
+
+        <p>
+            With an increasing number of ordinates the coefficients in this method become more and more unwieldy<!-- Original: footnote * --><fn xml:id="ch7-fn-12">The coefficients for the cases <m>n = 3, 4, 5, \ldots 11</m>, were calculated by Cotes; see also Bertrand, <pubtitle>Calcul Intégral</pubtitle>, Art. 363.</fn>.
+            A simple, but generally less accurate, rule was devised by Simpson<!-- Original: footnote † --><fn xml:id="ch7-fn-13"><pubtitle>Mathematical Dissertations</pubtitle> (1743).</fn>.
+            Taking an odd number of ordinates, the areas between alternate ordinates, beginning with the first, are calculated
+            <!-- page 278 (PDF 298) -->
+            from the <sq>parabolic</sq> formula <xref ref="ch7-eq-112-8"/>, and the results added.
+            We thus obtain
+            <md>
+                <mrow>\amp \tfrac{1}{3}\{y_1 + 4y_2 + y_3</mrow>
+                <mrow>\amp \qquad\qquad + y_3 + 4y_4 + y_5</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad + y_5 + 4y_6 + y_7</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad + \cdots\cdots\cdots\cdots</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad + y_{2n-1} + 4y_{2n} + y_{2n+1}\}h</mrow>
+                <!-- Original: Art. 112 (11) -->
+                <mrow xml:id="ch7-eq-112-11" number="yes">\amp = \tfrac{1}{3}\{(y_1 + y_{2n+1}) + 2(y_3 + y_5 + \ldots + y_{2n-1}) + 4(y_2 + y_4 + \ldots + y_{2n})\}h.</mrow>
+            </md>
+            That is, we take the sum of the first and last ordinates, twice the sum of the intervening odd ordinates, and four times the sum of the even ordinates, and multiply one-third the aggregate thus obtained by the common interval <m>h</m>.
+        </p>
+
+        <!-- Original: Art. 112, Ex. -->
+        <example xml:id="ch7-art-112-ex">
+            <p>
+                To calculate the value of <m>\pi</m> from the formula
+                <md>
+                    <!-- Original: Art. 112 (12) -->
+                    <mrow xml:id="ch7-eq-112-12" number="yes">\tfrac{1}{4}\pi = \int_0^1 \frac{dx}{1 + x^2}.</mrow>
+                </md>
+                Dividing the range into 10 equal intervals, so that <m>h = .1</m>, we find
+                <md>
+                    <mrow>\begin{array}{lll} y_1 = 1, \amp y_2 = .9900990, \amp y_3 = .9615385 \\ \amp y_4 = .9174312, \amp y_5 = .8620690, \\ \amp y_6 = .8000000, \amp y_7 = .7352941, \\ \amp y_8 = .6711409, \amp y_9 = .6097561. \\ y_{11} = .5, \amp y_{10} = .5524862, \amp \end{array}</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>y_1 + y_{11} \amp = 1.5,</mrow>
+                    <mrow>y_3 + y_5 + y_7 + y_9 \amp = 3.1686577,</mrow>
+                    <mrow>y_2 + y_4 + y_6 + y_8 + y_{10} \amp = 3.9311573.</mrow>
+                </md>
+                The formula <xref ref="ch7-eq-112-11"/> then gives
+                <md>
+                    <mrow>\tfrac{1}{4}\pi \amp = \tfrac{1}{30}(1.5 + 6.3373154 + 15.7246292)</mrow>
+                    <mrow>\amp = .78539815,</mrow>
+                </md>
+                whence, retaining only seven figures,
+                <md>
+                    <mrow>\pi = 3.141593.</mrow>
+                </md>
+                This is correct to the last figure.
+            </p>
+
+            <!-- page 279 (PDF 299) -->
+            <p>
+                The formula <xref ref="ch7-eq-112-1"/> would have given
+                <md>
+                    <mrow>\tfrac{1}{4}\pi = .78498150, \quad \pi = 3.139926,</mrow>
+                </md>
+                which is too small by about one part in 2000.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 113 -->
+    <section xml:id="ch7-art-113">
+        <title>Mean Values</title>
+
+        <p>
+            Let <m>y_1, y_2, \ldots\ldots y_n</m> be the values of a function <m>\phi(x)</m> corresponding to <m>n</m> equidistant values of <m>x</m> distributed over the range <m>b - a</m>, say to the values of <m>x</m> which mark the middle points of the <m>n</m> equal intervals (<m>h</m>) into which this range may be subdivided.
+            The limiting value to which the arithmetic mean
+            <md>
+                <!-- Original: Art. 113 (1) -->
+                <mrow xml:id="ch7-eq-113-1" number="yes">\frac{1}{n}(y_1 + y_2 + \ldots + y_n)</mrow>
+            </md>
+            tends, as <m>n</m> is indefinitely increased is called the <sq>mean value</sq> of the function over the range <m>b - a</m>.
+        </p>
+
+        <p>
+            Since <m>h = (b - a)/n</m>, the expression <xref ref="ch7-eq-113-1"/> may be written
+            <md>
+                <mrow>\frac{y_1h + y_2h + \ldots + y_nh}{b - a},</mrow>
+            </md>
+            and the limiting value of this for <m>n = \infty</m>, <m>h = 0</m>, is
+            <md>
+                <!-- Original: Art. 113 (2) -->
+                <mrow xml:id="ch7-eq-113-2" number="yes">\frac{\displaystyle\int_a^b \phi(x)\, dx}{b - a}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the geometrical representation the mean value is the altitude of the rectangle on base <m>b - a</m> whose area is equal to that included between the curve <m>y = \phi(x)</m>, the extreme ordinates, and the axis of <m>x</m>.
+            See Fig. 52, p. 218.<!-- XREF: ch6, Fig. 52, page 218 (PDF 238) -->
+        </p>
+
+        <!-- Small type from here to the end of the article. -->
+        <p>
+            The theorem of Art. 89, 3<degree/><!-- XREF: ch6, Art. 89, 3° --> may now be stated as follows: The mean value of a continuous function, over any range of the independent variable, is equal to the value of the function for some value of the independent variable within the range.
+        </p>
+
+        <p>
+            In applying the conception of a mean value it is essential to have a clear understanding as to what is the independent variable to which (in the first instance) the equal increments are given.
+            Thus, in the case of a particle descending with a constant acceleration <m>g</m>, the mean value of the velocity in any interval of <em>time</em> <m>t_1</m> from rest is
+            <md>
+                <mrow>\frac{1}{t_1}\int_0^{t_1} v\, dt = \frac{1}{t_1}\int_0^{t_1} gt\, dt = \tfrac{1}{2}gt_1;</mrow>
+            </md>
+            <!-- page 280 (PDF 300) -->
+            <em>i.e.</em> it is <em>one-half</em> the final velocity.
+            But if we seek the mean velocity for equal infinitesimal increments of the <em>space</em> (<m>s</m>), we have, since <m>v^2 = 2gs</m>,
+            <md>
+                <mrow>\frac{1}{s_1}\int_0^{s_1} v\, ds = \frac{(2g)^{\frac{1}{2}}}{s_1}\int_0^{s_1} s^{\frac{1}{2}} ds = \tfrac{2}{3}(2gs_1)^{\frac{1}{2}};</mrow>
+            </md>
+            <em>i.e.</em> it is <em>two-thirds</em> the final velocity.
+        </p>
+
+        <!-- Original: Art. 113, Ex. 1 -->
+        <example xml:id="ch7-art-113-ex-1">
+            <p>
+                The mean value of <m>\sin\theta</m> for equidistant intervals of <m>\theta</m> ranging from <m>0</m> to <m>\pi</m> is
+                <md>
+                    <mrow>\frac{1}{\pi}\int_0^\pi \sin\theta\, d\theta = \frac{2}{\pi} = .6366.</mrow>
+                </md>
+                Hence the mean value of the ordinates of a semicircle of radius <m>a</m>, drawn through equidistant points of the <em>arc</em>, is <m>.6366a</m>.
+            </p>
+
+            <p>
+                If the ordinates had been drawn through equidistant points on the <em>diameter</em>, the mean value would have been
+                <md>
+                    <mrow>\frac{1}{2a}\int_{-a}^a \sqrt{(a^2 - x^2)}\, dx = \tfrac{1}{2}a\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \cos^2\theta\, d\theta = \tfrac{1}{4}\pi a,</mrow>
+                </md>
+                or <m>.7854a</m>.
+                It is easily seen <em>à priori</em> why this latter mean should be the greater.
+            </p>
+        </example>
+
+        <!-- Original: Art. 113, Ex. 2 -->
+        <example xml:id="ch7-art-113-ex-2">
+            <p>
+                To find the mean latitude of all places north of the equator.
+            </p>
+
+            <p>
+                The surface of the hemisphere is here supposed divided into infinitely narrow zones of equal area.
+                If <m>z</m> denote distance from the plane of the equator, the area of the zone included between the planes <m>z</m> and <m>z + \delta z</m> is proportional to <m>\delta z</m>.
+                Hence, if <m>a</m> be the radius, the mean latitude is
+                <md>
+                    <mrow>\frac{1}{a}\int_0^a \sin^{-1}\frac{z}{a}\, dz \amp = \int_0^{\frac{1}{2}\pi} \theta\cos\theta\, d\theta</mrow>
+                    <mrow>\amp = \Big[\theta\sin\theta + \cos\theta\Big]_0^{\frac{1}{2}\pi}</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\pi - 1,</mrow>
+                </md>
+                or, in degrees,
+                <md>
+                    <!-- The comma before "=" is printed. -->
+                    <mrow>90^\circ - 57.296^\circ, = 32.704^\circ.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            The various formulæ of <xref ref="ch7-art-112" text="custom">Art. 112</xref> may be interpreted as giving approximate expressions for the mean value of a function, over a given range, in terms of a series of values of the function taken at equidistant intervals covering the
+            <!-- page 281 (PDF 301) -->
+            range.
+            For example, in terms of three and of four such values, the mean values, as given by Cotes' method, are
+            <md>
+                <mrow>\tfrac{1}{6}(y_1 + 4y_2 + y_3) \quad\text{and}\quad \tfrac{1}{8}(y_1 + 3y_2 + 3y_3 + y_4),</mrow>
+            </md>
+            respectively.
+        </p>
+    </section>
+
+    <!-- Original: Examples XXXV -->
+    <exercises xml:id="ch7-examples-35">
+        <title>Examples. XXXV</title>
+
+        <!-- Original: Examples XXXV, 1 -->
+        <exercise xml:id="ch7-examples-35-1">
+            <statement>
+                <p>
+                    Apply Simpson's rule to calculate <m>\log_e 2</m> from the formula
+                    <md>
+                        <mrow>\log_e 2 = \int_0^1 \frac{dx}{1 + x}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    [The correct value is <m>\log_e 2 = .693147\ldots</m>]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 2 -->
+        <exercise xml:id="ch7-examples-35-2">
+            <statement>
+                <p>
+                    Calculate the value of <m>\pi</m> from the formula
+                    <md>
+                        <mrow>\tfrac{1}{6}\pi = \int_0^{\frac{1}{2}} \frac{dx}{\sqrt{(1 - x^2)}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 3 -->
+        <exercise xml:id="ch7-examples-35-3">
+            <statement>
+                <p>
+                    The mean of the squares on the diameters of an ellipse, drawn at equal angular intervals, is equal to the rectangle contained by the major and minor axes.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 4 -->
+        <exercise xml:id="ch7-examples-35-4">
+            <statement>
+                <p>
+                    A point is taken at random on a straight line of length <m>a</m>; prove that the mean area of the rectangle contained by the two segments is <m>\tfrac{1}{6}a^2</m>, and that the mean value of the sum of the squares on the two segments is <m>\tfrac{2}{3}a^2</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 5 -->
+        <exercise xml:id="ch7-examples-35-5">
+            <statement>
+                <p>
+                    If a point move with constant acceleration, the mean square of the velocities at equal infinitely small intervals of time is equal to
+                    <md>
+                        <mrow>\tfrac{1}{3}({v_0}^2 + v_0v_1 + {v_1}^2),</mrow>
+                    </md>
+                    where <m>v_0</m>, <m>v_1</m> are the initial and final velocities.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 6 -->
+        <exercise xml:id="ch7-examples-35-6">
+            <statement>
+                <p>
+                    Prove that in simple-harmonic motion the mean kinetic energy is one-half the maximum kinetic energy.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 7 -->
+        <exercise xml:id="ch7-examples-35-7">
+            <statement>
+                <p>
+                    The mean horizontal range of a particle projected with given velocity, but arbitrary elevation, is <m>.6366</m> of the maximum range.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 8 -->
+        <exercise xml:id="ch7-examples-35-8">
+            <statement>
+                <p>
+                    <!-- Pencil strokes in the left margin beside this exercise are a reader's, not the book's. -->
+                    A particle describes an ellipse with a velocity varying as the conjugate diameter.
+                    Prove that the mean kinetic energy is equal to the kinetic energy of the particle when at an extremity of an equiconjugate diameter.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 282 (PDF 302) -->
+        <!-- Original: Examples XXXV, 9 -->
+        <exercise xml:id="ch7-examples-35-9">
+            <statement>
+                <p>
+                    A particle describes an ellipse with a velocity varying inversely as the perpendicular from one focus on the tangent line.
+                    Prove that the mean kinetic energy is equal to the kinetic energy of the particle when at either extremity of the minor axis.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 10 -->
+        <exercise xml:id="ch7-examples-35-10">
+            <statement>
+                <p>
+                    The mean of the focal radii of an ellipse, drawn at equal angular intervals, is equal to the semi-minor axis.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 11 -->
+        <exercise xml:id="ch7-examples-35-11">
+            <statement>
+                <p>
+                    The mean distance of points on the curved surface of a hemisphere from the plane of the base is one-half the radius.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 12 -->
+        <exercise xml:id="ch7-examples-35-12">
+            <statement>
+                <p>
+                    If the orbits of comets were uniformly distributed through space, their mean inclination to the ecliptic would be equal to the radian (<m>57.296^\circ</m>).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 13 -->
+        <exercise xml:id="ch7-examples-35-13">
+            <statement>
+                <p>
+                    The mean distance of the points of a spherical surface of radius <m>a</m> from a point <m>P</m> at a distance <m>c</m> from the centre is
+                    <md>
+                        <mrow>c + \tfrac{1}{3}\frac{a^2}{c} \quad\text{or}\quad a + \tfrac{1}{3}\frac{c^2}{a},</mrow>
+                    </md>
+                    according as <m>P</m> is external or internal.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 14 -->
+        <exercise xml:id="ch7-examples-35-14">
+            <statement>
+                <p>
+                    The mean distance of points on the circumference of a circle of radius <m>a</m> from a fixed point on the circumference is <m>1.273a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 15 -->
+        <exercise xml:id="ch7-examples-35-15">
+            <statement>
+                <p>
+                    The mean distance of points within a circular area of radius <m>a</m> from a fixed point on the circumference is <m>1.132a</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXV, 16 -->
+        <exercise xml:id="ch7-examples-35-16">
+            <statement>
+                <p>
+                    The mean distance of points within a sphere from a given point on the surface is <m>\tfrac{6}{5}a</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. *114 (the asterisk is the mark of the footnote "This Art. may be postponed.") -->
+    <section xml:id="ch7-art-114">
+        <title>Multiple Integrals</title>
+
+        <p>
+            <!-- Original: footnote * on the heading "*114."; PreTeXt allows no footnote in a title, so it hangs on the first words of the article. -->
+            <fn xml:id="ch7-fn-14">This Art. may be postponed.</fn>This book deals mainly with functions of a single variable, and therefore, as regards the Integral Calculus, with problems which depend, or can be made to depend, upon a single integration.
+            Multiple integrals occur however so frequently, as a matter of notation, in the physical applications of the subject, that it may be useful to give here a few explanations concerning them.
+            We shall pass very lightly over theoretical points; what is wanting in this respect may be supplied by a proper adaptation of the method of Art. 87.<!-- XREF: ch6, Art. 87 -->
+        </p>
+
+        <!-- page 283 (PDF 303) -->
+        <p>
+            Let <m>z</m> be a continuous and single-valued function of the independent variables <m>x</m>, <m>y</m>; say
+            <md>
+                <!-- Original: Art. 114 (1) -->
+                <mrow xml:id="ch7-eq-114-1" number="yes">z = \phi(x, y).</mrow>
+            </md>
+            This may be interpreted, geometrically, as the equation of a surface (Art. 45<!-- XREF: ch2, Art. 45 -->).
+            Take any finite region <m>S</m> in the plane <m>xy</m>, and let a cylindrical surface be generated by a straight line which meets always the perimeter of <m>S</m>, and is parallel to the axis of <m>z</m>.
+            We consider the volume (<m>V</m>) included between this cylinder, the plane <m>xy</m>, and the surface <xref ref="ch7-eq-114-1"/>.
+            See <xref ref="ch7-fig-72" text="custom">Fig. 72</xref>.
+        </p>
+
+        <!-- Original: Fig. 72 -->
+        <figure xml:id="ch7-fig-72">
+            <caption/>
+            <image source="ch7-figure-72" width="99%">
+                <description>
+                    <p>
+                        Axes <m>OX</m>, <m>OY</m> and <m>OZ</m> in perspective.
+                        A vertical cylinder stands on an oval region of the plane <m>xy</m> and is cut off above by a curved surface.
+                        Lines parallel to the axes of <m>x</m> and <m>y</m> divide the base into strips, and dotted verticals carry the divisions up to the surface, marking out a column standing on one element of the base.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If the region <m>S</m> be divided into elements of area <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m>, and if <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>\ldots</m> be ordinates of the surface <xref ref="ch7-eq-114-1"/> at arbitrarily chosen points within these elements, then, the coordinate axes being supposed rectangular, the sum
+            <md>
+                <!-- Original: Art. 114 (2); the full stop after the label is printed, though the sentence runs on. -->
+                <mrow xml:id="ch7-eq-114-2" number="yes">z_1\delta A_1 + z_2\delta A_2 + z_3\delta A_3 + \ldots.</mrow>
+            </md>
+            will give us the total volume of a system of cylinders, of altitudes <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>\ldots</m>, standing on the bases <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m>.
+            <!-- page 284 (PDF 304) -->
+            And if the function <m>\phi(x, y)</m> be subject to certain generally satisfied conditions<!-- Original: footnote * --><fn xml:id="ch7-fn-15">The already stipulated condition of continuity is sufficient, but the proof is simplified if we introduce the additional condition that <m>\phi(x, y)</m> shall have only a finite number of maxima and minima within any finite area of the plane <m>xy</m>. Cf. Art. 87.<!-- XREF: ch6, Art. 87 --></fn>, the above sum will, when the dimensions of <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m> are taken infinitely small, tend to a unique limiting value, viz. the aforesaid volume <m>V</m>.
+        </p>
+
+        <p>
+            If the subdivision of the region <m>S</m> be made by lines drawn parallel to the axes of <m>x</m> and <m>y</m>, the elements <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m> are rectangular areas of the type <m>\delta x\,\delta y</m>, and the sum <xref ref="ch7-eq-114-2"/> may be denoted by
+            <md>
+                <!-- Original: Art. 114 (3) -->
+                <mrow xml:id="ch7-eq-114-3" number="yes">\Sigma\Sigma z\,\delta x\,\delta y,</mrow>
+            </md>
+            where the sign <m>\Sigma</m> is duplicated because the summation is in two dimensions.
+            The limiting value of this sum is denoted by
+            <md>
+                <!-- Original: Art. 114 (4) -->
+                <mrow xml:id="ch7-eq-114-4" number="yes">\iint z\, dx\, dy,</mrow>
+            </md>
+            and we have the formula
+            <md>
+                <!-- Original: Art. 114 (5) -->
+                <mrow xml:id="ch7-eq-114-5" number="yes">V = \iint \phi(x, y)\, dx\, dy.</mrow>
+            </md>
+            The expression on the right hand is called a <sq>double integral</sq>; it is of course not determinate unless the range of the variables <m>x</m>, <m>y</m>, as limited by the boundary of <m>S</m>, be specified.
+        </p>
+
+        <p>
+            The volume <m>V</m> may, however, be obtained in another way.
+            If <m>f(x)</m> denote the area of a section by a plane parallel to <m>yz</m>, whose abscissa is <m>x</m>, we have, by <xref ref="ch7-art-104" text="custom">Art. 104</xref>,
+            <md>
+                <!-- Original: Art. 114 (6) -->
+                <mrow xml:id="ch7-eq-114-6" number="yes">V = \int_a^b f(x)\, dx,</mrow>
+            </md>
+            where <m>a</m>, <m>b</m> are the extreme values of <m>x</m> belonging to the area <m>S</m>.
+            But, by <xref ref="ch7-art-98" text="custom">Art. 98</xref>,
+            <md>
+                <!-- Original: Art. 114 (7) -->
+                <mrow xml:id="ch7-eq-114-7" number="yes">f(x) = \int_\alpha^\beta z\, dy,</mrow>
+            </md>
+            where <m>\alpha</m>, <m>\beta</m> are the extreme values of <m>y</m> in the section <m>f(x)</m>, and are therefore in general functions of <m>x</m>.
+            Hence we have
+            <md>
+                <!-- Original: Art. 114 (8) -->
+                <mrow xml:id="ch7-eq-114-8" number="yes">V = \int_a^b \left\{\int_\alpha^\beta \phi(x, y)\, dy\right\} dx,</mrow>
+            </md>
+            <!-- page 285 (PDF 305) -->
+            or, as it is more usually written,
+            <md>
+                <!-- Original: Art. 114 (9) -->
+                <mrow xml:id="ch7-eq-114-9" number="yes">V = \int_a^b\int_\alpha^\beta \phi(x, y)\, dx\, dy.</mrow>
+            </md>
+            <!-- The label is printed "(9)*." Original: footnote *, its mark printed after the label "(9)" of the display above; a display holds no footnote, so the note follows it. -->
+            <fn xml:id="ch7-fn-16">Viz. the first <m>\int</m> refers to the <m>dx</m>, and the second to the <m>dy</m>. There is not absolute uniformity of usage, however, on this point.</fn>
+        </p>
+
+        <p>
+            If the limits of <em>both</em> integrations be constants, <em>i.e.</em> if the region <m>S</m> take the form of a rectangle having its sides parallel to <m>x</m> and <m>y</m>, the volume <m>V</m> is expressed also by
+            <md>
+                <!-- Original: Art. 114 (10) -->
+                <mrow xml:id="ch7-eq-114-10" number="yes">\int_\alpha^\beta \left\{\int_a^b \phi(x, y)\, dx\right\} dy,</mrow>
+            </md>
+            and we may assert that
+            <md>
+                <!-- Original: Art. 114 (11) -->
+                <mrow xml:id="ch7-eq-114-11" number="yes">\int_a^b\int_\alpha^\beta \phi(x, y)\, dx\, dy = \int_\alpha^\beta\int_a^b \phi(x, y)\, dy\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is illustrated by Fig. 30, p. 96.<!-- XREF: ch2, Fig. 30, page 96 (PDF 116) -->
+            In other cases the limits of the respective integrations require to be adjusted when we invert the order.
+        </p>
+
+        <!-- Small type from here to the end of the chapter. -->
+        <p>
+            The above explanations have been clothed in a geometrical form, but this is not of the essence of the matter.
+            The same principles are involved, for example, in the calculation of the mass of a plane lamina, having given the density at any point (<m>x</m>, <m>y</m>) of it, and in many other physical problems.
+            See Chapter <xref ref="ch8" text="custom">VIII</xref>.
+        </p>
+
+        <p>
+            Another mode of decomposition of the area <m>S</m> is often useful.
+            Taking polar coordinates <m>r</m>, <m>\theta</m> in the plane <m>xy</m>, we may divide the area into quasi-rectangular elements by means of concentric circles and radii.
+            The area of any one of these elements may be denoted by <m>r\,\delta\theta \cdot\delta r</m>, if <m>r</m> be the arithmetic mean of the radii of the two curved sides.
+            The formula <xref ref="ch7-eq-114-8"/> is then replaced by
+            <md>
+                <!-- Original: Art. 114 (12) -->
+                <mrow xml:id="ch7-eq-114-12" number="yes">V = \iint zr\, d\theta\, dr,</mrow>
+            </md>
+            where <m>z</m> is supposed given as a function of <m>r</m> and <m>\theta</m>.
+        </p>
+
+        <p>
+            After what precedes, the meaning of a <sq>triple-integral,</sq>
+            <md>
+                <!-- Original: Art. 114 (13) -->
+                <mrow xml:id="ch7-eq-114-13" number="yes">\iiint \phi(x, y, z)\, dx\, dy\, dz,</mrow>
+            </md>
+            will not require much development.
+            If a finite region <m>R</m> be divided into rectangular elements <m>\delta x\,\delta y\,\delta z</m> by planes parallel
+            <!-- page 286 (PDF 306) -->
+            to the coordinate axes, and if we multiply the volume of each of these elements by the value of the function <m>\phi(x, y, z)</m> at some arbitrarily chosen point of it, the expression <xref ref="ch7-eq-114-13"/> is used to denote the limiting value to which (under certain conditions) the sum of the products tends when the dimensions of the elements are infinitely small.
+            The same limiting value may be obtained by a succession of three simple integrations, thus
+            <md>
+                <!-- Original: Art. 114 (14); the limits of the innermost integral are upright a and b, distinct from the italic a, b of the outer one. -->
+                <mrow xml:id="ch7-eq-114-14" number="yes">\int_a^b \left\{\int_\alpha^\beta \left(\int_{\mathrm{a}}^{\mathrm{b}} \phi(x, y, z)\, dz\right) dy\right\} dx,</mrow>
+            </md>
+            where the integration is with respect to <m>z</m> between the limits <m>\mathrm{a}</m> and <m>\mathrm{b}</m>, which are in general functions of <m>x</m> and <m>y</m>, then with respect to <m>y</m> between the limits <m>\alpha</m> and <m>\beta</m>, which are in general functions of <m>x</m>, and finally with respect to <m>x</m> between the limits <m>a</m> and <m>b</m>.
+            If the limits of integration be all constants, they are unchanged when the order of integration is varied.
+        </p>
+
+        <p>
+            As an example, consider the determination of the mass of a solid, whose density is a function of <m>x</m>, <m>y</m>, <m>z</m>.
+        </p>
+
+        <!-- Original: Art. 114, Ex. 1 -->
+        <example xml:id="ch7-art-114-ex-1">
+            <p>
+                To find the volume of the wedge included between the plane <m>z = 0</m>, the cylinder
+                <md>
+                    <!-- Original: Art. 114 (15) -->
+                    <mrow xml:id="ch7-eq-114-15" number="yes">x^2 + y^2 = a^2,</mrow>
+                </md>
+                and the part of the plane <m>z = x\tan\alpha</m> for which <m>z</m> is positive.
+            </p>
+
+            <p>
+                We have
+                <md>
+                    <!-- Original: Art. 114 (16) -->
+                    <mrow xml:id="ch7-eq-114-16" number="yes">\iint z\, dx\, dy = \tan\alpha\int_0^a\int_{-\sqrt{(a^2 - x^2)}}^{\sqrt{(a^2 - x^2)}} x\, dx\, dy.</mrow>
+                </md>
+                The integration with respect to <m>y</m> gives
+                <md>
+                    <mrow>\Big[xy\Big]_{-\sqrt{(a^2 - x^2)}}^{\sqrt{(a^2 - x^2)}} = 2x\sqrt{(a^2 - x^2)}.</mrow>
+                </md>
+                We then have
+                <md>
+                    <mrow>\int_0^a 2x\sqrt{(a^2 - x^2)}\, dx = \left[-\tfrac{2}{3}(a^2 - x^2)^{\frac{3}{2}}\right]_0^a = \tfrac{2}{3}a^3.</mrow>
+                </md>
+                The required volume is therefore
+                <md>
+                    <!-- Original: Art. 114 (17) -->
+                    <mrow xml:id="ch7-eq-114-17" number="yes">\tfrac{2}{3}a^3\tan\alpha.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 114, Ex. 2 -->
+        <example xml:id="ch7-art-114-ex-2">
+            <p>
+                To find the volume included within the sphere
+                <md>
+                    <!-- Original: Art. 114 (18) -->
+                    <mrow xml:id="ch7-eq-114-18" number="yes">x^2 + y^2 + z^2 = a^2,</mrow>
+                </md>
+                by the cylinder
+                <md>
+                    <!-- Original: Art. 114 (19) -->
+                    <mrow xml:id="ch7-eq-114-19" number="yes">x^2 + y^2 = ax.</mrow>
+                </md>
+                <!-- page 287 (PDF 307) -->
+                (The cylinder has a radius half that of the sphere, and its axis bisects at right angles a radius of the sphere.)
+            </p>
+
+            <p>
+                If we introduce polar coordinates in the plane <m>xy</m>, the equation <xref ref="ch7-eq-114-19"/> takes the form
+                <md>
+                    <!-- Original: Art. 114 (20) -->
+                    <mrow xml:id="ch7-eq-114-20" number="yes">r = a\cos\theta,</mrow>
+                </md>
+                and <xref ref="ch7-eq-114-18"/> gives
+                <md>
+                    <!-- Original: Art. 114 (21) -->
+                    <mrow xml:id="ch7-eq-114-21" number="yes">z = \pm\sqrt{(a^2 - r^2)}.</mrow>
+                </md>
+                The required volume is therefore given by
+                <md>
+                    <!-- Original: Art. 114 (22) -->
+                    <mrow xml:id="ch7-eq-114-22" number="yes">2\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\int_{-a\cos\theta}^{a\cos\theta} zr\, d\theta\, dr = 8\int_0^{\frac{1}{2}\pi}\int_0^{a\cos\theta} \sqrt{(a^2 - r^2)}\, r\, d\theta\, dr.</mrow>
+                </md>
+                Now
+                <md>
+                    <mrow>\int_0^{a\cos\theta} \sqrt{(a^2 - r^2)}\, r\, dr = \left[-\tfrac{1}{3}(a^2 - r^2)^{\frac{3}{2}}\right]_0^{a\cos\theta} = \tfrac{1}{3}a^3(1 - \sin^3\theta),</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} (1 - \sin^3\theta)\, d\theta = \tfrac{1}{2}\pi - \tfrac{2}{3}.</mrow>
+                </md>
+                The final result is
+                <md>
+                    <!-- Original: Art. 114 (23) -->
+                    <mrow xml:id="ch7-eq-114-23" number="yes">\tfrac{4}{3}\pi a^3 - \tfrac{16}{9}a^3.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
 </chapter>
