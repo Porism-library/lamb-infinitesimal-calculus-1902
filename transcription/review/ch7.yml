@@ -1,0 +1,3 @@
+entry: ch7
+decisions: []
+summary: "The one reviewer (claude) checked all pages 261-307 and reported no findings; there was nothing to settle and source/entries/ch7.ptx is unchanged. No independent scan check was made, because shell commands (./scan) were not permitted in this session."
