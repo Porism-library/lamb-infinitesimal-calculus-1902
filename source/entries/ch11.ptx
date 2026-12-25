@@ -1,8 +1,2504 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XI. Differential equations of the first order -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Differential equations of the first order</title>
-    <p>
-        Not yet transcribed (printed pages 456-489).
-    </p>
+    <title>Differential Equations of the First Order</title>
+    <!-- page 456 (PDF 476) -->
+    <!-- Printed heading: CHAPTER XI. / DIFFERENTIAL EQUATIONS OF THE FIRST ORDER. -->
+
+    <!-- Original: Art. 170 -->
+    <section xml:id="ch11-art-170">
+        <title>Formation of Differential Equations</title>
+        <p>
+            Any relation between an independent variable <m>x</m>, a dependent variable <m>y</m>, and one or more of the derived functions
+            <md>
+                <mrow>\frac{dy}{dx}, \quad \frac{d^2y}{dx^2}, \quad \frac{d^3y}{dx^3}, \ \ldots</mrow>
+            </md>
+            is called a <sq>differential equation.</sq><!-- Original: footnote * ; the page prints the mark inside the quotation, before the stop ("equation*."); PreTeXt allows no fn inside sq. --><fn xml:id="ch11-fn-456">More particularly, it is called an <sq>ordinary</sq> as distinguished from a <sq>partial</sq> differential equation, <em>i.e.</em> one which involves partial derivatives of a function of two or more independent variables.</fn>
+        </p>
+        <p>
+            The <sq>order</sq> of the equation is fixed by that of the highest differential coefficient which occurs in it. Thus a differential equation of the <sq>first order</sq> is a relation between <m>x</m>, <m>y</m>, and <m>dy/dx</m>.
+        </p>
+        <p>
+            Before proceeding to methods of solution, it is instructive to consider one manner in which differential equations may arise.
+        </p>
+        <p>
+            If we are given a relation between the variables <m>x</m>, <m>y</m>, and an arbitrary constant <m>C</m>, then by differentiation we obtain an equation involving <m>x</m>, <m>y</m>, <m>dy/dx</m>, and <m>C</m>. By elimination of <m>C</m> between this and the original equation we obtain a differential equation of the first order.
+        </p>
+        <p>
+            <!-- page 457 (PDF 477) -->
+            More generally, given a relation between the variables <m>x</m>, <m>y</m>, and <m>n</m> arbitrary constants <m>C_1</m>, <m>C_2</m>, <m>\ldots</m> <m>C_n</m>, then if we differentiate <m>n</m> times in succession with respect to <m>x</m>, we have altogether <m>n + 1</m> equations between which the <m>n</m> arbitrary constants can be eliminated. The result is a differential equation of the <m>n</m>th order.
+        </p>
+        <p>
+            From this point of view the original equation is called the <sq>primitive.</sq>
+        </p>
+        <!-- Original: Art. 170, Ex. 1 -->
+        <example xml:id="ch11-ex-170-1">
+            <p>
+                If the primitive be
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch11-eq-170-1" number="yes">y = mx + C,</mrow>
+                </md>
+                where <m>C</m> is arbitrary, the differential equation is
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch11-eq-170-2" number="yes">\frac{dy}{dx} = m.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 170, Ex. 2 -->
+        <example xml:id="ch11-ex-170-2">
+            <p>
+                From the primitive
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch11-eq-170-3" number="yes">y^2 = 4ax + C</mrow>
+                </md>
+                we deduce
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch11-eq-170-4" number="yes">y\frac{dy}{dx} = 2a.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 170, Ex. 3 -->
+        <example xml:id="ch11-ex-170-3">
+            <p>
+                If the primitive be
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch11-eq-170-5" number="yes">x\cos\alpha + y\sin\alpha = a,</mrow>
+                </md>
+                where <m>\alpha</m> is arbitrary, we deduce
+                <md>
+                    <mrow>\cos\alpha + \frac{dy}{dx}\sin\alpha = 0.</mrow>
+                </md>
+                These give
+                <md>
+                    <mrow>\left(y - x\frac{dy}{dx}\right)\sin\alpha = a, \quad \left(y - x\frac{dy}{dx}\right)\cos\alpha = -a\frac{dy}{dx},</mrow>
+                </md>
+                whence, squaring and adding,
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-170-6" number="yes">\left(y - x\frac{dy}{dx}\right)^2 = a^2\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 170, Ex. 4 -->
+        <example xml:id="ch11-ex-170-4">
+            <p>
+                If the primitive be
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-170-7" number="yes">y = Ax + B,</mrow>
+                </md>
+                where both constants <m>A</m>, <m>B</m> are to be eliminated, we find
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-170-8" number="yes">\frac{d^2y}{dx^2} = 0.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 458 (PDF 478) -->
+        <!-- Original: Art. 170, Ex. 5 -->
+        <example xml:id="ch11-ex-170-5">
+            <p>
+                From the primitive
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch11-eq-170-9" number="yes">(x - \alpha)^2 + (y - \beta)^2 = a^2,</mrow>
+                </md>
+                where <m>\alpha</m>, <m>\beta</m> are to be eliminated, we obtain
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch11-eq-170-10" number="yes">a^2\left(\frac{d^2y}{dx^2}\right)^2 = \left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^3.</mrow>
+                </md>
+            </p>
+            <p>
+                The details of the work are given in Art. 206<!-- XREF: ch14, Art. 206 -->.
+            </p>
+        </example>
+        <p>
+            The above processes admit of a geometrical interpretation. The equations obtained by varying the arbitrary constants in the primitive represent a certain system or family of curves; the differential equation (in which these constants do not appear) expresses some property common to all these curves.
+        </p>
+        <p>
+            Thus in <xref ref="ch11-ex-170-2" text="custom">Ex. 2</xref>, above, the primitive represents a system of equal parabolas having their axes coincident with the axis of <m>x</m>, but their vertices at different points of it. The differential equation <xref ref="ch11-eq-170-4" text="custom">(4)</xref> expresses a property common to all these curves, viz. that the subnormal (Art. 53<!-- XREF: ch3, Art. 53 -->) has a given constant value <m>2a</m>.
+        </p>
+        <p>
+            Again in <xref ref="ch11-ex-170-5" text="custom">Ex. 5</xref>, if we vary <m>\alpha</m>, <m>\beta</m> in the primitive we get a doubly-infinite system of circles of given radius <m>a</m>, having their centres anywhere in the plane <m>xy</m>. The differential equation expresses that the radius of curvature has everywhere the constant value <m>a</m>. See Art. 152<!-- XREF: ch10, Art. 152 -->.
+        </p>
+        <p>
+            Other illustrations may be taken from Dynamics.
+        </p>
+        <!-- Original: Art. 170, Ex. 6 -->
+        <example xml:id="ch11-ex-170-6">
+            <p>
+                If, in the primitive
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch11-eq-170-11" number="yes">x = \tfrac{1}{2}gt^2 + At + B,</mrow>
+                </md>
+                we vary <m>A</m> and <m>B</m>, we get a certain group or class of rectilinear motions. The differential equation
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch11-eq-170-12" number="yes">\frac{d^2x}{dt^2} = g</mrow>
+                </md>
+                expresses a property common to the group, viz. that the acceleration has the constant value <m>g</m>.
+            </p>
+        </example>
+        <!-- Original: Art. 170, Ex. 7 -->
+        <example xml:id="ch11-ex-170-7">
+            <p>
+                Again, if the primitive be
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch11-eq-170-13" number="yes">x = A\cos nt + B\sin nt,</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch11-eq-170-14" number="yes">\frac{d^2x}{dt^2} = -n^2x.</mrow>
+                </md>
+                <!-- page 459 (PDF 479) -->
+                This asserts that in the whole group of motions represented by the primitive the acceleration is towards the origin of <m>x</m>, and varies (in a given ratio <m>n^2</m>) as the distance from this origin. See also Art. 65, Ex. 2<!-- XREF: ch4, Art. 65, Ex. 2 -->.
+            </p>
+        </example>
+        <p>
+            The preceding examples will suffice to illustrate the derivation of a differential equation from a primitive relation between <m>x</m> and <m>y</m> involving one or more arbitrary constants. In practice we are more usually confronted with the inverse problem, viz. to ascertain the most general form of relation between the variables which satisfies a given differential equation. Thus in Geometry, or in Dynamics, some general property may be propounded, whose expression takes the form of a differential equation, and it is required to determine the whole system of curves, or group of motions, which possess the property.
+        </p>
+        <p>
+            The process of passing from a given differential equation to the general relation between the variables which it implies is called <sq>solving,</sq> or <sq>integrating</sq> the equation; and the result is called the <sq>general solution,</sq> or the <sq>complete primitive,</sq> although the latter name is hardly appropriate from this point of view. A <sq>particular solution</sq> is any relation between the variables which happens to satisfy it.
+        </p>
+    </section>
+
+    <exercises xml:id="ch11-examples-xlvii">
+        <title>Examples. XLVII</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch11-xlvii-1">
+            <p>
+                If
+                <md>
+                    <mrow>y = Ax^2 + B,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>x\frac{d^2y}{dx^2} - \frac{dy}{dx} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch11-xlvii-2">
+            <p>
+                If
+                <md>
+                    <mrow>y = Ax^2 + Bx,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - \frac{2}{x}\frac{dy}{dx} + \frac{2y}{x^2} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch11-xlvii-3">
+            <p>
+                If
+                <md>
+                    <mrow>y = Ae^{kx} + Be^{-kx},</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - k^2y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 460 (PDF 480) -->
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch11-xlvii-4">
+            <p>
+                If
+                <md>
+                    <mrow>y = Ae^{\alpha x} + Be^{\beta x},</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - (\alpha + \beta)\frac{dy}{dx} + \alpha\beta y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch11-xlvii-5">
+            <p>
+                If
+                <md>
+                    <mrow>y = (A + Bx)e^{kx},</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2y}{dx^2} - 2k\frac{dy}{dx} + k^2y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch11-xlvii-6">
+            <p>
+                If
+                <md>
+                    <mrow>x = e^{-\frac{1}{2}kt}(A\cos nt + B\sin nt),</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2x}{dt^2} + k\frac{dx}{dt} + \left(n^2 + \tfrac{1}{4}k^2\right)x = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch11-xlvii-7">
+            <p>
+                If
+                <md>
+                    <mrow>V = \frac{A}{r} + B,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2V}{dr^2} + \frac{2}{r}\frac{dV}{dr} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch11-xlvii-8">
+            <p>
+                If
+                <md>
+                    <mrow>V = A\log r + B,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2V}{dr^2} + \frac{1}{r}\frac{dV}{dr} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch11-xlvii-9">
+            <p>
+                If
+                <md>
+                    <mrow>\phi = \frac{Ae^{kr} + Be^{-kr}}{r},</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2\phi}{dr^2} + \frac{2}{r}\frac{d\phi}{dr} - k^2\phi = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch11-xlvii-10">
+            <p>
+                If
+                <md>
+                    <mrow>\phi = \frac{A\cos kr + B\sin kr}{r},</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^2\phi}{dr^2} + \frac{2}{r}\frac{d\phi}{dr} + k^2\phi = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch11-xlvii-11">
+            <p>
+                If
+                <md>
+                    <mrow>y = (A + Bx)\cos kx + (C + Dx)\sin kx,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} + 2k^2\frac{d^2y}{dx^2} + k^4y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch11-xlvii-12">
+            <p>
+                If
+                <md>
+                    <mrow>y = A\cosh kx + B\sinh kx + C\cos kx + D\sin kx,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} = k^4y.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 461 (PDF 481) -->
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch11-xlvii-13">
+            <p>
+                If
+                <md>
+                    <mrow>y = \left(A\cosh\frac{kx}{\sqrt{2}} + B\sinh\frac{kx}{\sqrt{2}}\right)\cos\frac{kx}{\sqrt{2}}</mrow>
+                    <mrow>\qquad + \left(C\cosh\frac{kx}{\sqrt{2}} + D\sinh\frac{kx}{\sqrt{2}}\right)\sin\frac{kx}{\sqrt{2}},</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\frac{d^4y}{dx^4} + k^4y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch11-xlvii-14">
+            <p>
+                If
+                <md>
+                    <mrow>y = A\sin^{-1}x + B,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>(1 - x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch11-xlvii-15">
+            <p>
+                If
+                <md>
+                    <mrow>y = (\sin^{-1}x)^2 + A\sin^{-1}x + B,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>(1 - x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = 2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch11-xlvii-16">
+            <p>
+                If
+                <md>
+                    <mrow>y = A\cos(\log x) + B\sin(\log x),</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>x^2\frac{d^2y}{dx^2} + x\frac{dy}{dx} + y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch11-xlvii-17">
+            <p>
+                If
+                <md>
+                    <mrow>y = A\{x + \sqrt{(x^2 - 1)}\}^n + B\{x - \sqrt{(x^2 - 1)}\}^n,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>(x^2 - 1)\frac{d^2y}{dx^2} + x\frac{dy}{dx} - n^2y = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch11-xlvii-18">
+            <p>
+                Shew that the primitive
+                <md>
+                    <mrow>y = mx + \frac{a}{m},</mrow>
+                </md>
+                where <m>m</m> is arbitrary, leads to
+                <md>
+                    <mrow>x\left(\frac{dy}{dx}\right)^2 - y\frac{dy}{dx} + a = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch11-xlvii-19">
+            <p>
+                If
+                <md>
+                    <mrow>2cy + c^2 = x^2,</mrow>
+                </md>
+                where <m>c</m> is arbitrary, prove that
+                <md>
+                    <mrow>x\left(\frac{dy}{dx}\right)^2 - 2y\frac{dy}{dx} - x = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch11-xlvii-20">
+            <p>
+                The differential equation of all parabolas having their axes parallel to the axis of <m>y</m> is
+                <md>
+                    <mrow>\frac{d^3y}{dx^3} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 462 (PDF 482) -->
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch11-xlvii-21">
+            <p>
+                The differential equation of all parabolas having their axis of symmetry coincident with the axis of <m>x</m> is
+                <md>
+                    <mrow>y\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^2 = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch11-xlvii-22">
+            <p>
+                The differential equation of all conics having their principal axes coincident with the coordinate axes is
+                <md>
+                    <mrow>xy\frac{d^2y}{dx^2} + x\left(\frac{dy}{dx}\right)^2 - y\frac{dy}{dx} = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch11-xlvii-23">
+            <p>
+                Prove that the differential equation of all circles touching the axis of <m>x</m> at the origin is
+                <md>
+                    <mrow>\frac{dy}{dx} = \frac{2xy}{x^2 - y^2}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch11-xlvii-24">
+            <p>
+                Prove that the differential equation of all conics touching the axis of <m>y</m> at the origin, and having their centres on the axis of <m>x</m>, is
+                <md>
+                    <mrow>x^2y\frac{d^2y}{dx^2} + \left(x\frac{dy}{dx} - y\right)^2 = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 171 -->
+    <section xml:id="ch11-art-171">
+        <title>Equations of the First Order and First Degree</title>
+        <p>
+            The general type of a differential equation of the first order may be written
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-171-1" number="yes">\phi\left(x, y, \frac{dy}{dx}\right) = 0.</mrow>
+            </md>
+            The equation implies that <m>y</m> is to be a differentiable function of <m>x</m>, and that <m>dy/dx</m> is to be continuous.
+        </p>
+        <p>
+            The mode of derivation of a differential equation of the first order from a primitive involving an arbitrary constant, explained in Art. <xref ref="ch11-art-170" text="custom">170</xref>, may suggest that the general solution of <xref ref="ch11-eq-171-1" text="custom">(1)</xref> will in all cases consist of a relation between <m>x</m> and <m>y</m> involving an arbitrary constant. With some qualification, due to the occurrence of <sq>singular</sq> solutions (Art. <xref ref="ch11-art-180" text="custom">180</xref>), this is in fact the case. The rigorous proof, however, is difficult, and may be passed over here without inconvenience, since in almost all cases for which practical methods of integration have been discovered the process itself contains the demonstration that the solution is of the kind indicated.
+        </p>
+        <p>
+            <!-- page 463 (PDF 483) -->
+            In such problems as ordinarily arise, either the left-hand side of <xref ref="ch11-eq-171-1" text="custom">(1)</xref> is a rational integral algebraic function of <m>dy/dx</m>, or the equation can be transformed so that this shall be the case. The <sq>degree</sq> of the equation is then fixed by that of the highest power of <m>dy/dx</m> which occurs in it.
+        </p>
+        <p>
+            The general equation of the first degree may be written
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-171-2" number="yes">M + N\frac{dy}{dx} = 0,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-171-3" number="yes">Mdx + Ndy = 0,</mrow>
+            </md>
+            where <m>M</m>, <m>N</m> are given functions of <m>x</m> and <m>y</m>. The form <xref ref="ch11-eq-171-2" text="custom">(2)</xref> is also equivalent to
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-171-4" number="yes">\frac{dy}{dx} = -\frac{M}{N} = \phi(x, y).</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\phi(x, y)</m> be real and single-valued for all values of <m>x</m> and <m>y</m>, then corresponding to any point in the plane <m>xy</m> we have a definite direction, assigned by the equation <xref ref="ch11-eq-171-4" text="custom">(4)</xref>. If we imagine a point, starting from any position in the plane, to move always in the direction thus indicated, it will trace out a curve, which constitutes a particular solution, or primitive, of the proposed equation. And the whole assemblage of such curves will constitute the complete solution. It appears that, in the present case, no two curves of the primitive system will intersect.
+        </p>
+        <p>
+            We proceed to give an account of the methods which have been devised for the solution of the equation <xref ref="ch11-eq-171-4" text="custom">(4)</xref> in various cases.
+        </p>
+    </section>
+
+    <!-- Original: Art. 172 -->
+    <section xml:id="ch11-art-172">
+        <title>Methods of Solution. One Variable absent</title>
+        <p xml:id="ch11-art-172-1">
+            1<degree/>. The form
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-172-1" number="yes">\frac{dy}{dx} = f(x),</mrow>
+            </md>
+            where <m>y</m> does not appear explicitly, requires merely an ordinary integration. Thus
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-172-2" number="yes">y = \int f(x)\,dx + C,</mrow>
+            </md>
+            where <m>C</m> is an arbitrary constant.
+        </p>
+        <!-- page 464 (PDF 484) -->
+        <p xml:id="ch11-art-172-2">
+            2<degree/>. The equation
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-172-3" number="yes">\frac{dy}{dx} = f(y),</mrow>
+            </md>
+            in which <m>x</m> does not appear explicitly, may be written
+            <md>
+                <mrow>\frac{dy}{f(y)} = dx,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-172-4" number="yes">\int\frac{dy}{f(y)} = x + C.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 172, Ex. -->
+        <example xml:id="ch11-ex-172">
+            <p>
+                To find the curves whose subtangent has a given constant value <m>a</m>. We have (Art. 53<!-- XREF: ch3, Art. 53 -->)
+                <md>
+                    <mrow>y \div \frac{dy}{dx} = a,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch11-eq-172-5" number="yes">\frac{dy}{y} = \frac{dx}{a}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\log y = \frac{x}{a} + C,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-172-6" number="yes">y = be^{x/a},</mrow>
+                </md>
+                where <m>b</m>, <m>= e^C</m>, is arbitrary.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 173 -->
+    <section xml:id="ch11-art-173">
+        <title>Variables Separable</title>
+        <p>
+            A more general form is
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-173-1" number="yes">F(x) + f(y)\frac{dy}{dx} = 0,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-173-2" number="yes">F(x)\,dx + f(y)\,dy = 0.</mrow>
+            </md>
+            If an equation can be brought to this form the variables are said to be <sq>separable.</sq> The solution obviously is
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-173-3" number="yes">\int F(x)\,dx + \int f(y)\,dy = C.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 173, Ex. 1 -->
+        <example xml:id="ch11-ex-173-1">
+            <p>
+                To find the curves such that the normals all pass through one point.
+            </p>
+            <p>
+                If we adopt rectangular axes through this point as origin, the condition gives
+                <md>
+                    <mrow>\frac{dy}{dx} = -\frac{x}{y},</mrow>
+                </md>
+                <!-- page 465 (PDF 485) -->
+                or
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch11-eq-173-4" number="yes">xdx + ydy = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch11-eq-173-5" number="yes">x^2 + y^2 = C.</mrow>
+                </md>
+                The required curves are therefore circles described with the origin as centre. Cf. Art. 56, Ex. 2<!-- XREF: ch3, Art. 56, Ex. 2 -->.
+            </p>
+        </example>
+        <!-- Original: Art. 173, Ex. 2 -->
+        <example xml:id="ch11-ex-173-2">
+            <p>
+                To find a curve such that the tangents drawn to it from any point are equal.
+            </p>
+            <p>
+                If we take a fixed tangent as initial line, and its point of contact as origin, then if the two tangents drawn from any point on the initial line be equal, we must have, in the notation of Art. 55<!-- XREF: ch3, Art. 55 -->,
+                <md>
+                    <mrow>\phi = \theta,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-173-6" number="yes">r\frac{d\theta}{dr} = \tan\theta.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-173-7" number="yes">\frac{dr}{r} = \cot\theta\,d\theta,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\log r = \log\sin\theta + C,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-173-8" number="yes">r = a\sin\theta,</mrow>
+                </md>
+                where <m>a</m> is arbitrary. The circle is therefore the only curve possessing the stated property.
+            </p>
+        </example>
+        <!-- Original: Art. 173, Ex. 3 -->
+        <example xml:id="ch11-ex-173-3">
+            <p>
+                The equation of rectilinear motion of a particle under an attractive force varying inversely as the square of the distance from a fixed point is
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch11-eq-173-9" number="yes">v\frac{dv}{dx} = -\frac{\mu}{x^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Integrating with respect to <m>x</m>,
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch11-eq-173-10" number="yes">\tfrac{1}{2}v^2 = \frac{\mu}{x} + C.</mrow>
+                </md>
+                If <m>v</m> vanish for <m>x = \infty</m>, we have <m>C = 0</m>. In this case the velocity with which the particle arrives at a distance <m>a</m> from the centre of force is <m>\sqrt{(2\mu/a)}</m>, or <m>\sqrt{(2ga)}</m>, if <m>g = \mu/a^2</m>.
+            </p>
+            <p>
+                This gives the velocity with which an unresisted particle, falling from rest at a great distance, would reach the Earth, provided <m>a</m> denote the Earth's radius, and <m>g</m> the value of gravity at the surface.
+            </p>
+        </example>
+        <!-- Original: Art. 173, Ex. 4 -->
+        <example xml:id="ch11-ex-173-4">
+            <p>
+                In a suspension bridge with uniform horizontal load the form of the chain is determined by the condition that any
+                <!-- page 466 (PDF 486) -->
+                two tangents to the curve intersect on the vertical bisecting the chord of contact.
+            </p>
+            <p>
+                If the lowest point be taken as origin of rectangular coordinates, and the corresponding tangent as axis of <m>x</m>, the subtangent of any other point must be equal to one-half the abscissa. Hence
+                <md>
+                    <mrow>y \div \frac{dy}{dx} = \tfrac{1}{2}x,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch11-eq-173-11" number="yes">\frac{dy}{y} = 2\frac{dx}{x},</mrow>
+                </md>
+                the integral of which is
+                <md>
+                    <mrow>\log y = 2\log x + \text{const.},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch11-eq-173-12" number="yes">y = x^2/a,</mrow>
+                </md>
+                where <m>a</m> is arbitrary. That is, the curve formed by the chain must be a parabola with its axis vertical.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 174 -->
+    <section xml:id="ch11-art-174">
+        <title>Exact Equations</title>
+        <p>
+            The case of the preceding <xref ref="ch11-art-173" text="custom">Art.</xref> comes under the head of <sq>exact equations.</sq> An equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-174-1" number="yes">Mdx + Ndy = 0</mrow>
+            </md>
+            is said to be <sq>exact</sq> when <m>M</m> and <m>N</m> are of the forms <m>\partial u/\partial x</m> and <m>\partial u/\partial y</m> respectively. The form
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-174-2" number="yes">\frac{\partial u}{\partial x}dx + \frac{\partial u}{\partial y}dy = 0</mrow>
+            </md>
+            is equivalent to
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-174-3" number="yes">du = 0,</mrow>
+            </md>
+            and its integral is
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-174-4" number="yes">u = C,</mrow>
+            </md>
+            where <m>C</m> is the arbitrary constant<!-- Original: footnote * --><fn xml:id="ch11-fn-466">The rule for ascertaining whether a proposed equation of the first degree is exact will be given in Art. 210<!-- XREF: ch14, Art. 210 -->.</fn>.
+        </p>
+        <p>
+            It may be shewn that every equation of the type <xref ref="ch11-eq-174-1" text="custom">(1)</xref> is either exact, or can be rendered exact by a suitable <sq>integrating factor.</sq> The number of such factors is unlimited; for if we suppose the equation <xref ref="ch11-eq-174-1" text="custom">(1)</xref> to have been brought to the
+            <!-- page 467 (PDF 487) -->
+            form <xref ref="ch11-eq-174-3" text="custom">(3)</xref>, it will still be exact when multiplied by <m>f'(u)</m>, where <m>f(u)</m> may be <em>any</em> function of <m>u</m>. The integral of
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch11-eq-174-5" number="yes">f'(u)\,du = 0</mrow>
+            </md>
+            is
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch11-eq-174-6" number="yes">f(u) = C,</mrow>
+            </md>
+            which is obviously equivalent to <xref ref="ch11-eq-174-4" text="custom">(4)</xref>.
+        </p>
+        <!-- Original: Art. 174, Ex. 1 -->
+        <example xml:id="ch11-ex-174-1">
+            <p>
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-174-7" number="yes">(ax + hy + g)\,dx + (hx + by + f)\,dy = 0.</mrow>
+                </md>
+                This is equivalent to
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-174-8" number="yes">d(ax^2 + 2hxy + by^2 + 2gx + 2fy) = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch11-eq-174-9" number="yes">ax^2 + 2hxy + by^2 + 2gx + 2fy = C.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 174, Ex. 2 -->
+        <example xml:id="ch11-ex-174-2">
+            <p>
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch11-eq-174-10" number="yes">xdx + ydy = k(xdy - ydx).</mrow>
+                </md>
+            </p>
+            <p>
+                This may be written
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch11-eq-174-11" number="yes">d(x^2 + y^2) = 2kx^2d\left(\frac{y}{x}\right),</mrow>
+                </md>
+                and so becomes exact on division by <m>x^2 + y^2</m>, thus
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch11-eq-174-12" number="yes">\frac{d(x^2 + y^2)}{x^2 + y^2} = \frac{2kd\left(\dfrac{y}{x}\right)}{1 + \dfrac{y^2}{x^2}}.</mrow>
+                </md>
+                Hence, integrating,
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch11-eq-174-13" number="yes">\log(x^2 + y^2) = 2k\tan^{-1}\frac{y}{x} + C.</mrow>
+                </md>
+            </p>
+            <p>
+                The equation <xref ref="ch11-eq-174-10" text="custom">(10)</xref> may also be solved as follows. Its form suggests the substitutions
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch11-eq-174-14" number="yes">x = r\cos\theta, \quad y = r\sin\theta,</mrow>
+                </md>
+                which give
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch11-eq-174-15" number="yes">xdx + ydy = rdr, \quad xdy - ydx = r^2d\theta.</mrow>
+                </md>
+                The equation therefore reduces to
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch11-eq-174-16" number="yes">\frac{dr}{r} = kd\theta,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch11-eq-174-17" number="yes">\log r = k\theta + C.</mrow>
+                </md>
+                This is obviously equivalent to <xref ref="ch11-eq-174-13" text="custom">(13)</xref>.
+            </p>
+        </example>
+        <!-- Original: Art. 174, Ex. 3 -->
+        <example xml:id="ch11-ex-174-3">
+            <p>
+                To find the form of a solid of revolution such that the centre of mass of the volume cut off by any right section shall
+                <!-- page 468 (PDF 488) -->
+                be at a distance from this section equal to <m>1/n</m>th of the length of the axis.
+            </p>
+            <p>
+                If the axis of <m>x</m> be that of symmetry, and <m>y</m> be the ordinate of the generating curve, we must have (Art. 121<!-- XREF: ch8, Art. 121 -->)
+                <md>
+                    <mrow>\frac{\displaystyle\int_0^\xi xy^2dx}{\displaystyle\int_0^\xi y^2dx} = \left(1 - \frac{1}{n}\right)\xi,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch11-eq-174-18" number="yes">\int_0^\xi xy^2dx = \frac{n - 1}{n}\xi\int_0^\xi y^2dx,</mrow>
+                </md>
+                where <m>\xi</m> is the abscissa of the bounding section. Hence, if <m>\eta</m> denote the radius of this section, we find, on differentiating with respect to <m>\xi</m> according to the rule of Art. 90<!-- XREF: ch6, Art. 90 -->,
+                <md>
+                    <mrow>\xi\eta^2 = \frac{n - 1}{n}\xi\eta^2 + \frac{n - 1}{n}\int_0^\xi y^2dx,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch11-eq-174-19" number="yes">\xi\eta^2 = (n - 1)\int_0^\xi y^2dx.</mrow>
+                </md>
+            </p>
+            <p>
+                A second differentiation gives
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch11-eq-174-20" number="yes">\frac{d}{d\xi}(\xi\eta^2) = (n - 1)\eta^2,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch11-eq-174-21" number="yes">\frac{d(\xi\eta^2)}{\xi\eta^2} = (n - 1)\frac{d\xi}{\xi}.</mrow>
+                </md>
+                Integrating, we find
+                <md>
+                    <mrow>\xi\eta^2 = A\xi^{n-1}.</mrow>
+                </md>
+                The generating curve must therefore be of the type
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch11-eq-174-22" number="yes">y^2 = Ax^{n-2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Since we have differentiated twice with respect to <m>\xi</m>, the differential equation actually solved is somewhat more general than the original problem. In fact the same differential equation would have been obtained if, instead of zero, we had had other (and distinct) constants as the lower limits of the two definite integrals in <xref ref="ch11-eq-174-18" text="custom">(18)</xref>. It is therefore necessary to examine <em>à posteriori</em> whether the solution finally obtained satisfies the original equation with the actual lower limits. This is easily verified to be the case if <m>n \gt 2</m>.
+            </p>
+            <p>
+                We note that if <m>n = 3</m>, the solid is a paraboloid of revolution, and that if <m>n = 4</m> it is a cone; cf. Art. 121, Exs. 1, 2<!-- XREF: ch8, Art. 121, Exs. 1, 2 -->.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 469 (PDF 489) -->
+    <!-- Original: Art. 175 -->
+    <section xml:id="ch11-art-175">
+        <title>Homogeneous Equation</title>
+        <p>
+            Let us suppose that, in the equation
+            <md>
+                <mrow>M + N\frac{dy}{dx} = 0,</mrow>
+            </md>
+            <m>M</m>, <m>N</m> are homogeneous functions of <m>x</m> and <m>y</m>, of the same degree.
+        </p>
+        <p>
+            In this case the fraction <m>M/N</m> is a function of <m>y/x</m> only, and we may write
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-175-1" number="yes">\frac{dy}{dx} = f\left(\frac{y}{x}\right).</mrow>
+            </md>
+            If we put <m>y = xv</m> this becomes
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-175-2" number="yes">x\frac{dv}{dx} + v = f(v).</mrow>
+            </md>
+            The variables <m>x</m>, <m>v</m> are now separable, viz. we have
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-175-3" number="yes">\frac{dx}{x} = \frac{dv}{f(v) - v},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-175-4" number="yes">\log x = \int\frac{dv}{f(v) - v} + C.</mrow>
+            </md>
+        </p>
+        <p>
+            After the integration has been effected we must write <m>v = y/x</m>.
+        </p>
+        <!-- Original: Art. 175, Ex. -->
+        <example xml:id="ch11-ex-175">
+            <p>
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch11-eq-175-5" number="yes">(x^2 - y^2)\frac{dy}{dx} - 2xy = 0.</mrow>
+                </md>
+                Here
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-175-6" number="yes">\frac{dy}{dx} = \frac{2\dfrac{y}{x}}{1 - \dfrac{y^2}{x^2}},</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>x\frac{dv}{dx} + v = \frac{2v}{1 - v^2}, \quad \text{or} \quad x\frac{dv}{dx} = \frac{v(1 + v^2)}{1 - v^2}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-175-7" number="yes">\frac{dx}{x} = \frac{1 - v^2}{v(1 + v^2)}dv = \left(\frac{1}{v} - \frac{2v}{1 + v^2}\right)dv.</mrow>
+                </md>
+                Integrating, we have
+                <md>
+                    <mrow>\log x = \log v - \log(1 + v^2) + \text{const.},</mrow>
+                </md>
+                <!-- page 470 (PDF 490) -->
+                which is equivalent to
+                <md>
+                    <mrow>x(1 + v^2) = Cv,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-175-8" number="yes">x^2 + y^2 = Cy.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            In the geometrical interpretation, the general solution of a homogeneous differential equation must represent a system of similar and similarly situated curves, the origin being a centre of similitude. For the equation <xref ref="ch11-eq-175-1" text="custom">(1)</xref> shews that where the curves cross any arbitrary straight line (<m>y/x = m</m>) through the origin, <m>dy/dx</m> has the same value for each, that is, the tangents are parallel.
+        </p>
+        <p>
+            Thus, in the above <xref ref="ch11-ex-175" text="custom">Ex.</xref> the solution represents a system of circles touching the axis of <m>x</m> at the origin.
+        </p>
+        <p>
+            If in <xref ref="ch11-eq-175-4" text="custom">(4)</xref> we put
+            <md>
+                <mrow>C = \log c,</mrow>
+            </md>
+            <m>y/x</m> or <m>v</m> is determined as a function of <m>x/c</m>. In other words, the primitive is homogeneous in respect to <m>x</m>, <m>y</m>, and <m>c</m>, and is therefore of the type
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch11-eq-175-9" number="yes">\phi\left(\frac{x}{c}, \frac{y}{c}\right) = 0.</mrow>
+            </md>
+            This is in accordance with the geometrical property above stated, since if <m>x</m>, <m>y</m>, and <m>c</m> be altered in any the same ratio, the equation <xref ref="ch11-eq-175-9" text="custom">(9)</xref> is unaltered. In other words, a change in the value of <m>c</m> merely alters the <em>scale</em> of the curve.
+        </p>
+    </section>
+
+    <exercises xml:id="ch11-examples-xlviii">
+        <title>Examples. XLVIII</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch11-xlviii-1">
+            <p>
+                Integrate
+                <md>
+                    <mrow>\frac{dy}{dx} = \frac{y}{x}.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = Cx</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch11-xlviii-2">
+            <p>
+                Integrate
+                <md>
+                    <mrow>\frac{dy}{dx} = \frac{y}{x^2 - 1}.</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\left[y^2 = C\dfrac{x - 1}{x + 1}.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch11-xlviii-3">
+            <p>
+                Integrate
+                <md>
+                    <mrow>\frac{dy}{dx} = \cot x\cot y.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>\sin x\cos y = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch11-xlviii-4">
+            <p>
+                Integrate
+                <md>
+                    <mrow>x^2\frac{dy}{dx} + y = 1.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = 1 + Ce^{1/x}</m>.]
+            </p>
+        </exercise>
+        <!-- page 471 (PDF 491) -->
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch11-xlviii-5">
+            <p>
+                Solve
+                <md>
+                    <mrow>m(y + b)\,dx + n(x + a)\,dy = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>(x + a)^m(y + b)^n = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch11-xlviii-6">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dy}{dx} = \frac{1 + y^2}{1 + x^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\left[y = \dfrac{x + C}{1 - Cx}.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch11-xlviii-7">
+            <p>
+                Solve
+                <md>
+                    <mrow>(1 + y^2)\,dx - xy(1 + x^2)\,dy = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>(1 + x^2)(1 + y^2) = Cx^2</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch11-xlviii-8">
+            <p>
+                Find the curves in which the angle between the tangent and the radius is one-half the vectorial angle (<m>\theta</m>).
+            </p>
+            <p>
+                [The cardioids <m>r = a(1 - \cos\theta)</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch11-xlviii-9">
+            <p>
+                Find the curves in which the perpendicular from the origin on the tangent is equal to the abscissa of the point of contact.
+            </p>
+            <p>
+                [The circles <m>r = 2a\cos\theta</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch11-xlviii-10">
+            <p>
+                Find the curves such that the portion of the tangent included between the coordinate axes is bisected at the point of contact.
+            </p>
+            <p>
+                [The hyperbolas <m>xy = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch11-xlviii-11">
+            <p>
+                Find the curves in which the subtangent varies as the abscissa.
+            </p>
+            <p>
+                [<m>y = Cx^m</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch11-xlviii-12">
+            <p>
+                Prove that if the subnormal bears a constant ratio to the abscissa the curve is a conic.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch11-xlviii-13">
+            <p>
+                Find the curves in which the perpendicular from the foot of the ordinate to the tangent has a constant length <m>a</m>.
+            </p>
+            <p>
+                [The catenaries <m>y = a\cosh(x - \alpha)/a</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch11-xlviii-14">
+            <p>
+                Find the curve in which the polar subtangent is constant (<m>= a</m>).
+            </p>
+            <p>
+                [<m>r = a/(\theta - \alpha)</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch11-xlviii-15">
+            <p>
+                Find the curve in which the polar subnormal is constant (<m>= a</m>).
+            </p>
+            <p>
+                [<m>r = a(\theta - \alpha)</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch11-xlviii-16">
+            <p>
+                Find the curves such that the area included between any two ordinates is proportional to the intercepted arc.
+            </p>
+            <p>
+                [The catenaries <m>y = a\cosh(x - \alpha)/a</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch11-xlviii-17">
+            <p>
+                Find the curves such that the area included between any ordinate, the axis of <m>x</m>, and the curve may be <m>1/n</m>th of the rectangle contained by the ordinate and the corresponding abscissa.
+            </p>
+            <p>
+                [<m>y = Cx^{n-1}</m>.]
+            </p>
+        </exercise>
+        <!-- page 472 (PDF 492) -->
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch11-xlviii-18">
+            <p>
+                Find the form of a solid of revolution in order that the volume cut off by any right section may be <m>1/n</m>th of the product of the area of this section into the length of the axis.
+            </p>
+            <p>
+                [The equation of the generating curve must be <m>y^2 = Ax^{n-1}</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch11-xlviii-19">
+            <p>
+                In a suspension-rod of uniform strength the area of the cross-section (<m>S</m>) varies as the total stress across it; prove that if <m>x</m> be measured vertically downwards the relation between <m>S</m> and <m>x</m> must be of the form
+                <md>
+                    <mrow>S = A - B\int_0^x Sdx.</mrow>
+                </md>
+            </p>
+            <p>
+                Hence shew that the form of the rod must be that generated by the revolution of a curve of the type
+                <md>
+                    <mrow>y = be^{-x/a}</mrow>
+                </md>
+                about the axis of <m>x</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch11-xlviii-20">
+            <p>
+                Find the form of a curve, symmetrical with respect to the axis of <m>x</m>, such that the centre of mass of the area cut off by any double ordinate may be at a distance from this ordinate equal to <m>1/n</m>th of the length of the axis.
+            </p>
+            <p>
+                [<m>y = Cx^{n-2}</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch11-xlviii-21">
+            <p>
+                Solve
+                <md>
+                    <mrow>(x^3 + 3xy^2)\,dx + (y^3 + 3x^2y)\,dy = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch11-xlviii-22">
+            <p>
+                Solve
+                <md>
+                    <mrow>xdx + ydy = a^2\frac{xdy - ydx}{x^2 + y^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\left[x^2 + y^2 = 2a^2\tan^{-1}\dfrac{y}{x} + C.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch11-xlviii-23">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\frac{dy}{dx} - y = \frac{x}{a}\sqrt{(x^2 + y^2)}.</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\left[y = x\sinh\dfrac{x - \alpha}{a}.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch11-xlviii-24">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\frac{dy}{dx} - y = \sqrt{(x^2 + y^2)}.</mrow>
+                </md>
+            </p>
+            <p>
+                Give the geometrical interpretations of the differential equation and of its primitive.
+            </p>
+            <p>
+                [<m>x^2 = 2Cy + C^2</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch11-xlviii-25">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dx}{x^2 - 2xy} = \frac{dy}{y^2 - 2xy}.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>xy(x - y) = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch11-xlviii-26">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\frac{dy}{dx} + y = xy.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>xy = Ce^x</m>.]
+            </p>
+        </exercise>
+        <!-- page 473 (PDF 493) -->
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch11-xlviii-27">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\frac{dy}{dx} - y = xy.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = Cxe^x</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 28 -->
+        <exercise xml:id="ch11-xlviii-28">
+            <p>
+                Shew that the equation
+                <md>
+                    <mrow>\frac{dy}{dx} = \frac{ax + by + c}{a'x + b'y + c'},</mrow>
+                </md>
+                is rendered homogeneous by the substitutions
+                <md>
+                    <mrow>ax + by + c = \xi, \quad a'x + b'y + c' = \eta.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 29 -->
+        <exercise xml:id="ch11-xlviii-29">
+            <p>
+                Shew that an equation of the type
+                <md>
+                    <mrow>\frac{dy}{dx} = f(ax + by)</mrow>
+                </md>
+                may be solved by the substitution
+                <md>
+                    <mrow>ax + by = z.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 30 -->
+        <exercise xml:id="ch11-xlviii-30">
+            <p>
+                Shew how to solve any equation of the type
+                <md>
+                    <mrow>\frac{dy}{dx} = f\left(\frac{ax + by + c}{a'x + b'y + c'}\right).</mrow>
+                </md>
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 176 -->
+    <section xml:id="ch11-art-176">
+        <title>Linear Equation of the First Order, with Constant Coefficients</title>
+        <p>
+            A <sq>linear</sq> equation is one which involves <m>y</m> and its derivatives only in the first degree. Thus the linear equation of the first order is of the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-176-1" number="yes">\frac{dy}{dx} + Py = Q,</mrow>
+            </md>
+            where <m>P</m>, <m>Q</m> are given functions of <m>x</m>.
+        </p>
+        <p>
+            We will first take the case where <m>P</m> is a constant, the equation being
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-176-2" number="yes">\frac{dy}{dx} - ay = Q,</mrow>
+            </md>
+            as this will be of special use to us later.
+        </p>
+        <p>
+            If <m>Q = 0</m>, we have, by separation of the variables,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-176-3" number="yes">\frac{1}{y}\frac{dy}{dx} - a = 0,</mrow>
+            </md>
+            <!-- page 474 (PDF 494) -->
+            whence
+            <md>
+                <mrow>\log y - ax = A, \quad ye^{-ax} = C,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-176-4" number="yes">y = Ce^{ax},</mrow>
+            </md>
+            where <m>C</m>, <m>= e^A</m>, is arbitrary.
+        </p>
+        <p>
+            It appears from the above process that the factor <m>e^{-ax}</m> renders the left-hand side of <xref ref="ch11-eq-176-2" text="custom">(2)</xref> an exact differential coefficient. This gives the key to the solution in the general case where <m>Q \neq 0</m>. Thus <xref ref="ch11-eq-176-2" text="custom">(2)</xref> is equivalent to
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch11-eq-176-5" number="yes">\frac{d}{dx}(e^{-ax}y) = Qe^{-ax},</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>e^{-ax}y = \int Qe^{-ax}dx + C,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch11-eq-176-6" number="yes">y = e^{ax}\int Qe^{-ax}dx + Ce^{ax}.</mrow>
+            </md>
+            In accordance with a general usage (see Art. 185<!-- XREF: ch12, Art. 185 -->), the first term on the right-hand of <xref ref="ch11-eq-176-6" text="custom">(6)</xref> may be called the <sq>particular integral,</sq> and the second the <sq>complementary function.</sq>
+        </p>
+        <p>
+            The following cases are important:
+        </p>
+        <!-- The exponents in (7), in the first term of (8) and in e^{(α-a)x} are too small on the scan to tell α from a by shape; α is read from 2° ("when α = a"). -->
+        <p xml:id="ch11-art-176-1">
+            1<degree/>. If
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch11-eq-176-7" number="yes">Q = He^{\alpha x},</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\int Qe^{-ax}dx = H\int e^{(\alpha - a)x}dx = \frac{H}{\alpha - a}e^{(\alpha - a)x},</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch11-eq-176-8" number="yes">y = \frac{H}{\alpha - a}e^{\alpha x} + Ce^{ax}.</mrow>
+            </md>
+        </p>
+        <p>
+            That the first term on the right-hand is a particular integral of the proposed equation is verified at once by inspection.
+        </p>
+        <p xml:id="ch11-art-176-2">
+            2<degree/>. The result <xref ref="ch11-eq-176-8" text="custom">(8)</xref> needs correction when <m>\alpha = a</m>, or
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch11-eq-176-9" number="yes">Q = He^{ax}.</mrow>
+            </md>
+            In this case we have
+            <md>
+                <mrow>\int Qe^{-ax}dx = H\int dx = Hx,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch11-eq-176-10" number="yes">y = Hxe^{ax} + Ce^{ax}.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch11-art-176-3">
+            3<degree/>. If
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch11-eq-176-11" number="yes">Q = Hx^ne^{ax},</mrow>
+            </md>
+            we have
+            <md>
+                <!-- As printed: no dx after the first integrand. -->
+                <mrow>\int Qe^{-ax} = H\int x^ndx = \frac{Hx^{n+1}}{n + 1},</mrow>
+            </md>
+            <!-- page 475 (PDF 495) -->
+            and
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch11-eq-176-12" number="yes">y = \frac{Hx^{n+1}}{n + 1}e^{ax} + Ce^{ax}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 176, Ex. 1 -->
+        <example xml:id="ch11-ex-176-1">
+            <p>
+                If a particle be subject to a resistance varying as the velocity, and to some other force which is a given function of the time, its equation of motion is of the type
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch11-eq-176-13" number="yes">\frac{dv}{dt} + kv = f(t).</mrow>
+                </md>
+                The integral of this is
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch11-eq-176-14" number="yes">v = Ce^{-kt} + e^{-kt}\int e^{kt}f(t)\,dt.</mrow>
+                </md>
+            </p>
+            <p>
+                For example, if
+                <md>
+                    <mrow>f(t) = g,</mrow>
+                </md>
+                a constant, we have
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch11-eq-176-15" number="yes">v = Ce^{-kt} + \frac{g}{k}.</mrow>
+                </md>
+                This might have been obtained more simply by writing the differential equation in the form
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch11-eq-176-16" number="yes">\frac{d}{dt}\left(v - \frac{g}{k}\right) + k\left(v - \frac{g}{k}\right) = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch11-eq-176-17" number="yes">v - \frac{g}{k} = Ce^{-kt}.</mrow>
+                </md>
+            </p>
+            <p>
+                As <m>t</m> increases, <m>v</m> tends asymptotically to the constant value <m>g/k</m>.
+            </p>
+        </example>
+        <!-- Original: Art. 176, Ex. 2 -->
+        <example xml:id="ch11-ex-176-2">
+            <p>
+                If an electric current of strength <m>x</m> be flowing in a circuit of self-induction <m>L</m> and resistance <m>R</m>, and if <m>E</m> be the extraneous electromotive force in the circuit, we have the equation
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch11-eq-176-18" number="yes">L\frac{dx}{dt} + Rx = E.</mrow>
+                </md>
+                If <m>E</m> be a constant, the solution of this is
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch11-eq-176-19" number="yes">x = \frac{E}{R} + Ce^{-\frac{R}{L}t},</mrow>
+                </md>
+                where <m>C</m> is arbitrary. The current therefore tends to the constant value <m>E/R</m>.
+            </p>
+            <p>
+                If, for example, we suppose that the circuit is completed at time <m>t = 0</m>, we have to determine <m>C</m> so that <m>x = 0</m> for <m>t = 0</m>; this gives
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch11-eq-176-20" number="yes">x = \frac{E}{R} - \frac{E}{R}e^{-\frac{R}{L}t}.</mrow>
+                </md>
+                The second term represents the <sq>extra current at make.</sq>
+            </p>
+        </example>
+        <!-- page 476 (PDF 496) -->
+        <p>
+            Again, if
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch11-eq-176-21" number="yes">E = E_0\cos(pt + \epsilon),</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\frac{d}{dt}\left(xe^{\frac{R}{L}t}\right) = \frac{E_0}{L}e^{\frac{R}{L}t}\cos(pt + \epsilon),</mrow>
+            </md>
+            whence, integrating, and dividing by <m>e^{\frac{R}{L}t}</m>, we find
+            <md>
+                <!-- As printed: the exponent under the integral sign has a minus sign (confirmed at 1200 dpi); the mathematics requires +. -->
+                <mrow>x \amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{L}e^{-\frac{R}{L}t}\int e^{-\frac{R}{L}t}\cos(pt + \epsilon)\,dt</mrow>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch11-eq-176-22" number="yes">\amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{R^2 + p^2L^2}\{R\cos(pt + \epsilon) + pL\sin(pt + \epsilon)\};</mrow>
+            </md>
+            see Art. 79 (14)<!-- XREF: ch5, Art. 79, equation (14) -->. Hence as <m>t</m> increases, the current settles down into the steady oscillation
+            <md>
+                <!-- Original: (23) -->
+                <mrow xml:id="ch11-eq-176-23" number="yes">x = \frac{E_0}{\sqrt{(R^2 + p^2L^2)}}\cos(pt + \epsilon - \epsilon_1),</mrow>
+            </md>
+            where
+            <md>
+                <!-- Original: (24) -->
+                <mrow xml:id="ch11-eq-176-24" number="yes">\epsilon_1 = \tan^{-1}\frac{pL}{R}.</mrow>
+            </md>
+            The effect of the self-induction (<m>L</m>) is therefore to diminish the amplitude of the current in the ratio
+            <md>
+                <mrow>R/\sqrt{(R^2 + p^2L^2)},</mrow>
+            </md>
+            and to retard its phase by <m>\epsilon_1</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 177 -->
+    <section xml:id="ch11-art-177">
+        <title>General Linear Equation of the First Order</title>
+        <p>
+            We return to the general linear equation of the first order,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-177-1" number="yes">\frac{dy}{dx} + Py = Q.</mrow>
+            </md>
+            If <m>Q = 0</m>, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-177-2" number="yes">\frac{1}{y}\frac{dy}{dx} + P = 0,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\log y + \int Pdx = A,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-177-3" number="yes">ye^{\int Pdx} = C.</mrow>
+            </md>
+            This shews that <m>e^{\int Pdx}</m> is an integrating factor of <xref ref="ch11-eq-177-1" text="custom">(1)</xref>, viz. we have
+            <md>
+                <mrow>e^{\int Pdx}\left(\frac{dy}{dx} + Py\right) = \frac{d}{dx}\left(ye^{\int Pdx}\right).</mrow>
+            </md>
+            <!-- page 477 (PDF 497) -->
+            Hence <xref ref="ch11-eq-177-1" text="custom">(1)</xref> may be written
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-177-4" number="yes">\frac{d}{dx}\left(ye^{\int Pdx}\right) = Qe^{\int Pdx}.</mrow>
+            </md>
+            Integrating, we find
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch11-eq-177-5" number="yes">ye^{\int Pdx} = \int Qe^{\int Pdx}dx + C.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 177, Ex. 1 -->
+        <example xml:id="ch11-ex-177-1">
+            <p>
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-177-6" number="yes">\frac{dy}{dx} + y\cot x = 2\cos x.</mrow>
+                </md>
+                Here
+                <md>
+                    <mrow>P = \cot x, \quad \int Pdx = \log\sin x, \quad e^{\int Pdx} = \sin x.</mrow>
+                </md>
+                Hence, multiplying by <m>\sin x</m>,
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-177-7" number="yes">\frac{d}{dx}(y\sin x) = 2\sin x\cos x,</mrow>
+                </md>
+                <md>
+                    <mrow>y\sin x = \sin^2x + C,</mrow>
+                </md>
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-177-8" number="yes">y = \sin x + \frac{C}{\sin x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 177, Ex. 2 -->
+        <example xml:id="ch11-ex-177-2">
+            <p>
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch11-eq-177-9" number="yes">(1 - x^2)\frac{dy}{dx} - xy = 1.</mrow>
+                </md>
+                Dividing by <m>1 - x^2</m>, we have
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch11-eq-177-10" number="yes">\frac{dy}{dx} - \frac{x}{1 - x^2}y = \frac{1}{1 - x^2}.</mrow>
+                </md>
+                Here
+                <md>
+                    <mrow>P = -\frac{x}{1 - x^2}, \quad \int Pdx = \tfrac{1}{2}\log(1 - x^2), \quad e^{\int Pdx} = \sqrt{(1 - x^2)}.</mrow>
+                </md>
+                Multiplying <xref ref="ch11-eq-177-10" text="custom">(10)</xref> by the integrating factor, we get
+                <md>
+                    <mrow>\sqrt{(1 - x^2)}\frac{dy}{dx} - \frac{x}{\sqrt{(1 - x^2)}}y = \frac{1}{\sqrt{(1 - x^2)}},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch11-eq-177-11" number="yes">\frac{d}{dx}\left\{\sqrt{(1 - x^2)}\,y\right\} = \frac{1}{\sqrt{(1 - x^2)}}.</mrow>
+                </md>
+                Hence, integrating,
+                <md>
+                    <mrow>\sqrt{(1 - x^2)}\,y = \sin^{-1}x + C,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch11-eq-177-12" number="yes">y = \frac{\sin^{-1}x}{\sqrt{(1 - x^2)}} + \frac{C}{\sqrt{(1 - x^2)}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 478 (PDF 498) -->
+        <p>
+            The integrating factor will often suggest itself on inspection of the equation, without recourse to the above rule.
+        </p>
+        <!-- Original: Art. 177, Ex. 3 -->
+        <example xml:id="ch11-ex-177-3">
+            <p>
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch11-eq-177-13" number="yes">\frac{dy}{dx} + n\frac{y}{x} = x^m.</mrow>
+                </md>
+                The steps are
+                <md>
+                    <mrow>x^n\frac{dy}{dx} + nx^{n-1}y = x^{m+n},</mrow>
+                </md>
+                <md>
+                    <mrow>x^ny = \frac{x^{m+n+1}}{m + n + 1} + C,</mrow>
+                </md>
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch11-eq-177-14" number="yes">y = \frac{x^{m+1}}{m + n + 1} + Cx^{-n}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 178 -->
+    <section xml:id="ch11-art-178">
+        <title>Orthogonal Trajectories</title>
+        <p>
+            Suppose that we have a singly-infinite family of curves
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-178-1" number="yes">\phi(x, y, C) = 0,</mrow>
+            </md>
+            where <m>C</m> is a variable parameter, and that it is required to determine the curves which cut these everywhere at right angles.
+        </p>
+        <p>
+            We first form the differential equation of the family, by differentiation of <xref ref="ch11-eq-178-1" text="custom">(1)</xref> with respect to <m>x</m>, and elimination of <m>C</m>. See Art. <xref ref="ch11-art-170" text="custom">170</xref>.
+        </p>
+        <p>
+            If two curves cut at right angles, and if <m>\psi</m>, <m>\psi'</m> be the angles which the tangents at the intersection make with the axis of <m>x</m>, we have <m>\psi - \psi' = \pm\tfrac{1}{2}\pi</m>, and therefore
+            <md>
+                <mrow>\tan\psi = -\cot\psi'.</mrow>
+            </md>
+            Hence the differential equation of one family is obtained from that of the other by writing
+            <md>
+                <mrow>-1\Big/\frac{dy}{dx} \quad \text{for} \quad \frac{dy}{dx}.</mrow>
+            </md>
+        </p>
+        <p>
+            Otherwise: if <m>dx</m>, <m>dy</m> be the projections of an element of one of the curves <xref ref="ch11-eq-178-1" text="custom">(1)</xref> we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-178-2" number="yes">\frac{\partial\phi}{\partial x}dx + \frac{\partial\phi}{\partial y}dy = 0.</mrow>
+            </md>
+            <!-- page 479 (PDF 499) -->
+            Hence, if <m>dx</m>, <m>dy</m> be the projections of an element of the orthogonal curve through the point <m>(x, y)</m>, we have
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-178-3" number="yes">\frac{dx}{\dfrac{\partial\phi}{\partial x}} = \frac{dy}{\dfrac{\partial\phi}{\partial y}}.</mrow>
+            </md>
+            The differential equation of the trajectories is then obtained by elimination of <m>C</m> between <xref ref="ch11-eq-178-1" text="custom">(1)</xref> and <xref ref="ch11-eq-178-3" text="custom">(3)</xref>.
+        </p>
+        <!-- Original: Art. 178, Ex. 1 -->
+        <example xml:id="ch11-ex-178-1">
+            <p>
+                To find the orthogonal trajectories of the rectangular hyperbolas
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch11-eq-178-4" number="yes">xy = C.</mrow>
+                </md>
+                Differentiating, we find
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch11-eq-178-5" number="yes">xdy + ydx = 0,</mrow>
+                </md>
+                and therefore, for the trajectories,
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-178-6" number="yes">xdx - ydy = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-178-7" number="yes">x^2 - y^2 = C'.</mrow>
+                </md>
+                This represents a system of rectangular hyperbolas whose axes coincide in direction with the asymptotes of the former system.
+            </p>
+        </example>
+        <!-- Original: Art. 178, Ex. 2 -->
+        <example xml:id="ch11-ex-178-2">
+            <p>
+                To find the curves orthogonal to the circles
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-178-8" number="yes">x^2 + y^2 + 2\mu y - k^2 = 0,</mrow>
+                </md>
+                where <m>\mu</m> is the variable parameter.
+            </p>
+            <p>
+                Differentiating, we have
+                <md>
+                    <mrow>xdx + (y + \mu)\,dy = 0,</mrow>
+                </md>
+                and therefore, for the trajectory,
+                <md>
+                    <mrow>xdy - (y + \mu)\,dx = 0.</mrow>
+                </md>
+                Eliminating <m>\mu</m> between this and <xref ref="ch11-eq-178-8" text="custom">(8)</xref>, we find
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch11-eq-178-9" number="yes">2xy\frac{dy}{dx} + (x^2 - y^2 - k^2) = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch11-eq-178-10" number="yes">x\frac{d(y^2)}{dx} - y^2 = -x^2 + k^2.</mrow>
+                </md>
+                This is linear, with <m>y^2</m> as the independent variable. The integrating factor, as found by the rule of Art. <xref ref="ch11-art-177" text="custom">177</xref>, or by inspection, is <m>1/x^2</m>. Introducing this we have
+                <md>
+                    <mrow>\frac{d}{dx}\left(\frac{y^2}{x}\right) = -1 + \frac{k^2}{x^2},</mrow>
+                </md>
+                <!-- page 480 (PDF 500) -->
+                whence
+                <md>
+                    <mrow>\frac{y^2}{x} = -x - \frac{k^2}{x} + 2\lambda,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch11-eq-178-11" number="yes">x^2 + y^2 - 2\lambda x + k^2 = 0,</mrow>
+                </md>
+                <m>\lambda</m> being arbitrary.
+            </p>
+            <p>
+                The original equation represents a system of coaxial circles, cutting the axis of <m>x</m> in the points <m>(\pm k, 0)</m>. The trajectories <xref ref="ch11-eq-178-11" text="custom">(11)</xref> consist of a second system of coaxial circles having these points as <sq>limiting points</sq>; viz. if we put <m>\lambda = \pm k</m> we get the point-circles
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch11-eq-178-12" number="yes">(x \mp k)^2 + y^2 = 0;</mrow>
+                </md>
+                see <xref ref="ch11-fig-148" text="custom">Fig. 148</xref>.
+            </p>
+        </example>
+        <!-- Original: Fig. 148 -->
+        <figure xml:id="ch11-fig-148">
+            <caption/>
+            <image source="ch11-figure-148" width="70%">
+                <description>
+                    <p>Two orthogonal systems of coaxial circles, drawn about a horizontal and a vertical axis. One system consists of circles that all pass through two points on the horizontal axis, symmetric about the vertical axis; the other consists of circles surrounding each of those two points, which are its limiting points. Every circle of the one system cuts every circle of the other at right angles, so that the curves form a curvilinear net, dense near the two points.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            If the equation of the given family of curves be in polar coordinates, thus
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch11-eq-178-13" number="yes">f(r, \theta, C) = 0,</mrow>
+            </md>
+            <!-- page 481 (PDF 501) -->
+            and if <m>\phi</m>, <m>\phi'</m> denote the angles which the tangents to the original curve and to the trajectory make with the radius vector, we have in like manner
+            <md>
+                <mrow>\tan\phi = -\cot\phi'.</mrow>
+            </md>
+            Hence the differential equation of one system is obtained from that of the other by writing
+            <md>
+                <mrow>-\frac{1}{r}\frac{dr}{d\theta} \quad \text{for} \quad \frac{rd\theta}{dr}.</mrow>
+            </md>
+        </p>
+        <p>
+            Or, differentiating <xref ref="ch11-eq-178-13" text="custom">(13)</xref> we have
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch11-eq-178-14" number="yes">\frac{\partial f}{\partial r}dr + \frac{1}{r}\frac{\partial f}{\partial\theta}rd\theta = 0,</mrow>
+            </md>
+            and therefore, for the trajectory,
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch11-eq-178-15" number="yes">\frac{\partial f}{\partial r}rd\theta - \frac{1}{r}\frac{\partial f}{\partial\theta}dr = 0.</mrow>
+            </md>
+            The elimination of <m>C</m> between <xref ref="ch11-eq-178-13" text="custom">(13)</xref> and <xref ref="ch11-eq-178-15" text="custom">(15)</xref> leads to the differential equation of the required system.
+        </p>
+        <!-- Original: Art. 178, Ex. 3 -->
+        <example xml:id="ch11-ex-178-3">
+            <p>
+                In the circles
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch11-eq-178-16" number="yes">r = c\cos\theta,</mrow>
+                </md>
+                which pass through the origin, and have their centres on the initial line, we have
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch11-eq-178-17" number="yes">\frac{dr}{r} = -\tan\theta\,d\theta,</mrow>
+                </md>
+                and therefore, for the trajectory,
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch11-eq-178-18" number="yes">rd\theta = \tan\theta\,dr, \quad \text{or} \quad \frac{dr}{r} = \cot\theta\,d\theta.</mrow>
+                </md>
+                Integrating, we find
+                <md>
+                    <mrow>\log r = \log\sin\theta + \text{const.},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch11-eq-178-19" number="yes">r = c'\sin\theta,</mrow>
+                </md>
+                which represents another system of circles, passing through the origin, and touching the initial line.
+            </p>
+        </example>
+    </section>
+
+    <exercises xml:id="ch11-examples-xlix">
+        <title>Examples. XLIX</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch11-xlix-1">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dy}{dx} + y\tan x = \sec x.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = \sin x + C\cos x</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch11-xlix-2">
+            <p>
+                Solve
+                <md>
+                    <mrow>(1 - x^2)\frac{dy}{dx} + xy = ax.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = a + C\sqrt{(1 - x^2)}</m>.]
+            </p>
+        </exercise>
+        <!-- page 482 (PDF 502) -->
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch11-xlix-3">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\frac{dy}{dx} + x + y = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>x^2 + 2xy = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch11-xlix-4">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dy}{dx} + \frac{y}{x} = 1.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>x^2 - 2xy = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch11-xlix-5">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dy}{dx} + 2xy = 1 + 2x^2.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = x + Ce^{-x^2}</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch11-xlix-6">
+            <p>
+                Shew that the equation
+                <md>
+                    <mrow>\frac{dy}{dx} + Py = Qy^n</mrow>
+                </md>
+                is made linear by the substitution
+                <md>
+                    <mrow>y^{-(n-1)} = z.</mrow>
+                </md>
+            </p>
+            <p>
+                (Bernoulli's equation.)
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch11-xlix-7">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\frac{dy}{dx} + y = y^2\log x.</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\left[\dfrac{1}{y} = 1 + \log x + Cx.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch11-xlix-8">
+            <p>
+                Solve
+                <md>
+                    <mrow>\cos x\frac{dy}{dx} - y\sin x + y^2 = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\left[\dfrac{1}{y} = \sin x + C\cos x.\right]</m>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch11-xlix-9">
+            <p>
+                If the two plates of a condenser of capacity <m>C</m> are connected by a wire of resistance <m>R</m> (and zero self-induction), the equation connecting the charge (<m>q</m>) with the electromotive force (<m>E</m>) is
+                <md>
+                    <mrow>E = R\frac{dq}{dt} + \frac{q}{C}.</mrow>
+                </md>
+                Integrate this in the cases <m>E = 0</m>, <m>E = \text{const.}</m>, <m>E = E_0\cos(pt + \epsilon)</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch11-xlix-10">
+            <p>
+                Find the orthogonal trajectories of the straight lines
+                <md>
+                    <mrow>y = Cx.</mrow>
+                </md>
+            </p>
+            <p>
+                [The circles <m>x^2 + y^2 = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch11-xlix-11">
+            <p>
+                Find the orthogonal trajectories of the curves
+                <md>
+                    <mrow>a^{n-1}y = x^n.</mrow>
+                </md>
+            </p>
+            <p>
+                [The conics <m>x^2 + ny^2 = C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch11-xlix-12">
+            <p>
+                Find the orthogonal trajectories of the circles
+                <md>
+                    <mrow>x^2 + y^2 = 2cy.</mrow>
+                </md>
+            </p>
+            <p>
+                [The circles <m>x^2 + y^2 = 2c'x</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch11-xlix-13">
+            <p>
+                Find the orthogonal trajectories of the cardioids
+                <md>
+                    <mrow>r = a(1 - \cos\theta).</mrow>
+                </md>
+            </p>
+            <p>
+                [The cardioids <m>r = b(1 + \cos\theta)</m>.]
+            </p>
+        </exercise>
+        <!-- page 483 (PDF 503) -->
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch11-xlix-14">
+            <p>
+                Prove that the orthogonal trajectories of the curves
+                <md>
+                    <mrow>r^m = a^m\cos m\theta</mrow>
+                </md>
+                are the curves
+                <md>
+                    <mrow>r^m = b^m\sin m\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                Interpret the cases of <m>m = 1, -1, 2, -2, \tfrac{1}{2}, -\tfrac{1}{2}</m>, respectively.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch11-xlix-15">
+            <p>
+                Prove that the orthogonal trajectories of the curves
+                <md>
+                    <mrow>r^2 = A\cos\theta</mrow>
+                </md>
+                are the curves
+                <md>
+                    <mrow>r = B\sin^2\theta.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch11-xlix-16">
+            <p>
+                Prove that the differential equation of the confocal parabolas
+                <md>
+                    <mrow>y^2 = 4a(x + a),</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>yp^2 + 2xp - y = 0,</mrow>
+                </md>
+                where <m>p = dy/dx</m>.
+            </p>
+            <p>
+                Shew that this coincides with the differential equation of the orthogonal curves; and interpret the result.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch11-xlix-17">
+            <p>
+                Prove that the differential equation of the confocal conics
+                <md>
+                    <mrow>\frac{x^2}{a^2 + \lambda} + \frac{y^2}{b^2 + \lambda} = 1,</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>xyp^2 + (x^2 - y^2 - a^2 + b^2)\,p - xy = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Shew that this coincides with the differential equation of the orthogonal curves, and interpret the result.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch11-xlix-18">
+            <p>
+                A system of rectangular hyperbolas pass through the fixed points <m>(\pm a, 0)</m> and have the origin as centre; prove that their orthogonal trajectories are the Cassini's ovals
+                <md>
+                    <mrow>(x^2 + y^2)^2 = 2a^2(x^2 - y^2) + C.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch11-xlix-19">
+            <p>
+                If in bipolar coordinates (Art. 149<!-- XREF: ch9, Art. 149 -->) the equation of a family of curves be
+                <md>
+                    <mrow>f(r, r') = C,</mrow>
+                </md>
+                the differential equation of the orthogonal trajectories is
+                <md>
+                    <mrow>r\frac{\partial f}{\partial r}d\theta = r'\frac{\partial f}{\partial r'}d\theta'.</mrow>
+                </md>
+            </p>
+            <p>
+                Hence shew that the orthogonal trajectories of the circles
+                <md>
+                    <mrow>r/r' = C,</mrow>
+                </md>
+                are the circles
+                <md>
+                    <mrow>\theta + \theta' = C.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 484 (PDF 504) -->
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch11-xlix-20">
+            <p>
+                Also that the orthogonal trajectories of the Cassini's ovals
+                <md>
+                    <mrow>rr' = C,</mrow>
+                </md>
+                are the rectangular hyperbolas
+                <md>
+                    <mrow>\theta - \theta' = C.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch11-xlix-21">
+            <p>
+                Also that the orthogonal trajectories of the equipotential curves
+                <md>
+                    <mrow>\frac{1}{r} - \frac{1}{r'} = C,</mrow>
+                </md>
+                are the magnetic curves
+                <md>
+                    <mrow>\cos\theta + \cos\theta' = C.</mrow>
+                </md>
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 179 -->
+    <section xml:id="ch11-art-179">
+        <title>Equations of Degree higher than the First</title>
+        <p>
+            The general type of an equation of the first order and <m>n</m>th degree is
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-179-1" number="yes">p^n + P_1p^{n-1} + P_2p^{n-2} + \ldots + P_{n-1}p + P_n = 0,</mrow>
+            </md>
+            where
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-179-2" number="yes">p = \frac{dy}{dx},</mrow>
+            </md>
+            and <m>P_1</m>, <m>P_2</m>, <m>\ldots</m> <m>P_n</m> are given functions of <m>x</m> and <m>y</m>. It is usually implied that these functions are algebraic, and rational.
+        </p>
+        <p>
+            The equation <xref ref="ch11-eq-179-1" text="custom">(1)</xref>, being of the <m>n</m>th degree in <m>p</m>, indicates that <m>n</m> branches of the primitive curves go through any assigned point in the plane <m>xy</m>. Some of these branches may of course be imaginary, and for some ranges of <m>x</m> and <m>y</m> all may be imaginary. There may also be a real locus of points at which two of the values of <m>p</m> coincide; this locus is of special importance in the higher development of the subject.
+        </p>
+        <p>
+            For example, in the equation of the <em>second</em> degree,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-179-3" number="yes">p^2 + Pp + Q = 0,</mrow>
+            </md>
+            the values of <m>p</m> will be real and distinct, coincident, or imaginary, according as <m>P^2 \gtreqless 4Q</m>. And the locus of points at which the two values of <m>p</m> coincide is the curve <m>P^2 = 4Q</m>.
+        </p>
+        <p>
+            If the left-hand side of <xref ref="ch11-eq-179-1" text="custom">(1)</xref>, considered as a function of <m>p</m>, can be resolved into linear factors, thus
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-179-4" number="yes">(p - p_1)(p - p_2)\ldots(p - p_n) = 0,</mrow>
+            </md>
+            <!-- page 485 (PDF 505) -->
+            where <m>p_1</m>, <m>p_2</m>, <m>\ldots</m> <m>p_n</m> are known functions of <m>x</m> and <m>y</m>, the complete solution will consist of the aggregate of the solutions of the several equations
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch11-eq-179-5" number="yes">\frac{dy}{dx} = p_1, \quad \frac{dy}{dx} = p_2, \ldots \frac{dy}{dx} = p_n.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 179, Ex. -->
+        <example xml:id="ch11-ex-179">
+            <p>
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-179-6" number="yes">xyp^2 - (x^2 - y^2)\,p - xy = 0.</mrow>
+                </md>
+                This is equivalent to
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-179-7" number="yes">(xp + y)(yp - x) = 0;</mrow>
+                </md>
+                and the solutions of
+                <md>
+                    <mrow>xp + y = 0, \quad yp - x = 0,</mrow>
+                </md>
+                are, respectively,
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-179-8" number="yes">xy = C, \quad x^2 - y^2 = C.</mrow>
+                </md>
+            </p>
+            <p>
+                The product of the two values of <m>p</m> given by <xref ref="ch11-eq-179-6" text="custom">(6)</xref> is <m>-1</m>. This shews <em>à priori</em> that the two branches of the primitive curves which pass through any point <m>(x, y)</m> will be at right angles to one another. Cf. <xref ref="ch11-ex-178-1" text="custom">Art. 178, Ex. 1</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 180 -->
+    <section xml:id="ch11-art-180">
+        <title>Clairaut's form</title>
+        <p>
+            When the equation <xref ref="ch11-eq-179-1" text="custom">(1) of Art. 179</xref> cannot be conveniently resolved into its linear factors, we may in certain cases have recourse to other methods. These are for the most part of somewhat limited utility, and are accordingly passed over here; but an exception may be made in favour of Clairaut's form, which is very simple in theory, and moreover often presents itself in questions where a curve is defined by some property of the tangent.
+        </p>
+        <p>
+            If we write <m>p</m> for <m>dy/dx</m>, the form in question is
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch11-eq-180-1" number="yes">y = xp + f(p).</mrow>
+            </md>
+        </p>
+        <p>
+            It was proved in Art. 53<!-- XREF: ch3, Art. 53 --> that the intercepts <m>(\alpha, \beta)</m> made by the tangent to a curve on the axes of <m>x</m> and <m>y</m> are given by
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch11-eq-180-2" number="yes">\alpha = (xp - y)/p, \quad \beta = y - xp,</mrow>
+            </md>
+            respectively. Hence any equation of the form <xref ref="ch11-eq-180-1" text="custom">(1)</xref> expresses a relation between either intercept and the direction of the tangent, or (again) between the two intercepts<!-- Original: footnote * --><fn xml:id="ch11-fn-485">Viz. the equation is equivalent to <m>\beta = f(-\beta/\alpha)</m>, or <m>\phi(\alpha, \beta) = 0</m>.<!-- The page sets these two formulas on a line of their own; a fn holds no display. --></fn>. Now it is
+            <!-- page 486 (PDF 506) -->
+            evident that this relation is satisfied by any <em>straight line</em> whose intercepts have the given relation. Along any such straight line we have
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch11-eq-180-3" number="yes">p = C,</mrow>
+            </md>
+            and we thus get the solution
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch11-eq-180-4" number="yes">y = Cx + f(C),</mrow>
+            </md>
+            involving an arbitrary constant <m>C</m>.
+        </p>
+        <p>
+            But the equation will also be satisfied by the curve which has the family <xref ref="ch11-eq-180-4" text="custom">(4)</xref> of straight lines as its tangents; in other words, by the <em>envelope</em> of this family. This envelope is found by expressing that <xref ref="ch11-eq-180-4" text="custom">(4)</xref>, considered as an equation in <m>C</m>, has a pair of equal roots, <em>i.e.</em> by eliminating <m>C</m> between <xref ref="ch11-eq-180-4" text="custom">(4)</xref> and
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch11-eq-180-5" number="yes">x + f'(C) = 0;</mrow>
+            </md>
+            see Art. 156<!-- XREF: ch10, Art. 156 -->.
+        </p>
+        <!-- Original: Art. 180, Ex. -->
+        <example xml:id="ch11-ex-180">
+            <p>
+                To find the curve whose pedal with respect to the point <m>(a, 0)</m> as pole is the straight line <m>x = 0</m>.
+            </p>
+            <p>
+                The expression of this property is
+                <md>
+                    <mrow>a = p\beta,</mrow>
+                </md>
+                where <m>\beta</m> is the intercept on the axis of <m>y</m>, or
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch11-eq-180-6" number="yes">y = xp + \frac{a}{p}.</mrow>
+                </md>
+                This is satisfied by any one of the family of straight lines
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch11-eq-180-7" number="yes">y = Cx + \frac{a}{C},</mrow>
+                </md>
+                and also by their envelope
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch11-eq-180-8" number="yes">y^2 = 4ax;</mrow>
+                </md>
+                see Art. 157, Ex. 2<!-- XREF: ch10, Art. 157, Ex. 2 -->.
+            </p>
+        </example>
+        <p>
+            The usual method of deducing the above solutions is to differentiate <xref ref="ch11-eq-180-1" text="custom">(1)</xref> with respect to <m>x</m>; thus
+            <md>
+                <mrow>p = \frac{dy}{dx} = p + \{x + f'(p)\}\frac{dp}{dx},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch11-eq-180-9" number="yes">\{x + f'(p)\}\frac{dp}{dx} = 0.</mrow>
+            </md>
+            <!-- page 487 (PDF 507) -->
+            This requires, either that
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch11-eq-180-10" number="yes">\frac{dp}{dx} = 0,</mrow>
+            </md>
+            or that
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch11-eq-180-11" number="yes">x + f'(p) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The former result makes <m>p = C</m>, and
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch11-eq-180-12" number="yes">y = Cx + f(C).</mrow>
+            </md>
+        </p>
+        <p>
+            The alternative result <xref ref="ch11-eq-180-11" text="custom">(11)</xref>, combined with <xref ref="ch11-eq-180-1" text="custom">(1)</xref>, leads, on elimination of <m>p</m>, to a particular relation between <m>x</m> and <m>y</m>. Since the result of eliminating <m>p</m> between <xref ref="ch11-eq-180-1" text="custom">(1)</xref> and <xref ref="ch11-eq-180-11" text="custom">(11)</xref> must be the same as that of eliminating <m>C</m> between <xref ref="ch11-eq-180-4" text="custom">(4)</xref> and <xref ref="ch11-eq-180-5" text="custom">(5)</xref>, we identify this second solution with the envelope aforesaid.
+        </p>
+        <p>
+            The solution <xref ref="ch11-eq-180-12" text="custom">(12)</xref>, involving an arbitrary constant <m>C</m>, is called the <sq>complete primitive.</sq> The second, or envelope-solution, is not included in the complete primitive, <em>i.e.</em> it cannot be derived from it by giving a particular value to <m>C</m>. It is therefore called a <sq>singular solution.</sq><!-- Original: footnote * ; the page prints the mark inside the quotation, before the stop ("solution*."); PreTeXt allows no fn inside sq. --><fn xml:id="ch11-fn-487">The general theory of singular solutions of equations of degree higher than the first must be sought for in books specially devoted to the subject of Differential Equations. It is closely related to, but not altogether co-extensive with, the theory of envelopes.</fn>
+        </p>
+    </section>
+
+    <exercises xml:id="ch11-examples-l">
+        <title>Examples. L</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch11-l-1">
+            <p>
+                Solve
+                <md>
+                    <mrow>\left(\frac{dy}{dx}\right)^2 - (\alpha + \beta)\frac{dy}{dx} + \alpha\beta = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = \alpha x + C, \quad y = \beta x + C</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch11-l-2">
+            <p>
+                Solve
+                <md>
+                    <mrow>\left(\frac{dy}{dx}\right)^2 = \sin^2x.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = C \pm \cos x</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch11-l-3">
+            <p>
+                Solve
+                <md>
+                    <mrow>\left(\frac{dy}{dx}\right)^2 = m^2y^2.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = Ce^{\pm mx}</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch11-l-4">
+            <p>
+                Solve
+                <md>
+                    <mrow>y^2\left(\frac{dy}{dx}\right)^2 = 4a^2.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y^2 = C \pm 4ax</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch11-l-5">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\left(\frac{dy}{dx}\right)^2 = a.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = C \pm 2\sqrt{(ax)}</m>.]
+            </p>
+        </exercise>
+        <!-- page 488 (PDF 508) -->
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch11-l-6">
+            <p>
+                Solve
+                <md>
+                    <!-- The exponent reads as 3 at 1200 dpi (rounded base, unlike the flat-based 2 of Ex. 9); the answer y = C ± sin^{-1}x requires 2. Kept as read. -->
+                    <mrow>(1 - x^2)\left(\frac{dy}{dx}\right)^3 = 1.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = C \pm \sin^{-1}x</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch11-l-7">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dy}{dx}\left(\frac{dy}{dx} + y\right) = x(x + y).</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = \tfrac{1}{2}x^2 + C, \quad y = 1 - x + Ce^{-x}</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch11-l-8">
+            <p>
+                Solve
+                <md>
+                    <mrow>\frac{dy}{dx}\left(\frac{dy}{dx} + x\right) = (x + y)\,y.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>y = Ce^x, \quad y = 1 - x + Ce^{-x}</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch11-l-9">
+            <p>
+                Solve
+                <md>
+                    <mrow>x\left(\frac{dy}{dx}\right)^2 - 2y\frac{dy}{dx} - x = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>x^2 = 2Cy + C^2</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch11-l-10">
+            <p>
+                Solve
+                <md>
+                    <mrow>y\left(\frac{dy}{dx}\right)^2 + 2x\frac{dy}{dx} - y = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [<m>\sqrt{(x^2 + y^2)} = C \pm x</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch11-l-11">
+            <p>
+                Find the curve such that the product of the intercepts made by the tangent on the coordinate axes is constant (<m>= k^2</m>).
+            </p>
+            <p>
+                [The hyperbola <m>4xy = k^2</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch11-l-12">
+            <p>
+                Find the curve such that the perpendicular from the origin on any tangent is equal to <m>a</m>.
+            </p>
+            <p>
+                [The circle <m>x^2 + y^2 = a^2</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch11-l-13">
+            <p>
+                Solve
+                <md>
+                    <mrow>y = xp + \sqrt{(b^2 + a^2p^2)}.</mrow>
+                </md>
+            </p>
+            <p>
+                [Singular solution: <m>\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch11-l-14">
+            <p>
+                Find the curve such that the product of the perpendiculars from the points <m>(\pm c, 0)</m> on any tangent is equal to <m>b^2</m>.
+            </p>
+            <p>
+                [The conics <m>\dfrac{x^2}{b^2 + c^2} + \dfrac{y^2}{b^2} = 1, \quad \dfrac{x^2}{c^2 - b^2} - \dfrac{y^2}{b^2} = 1</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch11-l-15">
+            <p>
+                Find the curve such that the tangent intercepts on the perpendiculars to the axis of <m>x</m> at the points <m>(\pm a, 0)</m> lengths whose product is <m>b^2</m>.
+            </p>
+            <p>
+                [The conics <m>\dfrac{x^2}{a^2} \pm \dfrac{y^2}{b^2} = 1</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch11-l-16">
+            <p>
+                Solve
+                <md>
+                    <mrow>y = xp + ap(1 - p).</mrow>
+                </md>
+            </p>
+            <p>
+                [Singular solution: <m>(x + a)^2 = 4ay</m>.]
+            </p>
+        </exercise>
+        <!-- page 489 (PDF 509) -->
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch11-l-17">
+            <p>
+                Solve
+                <md>
+                    <mrow>(x - a)\,p^2 + (x - y)\,p - y = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                [Singular solution: <m>(x + y)^2 = 4ay</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch11-l-18">
+            <p>
+                Find the curve such that the sum of the intercepts made by the tangent on the coordinate axes is equal to <m>a</m>.
+            </p>
+            <p>
+                [The parabola <m>(x - y)^2 - 2a(x + y) + a^2 = 0</m>.]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch11-l-19">
+            <p>
+                Shew that any differential equation of the type
+                <md>
+                    <mrow>x + y\frac{dy}{dx} = f\left(\frac{dy}{dx}\right)</mrow>
+                </md>
+                represents a system of parallel curves.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch11-l-20">
+            <p>
+                Shew that any differential equation of the type
+                <md>
+                    <mrow>f\left(x, y, p - \frac{1}{p}\right) = 0</mrow>
+                </md>
+                represents two systems of orthogonal curves.
+            </p>
+        </exercise>
+    </exercises>
 </chapter>
