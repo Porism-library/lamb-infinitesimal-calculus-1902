@@ -1,8 +1,1771 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Derivatives of higher orders -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Derivatives of higher orders</title>
-    <p>
-        Not yet transcribed (printed pages 144-164).
-    </p>
+    <title>Derivatives of Higher Orders</title>
+
+    <!-- page 144 (PDF 164) -->
+    <!-- Original: Art. 63 -->
+    <section xml:id="ch4-art-63">
+        <title>Definition, and Notations</title>
+
+        <p>
+            If <m>y</m> be a function of <m>x</m>, the derived function <m>dy/dx</m> will in general be itself a differentiable function of <m>x</m>.
+            The result of differentiating <m>dy/dx</m> is called the <sq>second differential coefficient,</sq> or <sq>second derivative.</sq>
+            If this, again, admits of differentiation, the result is called the <sq>third differential coefficient,</sq> or <sq>third derivative</sq>; and so on.
+        </p>
+
+        <p>
+            If we look upon <m>d/dx</m> as a symbol of operation, the first, second, third, <ellipsis/> <m>n</m>th derivatives may be denoted by
+            <md>
+                <mrow>\frac{d}{dx} \cdot y, \quad \left(\frac{d}{dx}\right)^2 \cdot y, \quad \left(\frac{d}{dx}\right)^3 \cdot y, \ldots \left(\frac{d}{dx}\right)^n \cdot y,</mrow>
+            </md>
+            respectively.
+            The more usual forms are
+            <md>
+                <!-- The mark after the last fraction is faint; read as a comma, the sentence running on. -->
+                <mrow>\frac{dy}{dx}, \quad \frac{d^2y}{dx^2}, \quad \frac{d^3y}{dx^3}, \ldots \frac{d^ny}{dx^n},</mrow>
+            </md>
+            which may be regarded as contractions of the preceding, although (historically) they arose in a different manner.
+        </p>
+
+        <p>
+            Again, writing <m>D</m> for <m>d/dx</m>, as in Art. 31,<!-- XREF: ch2, Art. 31 --> we have the forms
+            <md>
+                <mrow>Dy, \quad D^2y, \quad D^3y, \ldots D^ny.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If
+            <md>
+                <mrow>y = \phi(x),</mrow>
+            </md>
+            the successive derivatives are also denoted by
+            <md>
+                <mrow>\phi'(x), \quad \phi''(x), \quad \phi'''(x), \ldots \phi^{(n)}(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Occasionally it is convenient to adopt the briefer notation
+            <md>
+                <mrow>y', \quad y'', \quad y''', \ldots y^{(n)}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 145 (PDF 165) -->
+        <p>
+            There are a few cases in which simple expressions for the <m>n</m>th derivative of a function can be found.
+            The more important of these are given in the following examples.
+        </p>
+
+        <!-- Original: Art. 63, Ex. 1 -->
+        <example xml:id="ch4-art-63-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 63 (1) -->
+                    <mrow xml:id="ch4-eq-63-1" number="yes">y = A_0 + A_1x + A_2x^2 + A_3x^3 + \dots + A_mx^m,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 63 (2) -->
+                    <mrow xml:id="ch4-eq-63-2" number="yes">\left.\begin{aligned} Dy \amp = A_1 + 2A_2x + 3A_3x^2 + \dots + mA_mx^{m-1}, \\ D^2y \amp = 2 \cdot 1A_2 + 3 \cdot 2A_3 + \dots + m(m - 1)A_mx^{m-2}, \\ \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots \\ D^my \amp = m(m - 1)(m - 2) \dots 2 \cdot 1A_m, \end{aligned}\right\},</mrow>
+                </md>
+                and therefore
+                <md>
+                    <!-- Original: Art. 63 (3) -->
+                    <mrow xml:id="ch4-eq-63-3" number="yes">D^{m+1}y = 0, \quad D^{m+2}y = 0, \text{ etc.}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Hence the <m>m</m>th derivative of a rational integral function of the <m>m</m>th degree is a constant, and all the higher derivatives vanish.
+            </p>
+        </example>
+
+        <!-- Original: Art. 63, Ex. 2 -->
+        <example xml:id="ch4-art-63-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 63 (4) -->
+                    <mrow xml:id="ch4-eq-63-4" number="yes">y = e^{kx},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>Dy = ke^{kx}, \quad D^2y = k^2e^{kx}, \ldots,</mrow>
+                </md>
+                and, generally,
+                <md>
+                    <!-- Original: Art. 63 (5) -->
+                    <mrow xml:id="ch4-eq-63-5" number="yes">D^ny = k^ne^{kx}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Hence, putting <m>k = \log a</m>, we have
+                <md>
+                    <!-- Original: Art. 63 (6) -->
+                    <mrow xml:id="ch4-eq-63-6" number="yes">D^na^x = (\log a)^n a^x.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 63, Ex. 3 -->
+        <example xml:id="ch4-art-63-ex-3">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 63 (7) -->
+                    <mrow xml:id="ch4-eq-63-7" number="yes">y = \sin\beta x,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 63 (8) -->
+                    <mrow xml:id="ch4-eq-63-8" number="yes">\left.\begin{aligned} Dy \amp = \beta\cos\beta x, \amp \quad D^2y \amp = -\beta^2\sin\beta x, \\ D^3y \amp = -\beta^3\cos\beta x, \amp \quad D^4y \amp = \beta^4\sin\beta x, \end{aligned}\right\},</mrow>
+                </md>
+                and so on.
+            </p>
+
+            <p>
+                Otherwise, we have
+                <md>
+                    <mrow>Dy = \beta\sin(\beta x + \tfrac{1}{2}\pi),</mrow>
+                </md>
+                and therefore
+                <md>
+                    <mrow>D^2y = \beta^2\sin(\beta x + \tfrac{1}{2}\pi + \tfrac{1}{2}\pi),</mrow>
+                </md>
+                and, generally,
+                <md>
+                    <!-- Original: Art. 63 (9) -->
+                    <mrow xml:id="ch4-eq-63-9" number="yes">D^ny = \beta^n\sin(\beta x + \tfrac{1}{2}n\pi).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 63, Ex. 4 -->
+        <example xml:id="ch4-art-63-ex-4">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 63 (10) -->
+                    <mrow xml:id="ch4-eq-63-10" number="yes">y = \cos\beta x,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 63 (11) -->
+                    <mrow xml:id="ch4-eq-63-11" number="yes">\left.\begin{aligned} Dy \amp = -\beta\sin\beta x, \amp \quad D^2y \amp = -\beta^2\cos\beta x, \\ D^3y \amp = \beta^3\sin\beta x, \amp \quad D^4y \amp = \beta^4\cos\beta x, \end{aligned}\right\},</mrow>
+                </md>
+                and so on.
+            </p>
+
+            <p>
+                Or,
+                <md>
+                    <mrow>Dy = \beta\cos(\beta x + \tfrac{1}{2}\pi),</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>D^2y = \beta^2\cos(\beta x + \tfrac{1}{2}\pi + \tfrac{1}{2}\pi),</mrow>
+                </md>
+                and, generally,
+                <md>
+                    <!-- Original: Art. 63 (12) -->
+                    <mrow xml:id="ch4-eq-63-12" number="yes">D^ny = \beta^n\cos(\beta x + \tfrac{1}{2}n\pi).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 146 (PDF 166) -->
+        <!-- Original: Art. 63, Ex. 5 -->
+        <example xml:id="ch4-art-63-ex-5">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 63 (13) -->
+                    <mrow xml:id="ch4-eq-63-13" number="yes">y = e^{\alpha x}\cos\beta x,</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: Art. 63 (14) -->
+                    <mrow xml:id="ch4-eq-63-14" number="yes">\left.\begin{aligned} Dy \amp = e^{\alpha x}(\alpha\cos\beta x - \beta\sin\beta x), \\ D^2y \amp = e^{\alpha x}\{(\alpha^2 - \beta^2)\cos\beta x - 2\alpha\beta\sin\beta x\} \end{aligned}\right\}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Similarly, if
+                <md>
+                    <!-- Original: Art. 63 (15) -->
+                    <mrow xml:id="ch4-eq-63-15" number="yes">y = e^{\alpha x}\sin\beta x,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 63 (16) -->
+                    <mrow xml:id="ch4-eq-63-16" number="yes">\left.\begin{aligned} Dy \amp = e^{\alpha x}(\alpha\sin\beta x + \beta\cos\beta x) \\ D^2y \amp = e^{\alpha x}\{(\alpha^2 - \beta^2)\sin\beta x + 2\alpha\beta\cos\beta x\} \end{aligned}\right\}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                General formulæ may be obtained, in these cases, by putting
+                <md>
+                    <!-- Original: Art. 63 (17) -->
+                    <mrow xml:id="ch4-eq-63-17" number="yes">\alpha = r\cos\theta, \qquad \beta = r\sin\theta.</mrow>
+                </md>
+                This makes
+                <md>
+                    <mrow>D \cdot e^{\alpha x}\cos\beta x \amp = e^{\alpha x}(\alpha\cos\beta x - \beta\sin\beta x)</mrow>
+                    <mrow>\amp = re^{\alpha x}\cos(\beta x + \theta),</mrow>
+                </md>
+                and by repeated application of this result we find
+                <md>
+                    <!-- Original: Art. 63 (18) -->
+                    <mrow xml:id="ch4-eq-63-18" number="yes">D^n \cdot e^{\alpha x}\cos\beta x = r^ne^{\alpha x}\cos(\beta x + n\theta).</mrow>
+                </md>
+                Similarly,
+                <md>
+                    <!-- Original: Art. 63 (19) -->
+                    <mrow xml:id="ch4-eq-63-19" number="yes">D^n \cdot e^{\alpha x}\sin\beta x = r^ne^{\alpha x}\sin(\beta x + n\theta).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 63, Ex. 6 -->
+        <example xml:id="ch4-art-63-ex-6">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 63 (20) -->
+                    <mrow xml:id="ch4-eq-63-20" number="yes">y = \log x,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>Dy = x^{-1}, \qquad D^2y = -x^{-2}, \qquad D^3y = -1 \cdot -2 \cdot x^{-3}, \ldots,</mrow>
+                </md>
+                and, generally,
+                <md>
+                    <mrow>D^ny \amp = -1 \cdot -2 \cdot -3 \dots -(n - 1)x^{-n}</mrow>
+                    <!-- Original: Art. 63 (21) -->
+                    <mrow xml:id="ch4-eq-63-21" number="yes">\amp = (-)^{n-1}\frac{(n - 1)!}{x^n}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 64 -->
+    <section xml:id="ch4-art-64">
+        <title>Successive Derivatives of a Product. Leibnitz' Theorem</title>
+
+        <p>
+            If <m>u</m>, <m>v</m> be functions of <m>x</m>, we have by Art. 38 (20),<!-- XREF: ch2, Art. 38 (20) -->
+            <md>
+                <!-- Original: Art. 64 (1) -->
+                <mrow xml:id="ch4-eq-64-1" number="yes">D(uv) = Du \cdot v + u \cdot Dv.</mrow>
+            </md>
+            If we differentiate this again, we have
+            <md>
+                <mrow>D^2(uv) = D(Du \cdot v) + D(u \cdot Dv).</mrow>
+            </md>
+            Now, by the rule referred to, we have
+            <md>
+                <mrow>D(Du \cdot v) \amp = D^2u \cdot v + Du \cdot Dv,</mrow>
+                <mrow>D(u \cdot Dv) \amp = Du \cdot Dv + u \cdot D^2v,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: Art. 64 (2) -->
+                <mrow xml:id="ch4-eq-64-2" number="yes">D^2(uv) = D^2u \cdot v + 2Du \cdot Dv + u \cdot D^2v.</mrow>
+            </md>
+        </p>
+
+        <!-- page 147 (PDF 167) -->
+        <p>
+            The general formula for the <m>n</m>th derivative of a product is
+            <md>
+                <mrow>D^n(uv) = D^nu \cdot v + nD^{n-1}u \cdot Dv + \frac{n(n - 1)}{1 \cdot 2}D^{n-2}u \cdot D^2v + \dots</mrow>
+                <!-- Original: Art. 64 (3) -->
+                <mrow xml:id="ch4-eq-64-3" number="yes">\qquad + nDu \cdot D^{n-1}v + u \cdot D^nv,</mrow>
+            </md>
+            the coefficients being the same as in the Binomial Theorem.
+            This formula is due to Leibnitz.
+        </p>
+
+        <p>
+            To see the truth of <xref ref="ch4-eq-64-3" text="custom">(3)</xref>, consider the process of formation of the first few derivatives of <m>uv</m>.
+            Using the accent notation, we have
+            <md>
+                <!-- Original: Art. 64 (4) -->
+                <mrow xml:id="ch4-eq-64-4" number="yes">D(uv) = u'v + uv'.</mrow>
+            </md>
+            Differentiating this again,
+            <md>
+                <mrow>D^2(uv) \amp = u''v + u'v'</mrow>
+                <mrow>\amp \qquad + u'v' + uv''</mrow>
+                <!-- Original: Art. 64 (5) -->
+                <mrow xml:id="ch4-eq-64-5" number="yes">\amp = u''v + 2u'v' + uv''.</mrow>
+            </md>
+            The next differentiation gives
+            <md>
+                <mrow>D^3(uv) \amp = u'''v + 2u''v' + u'v''</mrow>
+                <!-- Original: Art. 64 (6) -->
+                <mrow xml:id="ch4-eq-64-6" number="yes">\amp \qquad + u''v' + 2u'v'' + uv''',</mrow>
+            </md>
+            where in the first line we have differentiated the first variable factor in each term of <xref ref="ch4-eq-64-5" text="custom">(5)</xref>,
+            and in the second line the second variable factor.
+            The result is
+            <md>
+                <!-- Original: Art. 64 (7); no punctuation printed after it -->
+                <mrow xml:id="ch4-eq-64-7" number="yes">D^3(uv) = u'''v + 3u''v' + 3u'v'' + uv'''</mrow>
+            </md>
+            It appears that the numerical coefficient of the <m>r</m>th term in <xref ref="ch4-eq-64-7" text="custom">(7)</xref>
+            is the sum of the coefficients of the <m>r</m>th and <m>(r - 1)</m>th terms in <xref ref="ch4-eq-64-5" text="custom">(5)</xref>;
+            and it is evident from the nature of the successive steps that this law will obtain for all the subsequent derivatives.
+            Now this is precisely the law of formation of the coefficients in the expansions of the successive powers of <m>a + b</m>;
+            and since the coefficients of <m>D(uv)</m> are the same as those of the first power of <m>a + b</m>,
+            it follows that the coefficients in the expanded form of <m>D^n(uv)</m> will be the same as those of <m>(a + b)^n</m>.
+        </p>
+
+        <!-- Original: Art. 64, Ex. 1 -->
+        <example xml:id="ch4-art-64-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 64 (8) -->
+                    <mrow xml:id="ch4-eq-64-8" number="yes">y = xu,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D^ny \amp = xD^nu + nDx \cdot D^{n-1}u</mrow>
+                    <!-- Original: Art. 64 (9) -->
+                    <mrow xml:id="ch4-eq-64-9" number="yes">\amp = xD^nu + nD^{n-1}u,</mrow>
+                </md>
+                since <m>D^2x = 0</m>.
+            </p>
+
+            <!-- page 148 (PDF 168) -->
+            <p>
+                Thus if
+                <md>
+                    <!-- Original: Art. 64 (10) -->
+                    <mrow xml:id="ch4-eq-64-10" number="yes">y = x\sin\beta x,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D^2y \amp = xD^2\sin\beta x + 2D\sin\beta x</mrow>
+                    <!-- Original: Art. 64 (11) -->
+                    <mrow xml:id="ch4-eq-64-11" number="yes">\amp = -\beta^2x\sin\beta x + 2\beta\cos\beta x.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Again, if
+                <md>
+                    <!-- Original: Art. 64 (12) -->
+                    <mrow xml:id="ch4-eq-64-12" number="yes">y = x\log x,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D^ny \amp = xD^n\log x + nD^{n-1}\log x</mrow>
+                    <mrow>\amp = (-)^{n-1}\frac{(n - 1)!}{x^{n-1}} + (-)^{n-2}\frac{n(n - 2)!}{x^{n-1}},</mrow>
+                </md>
+                <!-- The page shows a speck after "Art." ("Art.,"), taken for a flaw in the print. -->
+                by Art. <xref ref="ch4-eq-63-20" text="custom">63 (20)</xref>.
+                Hence
+                <md>
+                    <!-- Original: Art. 64 (13) -->
+                    <mrow xml:id="ch4-eq-64-13" number="yes">D^ny = (-)^n\frac{(n - 2)!}{x^{n-1}}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 64, Ex. 2 -->
+        <example xml:id="ch4-art-64-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 64 (14) -->
+                    <mrow xml:id="ch4-eq-64-14" number="yes">y = e^{\alpha x}u,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D^ny \amp = e^{\alpha x} \cdot D^nu + n \cdot De^{\alpha x} \cdot D^{n-1}u + \frac{n(n - 1)}{1 \cdot 2}D^2e^{\alpha x} \cdot D^{n-2}u + \dots</mrow>
+                    <!-- Original: Art. 64 (15) -->
+                    <mrow xml:id="ch4-eq-64-15" number="yes">\amp = e^{\alpha x}\left(D^nu + n\alpha D^{n-1}u + \frac{n(n - 1)}{1 \cdot 2}\alpha^2D^{n-2}u + \dots\right).</mrow>
+                </md>
+            </p>
+
+            <p>
+                Thus, if
+                <md>
+                    <!-- Original: Art. 64 (16) -->
+                    <mrow xml:id="ch4-eq-64-16" number="yes">y = e^{\alpha x}\sin\beta x,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D^2y \amp = e^{\alpha x}(D^2\sin\beta x + 2\alpha D\sin\beta x + \alpha^2\sin\beta x)</mrow>
+                    <!-- Original: Art. 64 (17) -->
+                    <mrow xml:id="ch4-eq-64-17" number="yes">\amp = e^{\alpha x}\{(\alpha^2 - \beta^2)\sin\beta x + 2\alpha\beta\cos\beta x\},</mrow>
+                </md>
+                in agreement with Art. <xref ref="ch4-eq-63-16" text="custom">63 (16)</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 65 -->
+    <section xml:id="ch4-art-65">
+        <title>Dynamical Illustrations</title>
+
+        <p>
+            The <em>second</em> derivative is especially predominant in the dynamical applications of the Calculus.
+        </p>
+
+        <p>
+            Thus, in the case of rectilinear motion, if <m>s</m> be the distance from a fixed origin,
+            we have seen (Art. 33)<!-- XREF: ch2, Art. 33 --> that the velocity (<m>v</m>) and the acceleration (<m>\alpha</m>) are given by the formulæ
+            <md>
+                <!-- Original: Art. 65 (1) -->
+                <mrow xml:id="ch4-eq-65-1" number="yes">v = \frac{ds}{dt}, \qquad \alpha = \frac{dv}{dt}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, in the present notation, we have
+            <md>
+                <!-- Original: Art. 65 (2) -->
+                <mrow xml:id="ch4-eq-65-2" number="yes">\alpha = \frac{d}{dt}\left(\frac{ds}{dt}\right) = \frac{d^2s}{dt^2},</mrow>
+            </md>
+            <ie/> the second derivative of <m>s</m> (with respect to the time) measures the <em>acceleration</em>.
+        </p>
+
+        <!-- page 149 (PDF 169) -->
+        <p>
+            So also the angular acceleration of a body about a fixed axis is given, in the notation of Art. 33,<!-- XREF: ch2, Art. 33 --> by
+            <md>
+                <!-- Original: Art. 65 (3) -->
+                <mrow xml:id="ch4-eq-65-3" number="yes">\frac{d\omega}{dt} = \frac{d^2\theta}{dt^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 65, Ex. 1 -->
+        <example xml:id="ch4-art-65-ex-1">
+            <p>
+                If <m>s</m> be a quadratic function of <m>t</m>, say
+                <md>
+                    <!-- Original: Art. 65 (4) -->
+                    <mrow xml:id="ch4-eq-65-4" number="yes">s = At^2 + Bt + C,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\frac{ds}{dt} \amp = 2At + B,</mrow>
+                    <!-- Original: Art. 65 (5) -->
+                    <mrow xml:id="ch4-eq-65-5" number="yes">\frac{d^2s}{dt^2} \amp = 2A,</mrow>
+                </md>
+                <ie/> the acceleration is constant.
+            </p>
+        </example>
+
+        <!-- Original: Art. 65, Ex. 2 -->
+        <example xml:id="ch4-art-65-ex-2">
+            <p>
+                In <sq>simple-harmonic</sq> motion we have
+                <md>
+                    <!-- Original: Art. 65 (6) -->
+                    <mrow xml:id="ch4-eq-65-6" number="yes">s = a\cos(nt + \epsilon),</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\frac{ds}{dt} \amp = -na\sin(nt + \epsilon),</mrow>
+                    <!-- Original: Art. 65 (7) -->
+                    <mrow xml:id="ch4-eq-65-7" number="yes">\frac{d^2s}{dt^2} \amp = -n^2a\cos(nt + \epsilon) = -n^2s,</mrow>
+                </md>
+                <ie/> the acceleration is directed always towards a fixed point (the origin of <m>s</m>) and varies as the distance from that point.
+            </p>
+        </example>
+
+        <!-- Original: Art. 65, Ex. 3 -->
+        <example xml:id="ch4-art-65-ex-3">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 65 (8) -->
+                    <mrow xml:id="ch4-eq-65-8" number="yes">s = A\cosh nt + B\sinh nt,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\frac{ds}{dt} \amp = nA\sinh nt + nB\cosh nt,</mrow>
+                    <!-- Original: Art. 65 (9) -->
+                    <mrow xml:id="ch4-eq-65-9" number="yes">\frac{d^2s}{dt^2} \amp = n^2A\cosh nt + n^2B\sinh nt = n^2s,</mrow>
+                </md>
+                <ie/> the acceleration is <em>from</em> a fixed point, and varies as the distance.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XVIII -->
+    <exercises xml:id="ch4-examples-18">
+        <title>Examples. XVIII</title>
+
+        <introduction>
+            <p>
+                Verify the following differentiations:
+            </p>
+        </introduction>
+
+        <!-- Original: Examples XVIII, 1 -->
+        <exercise xml:id="ch4-examples-18-1">
+            <statement>
+                <p><md><mrow>y = x^2(1 - x)^2, \qquad D^2y = 2 - 12x + 12x^2.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 2 -->
+        <exercise xml:id="ch4-examples-18-2">
+            <statement>
+                <p><md><mrow>y = \tfrac{1}{2}\mu x^2(l - \tfrac{1}{3}x), \qquad D^2y = \mu(l - x).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 3 -->
+        <exercise xml:id="ch4-examples-18-3">
+            <statement>
+                <p><md><mrow>y = \tfrac{1}{24}\mu x(l - x)(l^2 + lx - x^2), \qquad D^2y = \tfrac{1}{2}\mu x(x - l).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 4 -->
+        <exercise xml:id="ch4-examples-18-4">
+            <statement>
+                <p><md><mrow>y = \tfrac{1}{48}\mu x^2(3l^2 - 4lx + 2x^2), \qquad D^2y = \tfrac{1}{2}\mu(x - \tfrac{1}{2}l)^2.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- page 150 (PDF 170) -->
+        <!-- Original: Examples XVIII, 5 -->
+        <exercise xml:id="ch4-examples-18-5">
+            <statement>
+                <p><md><mrow>y = \frac{1}{x^2 - x - 2}, \qquad D^2y = \tfrac{2}{3}\left\{\frac{1}{(x - 2)^3} - \frac{1}{(x + 1)^3}\right\}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 6 -->
+        <exercise xml:id="ch4-examples-18-6">
+            <statement>
+                <p><md><mrow>y = \frac{1}{1 + x^2}, \qquad D^4y = \frac{24(1 - 10x^2 + 5x^4)}{(1 + x^2)^5}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 7 -->
+        <exercise xml:id="ch4-examples-18-7">
+            <statement>
+                <p><md><mrow>y = \frac{2x}{1 - x^2}, \qquad D^2y = \frac{4x(x^2 + 3)}{(1 - x^2)^3}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 8 -->
+        <exercise xml:id="ch4-examples-18-8">
+            <statement>
+                <p><md><mrow>y = (1 - x)^{-m}, \qquad D^ny = m(m + 1) \dots (m + n - 1)(1 - x)^{-m-n}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 9 -->
+        <exercise xml:id="ch4-examples-18-9">
+            <statement>
+                <p><md><mrow>y = \frac{1 + x}{1 - x}, \qquad D^ny = \frac{2 \cdot n!}{(1 - x)^{n+1}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 10 -->
+        <exercise xml:id="ch4-examples-18-10">
+            <statement>
+                <p><md><mrow>y = \sin^2 x, \qquad D^2y = 2\cos 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 11 -->
+        <exercise xml:id="ch4-examples-18-11">
+            <statement>
+                <p><md><mrow>y = \cos^2 x, \qquad D^ny = 2^{n-1}\cos(2x + \tfrac{1}{2}n\pi).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 12 -->
+        <exercise xml:id="ch4-examples-18-12">
+            <statement>
+                <p><md><mrow>y = \sec x, \qquad D^2y = 2\sec^3 x - \sec x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 13 -->
+        <exercise xml:id="ch4-examples-18-13">
+            <statement>
+                <p><md><mrow>y = x^2\sin x, \qquad D^2y = 4x\cos x - (x^2 - 2)\sin x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 14 -->
+        <exercise xml:id="ch4-examples-18-14">
+            <statement>
+                <p><md><mrow>y = \sin^3 x\cos x, \qquad D^3y = 6 - 60\sin^2 x + 64\sin^4 x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 15 -->
+        <exercise xml:id="ch4-examples-18-15">
+            <statement>
+                <p><md><mrow>y = \sin x\sinh x, \qquad D^2y = 2\cos x\cosh x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 16 -->
+        <exercise xml:id="ch4-examples-18-16">
+            <statement>
+                <p><md><mrow>y = \cos x\cosh x, \qquad D^2y = -2\sin x\sinh x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 17 -->
+        <exercise xml:id="ch4-examples-18-17">
+            <statement>
+                <p><md><mrow>y = \sin x\cosh x, \qquad D^2y = 2\cos x\sinh x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 18 -->
+        <exercise xml:id="ch4-examples-18-18">
+            <statement>
+                <p><md><mrow>y = \cos x\sinh x, \qquad D^2y = -2\sin x\cosh x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 19 -->
+        <exercise xml:id="ch4-examples-18-19">
+            <statement>
+                <p><md><mrow>y = \sin^{-1} x, \qquad D^2y = \frac{x}{(1 - x^2)^{\frac{3}{2}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 20 -->
+        <exercise xml:id="ch4-examples-18-20">
+            <statement>
+                <p>
+                    The first five derivatives of <m>\tan x</m> are
+                    <md>
+                        <mrow>1 + t^2, \quad 2t(1 + t^2), \quad 2(1 + 3t^2)(1 + t^2), \quad 8t(2 + 3t^2)(1 + t^2),</mrow>
+                        <mrow>8(2 + 15t^2 + 15t^4)(1 + t^2),</mrow>
+                    </md>
+                    where <m>t = \tan x</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 21 -->
+        <exercise xml:id="ch4-examples-18-21">
+            <statement>
+                <p><md><mrow>y = x^3\log\frac{x}{a}, \qquad D^4y = \frac{6}{x}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 22 -->
+        <exercise xml:id="ch4-examples-18-22">
+            <statement>
+                <p><md><mrow>y = x^2\log x, \qquad D^ny = (-)^{n-1}\frac{2(n - 3)!}{x^{n-2}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 23 -->
+        <exercise xml:id="ch4-examples-18-23">
+            <statement>
+                <p><md><mrow>y = xe^x, \qquad D^ny = (x + n)e^x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 24 -->
+        <exercise xml:id="ch4-examples-18-24">
+            <statement>
+                <p><md><mrow>y = x^2e^x, \qquad D^ny = \{x^2 + 2nx + n(n - 1)\}e^x.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- page 151 (PDF 171) -->
+        <!-- Original: Examples XVIII, 25 -->
+        <exercise xml:id="ch4-examples-18-25">
+            <statement>
+                <p>
+                    By applying Leibnitz' Theorem to the differentiation of the identity
+                    <md>
+                        <mrow>x^m \cdot x^n = x^{m+n},</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>m_r + \frac{r}{1}m_{r-1}n_1 + \frac{r(r - 1)}{1 \cdot 2}m_{r-2}n_2 + \frac{r(r - 1)(r - 2)}{1 \cdot 2 \cdot 3}m_{r-3}n_3 + \dots</mrow>
+                        <mrow>\qquad + n_r = (m + n)_r,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>m_r = m(m - 1)(m - 2) \dots (m - r + 1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 26 -->
+        <exercise xml:id="ch4-examples-18-26">
+            <statement>
+                <p>
+                    The equation
+                    <md>
+                        <mrow>\frac{d^2s}{dt^2} + k\frac{ds}{dt} + n^2s = 0</mrow>
+                    </md>
+                    is satisfied by
+                    <md>
+                        <mrow>s = Ae^{-\frac{1}{2}kt}\cos(\sigma t + \epsilon),</mrow>
+                    </md>
+                    for all values of <m>A</m> and <m>\epsilon</m>, provided
+                    <md>
+                        <mrow>\sigma^2 = n^2 - \tfrac{1}{4}k^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 27 -->
+        <exercise xml:id="ch4-examples-18-27">
+            <statement>
+                <p>
+                    The equation
+                    <md>
+                        <mrow>\frac{d^2s}{dt^2} + 2n\frac{ds}{dt} + n^2s = 0</mrow>
+                    </md>
+                    is satisfied by
+                    <md>
+                        <mrow>s = (A + Bt)e^{-nt}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XVIII, 28 -->
+        <exercise xml:id="ch4-examples-18-28">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>x = \phi(t), \qquad y = \chi(t),</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>\frac{d^2y}{dx^2} = \frac{\dfrac{dx}{dt}\dfrac{d^2y}{dt^2} - \dfrac{dy}{dt}\dfrac{d^2x}{dt^2}}{\left(\dfrac{dx}{dt}\right)^3}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 66* (the asterisk is the mark of the footnote "Arts. 66, 67 can be postponed.") -->
+    <section xml:id="ch4-art-66">
+        <title>Geometrical Interpretations of the Second Derivative</title>
+
+        <p>
+            <!-- Original: footnote * on the heading "66*."; PreTeXt allows no footnote in a title, so it hangs on the first words of the article. -->
+            <fn xml:id="ch4-fn-151">Arts. <xref ref="ch4-art-66" text="custom">66</xref>, <xref ref="ch4-art-67" text="custom">67</xref> can be postponed.</fn>In Art. 56<!-- XREF: ch3, Art. 56 --> an important property of the derived function was obtained by a process which consisted virtually in a comparison of the curve
+            <md>
+                <!-- Original: Art. 66 (1) -->
+                <mrow xml:id="ch4-eq-66-1" number="yes">y = \phi(x)</mrow>
+            </md>
+            with a straight line
+            <md>
+                <!-- Original: Art. 66 (2) -->
+                <mrow xml:id="ch4-eq-66-2" number="yes">y = A + Bx,</mrow>
+            </md>
+            the constants <m>A</m>, <m>B</m> being determined so as to make <xref ref="ch4-eq-66-1" text="custom">(1)</xref> and <xref ref="ch4-eq-66-2" text="custom">(2)</xref> intersect for two given values of <m>x</m>.
+        </p>
+
+        <p>
+            We proceed, in a somewhat similar manner, to compare the curve <xref ref="ch4-eq-66-1" text="custom">(1)</xref> with a parabola
+            <md>
+                <!-- Original: Art. 66 (3) -->
+                <mrow xml:id="ch4-eq-66-3" number="yes">y = A + Bx + Cx^2,</mrow>
+            </md>
+            <!-- page 152 (PDF 172) -->
+            where the constants <m>A</m>, <m>B</m>, <m>C</m> are determined so as to make <xref ref="ch4-eq-66-1" text="custom">(1)</xref> and <xref ref="ch4-eq-66-3" text="custom">(3)</xref> intersect for three given values of <m>x</m>.
+        </p>
+
+        <p>
+            1<degree/>. We will first suppose these values of <m>x</m> to be equidistant;
+            let them be <m>a - h</m>, <m>a</m>, <m>a + h</m>.
+            The equations to determine the constants are then
+            <md>
+                <!-- Original: Art. 66 (4) -->
+                <mrow xml:id="ch4-eq-66-4" number="yes">\left.\begin{aligned} A + B(a - h) + C(a - h)^2 \amp = \phi(a - h), \\ A + Ba + Ca^2 \amp = \phi(a), \\ A + B(a + h) + C(a + h)^2 \amp = \phi(a + h) \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let us now write
+            <md>
+                <!-- Original: Art. 66 (5) -->
+                <mrow xml:id="ch4-eq-66-5" number="yes">F(x) = \phi(x) - (A + Bx + Cx^2),</mrow>
+            </md>
+            <ie/> <m>F(x)</m> denotes the difference of the ordinates of the curves <xref ref="ch4-eq-66-1" text="custom">(1)</xref> and <xref ref="ch4-eq-66-3" text="custom">(3)</xref>.
+            By hypothesis, <m>F(x)</m> vanishes for <m>x = a - h</m>, and for <m>x = a</m>;
+            hence, by Art. 48,<!-- XREF: ch3, Art. 48 --> the derived function <m>F'(x)</m> will vanish for some intermediate value of <m>x</m>, that is
+            <md>
+                <!-- Original: Art. 66 (6) -->
+                <mrow xml:id="ch4-eq-66-6" number="yes">F'(a - \theta_1h) = 0,</mrow>
+            </md>
+            where <m>1 \gt \theta_1 \gt 0</m>.
+            Again, since <m>F(x)</m> vanishes for <m>x = a</m>, and for <m>x = a + h</m>, we shall have
+            <md>
+                <!-- Original: Art. 66 (7) -->
+                <mrow xml:id="ch4-eq-66-7" number="yes">F'(a + \theta_2h) = 0,</mrow>
+            </md>
+            where <m>1 \gt \theta_2 \gt 0</m>.
+        </p>
+
+        <p>
+            By a further application of the same argument,
+            since the function <m>F'(x)</m> vanishes for <m>x = a - \theta_1h</m> and for <m>x = a + \theta_2h</m>,
+            its derived function <m>F''(x)</m> will vanish for some intermediate value of <m>x</m>; we have therefore
+            <md>
+                <!-- Original: Art. 66 (8) -->
+                <mrow xml:id="ch4-eq-66-8" number="yes">F''(a + \theta h) = 0,</mrow>
+            </md>
+            where <m>\theta</m> is some quantity lying between <m>-\theta_1</m> and <m>\theta_2</m>, and <em>à fortiori</em> between <m>\pm 1</m>.
+            Since, by <xref ref="ch4-eq-66-5" text="custom">(5)</xref>,
+            <md>
+                <!-- Original: Art. 66 (9) -->
+                <mrow xml:id="ch4-eq-66-9" number="yes">F''(x) = \phi''(x) - 2C,</mrow>
+            </md>
+            it follows that, for some value of <m>\theta</m> between <m>\pm 1</m>,
+            <md>
+                <!-- Original: Art. 66 (10) -->
+                <mrow xml:id="ch4-eq-66-10" number="yes">\phi''(a + \theta h) = 2C.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now from <xref ref="ch4-eq-66-4" text="custom">(4)</xref> we find
+            <md>
+                <!-- Original: Art. 66 (11) -->
+                <mrow xml:id="ch4-eq-66-11" number="yes">\phi(a + h) - 2\phi(a) + \phi(a - h) = 2Ch^2,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 66 (12) -->
+                <mrow xml:id="ch4-eq-66-12" number="yes">\frac{\phi(a + h) - 2\phi(a) + \phi(a - h)}{h^2} = \phi''(a + \theta h).</mrow>
+            </md>
+            <!-- page 153 (PDF 173) -->
+            Hence
+            <md>
+                <!-- Original: Art. 66 (13) -->
+                <mrow xml:id="ch4-eq-66-13" number="yes">\lim_{h=0} \frac{\phi(a + h) - 2\phi(a) + \phi(a - h)}{h^2} = \phi''(a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the same way we could prove that
+            <md>
+                <!-- Original: Art. 66 (14) -->
+                <mrow xml:id="ch4-eq-66-14" number="yes">\lim_{h=0} \frac{\phi(a + 2h) - 2\phi(a + h) + \phi(a)}{h^2} = \phi''(a).</mrow>
+            </md>
+            If the difference
+            <md>
+                <mrow>\phi(a + h) - \phi(a)</mrow>
+            </md>
+            be denoted by <m>\delta y</m>, the expression
+            <md>
+                <mrow>\{\phi(a + 2h) - \phi(a + h)\} - \{\phi(a + h) - \phi(a)\}</mrow>
+            </md>
+            may be denoted by <m>\delta(\delta y)</m> or <m>\delta^2y</m>.
+            Hence the formula <xref ref="ch4-eq-66-14" text="custom">(14)</xref> is equivalent to
+            <md>
+                <!-- Original: Art. 66 (15) -->
+                <mrow xml:id="ch4-eq-66-15" number="yes">\lim_{\delta x=0} \frac{\delta^2y}{(\delta x)^2} = \frac{d^2y}{dx^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To interpret the theorem <xref ref="ch4-eq-66-13" text="custom">(13)</xref> geometrically, let, in <xref ref="ch4-fig-42" text="custom">Fig. 42</xref>,
+            <md>
+                <mrow>OA = a, \quad OH = a - h, \quad OH' = a + h,</mrow>
+            </md>
+            and let <m>AQ</m>, <m>HP</m>, <m>H'P'</m> be the corresponding ordinates of the curve <xref ref="ch4-eq-66-1" text="custom">(1)</xref>.
+            Join <m>PP'</m>, and let <m>AQ</m> meet <m>PP'</m> in <m>V</m>.
+            Then
+            <md>
+                <!-- As printed: "P'H" (not P'H'). -->
+                <mrow>VA \amp = \tfrac{1}{2}(P'H + PH)</mrow>
+                <mrow>\amp = \tfrac{1}{2}\{\phi(a + h) + \phi(a - h)\},</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 42 -->
+        <figure xml:id="ch4-fig-42">
+            <caption/>
+            <image source="ch4-figure-42" width="60%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        An arc, concave upwards, rises from left to right through P, Q and P'.
+                        The ordinates HP, AQ and H'P' are drawn from the points H, A and H' on the axis of x, A midway between H and H'.
+                        The chord PP' is drawn, and meets the ordinate AQ produced in V, above Q.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 154 (PDF 174) -->
+        <p>
+            and therefore
+            <md>
+                <mrow>VQ \amp = VA - QA</mrow>
+                <mrow>\amp = \tfrac{1}{2}\{\phi(a + h) - 2\phi(a) + \phi(a - h)\}.</mrow>
+            </md>
+            Hence the theorem <xref ref="ch4-eq-66-13" text="custom">(13)</xref> asserts that
+            <md>
+                <!-- Original: Art. 66 (16) -->
+                <mrow xml:id="ch4-eq-66-16" number="yes">VQ = \tfrac{1}{2}HA^2 \cdot \phi''(a),</mrow>
+            </md>
+            ultimately.
+        </p>
+
+        <p>
+            It appears that the chord is above or below the arc according as <m>\phi''(a)</m> is positive or negative.
+        </p>
+
+        <p>
+            2<degree/>. We will next suppose that two of the three points at which the curves <xref ref="ch4-eq-66-1" text="custom">(1)</xref> and <xref ref="ch4-eq-66-3" text="custom">(3)</xref> intersect are coincident.
+            More precisely, we suppose that for <m>x = a</m> the curves not only intersect but touch,
+            and that they intersect again for <m>x = a + h</m>.
+            The conditions that, for <m>x = a</m>, <m>y</m> and <m>dy/dx</m> should have the same values in the two curves, are
+            <md>
+                <!-- Original: Art. 66 (17) -->
+                <mrow xml:id="ch4-eq-66-17" number="yes">\left.\begin{aligned} A + Ba + Ca^2 \amp = \phi(a), \\ B + 2Ca \amp = \phi'(a) \end{aligned}\right\},</mrow>
+            </md>
+            while the third condition gives
+            <md>
+                <!-- Original: Art. 66 (18) -->
+                <mrow xml:id="ch4-eq-66-18" number="yes">A + B(a + h) + C(a + h)^2 = \phi(a + h).</mrow>
+            </md>
+        </p>
+
+        <p>
+            With the same definition of <m>F(x)</m> as before, we have
+            <md>
+                <!-- Original: Art. 66 (19) -->
+                <mrow xml:id="ch4-eq-66-19" number="yes">F(a) = 0, \quad F(a + h) = 0,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: Art. 66 (20) -->
+                <mrow xml:id="ch4-eq-66-20" number="yes">F'(a + \theta_1h) = 0,</mrow>
+            </md>
+            where <m>1 \gt \theta_1 \gt 0</m>.
+            Again, since <m>F'(x)</m> vanishes for <m>x = a</m>, and for <m>x = a + \theta_1h</m>, we have
+            <md>
+                <!-- Original: Art. 66 (21) -->
+                <mrow xml:id="ch4-eq-66-21" number="yes">F''(a + \theta h) = 0,</mrow>
+            </md>
+            where <m>\theta_1 \gt \theta \gt 0</m>.
+        </p>
+
+        <p>
+            Now from <xref ref="ch4-eq-66-17" text="custom">(17)</xref> and <xref ref="ch4-eq-66-18" text="custom">(18)</xref> we find
+            <md>
+                <!-- Original: Art. 66 (22) -->
+                <mrow xml:id="ch4-eq-66-22" number="yes">\phi(a + h) - \phi(a) - h\phi'(a) = Ch^2.</mrow>
+            </md>
+            Hence, by <xref ref="ch4-eq-66-9" text="custom">(9)</xref> and <xref ref="ch4-eq-66-21" text="custom">(21)</xref>,
+            <md>
+                <!-- Original: Art. 66 (23) -->
+                <mrow xml:id="ch4-eq-66-23" number="yes">\phi(a + h) = \phi(a) + h\phi'(a) + \tfrac{1}{2}h^2\phi''(a + \theta h).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This very important result will be recognised, later, as a particular case of Lagrange's form of Taylor's Theorem
+            (see Chap. <xref ref="ch14" text="custom">XIV</xref>).
+            It includes as much of this theorem as is ordinarily required in the dynamical and physical applications of the subject.
+        </p>
+
+        <!-- page 155 (PDF 175) -->
+        <p>
+            From <xref ref="ch4-eq-66-23" text="custom">(23)</xref> we deduce
+            <md>
+                <!-- Original: Art. 66 (24) -->
+                <mrow xml:id="ch4-eq-66-24" number="yes">\lim_{h=0} \frac{\phi(a + h) - \phi(a) - h\phi'(a)}{h^2} = \tfrac{1}{2}\phi''(a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In <xref ref="ch4-fig-43" text="custom">Fig. 43</xref>, let <m>OA = a</m>, <m>AH = h</m>, and let <m>AP</m>, <m>HQ</m> be the corresponding ordinates of the curve <xref ref="ch4-eq-66-1" text="custom">(1)</xref>.
+            If <m>QH</m> meet the tangent at <m>P</m> in <m>V</m>, we have
+            <md>
+                <mrow>QH = \phi(a + h), \quad VH = \phi(a) + h\phi'(a).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 43 -->
+        <figure xml:id="ch4-fig-43">
+            <caption/>
+            <image source="ch4-figure-43" width="60%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        An arc, concave upwards, rises from left to right through P and Q.
+                        The ordinates AP and HQ are drawn from the points A and H on the axis of x.
+                        The tangent to the arc at P is drawn, and meets HQ in V, a little below Q.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Hence <xref ref="ch4-eq-66-24" text="custom">(24)</xref> asserts that
+            <md>
+                <!-- Original: Art. 66 (25) -->
+                <mrow xml:id="ch4-eq-66-25" number="yes">QV = \tfrac{1}{2}AH^2 \cdot \phi''(a),</mrow>
+            </md>
+            ultimately.
+        </p>
+
+        <p>
+            Hence, ultimately, the deviation of a curve from a tangent, in the neighbourhood of the point of contact,
+            is in general a small quantity of the second order.
+        </p>
+
+        <p>
+            <!-- The page prints the old sign of inequality (= with a vertical stroke); written \neq. -->
+            If <m>\phi''(a) \neq 0</m>, <m>QV</m> does not change sign with <m>h</m>,
+            and the curve in the immediate neighbourhood of <m>P</m> lies altogether above, or altogether below, the tangent line,
+            according as <m>\phi''(a)</m> is positive or negative.
+        </p>
+
+        <p>
+            The formulæ <xref ref="ch4-eq-66-16" text="custom">(16)</xref> and <xref ref="ch4-eq-66-25" text="custom">(25)</xref> have an interesting application in the theory of Curvature.
+            See Chap. <xref ref="ch10" text="custom">X</xref>.
+        </p>
+    </section>
+
+    <!-- page 156 (PDF 176) -->
+    <!-- Original: Art. 67 -->
+    <section xml:id="ch4-art-67">
+        <title>Theory of Proportional Parts</title>
+
+        <p>
+            Let us make the curves
+            <md>
+                <!-- Original: Art. 67 (1) -->
+                <mrow xml:id="ch4-eq-67-1" number="yes">y = \phi(x),</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: Art. 67 (2) -->
+                <mrow xml:id="ch4-eq-67-2" number="yes">y = A + Bx + Cx^2,</mrow>
+            </md>
+            intersect for
+            <md>
+                <mrow>x = a, \quad x = a + zh, \quad x = a + h,</mrow>
+            </md>
+            where <m>1 \gt z \gt 0</m>.
+        </p>
+
+        <p>
+            We find
+            <md>
+                <!-- Original: Art. 67 (3) -->
+                <mrow xml:id="ch4-eq-67-3" number="yes">(1 - z)\phi(a) + z\phi(a + h) - \phi(a + zh) = z(1 - z)h^2C;</mrow>
+            </md>
+            and consequently, by the method of the preceding Art.,
+            <md>
+                <!-- Original: Art. 67 (4) -->
+                <mrow xml:id="ch4-eq-67-4" number="yes">(1 - z)\phi(a) + z\phi(a + h) - \phi(a + zh) = \tfrac{1}{2}z(1 - z)h^2\phi''(a + \theta h),</mrow>
+            </md>
+            where <m>1 \gt \theta \gt 0</m>.
+        </p>
+
+        <p>
+            This result, which includes the theorems of Art. <xref ref="ch4-art-66" text="custom">66</xref> as particular cases,
+            is here introduced for the sake of its bearing on the theory of <sq>proportional parts.</sq>
+            Suppose that <m>\phi(x)</m> is a function which has been tabulated for a series of values of <m>x</m> at equal intervals <m>h</m>.
+            Let <m>a</m> be one of these values, and suppose that <m>\phi(x)</m> is required for some value of <m>x</m>
+            between this and the next tabular value <m>a + h</m>; say for <m>a + zh</m>, where <m>1 \gt z \gt 0</m>.
+            In the method of <sq>proportional parts,</sq> the interpolation is made as if the function increased <em>uniformly</em>
+            from <m>x = a</m> to <m>x = a + h</m>, <ie/> we assume
+            <md>
+                <!-- Original: Art. 67 (5) -->
+                <mrow xml:id="ch4-eq-67-5" number="yes">\frac{\phi(a + zh) - \phi(a)}{\phi(a + h) - \phi(a)} = \frac{z}{1},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: Art. 67 (6) -->
+                <mrow xml:id="ch4-eq-67-6" number="yes">\phi(a + zh) = (1 - z)\phi(a) + z\phi(a + h).</mrow>
+            </md>
+            The formula <xref ref="ch4-eq-67-4" text="custom">(4)</xref> gives the error involved in this process,
+            which is equivalent to assuming that the arc of the curve <xref ref="ch4-eq-67-1" text="custom">(1)</xref>
+            between <m>x = a</m> and <m>x = a + h</m> may be replaced without sensible error by its chord.
+        </p>
+
+        <p>
+            The maximum value of <m>z(1 - z)</m> is <m>\tfrac{1}{4}</m>, by Art. 50, Ex. 2.<!-- XREF: ch3, Art. 50, Ex. 2 -->
+            Hence if <m>R</m> denote the greatest value which <m>\phi''(x)</m> assumes in the interval from <m>x = a</m> to <m>x = a + h</m>,
+            the formula <xref ref="ch4-eq-67-4" text="custom">(4)</xref> shews that the error
+            <md>
+                <!-- The page prints the old sign "not greater than" (> with a vertical stroke); written \ngtr. -->
+                <!-- Original: Art. 67 (7) -->
+                <mrow xml:id="ch4-eq-67-7" number="yes">\ngtr \tfrac{1}{8}h^2R.</mrow>
+            </md>
+        </p>
+
+        <!-- page 157 (PDF 177) -->
+        <!-- Original: Art. 67, Ex. 1 -->
+        <example xml:id="ch4-art-67-ex-1">
+            <p>
+                In a seven-figure logarithmic table, the logarithms of all numbers from 10000 to 100000 are given at intervals of unity.
+                Now if
+                <md>
+                    <!-- Original: Art. 67 (8) -->
+                    <mrow xml:id="ch4-eq-67-8" number="yes">\phi(x) = \log_{10} x,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 67 (9) -->
+                    <mrow xml:id="ch4-eq-67-9" number="yes">\phi''(x) = -\frac{\mu}{x^2}.</mrow>
+                </md>
+                Hence, putting <m>h = 1</m>, in <xref ref="ch4-eq-67-7" text="custom">(7)</xref>, we find that in the interpolation
+                between <m>\log_{10} n</m> and <m>\log_{10}(n + 1)</m> the error involved in the method of proportional parts is not greater than
+                <md>
+                    <!-- Original: Art. 67 (10) -->
+                    <mrow xml:id="ch4-eq-67-10" number="yes">.05429 \div n^2.</mrow>
+                </md>
+                Thus for <m>n = 10000</m>, where it is greatest, the error does not exceed
+                <md>
+                    <mrow>.000000000543,</mrow>
+                </md>
+                and is therefore quite insensible from the stand-point of a seven-figure table.
+            </p>
+
+            <p>
+                It appears from <xref ref="ch4-eq-67-4" text="custom">(4)</xref> that the method may be expected to fail whenever <m>\phi''(x)</m> is large.
+                The differences are then said to be <sq>irregular.</sq>
+            </p>
+        </example>
+
+        <!-- Original: Art. 67, Ex. 2 -->
+        <example xml:id="ch4-art-67-ex-2">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 67 (11) -->
+                    <mrow xml:id="ch4-eq-67-11" number="yes">\phi(x) = \log_{10}\sin x,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: Art. 67 (12) -->
+                    <mrow xml:id="ch4-eq-67-12" number="yes">\phi''(x) = -\mu\operatorname{cosec}^2 x.</mrow>
+                </md>
+                Hence, putting
+                <md>
+                    <mrow>h = \frac{\pi}{10800} = .000291,</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: Art. 67 (13) -->
+                    <mrow xml:id="ch4-eq-67-13" number="yes">\tfrac{1}{8}h^2\phi''(x) = -.00000000460\operatorname{cosec}^2 x.</mrow>
+                </md>
+                Since <m>\operatorname{cosec}^2 18^{\circ} = 10.47</m>, it appears that in a table of log sines at intervals of <m>1'</m>
+                the error of interpolation may amount to half a unit in the seventh place when the angle falls below <m>18^{\circ}</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 68 -->
+    <section xml:id="ch4-art-68">
+        <title>Concavity and Convexity. Points of Inflexion</title>
+
+        <p>
+            Just as <m>\phi'(x)</m> measures (Art. 33)<!-- XREF: ch2, Art. 33 --> the rate of increase of <m>\phi(x)</m>,
+            so <m>\phi''(x)</m> measures the rate of increase of <m>\phi'(x)</m>.
+            Hence if <m>\phi''(x)</m> be positive the gradient of the curve
+            <md>
+                <!-- Original: Art. 68 (1) -->
+                <mrow xml:id="ch4-eq-68-1" number="yes">y = \phi(x)</mrow>
+            </md>
+            increases with <m>x</m>; whilst if <m>\phi''(x)</m> be negative the gradient decreases as <m>x</m> increases.
+        </p>
+
+        <p>
+            If <m>\phi''(x) = 0</m>, the rate of change of the gradient is momentarily zero, and we have a <sq>stationary tangent.</sq>
+            The simplest case of this is at a <sq>point of inflexion,</sq> <ie/> a point at which the curve crosses its tangent;
+            see <xref ref="ch4-p-159" text="custom">p. 159</xref>.
+        </p>
+
+        <!-- page 158 (PDF 178) -->
+        <p>
+            A curve is said to be concave upwards at a point <m>P</m> when in the immediate neighbourhood of <m>P</m> it lies wholly above the tangent at <m>P</m>.
+            Similarly, it is said to be convex upwards when in the immediate neighbourhood of <m>P</m> it lies wholly below the tangent at <m>P</m>.
+        </p>
+
+        <p>
+            If the curve, to the right of <m>P</m>, lie above the tangent at <m>P</m>, it is easily seen from Art. 56<!-- XREF: ch3, Art. 56 -->
+            that within any range (however short) extending to the right of <m>P</m> there will be points at which <m>\phi'(x)</m> is greater than at <m>P</m>.
+            Hence, by Art. 47,<!-- XREF: ch3, Art. 47 --> the value of <m>\phi''(x)</m> at <m>P</m> cannot be negative.
+            The same conclusion holds if the curve, to the left of <m>P</m>, lie above the tangent at <m>P</m>.
+        </p>
+
+        <!-- Original: Fig. 44 -->
+        <figure xml:id="ch4-fig-44">
+            <caption/>
+            <image source="ch4-figure-44" width="55%">
+                <description>
+                    <p>
+                        An arc, concave upwards, rising steeply to the right, with a point P on it.
+                        The tangent at P is drawn and lies below the arc on both sides of P.
+                        Dotted chords join P to a point of the arc on the left and to a point on the right,
+                        and two further straight lines are drawn through points of the arc to the right of P, each steeper than the tangent at P.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Similarly, if the curve, either to the right or left of <m>P</m>, lie below the tangent at <m>P</m>,
+            the value of <m>\phi''(x)</m> at <m>P</m> cannot be positive.
+        </p>
+
+        <p>
+            It follows that the curve is concave upwards when <m>\phi''(x)</m> is positive, and convex upwards when <m>\phi''(x)</m> is negative.
+            This result may be inferred also from Art. <xref ref="ch4-eq-66-25" text="custom">66 (25)</xref>,
+            which shews that <m>QV</m> has the same sign as <m>\phi''(a)</m>.
+        </p>
+
+        <p xml:id="ch4-p-159">
+            It appears, moreover, that at a point of inflexion, where the curve crosses its tangent,
+            <m>\phi''(x)</m> cannot be either positive or negative, and therefore (since it is assumed to be finite) must vanish.
+            This condition, though essential, is not sufficient.
+            It is further necessary that <m>\phi''(x)</m> should change sign
+            <!-- page 159 (PDF 179) -->
+            as <m>x</m> increases through the value in question.
+            <!-- The mark after "tangent at P" is a comma with a speck above it; read as a comma. -->
+            Suppose, for instance, that to the left of <m>P</m> the curve lies below the tangent at <m>P</m>,
+            and that to the right of <m>P</m> it lies above it.
+            It appears then from Art. 56<!-- XREF: ch3, Art. 56 --> that there will be points of the curve both to the right and to the left,
+            in the immediate neighbourhood of <m>P</m>, at which the gradient is greater than at <m>P</m>,
+            <ie/> the gradient is a minimum at <m>P</m>, and <m>\phi''(x)</m> must therefore change (Art. 50)<!-- XREF: ch3, Art. 50 --> from negative to positive.
+        </p>
+
+        <!-- Original: Fig. 45 -->
+        <figure xml:id="ch4-fig-45">
+            <caption/>
+            <image source="ch4-figure-45" width="55%">
+                <description>
+                    <p>
+                        A curve rising from lower left to upper right, convex upwards below a point P and concave upwards above it,
+                        so that it crosses its tangent at P, which is drawn less steep than the curve on either side.
+                        A dotted chord passes through P, joining a point of the lower branch to a point of the upper branch;
+                        two parallel straight lines, steeper than the tangent at P, touch the curve on either side of P.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If the crossing is in the opposite direction, the gradient is a maximum at <m>P</m>,
+            and <m>\phi''(x)</m> changes from positive to negative.
+        </p>
+
+        <!-- Original: Art. 68, Ex. 1 -->
+        <example xml:id="ch4-art-68-ex-1">
+            <p>
+                If
+                <md>
+                    <!-- Original: Art. 68 (2) -->
+                    <mrow xml:id="ch4-eq-68-2" number="yes">y = x^3,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>y'' = 6x.</mrow>
+                </md>
+                This changes from <m>-</m> to <m>+</m> as <m>x</m> increases through 0.
+                Hence we have a point of inflexion; see Fig. 34, p. 110.<!-- XREF: ch3, Fig. 34, page 110 (PDF 130) -->
+            </p>
+        </example>
+
+        <!-- Original: Art. 68, Ex. 2 -->
+        <example xml:id="ch4-art-68-ex-2">
+            <p>
+                <md>
+                    <!-- Original: Art. 68 (3) -->
+                    <mrow xml:id="ch4-eq-68-3" number="yes">y = \frac{2x}{1 + x^2}.</mrow>
+                </md>
+                This makes
+                <md>
+                    <mrow>y'' = \frac{4x(x^2 - 3)}{(1 + x^2)^3}.</mrow>
+                </md>
+                <!-- page 160 (PDF 180) -->
+                Hence there are three points of inflexion, viz. when <m>x = 0</m> and when <m>x = \pm\sqrt{3}</m>.
+                See Fig. 17, p. 31.<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->
+            </p>
+        </example>
+
+        <!-- Original: Art. 68, Ex. 3 -->
+        <example xml:id="ch4-art-68-ex-3">
+            <p>
+                In the curve of sines
+                <md>
+                    <!-- Original: Art. 68 (4) -->
+                    <mrow xml:id="ch4-eq-68-4" number="yes">y = b\sin\frac{x}{a},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>y'' = -\frac{b}{a^2}\sin\frac{x}{a} = -\frac{y}{a^2}.</mrow>
+                </md>
+                Hence <m>y''</m> changes sign, and there is a point of inflexion, whenever the curve crosses the axis of <m>x</m>.
+                See Fig. 18, p. 34.<!-- XREF: ch1, Fig. 18, page 34 (PDF 54) -->
+            </p>
+        </example>
+
+        <!-- Original: Art. 68, Ex. 4 -->
+        <example xml:id="ch4-art-68-ex-4">
+            <p>
+                In the curve
+                <md>
+                    <!-- Original: Art. 68 (5) -->
+                    <mrow xml:id="ch4-eq-68-5" number="yes">y = x^4,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>y'' = 12x^2.</mrow>
+                </md>
+                This vanishes, but does not change sign, when <m>x = 0</m>.
+                Hence we have a stationary tangent, but not a point of inflexion in the strict sense.
+                It is in fact obvious, since <m>x^4</m> is essentially positive, that the curve lies wholly on one side of the tangent at the origin.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 69 -->
+    <section xml:id="ch4-art-69">
+        <title>Application to Maxima and Minima</title>
+
+        <p>
+            The criterion of Art. 50<!-- XREF: ch3, Art. 50 --> for distinguishing maxima and minima values of a function <m>\phi(x)</m>
+            can also be expressed in general in terms of the second derivative <m>\phi''(x)</m>.
+        </p>
+
+        <p>
+            Since <m>\phi''(x)</m> is the derivative of <m>\phi'(x)</m>, it appears that if, as <m>x</m> increases through a root of <m>\phi'(x) = 0</m>,
+            <m>\phi''(x)</m> is <em>positive</em>, <m>\phi'(x)</m> must be increasing, and therefore changing sign from <m>-</m> to <m>+</m>.
+            Hence <m>\phi(x)</m> is a <em>minimum</em>.
+        </p>
+
+        <p>
+            Similarly, if <m>\phi''(x)</m> is <em>negative</em> when <m>\phi'(x) = 0</m>, <m>\phi'(x)</m> must be decreasing,
+            and therefore changing sign from <m>+</m> to <m>-</m>.
+            Hence <m>\phi(x)</m> is a <em>maximum</em>.
+        </p>
+
+        <p>
+            The connection of these results with the criterion of concavity and convexity (Art. <xref ref="ch4-art-68" text="custom">68</xref>) is obvious.
+        </p>
+
+        <!-- Original: Art. 69, Ex. 1 -->
+        <example xml:id="ch4-art-69-ex-1">
+            <p>
+                In rectilinear motion, the distance (<m>s</m>) from the origin, is a maximum or minimum when the velocity (<m>ds/dt</m>) vanishes,
+                according as the acceleration (<m>d^2s/dt^2</m>) is then negative or positive.
+            </p>
+        </example>
+
+        <!-- Original: Art. 69, Ex. 2 -->
+        <example xml:id="ch4-art-69-ex-2">
+            <p>
+                Let
+                <md>
+                    <mrow>\phi(x) = \frac{2x}{1 + x^2}.</mrow>
+                </md>
+                <!-- page 161 (PDF 181) -->
+                We have seen, Art. 50, Ex. 4,<!-- XREF: ch3, Art. 50, Ex. 4 --> that <m>\phi'(x)</m> vanishes for <m>x = 1</m> and <m>x = -1</m>.
+                Also from the value of <m>\phi''(x)</m> given in <xref ref="ch4-art-68-ex-2" text="custom">Art. 68, Ex. 2</xref>, it appears that
+                <md>
+                    <mrow>\phi''(1) = -1, \quad \phi''(-1) = 1.</mrow>
+                </md>
+                Hence the former value of <m>x</m> gives a maximum, and the latter a minimum, value of <m>\phi(x)</m>.
+                See Fig. 17, p. 31.<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->
+            </p>
+        </example>
+
+        <p>
+            It may happen, however, that a value of <m>x</m> which makes <m>\phi'(x) = 0</m> also makes <m>\phi''(x) = 0</m>.
+            It is easily shewn that in this case <m>\phi(x)</m> is in general neither a maximum nor a minimum
+            (cf. Fig. 34, p. 110),<!-- XREF: ch3, Fig. 34, page 110 (PDF 130) --> but it is hardly worth while to continue the discussion here.
+            The complete rule will be given later (Chap. <xref ref="ch14" text="custom">XIV</xref>.) as a deduction from Taylor's Theorem.
+        </p>
+    </section>
+
+    <!-- Original: Art. 70 -->
+    <section xml:id="ch4-art-70">
+        <title>Successive Derivatives in the Theory of Equations</title>
+
+        <p>
+            The successive derived functions play a great part in the Theory of Equations.
+        </p>
+
+        <p>
+            <!-- A speck stands before "of" in "two roots of"; not transcribed. -->
+            We have seen (Art. 49)<!-- XREF: ch3, Art. 49 --> that, if <m>\phi(x)</m> be a rational integral function,
+            at least one root of <m>\phi'(x) = 0</m> will occur between any two roots of <m>\phi(x) = 0</m>.
+            Similarly, at least one root of <m>\phi''(x) = 0</m> will occur between any two roots of <m>\phi'(x) = 0</m>, and so on.
+        </p>
+
+        <p>
+            Moreover, since an <m>r</m>-fold root of <m>\phi(x) = 0</m> is an <m>(r - 1)</m>-fold root of <m>\phi'(x) = 0</m>,
+            it will be an <m>(r - 2)</m>-fold root of <m>\phi''(x) = 0, \ldots</m>, and finally a simple root of <m>\phi^{(r-1)}(x) = 0</m>.
+            Hence the necessary and sufficient conditions for an <m>r</m>-fold root of <m>\phi(x) = 0</m> are that the functions
+            <md>
+                <!-- Original: Art. 70 (1) -->
+                <mrow xml:id="ch4-eq-70-1" number="yes">\phi(x), \quad \phi'(x), \quad \phi''(x), \quad \ldots, \quad \phi^{(r-1)}(x)</mrow>
+            </md>
+            should simultaneously vanish.
+        </p>
+
+        <!-- Original: Art. 70, Ex. -->
+        <example xml:id="ch4-art-70-ex">
+            <p>
+                If
+                <md>
+                    <mrow>\phi(x) = 2x^5 + 5x^4 + 4x^3 + 2x^2 + 2x + 1,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\phi'(x) \amp = 10x^4 + 20x^3 + 12x^2 + 4x + 2,</mrow>
+                    <mrow>\phi''(x) \amp = 4(10x^3 + 15x^2 + 6x + 1).</mrow>
+                </md>
+                These all vanish for <m>x = -1</m>, which is therefore a triple root of <m>\phi(x) = 0</m>.
+                We find, in fact, that
+                <md>
+                    <mrow>\phi(x) = (x + 1)^3(2x^2 - x + 1).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 162 (PDF 182) -->
+    <!-- Original: Examples XIX -->
+    <exercises xml:id="ch4-examples-19">
+        <title>Examples. XIX</title>
+
+        <!-- Original: Examples XIX, 1 (the number "1." is not printed; the exercise begins with an indented "Prove that") -->
+        <exercise xml:id="ch4-examples-19-1">
+            <statement>
+                <p>
+                    Prove that, in a table of natural sines at intervals of <m>1'</m>, the error of proportional parts never exceeds
+                    <md>
+                        <mrow>.0000000106.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 2 -->
+        <exercise xml:id="ch4-examples-19-2">
+            <statement>
+                <p>
+                    Shew that in a table of natural tangents the method of proportional parts fails for angles near <m>90^{\circ}</m>.
+                </p>
+                <p>
+                    Also prove that the limit of error for angles near <m>45^{\circ}</m>, when the tangents are given at intervals of <m>1'</m>, is
+                    <md>
+                        <mrow>.0000000423.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 3 -->
+        <exercise xml:id="ch4-examples-19-3">
+            <statement>
+                <p>
+                    Shew that in a table of log tangents the method of proportional parts fails both for angles near <m>0^{\circ}</m> and for angles near <m>90^{\circ}</m>.
+                </p>
+                <p>
+                    Shew also that the maximum error involved in the method is least for angles near <m>45^{\circ}</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 4 -->
+        <exercise xml:id="ch4-examples-19-4">
+            <statement>
+                <p>
+                    Prove that the curve
+                    <md>
+                        <mrow>y = \log x</mrow>
+                    </md>
+                    is everywhere convex upwards.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 5 -->
+        <exercise xml:id="ch4-examples-19-5">
+            <statement>
+                <p>
+                    Prove that the curve
+                    <md>
+                        <mrow>y = x\log x</mrow>
+                    </md>
+                    is everywhere concave upwards.
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 6 -->
+        <exercise xml:id="ch4-examples-19-6">
+            <statement>
+                <p>
+                    Find the maximum ordinate, and the point of inflexion, of the curve
+                    <md>
+                        <mrow>y = xe^{-x}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Trace the curve.
+                </p>
+                <p>
+                    [The maximum ordinate corresponds to <m>x = 1</m>; the inflexion to <m>x = 2</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 7 -->
+        <exercise xml:id="ch4-examples-19-7">
+            <statement>
+                <p>
+                    Shew that the curve
+                    <md>
+                        <mrow>y = e^{-x^2}</mrow>
+                    </md>
+                    has inflexions at the points for which <m>x = \pm\dfrac{1}{\sqrt{2}}</m>; and trace it.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 8 -->
+        <exercise xml:id="ch4-examples-19-8">
+            <statement>
+                <p>
+                    Find the maximum and minimum ordinates, and the inflexions, of the curve
+                    <md>
+                        <mrow>y = xe^{-x^2}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Trace the curve.
+                </p>
+                <p>
+                    [The maximum and minimum ordinates are given by <m>x = \pm\sqrt{\tfrac{1}{2}}</m>;
+                    the inflexions by <m>x = 0, \pm\sqrt{\tfrac{3}{2}}</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 163 (PDF 183) -->
+        <!-- Original: Examples XIX, 9 -->
+        <exercise xml:id="ch4-examples-19-9">
+            <statement>
+                <p>
+                    A certain function <m>\phi(x)</m> is constant and
+                    <md>
+                        <mrow>\amp = \tfrac{1}{2}(b^2 - a^2)</mrow>
+                        <mrow>\text{for } 0 \lt x \lt a; \text{ it } \amp = \tfrac{1}{2}b^2 - \tfrac{1}{6}x^2 - \tfrac{1}{3}\frac{a^3}{x}</mrow>
+                        <mrow>\text{for } a \lt x \lt b; \text{ and } \amp = \tfrac{1}{3}\frac{b^3 - a^3}{x}</mrow>
+                    </md>
+                    for <m>x \gt b</m>.
+                    Prove that <m>\phi(x)</m> and <m>\phi'(x)</m> are continuous, but that <m>\phi''(x)</m> is discontinuous.
+                </p>
+                <p>
+                    Trace the curve <m>y = \phi(x)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 10 -->
+        <exercise xml:id="ch4-examples-19-10">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>y = x^2(3 - x)</mrow>
+                    </md>
+                    has an inflexion at the point <m>(1, 2)</m>.
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 11 -->
+        <exercise xml:id="ch4-examples-19-11">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>y = x^2(1 - x^2)</mrow>
+                    </md>
+                    has inflexions at the points <m>\left(\pm\dfrac{1}{\sqrt{6}}, \dfrac{5}{36}\right)</m>.
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 12 -->
+        <exercise xml:id="ch4-examples-19-12">
+            <statement>
+                <p>
+                    Find the points of inflexion of the curve
+                    <md>
+                        <mrow>y = \frac{b^3}{a^2 + x^2}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    [<m>x = \pm a/\sqrt{3}</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 13 -->
+        <exercise xml:id="ch4-examples-19-13">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>y = \frac{a^2x}{(x - a)^2}</mrow>
+                    </md>
+                    has a point of inflexion at <m>(-2a, -\tfrac{2}{9}a)</m>.
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 14 -->
+        <exercise xml:id="ch4-examples-19-14">
+            <statement>
+                <p>
+                    Find the points of inflexion of the curve
+                    <md>
+                        <mrow>y = \frac{x^3}{a^2 + x^2},</mrow>
+                    </md>
+                    and trace the curve.
+                </p>
+                <p>
+                    [<m>x = 0, \pm a\sqrt{3}</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 15 -->
+        <exercise xml:id="ch4-examples-19-15">
+            <statement>
+                <p>
+                    Shew that the curve
+                    <md>
+                        <mrow>y = \frac{1 - x}{1 + x^2},</mrow>
+                    </md>
+                    has three points of inflexion, and that they lie in a straight line.
+                    Trace the curve.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 16 -->
+        <exercise xml:id="ch4-examples-19-16">
+            <statement>
+                <p>
+                    Prove that the equation
+                    <md>
+                        <mrow>x^5 - 10x^2 + 15x - 6 = 0</mrow>
+                    </md>
+                    has a triple root.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 164 (PDF 184) -->
+        <!-- Original: Examples XIX, 17 -->
+        <exercise xml:id="ch4-examples-19-17">
+            <statement>
+                <p>
+                    Prove that the equation
+                    <md>
+                        <mrow>x^6 - 5x^5 + 5x^4 + 9x^3 - 14x^2 - 4x + 8 = 0</mrow>
+                    </md>
+                    has a triple root; and find all the roots.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 18 -->
+        <exercise xml:id="ch4-examples-19-18">
+            <statement>
+                <p>
+                    If <m>PN</m>, <m>P'N'</m> be two neighbouring ordinates of a curve <m>y = \phi(x)</m>,
+                    and if <m>QH</m>, any intermediate ordinate, meet the chord <m>PP'</m> in <m>V</m>, prove that
+                    <md>
+                        <mrow>QV = \tfrac{1}{2}NH \cdot HN' \cdot \phi''(c),</mrow>
+                    </md>
+                    ultimately, where <m>c</m> is the abscissa of some point between <m>N</m> and <m>N'</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 19 -->
+        <exercise xml:id="ch4-examples-19-19">
+            <statement>
+                <p>
+                    Shew that in the formula
+                    <md>
+                        <mrow>\phi(a + h) = \phi(a) + h\phi'(a + \theta h)</mrow>
+                    </md>
+                    of Art. 56,<!-- XREF: ch3, Art. 56 --> the limiting value of <m>\theta</m>, when <m>h</m> is infinitely small, is in general <m>\tfrac{1}{2}</m>.
+                </p>
+                <p>
+                    What is the geometrical meaning of this result?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 20 -->
+        <exercise xml:id="ch4-examples-19-20">
+            <statement>
+                <p>
+                    Shew that the variation in the value of a function, in the neighbourhood of a maximum or minimum,
+                    is in general of the <em>second order</em> of small quantities.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 21 -->
+        <exercise xml:id="ch4-examples-19-21">
+            <statement>
+                <p>
+                    Explain why the rate of a compensated chronometer, at any particular temperature,
+                    differs from the rate at the temperature of exact compensation by an amount proportional to the square of the difference of temperature.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XIX, 22 -->
+        <exercise xml:id="ch4-examples-19-22">
+            <statement>
+                <p>
+                    Shew that, in a mathematical table calculated for equal intervals of the variable,
+                    the maximum error of interpolation by proportional parts, in any part of the table,
+                    is one-eighth of the <sq>second difference</sq> (<ie/> of the difference of the differences of successive entries).
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
