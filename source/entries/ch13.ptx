@@ -1027,7 +1027,8 @@
             and, generally,
             <md>
                 <!-- Original: (5) -->
-                <mrow xml:id="ch13-eq-200-5" number="yes">A_n = \frac{m - n + 1}{n}A_{n-1} = \frac{m(m - 1)\ldots(m - n + 1)}{1.2.3\ldots n}A_0, \ldots</mrow>
+                <!-- The page prints "A_0, ...(5)."; the short dots are a leader to the number, as in (4) of Art. 199. -->
+                <mrow xml:id="ch13-eq-200-5" number="yes">A_n = \frac{m - n + 1}{n}A_{n-1} = \frac{m(m - 1)\ldots(m - n + 1)}{1.2.3\ldots n}A_0.</mrow>
             </md>
             We thus obtain
             <md>
