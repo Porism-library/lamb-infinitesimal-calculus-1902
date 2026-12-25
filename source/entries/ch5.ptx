@@ -2,7 +2,3113 @@
 <!-- Original: V. Integration -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Integration</title>
-    <p>
-        Not yet transcribed (printed pages 165-207).
-    </p>
+    <!-- page 165 (PDF 185) -->
+    <!-- Printed heading: CHAPTER V. / INTEGRATION. -->
+
+    <!-- Original: Art. 71 -->
+    <section xml:id="ch5-art-71">
+        <title>Nature of the Problem</title>
+        <p>
+            In the preceding chapters we have been occupied with the rate of variation of functions given <em>à priori</em>.
+            The Integral Calculus, to which we now turn, is concerned with the inverse problem;
+            viz. the rate of variation of a function being given, and the value of the function for some particular value of the independent variable being assigned,
+            it is required to find the value of the function for any other assigned value of the independent variable.
+            In symbols, it is required to solve the equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-71-1" number="yes">\frac{dy}{dx} = \phi(x),</mrow>
+            </md>
+            where <m>\phi(x)</m> is a given function of <m>x</m>, subject to the condition that for some specified value (<m>a</m>, say) of <m>x</m>,
+            <m>y</m> shall have a given value (<m>b</m>).
+        </p>
+        <p>
+            For example, the law of velocity of a moving point being given, and the position of the point at the time <m>t_0</m>,
+            it is required to find its position at any other time <m>t</m>.
+            This is equivalent to solving the equation
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-71-2" number="yes">\frac{ds}{dt} = \phi(t),</mrow>
+            </md>
+            where <m>\phi(t)</m> is a given function of <m>t</m>, subject to the condition that <m>s = s_0</m> (say) for <m>t = t_0</m>.
+        </p>
+        <p>
+            If we can discover a continuous function <m>\psi(x)</m> such that
+            <md>
+                <mrow>\psi'(x) = \phi(x),</mrow>
+            </md>
+            <!-- page 166 (PDF 186) -->
+            the equation <xref ref="ch5-eq-71-1" text="custom">(1)</xref> becomes
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-71-3" number="yes">\frac{dy}{dx} = \frac{d}{dx}\psi(x).</mrow>
+            </md>
+            Hence if, as is the case in most practical applications of the subject, <m>y</m> be restricted to be continuous, we have, by Art. 56<!-- XREF: ch3, Art. 56 -->,
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-71-4" number="yes">y = \psi(x) + C,</mrow>
+            </md>
+            where <m>C</m> is a constant.
+            The precise value of <m>C</m> is indeterminate, so far as the equation <xref ref="ch5-eq-71-1" text="custom">(1)</xref> is concerned;
+            <m>C</m> is therefore called an <sq>arbitrary constant.</sq>
+            Its use is that it enables us to satisfy the remaining condition of the problem as above stated.
+        </p>
+        <p>
+            Thus if <m>y = b</m> for <m>x = a</m>, we must have
+            <md>
+                <mrow>b = \psi(a) + C,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-71-5" number="yes">y - b = \psi(x) - \psi(a).</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 71, Ex. (unnumbered) -->
+        <example xml:id="ch5-ex-71">
+            <p>
+                Given that the velocity of a moving point is <m>u + gt</m>, we have
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch5-eq-71-6" number="yes">\frac{ds}{dt} = u + gt = \frac{d}{dt}(ut + \tfrac{1}{2}gt^2),</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch5-eq-71-7" number="yes">s = ut + \tfrac{1}{2}gt^2 + C.</mrow>
+                </md>
+                Determining <m>C</m> so that <m>s = s_0</m> for <m>t = t_0</m>, we have
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch5-eq-71-8" number="yes">s - s_0 = u(t - t_0) + \tfrac{1}{2}g(t^2 - t_0^2).</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            If, as in Art. 31<!-- XREF: ch2, Art. 31 -->, we use the symbol <m>D</m> for the operator <m>d/dx</m>,
+            the equation <xref ref="ch5-eq-71-1" text="custom">(1)</xref> may be written
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-71-9" number="yes">Dy = \phi(x),</mrow>
+            </md>
+            and its solution may, consistently with the principles of algebraic notation, be written
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-71-10" number="yes">y = D^{-1}\phi(x),</mrow>
+            </md>
+            the definition of the <sq>inverse</sq> operator <m>D^{-1}</m> being that
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-71-11" number="yes">D\{D^{-1}\phi(x)\} = \phi(x).</mrow>
+            </md>
+            The function
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-71-12" number="yes">D^{-1}\phi(x),</mrow>
+            </md>
+            when it exists, is called the <sq>indefinite integral</sq> of <m>\phi(x)</m> with respect to <m>x</m>.
+            It is more usually denoted by
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-71-13" number="yes">\int\phi(x)\,dx.</mrow>
+            </md>
+            <!-- page 167 (PDF 187) -->
+            The origin of this notation will be explained in the next chapter;
+            in the meantime <xref ref="ch5-eq-71-13" text="custom">(13)</xref> is to be regarded as merely another way of writing <xref ref="ch5-eq-71-12" text="custom">(12)</xref>.
+        </p>
+        <p>
+            The distinction between <sq>direct</sq> and <sq>inverse</sq> operations is one that occurs in many branches of Mathematics.
+            A direct operation is one which can always be performed on any given function, according to definite rules, with an unambiguous result.
+            An inverse operation is of the nature of a question: what function, operated on in a certain way, will produce an assigned result?
+            To this question there may or may not be an answer, or there may be more than one answer (cf. Art. 20<!-- XREF: ch1, Art. 20 -->).
+            In the case of the operator <m>D^{-1}</m>, we have seen that if there is one answer, there are an infinite number,
+            owing to the indeterminateness of the additive constant <m>C</m>.
+            Whether there is, in every case, an answer is a matter yet to be investigated;
+            but we may state, although this is rather more than we shall have occasion formally to prove,
+            that every <em>continuous</em> function has an indefinite integral.
+            In the rest of this chapter we shall be occupied with the problem of actually discovering indefinite integrals of various classes of mathematical functions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 72 -->
+    <section xml:id="ch5-art-72">
+        <title>Standard Forms</title>
+        <p>
+            There are no infallible rules by which we can ascertain the indefinite integral
+            <md>
+                <mrow>D^{-1}\phi(x) \text{ or } \int\phi(x)\,dx</mrow>
+            </md>
+            of any given continuous function <m>\phi(x)</m>.
+            As above stated, integration is an inverse process, in which we can only be guided by our recollections of the results of previous direct processes.
+        </p>
+        <p>
+            The integral, moreover, although in a certain sense it always exists, may not admit of being expressed (in a finite form) in terms of the functions,
+            whether algebraic or transcendental, which are ordinarily employed in mathematics.
+            The following are instances:
+            <md>
+                <mrow>\int e^{x^2}dx, \quad \int\frac{\sin x}{x}\,dx, \quad \int\frac{dx}{\sqrt{(1 + x^3)}},</mrow>
+            </md>
+            and the list might easily be extended indefinitely.
+        </p>
+        <p>
+            <!-- page 168 (PDF 188) -->
+            The first step towards making a more or less systematic record of achieved integrations is to write down a list of differentiations of various simple functions;
+            each of these will, on inversion, furnish us with a result in indefinite integration.
+            The arbitrary additive constant which always attaches to an indefinite integral need not be explicitly introduced,
+            but its existence will occasionally be forced on the attention of the student by the fact of integrals of the same expression,
+            arrived at in different ways, differing by a constant.
+        </p>
+        <p>
+            The student should make himself thoroughly familiar with the following results, which are fundamental:
+            <md>
+                <!-- Original: (A) to (K) on p. 168 and (L) to (Q) on p. 169; a table of two columns, derivatives on the left and integrals on the right. -->
+                <mrow xml:id="ch5-eq-72-A">\amp \frac{d}{dx}\cdot x^n = nx^{n-1}, \amp \int x^n\,dx \amp = \frac{1}{n+1}x^{n+1}, \tag{A}</mrow>
+                <mrow>\amp \amp \amp \text{[except for } n = -1\text{]},</mrow>
+                <mrow xml:id="ch5-eq-72-B">\amp \frac{d}{dx}\cdot \log x = \frac{1}{x}, \amp \int\frac{dx}{x} \amp = \log x, \tag{B}</mrow>
+                <mrow xml:id="ch5-eq-72-C">\amp \frac{d}{dx}\cdot e^{kx} = ke^{kx}, \amp \int e^{kx}\,dx \amp = \frac{1}{k}e^{kx}, \tag{C}</mrow>
+                <mrow xml:id="ch5-eq-72-D">\amp \frac{d}{dx}\cdot \sin x = \cos x, \amp \int\cos x\,dx \amp = \sin x, \tag{D}</mrow>
+                <mrow xml:id="ch5-eq-72-E">\amp \frac{d}{dx}\cdot \cos x = -\sin x, \amp \int\sin x\,dx \amp = -\cos x, \tag{E}</mrow>
+                <mrow xml:id="ch5-eq-72-F">\amp \frac{d}{dx}\cdot \tan x = \sec^2 x, \amp \int\sec^2 x\,dx \amp = \tan x, \tag{F}</mrow>
+                <mrow xml:id="ch5-eq-72-G">\amp \frac{d}{dx}\cdot \cot x = -\operatorname{cosec}^2 x, \amp \int\operatorname{cosec}^2 x\,dx \amp = -\cot x, \tag{G}</mrow>
+                <!-- The footnote mark * stands after the comma that ends the integral of (H); the footnote follows the display. -->
+                <mrow xml:id="ch5-eq-72-H">\amp \frac{d}{dx}\cdot \sin^{-1}\frac{x}{a} = \frac{1}{\sqrt{(a^2 - x^2)}}, \amp \int\frac{dx}{\sqrt{(a^2 - x^2)}} \amp = \sin^{-1}\frac{x}{a}, \tag{H}</mrow>
+                <mrow xml:id="ch5-eq-72-I">\amp \frac{d}{dx}\cdot \tan^{-1}\frac{x}{a} = \frac{a}{a^2 + x^2}, \amp \int\frac{dx}{a^2 + x^2} \amp = \frac{1}{a}\tan^{-1}\frac{x}{a}, \tag{I}</mrow>
+                <!-- (J): an ink spot lies on the o of "cosh x" in the derivative; the letters are legible. -->
+                <mrow xml:id="ch5-eq-72-J">\amp \frac{d}{dx}\cdot \sinh x = \cosh x, \amp \int\cosh x\,dx \amp = \sinh x, \tag{J}</mrow>
+                <mrow xml:id="ch5-eq-72-K">\amp \frac{d}{dx}\cdot \cosh x = \sinh x, \amp \int\sinh x\,dx \amp = \cosh x, \tag{K}</mrow>
+                <!-- page 169 (PDF 189) -->
+                <mrow xml:id="ch5-eq-72-L">\amp \frac{d}{dx}\cdot \tanh x = \operatorname{sech}^2 x, \amp \int\operatorname{sech}^2 x\,dx \amp = \tanh x, \tag{L}</mrow>
+                <mrow xml:id="ch5-eq-72-M">\amp \frac{d}{dx}\cdot \coth x = -\operatorname{cosech}^2 x, \amp \int\operatorname{cosech}^2 x\,dx \amp = -\coth x, \tag{M}</mrow>
+                <mrow>\amp \frac{d}{dx}\cdot \sinh^{-1}\frac{x}{a} = \frac{1}{\sqrt{(x^2 + a^2)}}, \amp \int\frac{dx}{\sqrt{(x^2 + a^2)}} \amp = \sinh^{-1}\frac{x}{a}</mrow>
+                <!-- The footnote mark * stands after the comma that ends (N), and again after the full stop that ends (O); the one footnote follows the display. -->
+                <mrow xml:id="ch5-eq-72-N">\amp \amp \amp = \log\frac{x + \sqrt{(x^2 + a^2)}}{a}, \tag{N}</mrow>
+                <mrow>\amp \frac{d}{dx}\cdot \cosh^{-1}\frac{x}{a} = \frac{1}{\sqrt{(x^2 - a^2)}}, \amp \int\frac{dx}{\sqrt{(x^2 - a^2)}} \amp = \cosh^{-1}\frac{x}{a},</mrow>
+                <mrow xml:id="ch5-eq-72-O">\amp \amp \amp = \log\frac{x + \sqrt{(x^2 - a^2)}}{a}. \tag{O}</mrow>
+                <mrow>\amp \frac{d}{dx}\cdot \tanh^{-1}\frac{x}{a} = \frac{a}{a^2 - x^2}, \amp \int\frac{dx}{a^2 - x^2} \amp = \frac{1}{a}\tanh^{-1}\frac{x}{a}</mrow>
+                <mrow xml:id="ch5-eq-72-P">\amp \qquad [x^2 \lt a^2] \amp \amp = \frac{1}{2a}\log\frac{a + x}{a - x}, \tag{P}</mrow>
+                <mrow>\amp \frac{d}{dx}\cdot \coth^{-1}\frac{x}{a} = -\frac{a}{x^2 - a^2}, \amp \int\frac{dx}{x^2 - a^2} \amp = -\frac{1}{a}\coth^{-1}\frac{x}{a}</mrow>
+                <mrow xml:id="ch5-eq-72-Q">\amp \qquad [x^2 \gt a^2] \amp \amp = \frac{1}{2a}\log\frac{x - a}{x + a}. \tag{Q}</mrow>
+            </md>
+            <!-- Original: footnote * to (H), p. 168 --><fn xml:id="ch5-fn-168">As to the question of sign, see Art. 41<!-- XREF: ch2, Art. 41 -->.</fn>
+            <!-- Original: footnote * to (N) and (O), p. 169; the page prints the mark twice, once after each formula, with one footnote. --><fn xml:id="ch5-fn-169">As to the sign, see Art. 44<!-- XREF: ch2, Art. 44 -->.</fn>
+        </p>
+    </section>
+
+    <!-- Original: Art. 73 -->
+    <section xml:id="ch5-art-73">
+        <title>Simple Extensions</title>
+        <p>
+            To extend the above results, we first notice that the addition of a constant to <m>x</m> makes no essential difference in the form of the result
+            (cf. Art. 39, 1<degree/><!-- XREF: ch2, Art. 39, 1° -->).
+        </p>
+        <p>
+            Thus, obviously,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-73-1" number="yes">\int(x + a)^m\,dx = \frac{1}{m+1}(x + a)^{m+1},</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-73-2" number="yes">\int\frac{dx}{x + a} = \log(x + a),</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-73-3" number="yes">\int\frac{dx}{\sqrt{(2ax - x^2)}} = \int\frac{dx}{\sqrt{\{a^2 - (x - a)^2\}}} = \sin^{-1}\frac{x - a}{a},</mrow>
+            </md>
+            and so on.
+            Some further illustrations occur in Arts. <xref ref="ch5-art-74" text="custom">74</xref>, <xref ref="ch5-art-75" text="custom">75</xref>.
+        </p>
+        <p>
+            <!-- page 170 (PDF 190) -->
+            Again, if <m>x</m> be multiplied by a factor <m>k</m>, the integral has the same form as before,
+            except that it is divided by this factor (see Art. 39, 2<degree/><!-- XREF: ch2, Art. 39, 2° -->).
+        </p>
+        <p>
+            Thus
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-73-4" number="yes">\int\sin kx\,dx = -\frac{1}{k}\cos kx,</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-73-5" number="yes">\int\frac{dx}{ax + b} = \frac{1}{a}\log(ax + b),</mrow>
+            </md>
+            and so on.
+        </p>
+        <p>
+            Again, we have the theorems
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-73-6" number="yes">\int Cu\,dx = C\int u\,dx,</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-73-7" number="yes">\int(u + v + w + \ldots)\,dx = \int u\,dx + \int v\,dx + \int w\,dx + \ldots;</mrow>
+            </md>
+            since, if we perform the operation <m>d/dx</m> on both sides we get in each case an identity,
+            by Arts. 36, 37<!-- XREF: ch2, Arts. 36, 37 -->.
+        </p>
+        <p>
+            Thus the indefinite integral of a rational integral function
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-73-8" number="yes">A_0x^m + A_1x^{m-1} + \ldots + A_{m-1}x + A_m,</mrow>
+            </md>
+            is
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-73-9" number="yes">\frac{1}{m+1}A_0x^{m+1} + \frac{1}{m}A_1x^m + \ldots + \tfrac{1}{2}A_{m-1}x^2 + A_mx.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, suppose we have a rational fraction of the form
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-73-10" number="yes">\frac{F(x)}{x + a}.</mrow>
+            </md>
+            By division this can be reduced to the sum of a rational integral function and a fraction
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-73-11" number="yes">\frac{A}{x + a}.</mrow>
+            </md>
+            The former part can be integrated as above, and the integral of <xref ref="ch5-eq-73-11" text="custom">(11)</xref> is
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-73-12" number="yes">A\log(x + a).</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 73, Ex. 1 -->
+        <example xml:id="ch5-ex-73-1">
+            <p>
+                <md>
+                    <mrow>\int(x - 1)^{\frac{3}{2}}\,dx = \frac{1}{\frac{3}{2} + 1}(x - 1)^{\frac{3}{2}+1} = \tfrac{2}{5}(x - 1)^{\frac{5}{2}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 73, Ex. 2 -->
+        <example xml:id="ch5-ex-73-2">
+            <p>
+                <md>
+                    <mrow>\int\frac{dx}{2x - 1} = \tfrac{1}{2}\log(2x - 1).</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 73, Ex. 3 -->
+        <example xml:id="ch5-ex-73-3">
+            <p>
+                <md>
+                    <mrow>\int\sin^2 x\,dx = \tfrac{1}{2}\int(1 - \cos 2x)\,dx = \tfrac{1}{2}x - \tfrac{1}{4}\sin 2x.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 73, Ex. 4 -->
+        <example xml:id="ch5-ex-73-4">
+            <p>
+                <md>
+                    <mrow>\int\tan^2 x\,dx = \int(\sec^2 x - 1)\,dx = \tan x - x.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 171 (PDF 191) -->
+        <!-- Original: Art. 73, Ex. 5 -->
+        <example xml:id="ch5-ex-73-5">
+            <p>
+                <md>
+                    <mrow>\int\frac{x^3}{2x - 1}\,dx \amp = \int\left\{\tfrac{1}{2}x^2 + \tfrac{1}{4}x + \tfrac{1}{8} + \frac{1}{8(2x - 1)}\right\}dx</mrow>
+                    <mrow>\amp = \tfrac{1}{6}x^3 + \tfrac{1}{8}x^2 + \tfrac{1}{8}x + \tfrac{1}{16}\log(2x - 1).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <exercises xml:id="ch5-examples-20">
+        <title>Examples. XX</title>
+        <introduction>
+            <p>
+                Find the indefinite integrals of the following expressions<!-- Original: footnote * --><fn xml:id="ch5-fn-171">The student should test the accuracy of his results by differentiation.</fn>:
+            </p>
+        </introduction>
+        <!-- Original: Examples XX, 1 -->
+        <exercise xml:id="ch5-examples-20-1">
+            <statement>
+                <p><md><mrow>\frac{1}{1 - x}, \quad \frac{1}{(1 - x)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 2 -->
+        <exercise xml:id="ch5-examples-20-2">
+            <statement>
+                <p><md><mrow>\frac{1}{2x - 1}, \quad \frac{1}{(2x - 1)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 3 -->
+        <exercise xml:id="ch5-examples-20-3">
+            <statement>
+                <p><md><mrow>(x - 1)^3, \quad \frac{1}{(x - 1)^3}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 4 -->
+        <exercise xml:id="ch5-examples-20-4">
+            <statement>
+                <p><md><mrow>\sqrt{x}, \quad \frac{1}{\sqrt{x}}, \quad \frac{1 + x}{\sqrt{x}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 5 -->
+        <exercise xml:id="ch5-examples-20-5">
+            <statement>
+                <!-- The x of "3 - 2x" is broken type; the reading x is clear from its place. -->
+                <p><md><mrow>\frac{1}{\sqrt{(2 + x)}}, \quad \frac{1}{\sqrt{(3 - 2x)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 6 -->
+        <exercise xml:id="ch5-examples-20-6">
+            <statement>
+                <p><md><mrow>\frac{1 + x}{x}, \quad \frac{1 + x}{x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 7 -->
+        <exercise xml:id="ch5-examples-20-7">
+            <statement>
+                <p><md><mrow>\frac{1 - 2x}{3 + x}, \quad \frac{2 + x}{3 - x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 8 -->
+        <exercise xml:id="ch5-examples-20-8">
+            <statement>
+                <p><md><mrow>\left(x + \frac{1}{x}\right)^2, \quad \left(x + \frac{1}{x}\right)^3.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 9 -->
+        <exercise xml:id="ch5-examples-20-9">
+            <statement>
+                <p><md><mrow>\frac{1 + x}{1 - x}, \quad \frac{1 - x}{1 + x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 10 -->
+        <exercise xml:id="ch5-examples-20-10">
+            <statement>
+                <p><md><mrow>\frac{x^2}{1 + x}, \quad \frac{x^2}{1 - x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 11 -->
+        <exercise xml:id="ch5-examples-20-11">
+            <statement>
+                <p><md><mrow>\frac{1 - x^2}{1 + x^2}, \quad \frac{1 + x^2}{1 - x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 12 -->
+        <exercise xml:id="ch5-examples-20-12">
+            <statement>
+                <p><md><mrow>\cos^2 x, \quad \cot^2 x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 13 -->
+        <exercise xml:id="ch5-examples-20-13">
+            <statement>
+                <p><md><mrow>(\cos x - \sin x)^2.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 14 -->
+        <exercise xml:id="ch5-examples-20-14">
+            <statement>
+                <p><md><mrow>\cosh^2 x, \quad \sinh^2 x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 15 -->
+        <exercise xml:id="ch5-examples-20-15">
+            <statement>
+                <p><md><mrow>\tanh^2 x, \quad \coth^2 x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XX, 16 -->
+        <exercise xml:id="ch5-examples-20-16">
+            <statement>
+                <p><md><mrow>\frac{1 - x^m}{1 - x}, \quad \frac{1 + x^{2m+1}}{1 + x}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 74 -->
+    <section xml:id="ch5-art-74">
+        <title>Rational Fractions with a Quadratic Denominator</title>
+        <p>
+            We next shew how to integrate any expression of the form
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-74-1" number="yes">\frac{F(x)}{x^2 + px + q},</mrow>
+            </md>
+            where <m>F(x)</m> is rational and integral.
+            If necessary, we first divide the numerator by the denominator until the remainder is of the form <m>ax + b</m>.
+            We thus get the function <xref ref="ch5-eq-74-1" text="custom">(1)</xref> expressed as the sum of a rational integral function and a fraction
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-74-2" number="yes">\frac{ax + b}{x^2 + px + q}.</mrow>
+            </md>
+            <!-- page 172 (PDF 192) -->
+            The former part can be integrated as in Art. <xref ref="ch5-art-73" text="custom">73</xref>;
+            it remains only to consider the form <xref ref="ch5-eq-74-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            We take first the case
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-74-3" number="yes">\frac{1}{x^2 + px + q}.</mrow>
+            </md>
+            The form of the result will depend on whether <m>p^2 \lesseqgtr 4q</m>.
+            <!-- Printed as a sign of three tiers: < over = over >. -->
+        </p>
+        <p>
+            If <m>p^2 \lt 4q</m>, we have
+            <md>
+                <!-- The second sign of this row is a damaged +: its horizontal bar is whole and its upright shows only as a dot above and below, so that it looks like ÷. The sense requires +. -->
+                <mrow>x^2 + px + q = (x + \tfrac{1}{2}p)^2 + (q - \tfrac{1}{4}p^2) = (x - \alpha)^2 + \beta^2,</mrow>
+            </md>
+            where <m>\alpha</m>, <m>\beta</m> are real.
+            Now
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-74-4" number="yes">\int\frac{dx}{(x - \alpha)^2 + \beta^2} = \frac{1}{\beta}\tan^{-1}\frac{x - \alpha}{\beta},</mrow>
+            </md>
+            by an obvious extension of Art. 72 <xref ref="ch5-eq-72-I" text="custom">(<m>I</m>)</xref>.
+        </p>
+        <p>
+            If <m>p^2 = 4q</m>, we have
+            <md>
+                <mrow>x^2 + px + q = (x + \tfrac{1}{2}p)^2,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-74-5" number="yes">\int\frac{dx}{(x + \frac{1}{2}p)^2} = -\frac{1}{x + \frac{1}{2}p}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>p^2 \gt 4q</m>, we have a choice of methods.
+            In the first place, writing
+            <md>
+                <mrow>x^2 + px + q = (x + \tfrac{1}{2}p)^2 - (\tfrac{1}{4}p^2 - q) = (x - \alpha)^2 - \beta^2,</mrow>
+            </md>
+            where <m>\alpha</m>, <m>\beta</m> are real, we have by Art. 72 <xref ref="ch5-eq-72-Q" text="custom">(<m>Q</m>)</xref>
+            <md>
+                <!-- Original: (7); the page prints no equation (6) in this article: the run goes from (5) to (7). The footnote mark * follows "(7)." -->
+                <mrow>\int\frac{dx}{(x - \alpha)^2 - \beta^2} \amp = -\frac{1}{\beta}\coth^{-1}\frac{x - \alpha}{\beta}</mrow>
+                <mrow xml:id="ch5-eq-74-7" number="yes">\amp = \frac{1}{2\beta}\log\frac{x - \alpha - \beta}{x - \alpha + \beta}.</mrow>
+            </md>
+            <!-- Original: footnote * --><fn xml:id="ch5-fn-172">It is assumed that <m>x \gt \alpha + \beta</m>. The modifications necessary in other cases may be easily supplied.</fn>
+        </p>
+        <p>
+            The more usual method of treating this case depends on the fact that when <m>p^2 \gt 4q</m> the quadratic expression can be resolved into real factors; thus
+            <md>
+                <mrow>x^2 + px + q = (x - \alpha')(x - \beta'),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\alpha' = \alpha + \beta, \quad \beta' = \alpha - \beta.</mrow>
+            </md>
+            With a proper choice of the constants <m>A</m>, <m>B</m> we may then put
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-74-8" number="yes">\frac{1}{(x - \alpha')(x - \beta')} = \frac{A}{x - \alpha'} + \frac{B}{x - \beta'},</mrow>
+            </md>
+            <!-- page 173 (PDF 193) -->
+            viz. this will be an identity, provided
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-74-9" number="yes">1 = A(x - \beta') + B(x - \alpha'),</mrow>
+            </md>
+            <em>i.e.</em> provided
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-74-10" number="yes">A + B = 0, \quad A\beta' + B\alpha' = -1,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-74-11" number="yes">A = \frac{1}{\alpha' - \beta'}, \qquad B = -\frac{1}{\alpha' - \beta'}.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\int\frac{dx}{(x - \alpha')(x - \beta')} \amp = \frac{1}{\alpha' - \beta'}\left\{\int\frac{dx}{x - \alpha'} - \int\frac{dx}{x - \beta'}\right\}</mrow>
+                <mrow>\amp = \frac{1}{\alpha' - \beta'}\{\log(x - \alpha') - \log(x - \beta')\}</mrow>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-74-12" number="yes">\amp = \frac{1}{\alpha' - \beta'}\log\frac{x - \alpha'}{x - \beta'},</mrow>
+            </md>
+            which agrees with the last form in <xref ref="ch5-eq-74-7" text="custom">(7)</xref>.
+        </p>
+        <p xml:id="ch5-p-173-rule">
+            When we have once learned that the two sides of <xref ref="ch5-eq-74-8" text="custom">(8)</xref> can be made identical,
+            the proper values of <m>A</m>, <m>B</m> are most easily found as follows.
+            We first multiply both sides of the identity by <m>x - \alpha'</m>, and <em>afterwards</em> put <m>x = \alpha'</m>.
+            This gives the value of <m>A</m>.
+            Again, multiplying both sides by <m>x - \beta'</m>, and afterwards putting <m>x = \beta'</m>,
+            we find <m>B</m><!-- Original: footnote * --><fn xml:id="ch5-fn-173">Hence the simple rule: To find <m>A</m> omit the corresponding factor in the denominator of the expression which is to be resolved into partial fractions, and substitute <m>\alpha'</m> for <m>x</m> in the expression as thus modified. Similarly for <m>B</m>.</fn>.
+        </p>
+        <!-- Original: Art. 74, Ex. 1 -->
+        <example xml:id="ch5-ex-74-1">
+            <p>
+                <md>
+                    <mrow>\int\frac{dx}{1 - x + x^2} \amp = \int\frac{dx}{(x - \frac{1}{2})^2 + \frac{3}{4}} = \frac{2}{\sqrt{3}}\tan^{-1}\frac{x - \frac{1}{2}}{\frac{1}{2}\sqrt{3}}</mrow>
+                    <mrow>\amp = \frac{2}{\sqrt{3}}\tan^{-1}\frac{2x - 1}{\sqrt{3}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 74, Ex. 2 -->
+        <example xml:id="ch5-ex-74-2">
+            <p>
+                <md>
+                    <mrow>\int\frac{dx}{1 - 4x + 4x^2} = \int\frac{dx}{(2x - 1)^2} = -\frac{1}{2}\,\frac{1}{2x - 1}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 74, Ex. 3 -->
+        <example xml:id="ch5-ex-74-3">
+            <p>
+                <md>
+                    <mrow>\int\frac{dx}{2 - x - x^2} \amp = \int\frac{dx}{\frac{9}{4} - (x + \frac{1}{2})^2} = \tfrac{2}{3}\tanh^{-1}\frac{x + \frac{1}{2}}{\frac{3}{2}}.</mrow>
+                    <mrow>\amp = \tfrac{2}{3}\tanh^{-1}\frac{2x + 1}{3}.</mrow>
+                </md>
+            </p>
+            <p>
+                Otherwise, assuming
+                <md>
+                    <mrow>\frac{1}{(1 - x)(x + 2)} = \frac{A}{1 - x} + \frac{B}{x + 2},</mrow>
+                </md>
+                <!-- page 174 (PDF 194) -->
+                we find, by the method just indicated,
+                <md>
+                    <mrow>A = \tfrac{1}{3}, \quad B = \tfrac{1}{3}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\int\frac{dx}{2 - x - x^2} \amp = -\tfrac{1}{3}\log(1 - x) + \tfrac{1}{3}\log(x + 2)</mrow>
+                    <mrow>\amp = \tfrac{1}{3}\log\frac{x + 2}{1 - x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            Proceeding to the more general case <xref ref="ch5-eq-74-2" text="custom">(2)</xref>, we observe that,
+            by a proper choice of the constants <m>\lambda</m>, <m>\mu</m>, we can make
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-74-13" number="yes">ax + b = \lambda(2x + p) + \mu,</mrow>
+            </md>
+            viz. we must have
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-74-14" number="yes">\lambda = \tfrac{1}{2}a, \quad \mu = b - \tfrac{1}{2}pa.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-74-15" number="yes">\int\frac{ax + b}{x^2 + px + q}\,dx = \lambda\int\frac{2x + p}{x^2 + px + q}\,dx + \mu\int\frac{dx}{x^2 + px + q}.</mrow>
+            </md>
+            Of the two integrals on the right hand, the former is obviously equal to
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch5-eq-74-16" number="yes">\log(x^2 + px + q),</mrow>
+            </md>
+            and the latter has been dealt with above.
+        </p>
+        <!-- Original: Art. 74, Ex. 4 -->
+        <example xml:id="ch5-ex-74-4">
+            <p>
+                <md>
+                    <mrow>\int\frac{1 - x}{1 - x + x^2}\,dx \amp = \int\frac{\frac{1}{2} - \frac{1}{2}(2x - 1)}{1 - x + x^2}\,dx</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\int\frac{dx}{1 - x + x^2} - \tfrac{1}{2}\int\frac{2x - 1}{1 - x + x^2}\,dx</mrow>
+                    <mrow>\amp = \frac{1}{\sqrt{3}}\tan^{-1}\frac{2x - 1}{\sqrt{3}} - \tfrac{1}{2}\log(1 - x + x^2).</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            When the denominator can be resolved into real factors the integral on the left-hand side of <xref ref="ch5-eq-74-15" text="custom">(15)</xref>
+            can be treated more simply by the method of <sq>partial fractions.</sq>
+            Thus, we have
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch5-eq-74-17" number="yes">\frac{ax + b}{(x - \alpha')(x - \beta')} = \frac{A}{x - \alpha'} + \frac{B}{x - \beta'},</mrow>
+            </md>
+            provided
+            <md>
+                <mrow>ax + b = A(x - \beta') + B(x - \alpha'),</mrow>
+            </md>
+            <em>i.e.</em> provided
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="ch5-eq-74-18" number="yes">A + B = a, \quad A\beta' + B\alpha' = -b,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="ch5-eq-74-19" number="yes">A = \frac{a\alpha' + b}{\alpha' - \beta'}, \qquad B = \frac{a\beta' + b}{\beta' - \alpha'}.</mrow>
+            </md>
+            <!-- page 175 (PDF 195) -->
+            It is unnecessary, however, to go through this work in every case, as the values of <m>A</m>, <m>B</m> can be found more simply by the artifice explained on <xref ref="ch5-p-173-rule" text="custom">p. 173</xref>.
+        </p>
+        <p>
+            The integration of <xref ref="ch5-eq-74-17" text="custom">(17)</xref> then gives
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch5-eq-74-20" number="yes">\int\frac{ax + b}{(x - \alpha')(x - \beta')}\,dx = A\log(x - \alpha') + B\log(x - \beta').</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 74, Ex. 5 -->
+        <example xml:id="ch5-ex-74-5">
+            <p>
+                To integrate
+                <md>
+                    <mrow>\frac{2x - 3}{(x - 2)(x + 1)}.</mrow>
+                </md>
+                Assuming that this
+                <md>
+                    <mrow>= \frac{A}{x - 2} + \frac{B}{x + 1},</mrow>
+                </md>
+                we find
+                <md>
+                    <mrow>A = \tfrac{1}{3}, \quad B = \tfrac{5}{3}.</mrow>
+                </md>
+                The required integral is therefore
+                <md>
+                    <mrow>\tfrac{1}{3}\log(x - 2) + \tfrac{5}{3}\log(x + 1).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <exercises xml:id="ch5-examples-21">
+        <title>Examples. XXI</title>
+        <!-- Original: Examples XXI, 1 -->
+        <exercise xml:id="ch5-examples-21-1">
+            <statement>
+                <p><md><mrow>\int\frac{1 + x}{1 + x^2}\,dx = \tan^{-1}x + \log\sqrt{(1 + x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 2 -->
+        <exercise xml:id="ch5-examples-21-2">
+            <statement>
+                <p><md><mrow>\int\frac{x^3}{1 + x^2}\,dx = \tfrac{1}{2}x^2 - \log\sqrt{(1 + x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 3 -->
+        <exercise xml:id="ch5-examples-21-3">
+            <statement>
+                <p><md><mrow>\int\frac{x^3}{1 - x^2}\,dx = -\tfrac{1}{2}x^2 - \log\sqrt{(1 - x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 4 -->
+        <exercise xml:id="ch5-examples-21-4">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 - 2x + 2x^2} = \tan^{-1}(2x - 1).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 5 -->
+        <exercise xml:id="ch5-examples-21-5">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + 3x + 2x^2} = \log\frac{2x + 1}{x + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 6 -->
+        <exercise xml:id="ch5-examples-21-6">
+            <statement>
+                <p><md><mrow>\int\frac{3x + 7}{2x^2 - 3x + 5}\,dx = \tfrac{3}{4}\log(2x^2 - 3x + 5) + \frac{37}{2\sqrt{31}}\tan^{-1}\frac{4x - 3}{\sqrt{31}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 7 -->
+        <exercise xml:id="ch5-examples-21-7">
+            <statement>
+                <!-- As printed: no dx after the integrand. -->
+                <p><md><mrow>\int\frac{2x - 1}{x^2 + 2x + 3} = \log(x^2 + 2x + 3) - \frac{3}{\sqrt{2}}\tan^{-1}\frac{x + 1}{\sqrt{2}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 8 -->
+        <exercise xml:id="ch5-examples-21-8">
+            <statement>
+                <p><md><mrow>\int\frac{x^2 + x + 1}{x^2 - x + 1}\,dx = x + \log(x^2 - x + 1) + \frac{2}{\sqrt{3}}\tan^{-1}\frac{2x - 1}{\sqrt{3}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 9 -->
+        <exercise xml:id="ch5-examples-21-9">
+            <statement>
+                <p><md><mrow>\int\frac{x + 1}{(x - 1)^2}\,dx = \log(x - 1) - \frac{2}{x - 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 176 (PDF 196) -->
+        <!-- Original: Examples XXI, 10 -->
+        <exercise xml:id="ch5-examples-21-10">
+            <statement>
+                <!-- The exponent 2 of (x + 4) is worn; only its upper part prints. -->
+                <p><md><mrow>\int\frac{x\,dx}{x^2 + 6x + 8} = \log\frac{(x + 4)^2}{x + 2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 11 -->
+        <exercise xml:id="ch5-examples-21-11">
+            <statement>
+                <p><md><mrow>\int\frac{x^2 - 1}{(x - 2)(x - 3)}\,dx = x - 3\log(x - 2) + 8\log(x - 3).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 12 -->
+        <exercise xml:id="ch5-examples-21-12">
+            <statement>
+                <p><md>
+                    <mrow>\int\frac{x^2 + x + 1}{x^2 - x - 1}\,dx = x \amp + (\tfrac{3}{5}\sqrt{5} + 1)\log(2x - \sqrt{5} - 1)</mrow>
+                    <mrow>\amp - (\tfrac{3}{5}\sqrt{5} - 1)\log(2x + \sqrt{5} - 1).</mrow>
+                </md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 13 -->
+        <exercise xml:id="ch5-examples-21-13">
+            <statement>
+                <p><md><mrow>\int\frac{1 - x^{2m}}{1 - x^2}\,dx = x + \tfrac{1}{3}x^3 + \tfrac{1}{5}x^5 + \ldots + \frac{1}{2m - 1}x^{2m-1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXI, 14 -->
+        <exercise xml:id="ch5-examples-21-14">
+            <statement>
+                <p><md><mrow>\int\frac{1 - (-)^m x^{2m}}{1 + x^2}\,dx = x - \tfrac{1}{3}x^3 + \tfrac{1}{5}x^5 - \ldots + (-)^{m-1}\frac{1}{2m - 1}x^{2m-1}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 75 -->
+    <section xml:id="ch5-art-75">
+        <title>Form <m>\dfrac{ax + b}{\sqrt{Ax^2 + Bx + C}}</m></title>
+        <p>
+            A somewhat similar treatment can be applied to functions of the above type.
+        </p>
+        <p>
+            1<degree/>. If <m>A</m> be positive, the form is equivalent to
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-75-1" number="yes">\frac{ax + b}{\sqrt{(x^2 + px + q)}}.</mrow>
+            </md>
+            Consider, in the first place, the form
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-75-2" number="yes">\frac{1}{\sqrt{(x^2 + px + q)}}.</mrow>
+            </md>
+            By completing the square, the expression under the root-sign may be put in one or other of the shapes
+            <md>
+                <mrow>(x - \alpha)^2 \pm \beta^2.</mrow>
+            </md>
+            Now, by Art. 72, <xref ref="ch5-eq-72-N" text="custom">(<m>N</m>)</xref>, <xref ref="ch5-eq-72-O" text="custom">(<m>O</m>)</xref>,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-75-3" number="yes">\int\frac{dx}{\sqrt{\{(x - \alpha)^2 + \beta^2\}}} = \sinh^{-1}\frac{x - \alpha}{\beta},</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-75-4" number="yes">\int\frac{dx}{\sqrt{\{(x - \alpha)^2 - \beta^2\}}} = \cosh^{-1}\frac{x - \alpha}{\beta}.</mrow>
+            </md>
+            These functions have the alternative forms,
+            <md>
+                <mrow>\amp \log\frac{x - \alpha + \sqrt{\{(x - \alpha)^2 \pm \beta^2\}}}{\beta},</mrow>
+                <!-- page 177 (PDF 197) -->
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-75-5" number="yes">\text{or} \amp \log\frac{x - \alpha + \sqrt{(x^2 + px + q)}}{\beta};</mrow>
+            </md>
+            cf. Art. 23<!-- XREF: ch1, Art. 23 -->.
+        </p>
+        <p>
+            In the more general case <xref ref="ch5-eq-75-1" text="custom">(1)</xref>, we assume
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-75-6" number="yes">ax + b = \lambda(x + \tfrac{1}{2}p) + \mu,</mrow>
+            </md>
+            which is satisfied by
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-75-7" number="yes">\lambda = a, \quad \mu = b - \tfrac{1}{2}pa.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-75-8" number="yes">\int\frac{ax + b}{\sqrt{(x^2 + px + q)}}\,dx = \lambda\int\frac{x + \frac{1}{2}p}{\sqrt{(x^2 + px + q)}}\,dx + \mu\int\frac{dx}{\sqrt{(x^2 + px + q)}}.</mrow>
+            </md>
+            The former of these two integrals is obviously equal to
+            <md>
+                <mrow>\sqrt{(x^2 + px + q)},</mrow>
+            </md>
+            and the latter has been dealt with above.
+        </p>
+        <p>
+            2<degree/>. We will next suppose that, in the form placed at the head of this Art., the coefficient <m>A</m> is negative.
+            Without loss of generality we may put it <m>= -1</m>.
+        </p>
+        <p>
+            Consider, first, the function
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-75-9" number="yes">\frac{1}{\sqrt{(q + px - x^2)}}.</mrow>
+            </md>
+            Unless the quadratic expression be essentially negative, in which case the function would be imaginary for <em>all</em> real values of <m>x</m>,
+            it can be put in the shape
+            <md>
+                <mrow>\beta^2 - (x - \alpha)^2.</mrow>
+            </md>
+            Now
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-75-10" number="yes">\int\frac{dx}{\sqrt{\{\beta^2 - (x - \alpha)^2\}}} = \sin^{-1}\frac{x - \alpha}{\beta},</mrow>
+            </md>
+        </p>
+        <p>
+            In the more general case of the function
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-75-11" number="yes">\frac{ax + b}{\sqrt{(q + px - x^2)}},</mrow>
+            </md>
+            we assume
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-75-12" number="yes">ax + b = \lambda(\tfrac{1}{2}p - x) + \mu,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-75-13" number="yes">\lambda = -a, \quad \mu = b + \tfrac{1}{2}pa.</mrow>
+            </md>
+            <!-- page 178 (PDF 198) -->
+            Hence
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-75-14" number="yes">\int\frac{ax + b}{\sqrt{(q + px - x^2)}}\,dx = \lambda\int\frac{\frac{1}{2}p - x}{\sqrt{(q + px - x^2)}}\,dx + \mu\int\frac{dx}{\sqrt{(q + px - x^2)}}.</mrow>
+            </md>
+            The former of these two integrals is equal to
+            <md>
+                <mrow>\sqrt{(q + px - x^2)},</mrow>
+            </md>
+            and the latter has been treated above.
+        </p>
+        <!-- Original: Art. 75, Ex. 1 -->
+        <example xml:id="ch5-ex-75-1">
+            <p>
+                <md>
+                    <mrow>\int\frac{1 + x}{\sqrt{(1 - x - x^2)}}\,dx \amp = \int\frac{(x + \frac{1}{2}) + \frac{1}{2}}{\sqrt{(1 - x - x^2)}}\,dx</mrow>
+                    <mrow>\amp = \int\frac{x + \frac{1}{2}}{\sqrt{(1 - x - x^2)}}\,dx + \tfrac{1}{2}\int\frac{dx}{\sqrt{\{\frac{5}{4} - (x + \frac{1}{2})^2\}}}</mrow>
+                    <mrow>\amp = -\sqrt{(1 - x - x^2)} + \tfrac{1}{2}\sin^{-1}\frac{x + \frac{1}{2}}{\frac{1}{2}\sqrt{5}}</mrow>
+                    <mrow>\amp = -\sqrt{(1 - x - x^2)} + \tfrac{1}{2}\sin^{-1}\frac{2x + 1}{\sqrt{5}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 75, Ex. 2 (printed "Ex. 2" without a full stop) -->
+        <example xml:id="ch5-ex-75-2">
+            <p>
+                <md>
+                    <mrow>\int\frac{x + 1}{\sqrt{(x^2 + x + 1)}}\,dx \amp = \int\frac{(x + \frac{1}{2}) + \frac{1}{2}}{\sqrt{(x^2 + x + 1)}}\,dx</mrow>
+                    <mrow>\amp = \int\frac{x + \frac{1}{2}}{\sqrt{(x^2 + x + 1)}}\,dx + \tfrac{1}{2}\int\frac{dx}{\sqrt{\{(x + \frac{1}{2})^2 + \frac{3}{4}\}}}</mrow>
+                    <mrow>\amp = \sqrt{(x^2 + x + 1)} + \tfrac{1}{2}\sinh^{-1}\frac{x + \frac{1}{2}}{\frac{1}{2}\sqrt{3}}</mrow>
+                    <mrow>\amp = \sqrt{(x^2 + x + 1)} + \tfrac{1}{2}\sinh^{-1}\frac{2x + 1}{\sqrt{3}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 75, Ex. 3 -->
+        <example xml:id="ch5-ex-75-3">
+            <p>
+                <md>
+                    <mrow>\int\sqrt{\left(\frac{1 - x}{1 + x}\right)}\,dx \amp = \int\frac{1 - x}{\sqrt{(1 - x^2)}}\,dx</mrow>
+                    <mrow>\amp = \int\frac{dx}{\sqrt{(1 - x^2)}} - \int\frac{x\,dx}{\sqrt{(1 - x^2)}}</mrow>
+                    <mrow>\amp = \sin^{-1}x + \sqrt{(1 - x^2)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 179 (PDF 199) -->
+    <exercises xml:id="ch5-examples-22">
+        <title>Examples. XXII</title>
+        <!-- Original: Examples XXII, 1 -->
+        <exercise xml:id="ch5-examples-22-1">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{(2 - 3x^2)}} = \frac{1}{\sqrt{3}}\sin^{-1}(\sqrt{\tfrac{3}{2}}\,x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 2 -->
+        <exercise xml:id="ch5-examples-22-2">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{(2 + 3x^2)}} = \frac{1}{\sqrt{3}}\sinh^{-1}(\sqrt{\tfrac{3}{2}}\,x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 3 -->
+        <exercise xml:id="ch5-examples-22-3">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{\{x(1 - x)\}}} = \sin^{-1}(2x - 1).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 4 -->
+        <exercise xml:id="ch5-examples-22-4">
+            <statement>
+                <!-- The full stop is printed low, below the line, under the closing bracket. -->
+                <p><md><mrow>\int\frac{dx}{\sqrt{\{x(1 + x)\}}} = \cosh^{-1}(2x + 1).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 5 -->
+        <exercise xml:id="ch5-examples-22-5">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{\{x(x - 1)\}}} = \cosh^{-1}(2x - 1).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 6 -->
+        <exercise xml:id="ch5-examples-22-6">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{(1 + 2x + 3x^2)}} = \frac{1}{\sqrt{3}}\sinh^{-1}\frac{3x + 1}{\sqrt{2}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 7 -->
+        <exercise xml:id="ch5-examples-22-7">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{(1 + 2x - 3x^2)}} = \frac{1}{\sqrt{3}}\sin^{-1}\frac{3x - 1}{2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 8 -->
+        <exercise xml:id="ch5-examples-22-8">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{(2ax - x^2)}} = \cos^{-1}\left(1 - \frac{x}{a}\right).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 9 -->
+        <exercise xml:id="ch5-examples-22-9">
+            <statement>
+                <p><md><mrow>\int\sqrt{\left(\frac{a - x}{x}\right)}\,dx = \sqrt{\{x(a - x)\}} + \tfrac{1}{2}a\sin^{-1}\frac{2x - a}{a}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 10 -->
+        <exercise xml:id="ch5-examples-22-10">
+            <statement>
+                <p><md><mrow>\int\sqrt{\left(\frac{1 + x}{1 - x}\right)}\,dx = \sin^{-1}x - \sqrt{(1 - x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXII, 11 -->
+        <exercise xml:id="ch5-examples-22-11">
+            <statement>
+                <p><md><mrow>\int\sqrt{\left(\frac{x + 1}{x - 1}\right)}\,dx = \sqrt{(x^2 - 1)} + \cosh^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 76 -->
+    <section xml:id="ch5-art-76">
+        <title>Change of Variable</title>
+        <p>
+            There are two artifices of special use in integration;
+            viz. the choice of a new independent variable, and the method of integration <sq>by parts.</sq>
+        </p>
+        <p>
+            To change the variable in the integral
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-76-1" number="yes">u = \int\phi(x)\,dx</mrow>
+            </md>
+            from <m>x</m> to <m>t</m>, where <m>x</m> is a given function of <m>t</m>, we have, by Art. 39<!-- XREF: ch2, Art. 39 -->,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-76-2" number="yes">\frac{du}{dt} = \frac{du}{dx}\,\frac{dx}{dt} = \phi(x)\frac{dx}{dt},</mrow>
+            </md>
+            <!-- page 180 (PDF 200) -->
+            and therefore, by the definition of the inverse symbol <m>\int</m>,
+            <md>
+                <mrow>u = \int\phi(x)\frac{dx}{dt}\,dt.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (3); the footnote mark * follows the number. -->
+                <mrow xml:id="ch5-eq-76-3" number="yes">\int\phi(x)\,dx = \int\phi(x)\frac{dx}{dt}\,dt</mrow>
+            </md>
+            <!-- Original: footnote * --><fn xml:id="ch5-fn-180">Hence the rule: After the sign <m>\int</m> replace <m>dx</m> by <m>\dfrac{dx}{dt}\,dt</m>.</fn>
+        </p>
+        <p>
+            Conversely, whenever a proposed integral is recognized to be of the form
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-76-4" number="yes">\int\phi(u)\frac{du}{dx}\,dx,</mrow>
+            </md>
+            we may replace it by
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-76-5" number="yes">\int\phi(u)\,du,</mrow>
+            </md>
+            which is often easier to find.
+        </p>
+        <p>
+            The following are important cases:
+        </p>
+        <p>
+            1<degree/>.
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-76-6" number="yes">\int\phi(x + a)\,dx = \int\phi(u)\,du,</mrow>
+            </md>
+            where <m>u = x + a</m>.
+        </p>
+        <p>
+            2<degree/>.
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-76-7" number="yes">\int\phi(kx)\,dx = \frac{1}{k}\int\phi(u)\,du,</mrow>
+            </md>
+            where <m>u = kx</m>.
+        </p>
+        <p>
+            These results have already been employed in Art. <xref ref="ch5-art-73" text="custom">73</xref>.
+        </p>
+        <p>
+            3<degree/>.
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-76-8" number="yes">\int\phi(x^2)\,x\,dx = \tfrac{1}{2}\int\phi(u)\,du,</mrow>
+            </md>
+            where <m>u = x^2</m>.
+        </p>
+        <p>
+            The following are examples of <xref ref="ch5-eq-76-8" text="custom">(8)</xref>.
+        </p>
+        <!-- Original: Art. 76, Ex. 1 -->
+        <example xml:id="ch5-ex-76-1">
+            <p>
+                <md>
+                    <mrow>\int\frac{dx}{x(1 + x^2)} \amp = \int\frac{x\,dx}{x^2(1 + x^2)}</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\int\frac{du}{u(1 + u)} = \tfrac{1}{2}\int\left(\frac{1}{u} - \frac{1}{1 + u}\right)du</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\log\frac{u}{1 + u} = \tfrac{1}{2}\log\frac{x^2}{1 + x^2}</mrow>
+                    <mrow>\amp = \log\frac{x}{\sqrt{(1 + x^2)}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 181 (PDF 201) -->
+        <!-- Original: Art. 76, Ex. 2 -->
+        <example xml:id="ch5-ex-76-2">
+            <p>
+                <md>
+                    <mrow>\int\frac{x\,dx}{x^4 - 1} \amp = \tfrac{1}{2}\int\frac{du}{u^2 - 1}</mrow>
+                    <mrow>\amp = \tfrac{1}{4}\int\left(\frac{1}{u - 1} - \frac{1}{u + 1}\right)du</mrow>
+                    <mrow>\amp = \tfrac{1}{4}\log\frac{u - 1}{u + 1}</mrow>
+                    <mrow>\amp = \tfrac{1}{4}\log\frac{x^2 - 1}{x^2 + 1}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 76, Ex. 3 -->
+        <example xml:id="ch5-ex-76-3">
+            <p>
+                <md>
+                    <mrow>\int\frac{x\,dx}{1 + x^4} \amp = \tfrac{1}{2}\int\frac{du}{1 + u^2} = \tfrac{1}{2}\tan^{-1}u</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\tan^{-1}x^2.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 76, Ex. 4 -->
+        <example xml:id="ch5-ex-76-4">
+            <p>
+                <md>
+                    <mrow>\int\frac{x\,dx}{\sqrt{(a^4 - x^4)}} \amp = \tfrac{1}{2}\int\frac{du}{\sqrt{(a^4 - u^2)}} = \tfrac{1}{2}\sin^{-1}\frac{u}{a^2}</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\sin^{-1}\frac{x^2}{a^2}.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            The student will, after a little practice, find it easy to make such simple substitutions as the above mentally.
+        </p>
+        <p>
+            4<degree/>. Occasionally the integration of an algebraical function is facilitated by the substitution
+            <md>
+                <mrow>x = 1/t, \qquad dx/dt = -1/t^2.</mrow>
+            </md>
+            <!-- Original: footnote * (the mark follows the full stop that ends the display) --><fn xml:id="ch5-fn-181">The substitution is equivalent to writing <m>-\dfrac{dt}{t}</m> for <m>\dfrac{dx}{x}</m></fn>
+            Thus
+            <md>
+                <mrow>\int\frac{dx}{x\sqrt{(a^2 + x^2)}} \amp = -\int\frac{dt}{t\sqrt{(a^2 + t^{-2})}} = -\frac{1}{a}\int\frac{dt}{\sqrt{(t^2 + a^{-2})}}</mrow>
+                <mrow>\amp = -\frac{1}{a}\sinh^{-1}at</mrow>
+                <mrow>\amp = -\frac{1}{a}\sinh^{-1}\frac{a}{x}</mrow>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-76-9" number="yes">\amp = \frac{1}{a}\log\frac{x}{a + \sqrt{(a^2 + x^2)}}.</mrow>
+            </md>
+            Similarly,
+            <md>
+                <mrow>\int\frac{dx}{x\sqrt{(a^2 - x^2)}} \amp = -\frac{1}{a}\cosh^{-1}\frac{a}{x}</mrow>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-76-10" number="yes">\amp = \frac{1}{a}\log\frac{x}{a + \sqrt{(a^2 - x^2)}};</mrow>
+            </md>
+            <!-- page 182 (PDF 202) -->
+            and
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-76-11" number="yes">\int\frac{dx}{x\sqrt{(x^2 - a^2)}} = -\frac{1}{a}\sin^{-1}\frac{a}{x}.</mrow>
+            </md>
+        </p>
+        <p>
+            More generally, the integral
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-76-12" number="yes">\int\frac{dx}{(x + a)\sqrt{(Ax^2 + Bx + C)}}</mrow>
+            </md>
+            is reduced by the substitution
+            <md>
+                <mrow>x + a = 1/t</mrow>
+            </md>
+            to one or other of the forms discussed in Art. <xref ref="ch5-art-75" text="custom">75</xref>.
+        </p>
+        <p>
+            Again, the substitution <m>x = 1/t</m> gives
+            <md>
+                <mrow>\int\frac{dx}{(a^2 + x^2)^{\frac{3}{2}}} \amp = -\int\frac{dt}{t^2(a^2 + t^{-2})^{\frac{3}{2}}} = -\int\frac{t\,dt}{(1 + a^2t^2)^{\frac{3}{2}}}</mrow>
+                <!-- The exponent of (1 + a²t²) in this line is small and blurred; it reads as ½, which the working requires. -->
+                <mrow>\amp = \frac{1}{a^2}\,\frac{1}{(1 + a^2t^2)^{\frac{1}{2}}}</mrow>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-76-13" number="yes">\amp = \frac{1}{a^2}\,\frac{x}{\sqrt{(a^2 + x^2)}}.</mrow>
+            </md>
+            Similarly
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-76-14" number="yes">\int\frac{dx}{(a^2 - x^2)^{\frac{3}{2}}} = \frac{1}{a^2}\,\frac{x}{\sqrt{(a^2 - x^2)}},</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-76-15" number="yes">\int\frac{dx}{(x^2 - a^2)^{\frac{3}{2}}} = -\frac{1}{a^2}\,\frac{x}{\sqrt{(x^2 - a^2)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            The form
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch5-eq-76-16" number="yes">\int\frac{dx}{(Ax^2 + Bx + C)^{\frac{3}{2}}}</mrow>
+            </md>
+            can, by <sq>completing the square,</sq> be brought under one or other of the preceding cases.
+        </p>
+    </section>
+
+    <!-- Original: Art. 77 -->
+    <section xml:id="ch5-art-77">
+        <title>Integration of Trigonometrical Functions</title>
+        <p>
+            1<degree/>.
+            <md>
+                <mrow>\int\tan x\,dx \amp = \int\frac{\sin x}{\cos x}\,dx</mrow>
+                <mrow>\amp = -\int\frac{d(\cos x)}{\cos x} = -\log\cos x</mrow>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-77-1" number="yes">\amp = \log\sec x.</mrow>
+            </md>
+            Similarly
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-77-2" number="yes">\int\cot x\,dx = \log\sin x.</mrow>
+            </md>
+            <!-- page 183 (PDF 203) -->
+            Again, by the same artifice,
+            <md>
+                <mrow>\int\frac{\sin x}{\cos^2 x}\,dx \amp = -\int\frac{d(\cos x)}{\cos^2 x}</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-77-3" number="yes">\amp = \frac{1}{\cos x} = \sec x.</mrow>
+            </md>
+            In a similar manner
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-77-4" number="yes">\int\frac{\cos x}{\sin^2 x}\,dx = -\operatorname{cosec} x.</mrow>
+            </md>
+            Cf. Art. 38, 2<degree/><!-- XREF: ch2, Art. 38, 2° -->.
+        </p>
+        <p>
+            2<degree/>.
+            <md>
+                <mrow>\int\frac{dx}{\sin x} \amp = \int\frac{dx}{2\sin\frac{1}{2}x\cos\frac{1}{2}x}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\int\frac{\sec^2\frac{1}{2}x\,dx}{\tan\frac{1}{2}x} = \int\frac{d(\tan\frac{1}{2}x)}{\tan\frac{1}{2}x}</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-77-5" number="yes">\amp = \log\tan\tfrac{1}{2}x.</mrow>
+            </md>
+            From this we deduce
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-77-6" number="yes">\int\frac{dx}{\cos x} = \int\frac{dx}{\sin(\frac{1}{2}\pi + x)} = \log\tan(\tfrac{1}{4}\pi + \tfrac{1}{2}x).</mrow>
+            </md>
+            The formulæ <xref ref="ch5-eq-77-1" text="custom">(1)</xref> to <xref ref="ch5-eq-77-6" text="custom">(6)</xref> rank almost as standard results, and should be remembered.
+        </p>
+        <p>
+            3<degree/>.
+            <md>
+                <mrow>\int\frac{dx}{a + b\cos x} \amp = \int\frac{dx}{(a + b)\cos^2\frac{1}{2}x + (a - b)\sin^2\frac{1}{2}x}</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-77-7" number="yes">\amp = \int\frac{\sec^2\frac{1}{2}x\,dx}{(a + b) + (a - b)\tan^2\frac{1}{2}x}.</mrow>
+            </md>
+            If we put <m>\tan\frac{1}{2}x = u</m>, this takes the shape
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-77-8" number="yes">2\int\frac{du}{(a + b) + (a - b)u^2},</mrow>
+            </md>
+            and so comes under one or other of the standard forms
+            <xref ref="ch5-eq-72-I" text="custom">(<m>I</m>)</xref>, <xref ref="ch5-eq-72-P" text="custom">(<m>P</m>)</xref>, <xref ref="ch5-eq-72-Q" text="custom">(<m>Q</m>)</xref>
+            of Art. <xref ref="ch5-art-72" text="custom">72</xref>.
+        </p>
+        <p>
+            Similarly, with the same substitution,
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-77-9" number="yes">\int\frac{dx}{a + b\sin x} = 2\int\frac{du}{a + 2bu + au^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 184 (PDF 204) -->
+            4<degree/>.
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-77-10" number="yes">\int\frac{dx}{a^2\cos^2 x + b^2\sin^2 x} = \int\frac{\sec^2 x\,dx}{a^2 + b^2\tan^2 x}.</mrow>
+            </md>
+            If we put
+            <md>
+                <mrow>\tan x = u,</mrow>
+            </md>
+            we get
+            <md>
+                <mrow>\int\frac{du}{a^2 + b^2u^2} \amp = \frac{1}{b}\int\frac{d(bu)}{a^2 + (bu)^2} = \frac{1}{ab}\tan^{-1}\frac{bu}{a}</mrow>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-77-11" number="yes">\amp = \frac{1}{ab}\tan^{-1}\left(\frac{b}{a}\tan x\right).</mrow>
+            </md>
+        </p>
+        <p>
+            The analogous results involving hyperbolic functions may be noted.
+            We easily find
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-77-12" number="yes">\int\tanh x\,dx = \log\cosh x, \qquad \int\coth x\,dx = \log\sinh x,</mrow>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-77-13" number="yes">\int\frac{\sinh x}{\cosh^2 x}\,dx = -\operatorname{sech} x, \qquad \int\frac{\cosh x}{\sinh^2 x}\,dx = -\operatorname{cosech} x,</mrow>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-77-14" number="yes">\int\frac{dx}{\sinh x} = \log\tanh\tfrac{1}{2}x,</mrow>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-77-15" number="yes">\int\frac{dx}{\cosh x} = 2\int\frac{e^x\,dx}{e^{2x} + 1} = 2\tan^{-1}e^x.</mrow>
+            </md>
+            Similarly the forms
+            <md>
+                <mrow>\int\frac{dx}{a + b\cosh x}, \qquad \int\frac{dx}{a + b\sinh x}</mrow>
+            </md>
+            can be integrated by the substitution <m>\tanh\frac{1}{2}x = u</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 78 -->
+    <section xml:id="ch5-art-78">
+        <title>Trigonometrical Substitutions</title>
+        <p>
+            The integration of an algebraic function involving the square root of a quadratic expression is often facilitated by the substitution
+            of a trigonometrical or a hyperbolic function for the independent variable.
+        </p>
+        <p>
+            Thus: the occurrence of <m>\sqrt{(a^2 - x^2)}</m> suggests the substitution
+            <md>
+                <mrow>x = a\sin\theta, \text{ or } x = a\tanh u;</mrow>
+            </md>
+            that of <m>\sqrt{(x^2 - a^2)}</m> suggests
+            <md>
+                <mrow>x = a\sec\theta, \text{ or } x = a\cosh u;</mrow>
+            </md>
+            that of <m>\sqrt{(x^2 + a^2)}</m> suggests
+            <md>
+                <mrow>x = a\tan\theta, \text{ or } x = a\sinh u.</mrow>
+            </md>
+        </p>
+        <!-- page 185 (PDF 205) -->
+        <!-- Original: Art. 78, Ex. 1 -->
+        <example xml:id="ch5-ex-78-1">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch5-eq-78-1" number="yes">\int\sqrt{(a^2 - x^2)}\,dx.</mrow>
+                </md>
+                Putting
+                <md>
+                    <mrow>x = a\sin\theta, \quad dx = a\cos\theta\,d\theta,</mrow>
+                </md>
+                we find
+                <md>
+                    <mrow>\int\sqrt{(a^2 - x^2)}\,dx \amp = a^2\int\cos^2\theta\,d\theta</mrow>
+                    <mrow>\amp = \tfrac{1}{2}a^2\int(1 + \cos 2\theta)\,d\theta</mrow>
+                    <mrow>\amp = \tfrac{1}{2}a^2(\theta + \tfrac{1}{2}\sin 2\theta)</mrow>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch5-eq-78-2" number="yes">\amp = \tfrac{1}{2}a^2\sin^{-1}\frac{x}{a} + \tfrac{1}{2}x\sqrt{(a^2 - x^2)}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 78, Ex. 2 -->
+        <example xml:id="ch5-ex-78-2">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch5-eq-78-3" number="yes">\int\frac{\sqrt{(x^2 + a^2)}\,dx}{x^2}.</mrow>
+                </md>
+                Putting
+                <md>
+                    <mrow>x = a\sinh u, \quad dx = a\cosh u\,du,</mrow>
+                </md>
+                we obtain the form
+                <md>
+                    <mrow>\int\coth^2 u\,du,</mrow>
+                </md>
+                which
+                <md>
+                    <mrow>\amp = \int(1 + \operatorname{cosech}^2 u)\,du = u - \coth u</mrow>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch5-eq-78-4" number="yes">\amp = \sinh^{-1}\frac{x}{a} - \frac{\sqrt{(x^2 + a^2)}}{x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 78, Ex. 3 -->
+        <example xml:id="ch5-ex-78-3">
+            <p>
+                To find
+                <md>
+                    <mrow>\int\frac{dx}{(1 - x)\sqrt{(1 - x^2)}}.</mrow>
+                </md>
+                If we put
+                <md>
+                    <mrow>x = \cos\theta, \quad dx = -\sin\theta\,d\theta,</mrow>
+                </md>
+                the integral becomes
+                <md>
+                    <mrow>-\int\frac{d\theta}{1 - \cos\theta} \amp = -\tfrac{1}{2}\int\frac{d\theta}{\sin^2\frac{1}{2}\theta} = \cot\tfrac{1}{2}\theta</mrow>
+                    <mrow>\amp = \sqrt{\left(\frac{1 + x}{1 - x}\right)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <exercises xml:id="ch5-examples-23">
+        <title>Examples. XXIII</title>
+        <!-- Original: Examples XXIII, 1 -->
+        <exercise xml:id="ch5-examples-23-1">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{1 - x^3} = \tfrac{1}{3}\log\frac{1}{1 - x^3}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 2 -->
+        <exercise xml:id="ch5-examples-23-2">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{1 - x^6} = \tfrac{1}{6}\log\frac{1 + x^3}{1 - x^3}, \qquad \int\frac{x^2\,dx}{1 + x^6} = \tfrac{1}{3}\tan^{-1}x^3.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 3 -->
+        <exercise xml:id="ch5-examples-23-3">
+            <statement>
+                <p><md><mrow>\int\frac{\log x}{x}\,dx = \tfrac{1}{2}(\log x)^2.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 4 -->
+        <exercise xml:id="ch5-examples-23-4">
+            <statement>
+                <!-- No full stop is printed at the end. -->
+                <p><md><mrow>\int\sin x\cos x\,dx = \tfrac{1}{2}\sin^2 x</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 5 -->
+        <exercise xml:id="ch5-examples-23-5">
+            <statement>
+                <p><md><mrow>\int\frac{\sin^{-1}x}{\sqrt{(1 - x^2)}}\,dx = \tfrac{1}{2}(\sin^{-1}x)^2.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 186 (PDF 206) -->
+        <!-- Original: Examples XXIII, 6 -->
+        <exercise xml:id="ch5-examples-23-6">
+            <statement>
+                <p><md>
+                    <mrow>\int\frac{\cos x}{1 + \sin x}\,dx = \log(1 + \sin x),</mrow>
+                    <mrow>\int\frac{\sin x}{a + b\cos x}\,dx = -\frac{1}{b}\log(a + b\cos x).</mrow>
+                </md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 7 -->
+        <exercise xml:id="ch5-examples-23-7">
+            <statement>
+                <p><md><mrow>\int\sin x\cos^3 x\,dx = -\tfrac{1}{4}\cos^4 x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 8 -->
+        <exercise xml:id="ch5-examples-23-8">
+            <statement>
+                <p><md><mrow>\int\frac{\sin x\cos x}{a\cos^2 x + b\sin^2 x}\,dx = \frac{1}{2(b - a)}\log(a\cos^2 x + b\sin^2 x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 9 -->
+        <exercise xml:id="ch5-examples-23-9">
+            <statement>
+                <p><md><mrow>\int\tan^3 x\,dx = \tfrac{1}{2}\tan^2 x + \log\cos x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 10 -->
+        <exercise xml:id="ch5-examples-23-10">
+            <statement>
+                <p><md><mrow>\int\frac{\sin x}{\cos^5 x}\,dx = \tfrac{1}{4}\sec^4 x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 11 -->
+        <exercise xml:id="ch5-examples-23-11">
+            <statement>
+                <!-- The exponent 3 of the last tan is thick and worn. -->
+                <p><md><mrow>\int\sec^4 x\,dx = \tan x + \tfrac{1}{3}\tan^3 x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 12 -->
+        <exercise xml:id="ch5-examples-23-12">
+            <statement>
+                <p><md>
+                    <mrow>\int(\sec x + \tan x)\,dx = \log\frac{1}{1 - \sin x},</mrow>
+                    <mrow>\int(\sec x - \tan x)\,dx = \log(1 + \sin x).</mrow>
+                </md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 13 -->
+        <exercise xml:id="ch5-examples-23-13">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + \cos x} = \operatorname{cosec} x - \cot x, \qquad \int\frac{dx}{1 - \cos x} = -\cot x - \operatorname{cosec} x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 14 -->
+        <exercise xml:id="ch5-examples-23-14">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + \sin x} = \tan x - \sec x, \qquad \int\frac{dx}{1 - \sin x} = \tan x + \sec x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 15 -->
+        <exercise xml:id="ch5-examples-23-15">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sin^2 x\cos^2 x} = \tan x - \cot x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 16 -->
+        <exercise xml:id="ch5-examples-23-16">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sin x\cos^2 x} = \sec x + \log\tan\tfrac{1}{2}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 17 -->
+        <exercise xml:id="ch5-examples-23-17">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sin x\cos^3 x} = \tfrac{1}{2}\sec^2 x + \log\tan x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 18 -->
+        <exercise xml:id="ch5-examples-23-18">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + \tan x} = \tfrac{1}{2}x + \tfrac{1}{2}\log(\cos x + \sin x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 19 -->
+        <exercise xml:id="ch5-examples-23-19">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + \cos^2 x} = \frac{1}{\sqrt{2}}\tan^{-1}\left(\frac{1}{\sqrt{2}}\tan x\right).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 20 -->
+        <exercise xml:id="ch5-examples-23-20">
+            <statement>
+                <p><md><mrow>\int x\sqrt{(a^2 + x^2)}\,dx = \tfrac{1}{3}(a^2 + x^2)^{\frac{3}{2}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 21 -->
+        <exercise xml:id="ch5-examples-23-21">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x(x^n + 1)} = \frac{1}{n}\log\frac{x^n}{x^n + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 22 -->
+        <exercise xml:id="ch5-examples-23-22">
+            <statement>
+                <p>
+                    Evaluate <m>\int\sqrt{(x^2 + a^2)}\,dx</m> and <m>\int\sqrt{(x^2 - a^2)}\,dx</m> by hyperbolic substitutions.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 23 -->
+        <exercise xml:id="ch5-examples-23-23">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^2\sqrt{(1 + x^2)}} = -\frac{\sqrt{(1 + x^2)}}{x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 187 (PDF 207) -->
+        <!-- Original: Examples XXIII, 24 -->
+        <exercise xml:id="ch5-examples-23-24">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^2\sqrt{(a^2 - x^2)}} = -\frac{\sqrt{(a^2 - x^2)}}{a^2x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIII, 25 -->
+        <exercise xml:id="ch5-examples-23-25">
+            <statement>
+                <p><md><mrow>\int\frac{x^3\,dx}{\sqrt{(a^2 + x^2)}} = \tfrac{1}{3}(x^2 - 2a^2)\sqrt{(a^2 + x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 79 -->
+    <section xml:id="ch5-art-79">
+        <title>Integration by Parts</title>
+        <p>
+            The second method referred to in Art. <xref ref="ch5-art-76" text="custom">76</xref>,
+            viz. that of <sq>integration by parts,</sq> consists in an inversion of the formula
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-79-1" number="yes">\frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx},</mrow>
+            </md>
+            given in Art. 37<!-- XREF: ch2, Art. 37 -->.
+            Integrating both sides, we find
+            <md>
+                <mrow>uv = \int u\frac{dv}{dx}\,dx + \int v\frac{du}{dx}\,dx,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (2); the footnote mark * follows "(2)." -->
+                <mrow xml:id="ch5-eq-79-2" number="yes">\int u\frac{dv}{dx}\,dx = uv - \int v\frac{du}{dx}\,dx.</mrow>
+            </md>
+            <!-- Original: footnote * --><fn xml:id="ch5-fn-187">If we write <m>v</m> for <m>dv/dx</m>, and therefore <m>D^{-1}v</m> for <m>v</m>, this takes the form <m>D^{-1}(uv) = uD^{-1}v - D^{-1}(Du \cdot D^{-1}v)</m>.</fn>
+            This gives the following rule:
+        </p>
+        <p>
+            If the expression to be integrated consists of two factors, one of which (<m>dv/dx</m>) is by itself immediately integrable,
+            we may integrate as if the remaining factor (<m>u</m>) were constant, provided we subtract the integral of the product of the integrated factor (<m>v</m>)
+            into the derivative (<m>du/dx</m>) of the other factor.
+        </p>
+        <p>
+            A very useful particular case is obtained by putting <m>v = x</m>, in <xref ref="ch5-eq-79-2" text="custom">(2)</xref>.
+            Thus
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-79-3" number="yes">\int u\,dx = xu - \int x\frac{du}{dx}\,dx.</mrow>
+            </md>
+        </p>
+        <p>
+            The following are important applications of the method.
+        </p>
+        <p>
+            1<degree/>.
+            <md>
+                <mrow>\int\log x\,dx \amp = x\log x - \int x \cdot \frac{1}{x}\,dx</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-79-4" number="yes">\amp = x\log x - x.</mrow>
+            </md>
+        </p>
+        <p>
+            2<degree/>. To find
+            <md>
+                <mrow>\int\sqrt{(a^2 - x^2)}\,dx.</mrow>
+            </md>
+            <!-- page 188 (PDF 208) -->
+            Putting <m>u = \sqrt{(a^2 - x^2)}</m> in <xref ref="ch5-eq-79-3" text="custom">(3)</xref>, we have
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-79-5" number="yes">\int\sqrt{(a^2 - x^2)}\,dx = x\sqrt{(a^2 - x^2)} + \int\frac{x^2\,dx}{\sqrt{(a^2 - x^2)}}.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\int\sqrt{(a^2 - x^2)}\,dx \amp = \int\frac{a^2 - x^2}{\sqrt{(a^2 - x^2)}}\,dx</mrow>
+                <mrow>\amp = a^2\int\frac{dx}{\sqrt{(a^2 - x^2)}} - \int\frac{x^2\,dx}{\sqrt{(a^2 - x^2)}}</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-79-6" number="yes">\amp = a^2\sin^{-1}\frac{x}{a} - \int\frac{x^2\,dx}{\sqrt{(a^2 - x^2)}}.</mrow>
+            </md>
+            Adding to the former result, and dividing by 2, we find
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-79-7" number="yes">\int\sqrt{(a^2 - x^2)}\,dx = \tfrac{1}{2}x\sqrt{(a^2 - x^2)} + \tfrac{1}{2}a^2\sin^{-1}\frac{x}{a};</mrow>
+            </md>
+            cf. Art. <xref ref="ch5-art-78" text="custom">78</xref>, <xref ref="ch5-ex-78-1" text="custom">Ex. 1</xref>.
+        </p>
+        <p>
+            In exactly the same way we should find
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-79-8" number="yes">\int\sqrt{(a^2 + x^2)}\,dx = \tfrac{1}{2}x\sqrt{(a^2 + x^2)} + \tfrac{1}{2}a^2\sinh^{-1}\frac{x}{a},</mrow>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-79-9" number="yes">\int\sqrt{(x^2 - a^2)}\,dx = \tfrac{1}{2}x\sqrt{(x^2 - a^2)} - \tfrac{1}{2}a^2\cosh^{-1}\frac{x}{a}.</mrow>
+            </md>
+        </p>
+        <p>
+            3<degree/>. To find the integrals
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-79-10" number="yes">P = \int e^{\alpha x}\cos\beta x\,dx, \quad Q = \int e^{\alpha x}\sin\beta x\,dx.</mrow>
+            </md>
+            Putting
+            <md>
+                <mrow>u = \cos\beta x, \quad v = \frac{1}{\alpha}e^{\alpha x}</mrow>
+            </md>
+            in <xref ref="ch5-eq-79-2" text="custom">(2)</xref>, we find
+            <md>
+                <mrow>P \amp = \frac{1}{\alpha}e^{\alpha x}\cos\beta x - \int\frac{1}{\alpha}e^{\alpha x} \cdot (-\beta\sin\beta x)\,dx</mrow>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-79-11" number="yes">\amp = \frac{1}{\alpha}e^{\alpha x}\cos\beta x + \frac{\beta}{\alpha}Q.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>Q \amp = \frac{1}{\alpha}e^{\alpha x}\sin\beta x - \int\frac{1}{\alpha}e^{\alpha x} \cdot \beta\cos\beta x\,dx</mrow>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-79-12" number="yes">\amp = \frac{1}{\alpha}e^{\alpha x}\sin\beta x - \frac{\beta}{\alpha}P.</mrow>
+            </md>
+            <!-- page 189 (PDF 209) -->
+            Hence
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-79-13" number="yes">\left.\begin{aligned} \alpha P - \beta Q \amp = e^{\alpha x}\cos\beta x, \\ \beta P + \alpha Q \amp = e^{\alpha x}\sin\beta x \end{aligned}\right\},</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-79-14" number="yes">\left.\begin{aligned} \int e^{\alpha x}\cos\beta x\,dx \amp = P = \frac{\beta\sin\beta x + \alpha\cos\beta x}{\alpha^2 + \beta^2}e^{\alpha x}, \\ \int e^{\alpha x}\sin\beta x\,dx \amp = Q = \frac{\alpha\sin\beta x - \beta\cos\beta x}{\alpha^2 + \beta^2}e^{\alpha x} \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 80 -->
+    <section xml:id="ch5-art-80">
+        <title>Integration by Successive Reduction</title>
+        <p>
+            Sometimes, by an integration <sq>by parts,</sq> or otherwise, one integral can be made to depend on another of simpler form.
+        </p>
+        <p>
+            1<degree/>. Let
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-80-1" number="yes">u_n = \int x^n e^{\alpha x}\,dx.</mrow>
+            </md>
+            We have
+            <md>
+                <mrow>u_n \amp = \frac{1}{\alpha}e^{\alpha x} \cdot x^n - \int\frac{1}{\alpha}e^{\alpha x} \cdot nx^{n-1}\,dx</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-80-2" number="yes">\amp = \frac{1}{\alpha}x^n e^{\alpha x} - \frac{n}{\alpha}u_{n-1}.</mrow>
+            </md>
+            If <m>n</m> be a positive integer, we can by successive applications of this formula obtain <m>u_n</m> in terms of
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-80-3" number="yes">u_0, = \int e^{\alpha x}\,dx, = \frac{1}{\alpha}e^{\alpha x}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 80, Ex. 1 -->
+        <example xml:id="ch5-ex-80-1">
+            <p>
+                Thus, if
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch5-eq-80-4" number="yes">u_n = \int x^n e^{-x}\,dx,</mrow>
+                </md>
+                we have
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch5-eq-80-5" number="yes">u_n = -x^n e^{-x} + nu_{n-1}.</mrow>
+                </md>
+                For example,
+                <md>
+                    <mrow>u_3 \amp = -x^3e^{-x} + 3u_2 = -x^3e^{-x} + 3(-x^2e^{-x} + 2u_1)</mrow>
+                    <mrow>\amp = -x^3e^{-x} - 3x^2e^{-x} + 6(-xe^{-x} + u_0),</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>\int x^3e^{-x}\,dx = -(x^3 + 3x^2 + 6x + 6)e^{-x}.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            2<degree/>. Let
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-80-6" number="yes">\left.\begin{aligned} u_n \amp = \int x^n\cos\beta x\,dx, \\ v_n \amp = \int x^n\sin\beta x\,dx \end{aligned}\right\}.</mrow>
+            </md>
+            We find
+            <md>
+                <mrow>u_n \amp = \frac{1}{\beta}\sin\beta x \cdot x^n - \int\frac{1}{\beta}\sin\beta x \cdot nx^{n-1}\,dx</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-80-7" number="yes">\amp = \frac{1}{\beta}\sin\beta x \cdot x^n - \frac{n}{\beta}v_{n-1},</mrow>
+            </md>
+            <!-- page 190 (PDF 210) -->
+            and
+            <md>
+                <mrow>v_n \amp = -\frac{1}{\beta}\cos\beta x \cdot x^n - \int\left(-\frac{1}{\beta}\cos\beta x\right) \cdot nx^{n-1}\,dx</mrow>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-80-8" number="yes">\amp = -\frac{1}{\beta}\cos\beta x \cdot x^n + \frac{n}{\beta}u_{n-1}.</mrow>
+            </md>
+            If <m>n</m> is a positive integer, these formulæ enable us to express <m>u_n</m> and <m>v_n</m> in terms of either <m>u_0</m> or <m>v_0</m>, which are known.
+        </p>
+        <!-- Original: Art. 80, Ex. 2 -->
+        <example xml:id="ch5-ex-80-2">
+            <p>
+                Thus, if <m>\beta = 1</m>, we have
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch5-eq-80-9" number="yes">u_n = x^n\sin x - nv_{n-1}, \quad v_n = -x^n\cos x + nu_{n-1}.</mrow>
+                </md>
+                For example,
+                <md>
+                    <mrow>u_3 \amp = x^3\sin x - 3v_2 = x^3\sin x - 3(-x^2\cos x + 2u_1)</mrow>
+                    <mrow>\amp = x^3\sin x + 3x^2\cos x - 6(x\sin x - v_0),</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>\int x^3\cos x\,dx = (x^3 - 6x)\sin x + (3x^2 - 6)\cos x.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            3<degree/>. If
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-80-10" number="yes">u_n \amp = \int\tan^n\theta\,d\theta</mrow>
+                <mrow>\amp = \int\tan^{n-2}\theta(\sec^2\theta - 1)\,d\theta</mrow>
+                <mrow>\amp = \int\tan^{n-2}\theta\,d(\tan\theta) - \int\tan^{n-2}\theta\,d\theta,</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-80-11" number="yes">u_n = \frac{1}{n - 1}\tan^{n-1}\theta - u_{n-2}.</mrow>
+            </md>
+            Hence if <m>n</m> be a positive integer, <m>u_n</m> can be made to depend either on
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-80-12" number="yes">u_1, = \int\tan\theta\,d\theta, = \log\sec\theta,</mrow>
+            </md>
+            or on
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-80-13" number="yes">u_0, = \int d\theta, = \theta,</mrow>
+            </md>
+            according as <m>n</m> is odd or even.
+        </p>
+        <p>
+            Similarly, if
+            <md>
+                <!-- Original: (14); the θ of the final dθ is broken type. -->
+                <mrow xml:id="ch5-eq-80-14" number="yes">v_n = \int\cot^n\theta\,d\theta,</mrow>
+            </md>
+            we find
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-80-15" number="yes">v_n = -\frac{1}{n - 1}\cot^{n-1}\theta - v_{n-2}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 81 -->
+    <section xml:id="ch5-art-81">
+        <title>Reduction Formulæ, continued</title>
+        <p>
+            1<degree/>. Let
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-81-1" number="yes">u_n = \int\cos^n\theta\,d\theta.</mrow>
+            </md>
+            We have
+            <md>
+                <!-- The page prints a full stop at the end of the first line. -->
+                <mrow>u_n \amp = \int\cos^{n-1}\theta\,d(\sin\theta).</mrow>
+                <mrow>\amp = \sin\theta\cos^{n-1}\theta - \int\sin\theta \cdot (n - 1)\cos^{n-2}\theta \cdot (-\sin\theta)\,d\theta</mrow>
+                <mrow>\amp = \sin\theta\cos^{n-1}\theta + (n - 1)\int(1 - \cos^2\theta)\cos^{n-2}\theta\,d\theta</mrow>
+                <mrow>\amp = \sin\theta\cos^{n-1}\theta + (n - 1)(u_{n-2} - u_n).</mrow>
+            </md>
+            <!-- page 191 (PDF 211) -->
+            Transposing, and dividing by <m>n</m>, we find
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-81-2" number="yes">u_n = \frac{1}{n}\sin\theta\cos^{n-1}\theta + \frac{n - 1}{n}u_{n-2}.</mrow>
+            </md>
+        </p>
+        <p>
+            By successive applications of this formula we reduce the index by 2 at each step;
+            until finally, if <m>n</m> be a positive integer, the integral <m>u_n</m> is made to depend upon either
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-81-3" number="yes">u_1, = \int\cos\theta\,d\theta, = \sin\theta,</mrow>
+            </md>
+            or on
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-81-4" number="yes">u_0, = \int d\theta, = \theta,</mrow>
+            </md>
+            according as <m>n</m> is odd or even.
+        </p>
+        <p>
+            2<degree/>. By a similar process, if
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-81-5" number="yes">v_n = \int\sin^n\theta\,d\theta,</mrow>
+            </md>
+            we find
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-81-6" number="yes">v_n = -\frac{1}{n}\cos\theta\sin^{n-1}\theta + \frac{n - 1}{n}v_{n-2}.</mrow>
+            </md>
+        </p>
+        <p>
+            In this way <m>v_n</m>, when <m>n</m> is a positive integer, is made to depend either on
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-81-7" number="yes">v_1, = \int\sin\theta\,d\theta, = -\cos\theta,</mrow>
+            </md>
+            or on
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-81-8" number="yes">v_0, = \int d\theta, = \theta.</mrow>
+            </md>
+        </p>
+        <p>
+            3<degree/>. The same method can be applied to the more general form
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-81-9" number="yes">u_{m,n} = \int\sin^m\theta\cos^n\theta\,d\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            We have
+            <md>
+                <mrow>u_{m,n} \amp = \int\sin^m\theta\cos^{n-1}\theta\,d(\sin\theta)</mrow>
+                <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\theta\cos^{n-1}\theta</mrow>
+                <mrow>\amp \qquad - \frac{1}{m+1}\int\sin^{m+1}\theta \cdot (n - 1)\cos^{n-2}\theta \cdot (-\sin\theta)\,d\theta</mrow>
+                <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\theta\cos^{n-1}\theta</mrow>
+                <mrow>\amp \qquad + \frac{n - 1}{m+1}\int\sin^m\theta\cos^{n-2}\theta(1 - \cos^2\theta)\,d\theta</mrow>
+                <!-- As printed: no θ after sin^{m+1} in this line (checked at high magnification). -->
+                <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\cos^{n-1}\theta + \frac{n - 1}{m+1}(u_{m,n-2} - u_{m,n}).</mrow>
+            </md>
+            <!-- page 192 (PDF 212) -->
+            Clearing of fractions, transposing, and dividing by <m>m + n</m>, we obtain
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-81-10" number="yes">u_{m,n} = \frac{1}{m+n}\sin^{m+1}\theta\cos^{n-1}\theta + \frac{n - 1}{m+n}u_{m,n-2}.</mrow>
+            </md>
+        </p>
+        <p>
+            In a similar manner we should find
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-81-11" number="yes">u_{m,n} = -\frac{1}{m+n}\sin^{m-1}\theta\cos^{n+1}\theta + \frac{m - 1}{m+n}u_{m-2,n}.</mrow>
+            </md>
+        </p>
+        <p>
+            By successive applications of <xref ref="ch5-eq-81-10" text="custom">(10)</xref> and <xref ref="ch5-eq-81-11" text="custom">(11)</xref>
+            we can reduce either index by 2 at each step, so that finally, if <m>m</m>, <m>n</m> are positive integers,
+            the integral <m>u_{m,n}</m> is made to depend on one or other of the following forms:
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-81-12" number="yes">u_{1,1}, \amp = \int\sin\theta\cos\theta\,d\theta, = \tfrac{1}{2}\sin^2\theta,</mrow>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-81-13" number="yes">u_{0,0}, \amp = \int d\theta, = \theta,</mrow>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-81-14" number="yes">u_{0,1}, \amp = \int\cos\theta\,d\theta, = \sin\theta,</mrow>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-81-15" number="yes">u_{1,0}, \amp = \int\sin\theta\,d\theta, = -\cos\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            The investigations of this section are important as leading to some simple and practically very useful results in definite integrals.
+            See Art. 95<!-- XREF: ch6, Art. 95 -->.
+        </p>
+    </section>
+
+    <exercises xml:id="ch5-examples-24">
+        <title>Examples. XXIV</title>
+        <!-- Original: Examples XXIV, 1 -->
+        <exercise xml:id="ch5-examples-24-1">
+            <statement>
+                <p><md><mrow>\int xe^{x/a}\,dx = a(x - a)e^{x/a}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 2 -->
+        <exercise xml:id="ch5-examples-24-2">
+            <statement>
+                <p><md><mrow>\int x\log x\,dx = \tfrac{1}{2}x^2(\log x - \tfrac{1}{2}).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 3 -->
+        <exercise xml:id="ch5-examples-24-3">
+            <statement>
+                <p><md><mrow>\int x^m\log x\,dx = \frac{x^{m+1}}{m+1}\left(\log x - \frac{1}{m+1}\right).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 4 -->
+        <exercise xml:id="ch5-examples-24-4">
+            <statement>
+                <p><md><mrow>\int x\sin x\,dx = -x\cos x + \sin x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 5 -->
+        <exercise xml:id="ch5-examples-24-5">
+            <statement>
+                <p><md><mrow>\int x\cos x\,dx = x\sin x + \cos x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 6 -->
+        <exercise xml:id="ch5-examples-24-6">
+            <statement>
+                <p><md><mrow>\int x\sin x\cos x\,dx = -\tfrac{1}{4}x\cos 2x + \tfrac{1}{8}\sin 2x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 7 -->
+        <exercise xml:id="ch5-examples-24-7">
+            <statement>
+                <p><md><mrow>\int\cos mx\cos nx\,dx = \frac{m\sin mx\cos nx - n\cos mx\sin nx}{m^2 - n^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 8 -->
+        <exercise xml:id="ch5-examples-24-8">
+            <statement>
+                <p><md><mrow>\int\sin mx\sin nx\,dx = \frac{n\sin mx\cos nx - m\cos mx\sin nx}{m^2 - n^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 9 -->
+        <exercise xml:id="ch5-examples-24-9">
+            <statement>
+                <p><md><mrow>\int\sin mx\cos nx\,dx = -\frac{m\cos mx\cos nx + n\sin mx\sin nx}{m^2 - n^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 10 -->
+        <exercise xml:id="ch5-examples-24-10">
+            <statement>
+                <p><md><mrow>\int\sin^{-1}x\,dx = x\sin^{-1}x + \sqrt{(1 - x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 193 (PDF 213) -->
+        <!-- Original: Examples XXIV, 11 -->
+        <exercise xml:id="ch5-examples-24-11">
+            <statement>
+                <p><md><mrow>\int\tan^{-1}x\,dx = x\tan^{-1}x - \log\sqrt{(1 + x^2)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 12 -->
+        <exercise xml:id="ch5-examples-24-12">
+            <statement>
+                <p><md><mrow>\int\sec^{-1}x\,dx = x\sec^{-1}x - \cosh^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 13 -->
+        <exercise xml:id="ch5-examples-24-13">
+            <statement>
+                <p><md><mrow>\int x\tan^{-1}x\,dx = \tfrac{1}{2}(1 + x^2)\tan^{-1}x - \tfrac{1}{2}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 14 -->
+        <exercise xml:id="ch5-examples-24-14">
+            <statement>
+                <p><md><mrow>\int x\sec^2 x\,dx = x\tan x + \log\cos x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 15 -->
+        <exercise xml:id="ch5-examples-24-15">
+            <statement>
+                <p><md><mrow>\int\frac{x + \sin x}{1 + \cos x}\,dx = x\tan\tfrac{1}{2}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 16 -->
+        <exercise xml:id="ch5-examples-24-16">
+            <statement>
+                <p><md><mrow>\int\frac{x\sin^{-1}x}{\sqrt{(1 - x^2)}}\,dx = -\sqrt{(1 - x^2)}\sin^{-1}x + x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 17 -->
+        <exercise xml:id="ch5-examples-24-17">
+            <statement>
+                <p><md><mrow>\int\cosh x\cos x\,dx = \tfrac{1}{2}(\sinh x\cos x + \cosh x\sin x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 18 -->
+        <exercise xml:id="ch5-examples-24-18">
+            <statement>
+                <p><md><mrow>\int\sinh x\sin x\,dx = \tfrac{1}{2}(\cosh x\sin x - \sinh x\cos x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 19 -->
+        <exercise xml:id="ch5-examples-24-19">
+            <statement>
+                <p><md><mrow>\int\cosh x\sin x\,dx = \tfrac{1}{2}(\sinh x\sin x - \cosh x\cos x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 20 -->
+        <exercise xml:id="ch5-examples-24-20">
+            <statement>
+                <p><md><mrow>\int\sinh x\cos x\,dx = \tfrac{1}{2}(\cosh x\cos x + \sinh x\sin x).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 21 -->
+        <exercise xml:id="ch5-examples-24-21">
+            <statement>
+                <p><md><mrow>\int e^x\sin x\cos x\,dx = \tfrac{1}{10}(\sin 2x - 2\cos 2x)e^x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 22 -->
+        <exercise xml:id="ch5-examples-24-22">
+            <statement>
+                <p><md><mrow>\int x^5e^{-x}\,dx = -(x^5 + 5x^4 + 20x^3 + 60x^2 + 120x + 120)e^{-x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 23 -->
+        <exercise xml:id="ch5-examples-24-23">
+            <statement>
+                <p><md><mrow>\int x^4\sin x\,dx = -(x^4 - 12x^2 + 24)\cos x + (4x^3 - 24x)\sin x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 24 -->
+        <exercise xml:id="ch5-examples-24-24">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>u_n = \int x^n\cosh x\,dx, \quad v_n = \int x^n\sinh x\,dx,</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>u_n = x^n\sinh x - nv_{n-1}, \quad v_n = x^n\cosh x - nu_{n-1}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Deduce the values of <m>u_4</m> and <m>v_4</m>.
+                    <md>
+                        <mrow>[u_4 \amp = (x^4 + 12x^2 + 24)\sinh x - (4x^3 + 24x)\cosh x,</mrow>
+                        <mrow>v_4 \amp = (x^4 + 12x^2 + 24)\cosh x - (4x^3 + 24x)\sinh x.]</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXIV, 25 -->
+        <exercise xml:id="ch5-examples-24-25">
+            <statement>
+                <p>
+                    If <m>u</m> be a rational integral function of <m>x</m>, prove that
+                    <md>
+                        <mrow>\int e^{\alpha x}u\,dx = \frac{e^{\alpha x}}{\alpha}\left(1 - \frac{D}{\alpha} + \frac{D^2}{\alpha^2} - \ldots\right)u,</mrow>
+                    </md>
+                    where <m>D = d/dx</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 82 -->
+    <section xml:id="ch5-art-82">
+        <title>Integration of Rational Fractions</title>
+        <p>
+            We return to the integration of algebraic functions.
+            There are certain classes of such functions which can be treated by general methods.
+        </p>
+        <p>
+            We begin with the case of <em>rational</em> functions.
+            A rational fraction
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-82-1" number="yes">\frac{F(x)}{f(x)},</mrow>
+            </md>
+            <!-- page 194 (PDF 214) -->
+            in which the numerator is of lower dimensions than the denominator, is called a <sq>proper</sq> fraction.
+            Any rational fraction in which this condition is not fulfilled can (by division) be reduced to the sum of an integral function and a proper fraction;
+            it will therefore be sufficient for us to consider the integration of proper fractions.
+            Accordingly, if <m>f(x)</m> be a polynomial of degree <m>n</m>, say
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-82-2" number="yes">f(x) \equiv x^n + p_1x^{n-1} + p_2x^{n-2} + \ldots + p_{n-1}x + p_n,</mrow>
+            </md>
+            we shall suppose that <m>F(x)</m> is at most of degree <m>n - 1</m>.
+        </p>
+        <p>
+            To facilitate the integration, we resolve <xref ref="ch5-eq-82-1" text="custom">(1)</xref> into the sum of a series of <sq>partial fractions.</sq>
+            The possibility of this resolution depends on certain general theorems of Algebra,
+            for the proof of which reference may be made to the special treatises on that subject<!-- Original: footnote * --><fn xml:id="ch5-fn-194">For the complete theory of the matter, see Chrystal, <pubtitle>Algebra</pubtitle>, c. viii.</fn>.
+        </p>
+        <!-- This paragraph is set in smaller type. -->
+        <p>
+            The student will find, however, that for such comparatively simple cases as are usually met with in practice,
+            a mastery of the algebraical theory is not essential; since the results obtained by the rules to be given may be easily verified <em>à posteriori</em>.
+        </p>
+        <p>
+            We will first suppose that the roots of the equation
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-82-3" number="yes">f(x) = 0</mrow>
+            </md>
+            are all real and distinct, say they are <m>\alpha_1, \alpha_2, \ldots\ldots \alpha_n</m>.
+            The polynomial <m>f(x)</m> then resolves into <m>n</m> distinct factors of the first degree, thus
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-82-4" number="yes">f(x) \equiv (x - \alpha_1)(x - \alpha_2)\ldots(x - \alpha_n).</mrow>
+            </md>
+        </p>
+        <p>
+            It may be shewn that in this case the fraction <xref ref="ch5-eq-82-1" text="custom">(1)</xref> can be resolved into the sum of <m>n</m> partial fractions
+            whose denominators are the several factors of <m>f(x)</m>; thus
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-82-5" number="yes">\frac{F(x)}{f(x)} = \frac{A_1}{x - \alpha_1} + \frac{A_2}{x - \alpha_2} + \ldots + \frac{A_n}{x - \alpha_n},</mrow>
+            </md>
+            where <m>A_1, A_2, \ldots, A_n</m> are certain constants.
+            If we clear <xref ref="ch5-eq-82-5" text="custom">(5)</xref> of fractions, and then equate coefficients of <m>x^{n-1}, x^{n-2}, \ldots, x^1, x^0</m> on the two sides,
+            we get <m>n</m> conditions to be fulfilled by the <m>n</m> constants.
+            This constitutes in fact one way (not the easiest) of determining the constants<!-- Original: footnote † (it runs on to the foot of p. 195) --><fn xml:id="ch5-fn-194-2">To complete the demonstration of the possibility of the resolution <xref ref="ch5-eq-82-5" text="custom">(5)</xref> it would be necessary to shew that the <m>n</m> equations are consistent. In the <!-- the footnote continues at the foot of page 195 (PDF 215) -->present case it is sufficient to notice that by the method illustrated under <xref ref="ch5-ex-82-1" text="custom">Ex. 1</xref> we can make the two functions (of degree <m>n - 1</m>), which are to be identified, equal for <m>n</m> distinct values of <m>x</m>, and so ensure their equality for <em>all</em> values of <m>x</m>.</fn>.
+        </p>
+        <p>
+            <!-- page 195 (PDF 215) -->
+            We then have
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-82-6" number="yes">\int\frac{F(x)}{f(x)}\,dx = A_1\log(x - \alpha_1) + A_2\log(x - \alpha_2) + \ldots + A_n\log(x - \alpha_n).</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 82, Ex. 1 -->
+        <example xml:id="ch5-ex-82-1">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch5-eq-82-7" number="yes">\int\frac{x^5\,dx}{x^4 - 5x^2 + 4}.</mrow>
+                </md>
+            </p>
+            <p>
+                We write
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch5-eq-82-8" number="yes">\frac{x^5}{x^4 - 5x^2 + 4} = x + \frac{5x^3 - 4x}{x^4 - 5x^2 + 4} = x + \frac{A}{x - 1} + \frac{B}{x + 1} + \frac{C}{x - 2} + \frac{D}{x + 2}.</mrow>
+                </md>
+                If we clear of fractions and then equate coefficients, we get four linear equations to determine <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>.
+                It is simpler, however, to use the artifice explained on <xref ref="ch5-p-173-rule" text="custom">p. 173</xref>.
+                If we multiply the assumed identity by <m>x - 1</m>, and afterwards put <m>x = 1</m>, we obtain the value of <m>A</m>;
+                and similarly for the other coefficients<!-- Original: footnote * --><fn xml:id="ch5-fn-195">See the <xref ref="ch5-fn-173" text="custom">footnote on p. 173</xref>.</fn>.
+                We thus find
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch5-eq-82-9" number="yes">\frac{x^5}{x^4 - 5x^2 + 4} = x - \frac{1}{6}\,\frac{1}{x - 1} - \frac{1}{6}\,\frac{1}{x + 1} + \frac{8}{3}\,\frac{1}{x - 2} + \frac{8}{3}\,\frac{1}{x + 2},</mrow>
+                </md>
+                a result which is easily verified.
+                Hence the required integral is
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch5-eq-82-10" number="yes">\tfrac{1}{2}x^2 - \tfrac{1}{6}\log(x - 1) - \tfrac{1}{6}\log(x + 1) + \tfrac{8}{3}\log(x - 2) + \tfrac{8}{3}\log(x + 2).</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 82, Ex. 2 -->
+        <example xml:id="ch5-ex-82-2">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch5-eq-82-11" number="yes">\int\frac{dx}{x^2(1 + x^2)}.</mrow>
+                </md>
+                Treating <m>1/x^2(1 + x^2)</m> as a function of <m>x^2</m>, we have
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch5-eq-82-12" number="yes">\frac{1}{x^2(1 + x^2)} = \frac{1}{x^2} - \frac{1}{1 + x^2},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch5-eq-82-13" number="yes">\int\frac{dx}{x^2(1 + x^2)} = -\frac{1}{x} - \tan^{-1}x.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 83 -->
+    <section xml:id="ch5-art-83">
+        <title>Case of Equal Roots</title>
+        <p>
+            If the roots of the equation <m>f(x) = 0</m> are real but not all distinct, then, corresponding to an <m>r</m>-fold root <m>\beta</m>,
+            we have a factor <m>(x - \beta)^r</m> in <m>f(x)</m>.
+            It may be shewn that the
+            <!-- page 196 (PDF 216) -->
+            corresponding series of partial fractions, in the expansion of Art. <xref ref="ch5-art-82" text="custom">82</xref> <xref ref="ch5-eq-82-1" text="custom">(1)</xref>, is now
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-83-1" number="yes">\frac{B_1}{x - \beta} + \frac{B_2}{(x - \beta)^2} + \ldots + \frac{B_r}{(x - \beta)^r},</mrow>
+            </md>
+            where <m>B_1, B_2, \ldots B_r</m> are <m>r</m> constants, to be determined by the method of equating coefficients, or otherwise.
+        </p>
+        <p>
+            The indefinite integral of the expression <xref ref="ch5-eq-83-1" text="custom">(1)</xref> is
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-83-2" number="yes">B_1\log(x - \beta) - \frac{B_2}{x - \beta} - \tfrac{1}{2}\frac{B_3}{(x - \beta)^2} - \ldots - \frac{1}{r - 1}\,\frac{B_r}{(x - \beta)^{r-1}}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 83, Ex. 1 -->
+        <example xml:id="ch5-ex-83-1">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch5-eq-83-3" number="yes">\int\frac{dx}{x^2(1 - x)}.</mrow>
+                </md>
+            </p>
+            <p>
+                We assume
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch5-eq-83-4" number="yes">\frac{1}{x^2(1 - x)} = \frac{A}{x} + \frac{B}{x^2} + \frac{C}{1 - x}.</mrow>
+                </md>
+                If we multiply both sides by <m>1 - x</m>, and then put <m>x = 1</m>, we get <m>C = 1</m>.
+                Again, multiplying by <m>x^2</m>, and then putting <m>x = 0</m>, we find <m>B = 1</m>.
+                The constant <m>A</m> remains to be found in some other way.
+                If we multiply both sides of <xref ref="ch5-eq-83-4" text="custom">(4)</xref> by <m>x</m>, and then put <m>x = \infty</m>,
+                we find <m>A - C = 0</m>, whence <m>A = 1</m>.
+                An equivalent method is to clear of fractions and equate the coefficients of <m>x^2</m>.
+                Again, we might assign some other special value to <m>x</m>; for example, putting <m>x = -1</m>, we find
+                <md>
+                    <mrow>-A + B + \tfrac{1}{2}C = \tfrac{1}{2},</mrow>
+                </md>
+                which, combined with the previous results, gives <m>A = 1</m>.
+            </p>
+            <p>
+                Hence
+                <md>
+                    <mrow>\int\frac{dx}{x^2(1 - x)} \amp = \int\left(\frac{1}{x} + \frac{1}{x^2} + \frac{1}{1 - x}\right)dx</mrow>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch5-eq-83-5" number="yes">\amp = \log x - \frac{1}{x} - \log(1 - x).</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 83, Ex. 2 -->
+        <example xml:id="ch5-ex-83-2">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch5-eq-83-6" number="yes">\int\frac{2x + 1}{(x + 2)(x - 3)^2}\,dx.</mrow>
+                </md>
+            </p>
+            <p>
+                Assume
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch5-eq-83-7" number="yes">\frac{2x + 1}{(x + 2)(x - 3)^2} = \frac{A}{x + 2} + \frac{B}{x - 3} + \frac{C}{(x - 3)^2}.</mrow>
+                </md>
+                The short method of determining coefficients gives
+                <md>
+                    <mrow>A = \frac{-4 + 1}{(-2 - 3)^2} = -\frac{3}{25}, \quad C = \frac{6 + 1}{3 + 2} = \frac{7}{5}.</mrow>
+                </md>
+                Also, multiplying by <m>x</m>, and then putting <m>x = \infty</m>, we find
+                <md>
+                    <mrow>A + B = 0, \quad \text{or} \quad B = \tfrac{3}{25}.</mrow>
+                </md>
+                <!-- page 197 (PDF 217) -->
+                The integral is therefore
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch5-eq-83-8" number="yes">-\tfrac{3}{25}\log(x + 2) + \tfrac{3}{25}\log(x - 3) - \frac{7}{5(x - 3)}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 83, Ex. 3 -->
+        <example xml:id="ch5-ex-83-3">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch5-eq-83-9" number="yes">\int\frac{x^3\,dx}{(x^2 + 1)^2}.</mrow>
+                </md>
+                We recall Art. <xref ref="ch5-art-76" text="custom">76</xref>, 3<degree/>.
+                Regarding <m>x^2/(x^2 + 1)^2</m> as a function of <m>x^2</m>, we find (by inspection)
+                <md>
+                    <mrow>\frac{x^2}{(x^2 + 1)^2} = \frac{(x^2 + 1) - 1}{(x^2 + 1)^2} = \frac{1}{x^2 + 1} - \frac{1}{(x^2 + 1)^2}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\int\frac{x^3\,dx}{(x^2 + 1)^2} \amp = \int\frac{x\,dx}{x^2 + 1} - \int\frac{x\,dx}{(x^2 + 1)^2}</mrow>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch5-eq-83-10" number="yes">\amp = \tfrac{1}{2}\log(x^2 + 1) + \frac{1}{2(x^2 + 1)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 84 -->
+    <section xml:id="ch5-art-84">
+        <title>Case of Quadratic Factors</title>
+        <p>
+            The preceding methods are always applicable, but if some of the roots of <m>f(x) = 0</m> are imaginary,
+            the integral is obtained in the first instance in an imaginary form.
+            If we wish to avoid altogether the consideration of imaginary expressions, we may proceed as follows.
+        </p>
+        <p>
+            It is known from the Theory of Equations that a polynomial <m>f(x)</m> whose coefficients are all real can be resolved into real factors of the first and second degrees.
+            Then, in the resolution of the function
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-84-1" number="yes">\frac{F(x)}{f(x)},</mrow>
+            </md>
+            into partial fractions, we have
+        </p>
+        <p>
+            (<m>a</m>) for each simple factor <m>x - \alpha</m> which does not recur, a fraction of the form
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-84-2" number="yes">\frac{A}{x - \alpha};</mrow>
+            </md>
+        </p>
+        <p>
+            (<m>b</m>) for a simple factor <m>x - \beta</m> which occurs <m>r</m> times, a series of <m>r</m> fractions, of the form
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-84-3" number="yes">\frac{B_1}{x - \beta} + \frac{B_2}{(x - \beta)^2} + \ldots + \frac{B_r}{(x - \beta)^r};</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 198 (PDF 218) -->
+            (<m>c</m>) for each quadratic factor <m>x^2 + px + q</m> which does not recur, a fraction of the form
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch5-eq-84-4" number="yes">\frac{Cx + D}{x^2 + px + q};</mrow>
+            </md>
+        </p>
+        <p>
+            (<m>d</m>) for a quadratic factor <m>x^2 + px + q</m> which occurs <m>r</m> times, a series of partial fractions, of the form
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-84-5" number="yes">\frac{C_1x + D_1}{x^2 + px + q} + \frac{C_2x + D_2}{(x^2 + px + q)^2} + \ldots + \frac{C_rx + D_r}{(x^2 + px + q)^r}.</mrow>
+            </md>
+        </p>
+        <p>
+            It is easily seen that in this way we have altogether just sufficient constants at our disposal to effect the identification of the function
+            <xref ref="ch5-eq-84-1" text="custom">(1)</xref> with the complete system of partial fractions, by the method of equating coefficients.
+        </p>
+        <p>
+            <!-- Original: footnote * (the mark stands before the first word of the paragraph) --><fn xml:id="ch5-fn-198">The investigation which follows is given for the sake of completeness, but it is seldom required in practice. The student will lose little by postponing it. Another method of integrating expressions of the type <xref ref="ch5-eq-84-10" text="custom">(10)</xref> is indicated in <xref ref="ch5-ex-84-2" text="custom">Ex. 2</xref>, below.</fn>It only remains to shew how the indefinite integral of the partial fraction
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-84-6" number="yes">\frac{C_sx + D_s}{(x^2 + px + q)^s}</mrow>
+            </md>
+            can be found.
+            The case <m>s = 1</m> has been treated in Art. <xref ref="ch5-art-74" text="custom">74</xref>,
+            and the general case can be reduced to this by a formula of reduction.
+        </p>
+        <p>
+            In the first place, we can find <m>\lambda</m>, <m>\mu</m> so that
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-84-7" number="yes">\frac{C_sx + D_s}{(x^2 + px + q)^s} = \lambda\frac{2x + p}{(x^2 + px + q)^s} + \frac{\mu}{(x^2 + px + q)^s}.</mrow>
+            </md>
+            viz. we have
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-84-8" number="yes">\lambda = \tfrac{1}{2}C_s, \quad \mu = D_s - \tfrac{1}{2}pC_s.</mrow>
+            </md>
+            The integral of the first term on the right-hand of <xref ref="ch5-eq-84-7" text="custom">(7)</xref> is
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-84-9" number="yes">-\frac{\lambda}{s - 1} \cdot \frac{1}{(x^2 + px + q)^{s-1}},</mrow>
+            </md>
+            and it remains only to find
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-84-10" number="yes">\int\frac{dx}{(x^2 + px + q)^s} \text{ or } \int\frac{dt}{(t^2 + c)^s},</mrow>
+            </md>
+            where
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-84-11" number="yes">t = x + \tfrac{1}{2}p, \quad c = q - \tfrac{1}{4}p^2.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 199 (PDF 219) -->
+            Now, by differentiation, we find
+            <md>
+                <mrow>\frac{d}{dt}\,\frac{t}{(t^2 + c)^{s-1}} \amp = \frac{1}{(t^2 + c)^{s-1}} - (2s - 2)\frac{t^2}{(t^2 + c)^s}</mrow>
+                <mrow>\amp = \frac{1}{(t^2 + c)^{s-1}} - (2s - 2)\frac{(t^2 + c) - c}{(t^2 + c)^s}</mrow>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-84-12" number="yes">\amp = -(2s - 3)\frac{1}{(t^2 + c)^{s-1}} + (2s - 2)\frac{c}{(t^2 + c)^s}.</mrow>
+            </md>
+            Hence, integrating,
+            <md>
+                <mrow>\frac{t}{(t^2 + c)^{s-1}} = -(2s - 3)\int\frac{dt}{(t^2 + c)^{s-1}} + (2s - 2)c\int\frac{dt}{(t^2 + c)^s},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-84-13" number="yes">\int\frac{dt}{(t^2 + c)^s} = \frac{1}{(2s - 2)c}\,\frac{t}{(t^2 + c)^{s-1}} + \frac{2s - 3}{2s - 2} \cdot \frac{1}{c}\int\frac{dt}{(t^2 + c)^{s-1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Returning to our previous notation, we have
+            <md>
+                <mrow>\int\frac{dx}{(x^2 + px + q)^s} \amp = \frac{1}{2(s - 1)(q - \frac{1}{4}p^2)}\,\frac{x + \frac{1}{2}p}{(x^2 + px + q)^{s-1}}</mrow>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-84-14" number="yes">\amp \qquad + \frac{2s - 3}{2(s - 1)(q - \frac{1}{4}p^2)}\int\frac{dx}{(x^2 + px + q)^{s-1}},</mrow>
+            </md>
+            which is the formula of reduction required.
+            By successive applications of this result, the integral <xref ref="ch5-eq-84-10" text="custom">(10)</xref> is made to depend ultimately on
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-84-15" number="yes">\int\frac{dx}{x^2 + px + q},</mrow>
+            </md>
+            which is a known form (Art. <xref ref="ch5-art-74" text="custom">74</xref>).
+        </p>
+        <!-- Original: Art. 84, Ex. 1 -->
+        <example xml:id="ch5-ex-84-1">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch5-eq-84-16" number="yes">\int\frac{dx}{x^4 + x^2 + 1}.</mrow>
+                </md>
+            </p>
+            <p>
+                The denominator has here two quadratic factors, <m>x^2 + x + 1</m> and <m>x^2 - x + 1</m>, which are not further resolvable.
+                We therefore assume, in conformity with the above rule,
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch5-eq-84-17" number="yes">\frac{1}{x^4 + x^2 + 1} = \frac{Ax + B}{x^2 + x + 1} + \frac{Cx + D}{x^2 - x + 1},</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>1 = (Ax + B)(x^2 - x + 1) + (Cx + D)(x^2 + x + 1).</mrow>
+                </md>
+                Equating coefficients of the several powers of <m>x</m>, we have
+                <md>
+                    <mrow>A + C = 0, \quad -A + C + B + D = 0,</mrow>
+                    <mrow>A + C - B + D = 0, \qquad B + D = 1.</mrow>
+                </md>
+                <!-- page 200 (PDF 220) -->
+                Hence
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch5-eq-84-18" number="yes">A = -C = \tfrac{1}{2}, \quad B = D = \tfrac{1}{2}.</mrow>
+                </md>
+                The integration can now be effected by the method of Art. <xref ref="ch5-art-74" text="custom">74</xref>.
+                We have
+                <md>
+                    <mrow>\int\frac{dx}{x^4 + x^2 + 1} \amp = \tfrac{1}{2}\int\frac{x + 1}{x^2 + x + 1}\,dx - \tfrac{1}{2}\int\frac{x - 1}{x^2 - x + 1}\,dx</mrow>
+                    <mrow>\amp = \tfrac{1}{4}\int\frac{(2x + 1) + 1}{x^2 + x + 1}\,dx - \tfrac{1}{4}\int\frac{(2x - 1) - 1}{x^2 - x + 1}\,dx</mrow>
+                    <mrow>\amp = \tfrac{1}{4}\log(x^2 + x + 1) - \tfrac{1}{4}\log(x^2 - x + 1)</mrow>
+                    <mrow>\amp \phantom{=} + \tfrac{1}{4}\int\frac{dx}{(x + \frac{1}{2})^2 + \frac{3}{4}} + \tfrac{1}{4}\int\frac{dx}{(x - \frac{1}{2})^2 + \frac{3}{4}}</mrow>
+                    <mrow>\amp = \tfrac{1}{4}\log\frac{x^2 + x + 1}{x^2 - x + 1} + \frac{1}{2\sqrt{3}}\left(\tan^{-1}\frac{2x + 1}{\sqrt{3}} + \tan^{-1}\frac{2x - 1}{\sqrt{3}}\right)</mrow>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch5-eq-84-19" number="yes">\amp = \tfrac{1}{4}\log\frac{x^2 + x + 1}{x^2 - x + 1} + \frac{1}{2\sqrt{3}}\tan^{-1}\frac{\sqrt{3}x}{1 - x^2}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 84, Ex. 2 -->
+        <example xml:id="ch5-ex-84-2">
+            <p>
+                To find
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch5-eq-84-20" number="yes">\int\frac{dx}{(1 + x^2)^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                This comes under <xref ref="ch5-eq-84-14" text="custom">(14)</xref>, but may be treated more simply as follows.
+                If we put
+                <md>
+                    <mrow>x = \tan\theta,</mrow>
+                </md>
+                we get
+                <md>
+                    <mrow>\int\frac{dx}{(1 + x^2)^2} \amp = \int\cos^2\theta\,d\theta</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\int(1 + \cos 2\theta)\,d\theta</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\theta + \tfrac{1}{4}\sin 2\theta</mrow>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch5-eq-84-21" number="yes">\amp = \tfrac{1}{2}\tan^{-1}x + \tfrac{1}{2}\,\frac{x}{1 + x^2}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <exercises xml:id="ch5-examples-25">
+        <title>Examples. XXV</title>
+        <!-- Original: Examples XXV, 1 -->
+        <exercise xml:id="ch5-examples-25-1">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x(1 - x^2)} = \log\frac{x}{\sqrt{(1 - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 2 -->
+        <exercise xml:id="ch5-examples-25-2">
+            <statement>
+                <!-- The three fractional exponents are very small; they read 5/3, 3/2 and 1/6. -->
+                <p><md><mrow>\int\frac{2x + 3}{x(x - 1)(x + 2)}\,dx = \log\frac{(x - 1)^{\frac{5}{3}}}{x^{\frac{3}{2}}(x + 2)^{\frac{1}{6}}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 3 -->
+        <exercise xml:id="ch5-examples-25-3">
+            <statement>
+                <p><md>
+                    <mrow>\int\frac{x^2\,dx}{(x - 1)(x - 2)(x - 3)}</mrow>
+                    <mrow>\qquad = \tfrac{1}{2}\log(x - 1) - 4\log(x - 2) + \tfrac{9}{2}\log(x - 3).</mrow>
+                </md></p>
+            </statement>
+        </exercise>
+        <!-- page 201 (PDF 221) -->
+        <!-- Original: Examples XXV, 4 -->
+        <exercise xml:id="ch5-examples-25-4">
+            <statement>
+                <p><md>
+                    <mrow>\int\frac{2x - 3}{(x^2 - 1)(2x + 3)}\,dx</mrow>
+                    <mrow>\qquad = \tfrac{5}{2}\log(x + 1) - \tfrac{1}{10}\log(x - 1) - \tfrac{12}{5}\log(2x + 3).</mrow>
+                </md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 5 -->
+        <exercise xml:id="ch5-examples-25-5">
+            <statement>
+                <p><md><mrow>\int\frac{x\,dx}{x^4 - x^2 - 2} = \tfrac{1}{6}\log\frac{x^2 - 2}{x^2 + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 6 -->
+        <exercise xml:id="ch5-examples-25-6">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^3 + 3x^2 - 4} = \frac{1}{3(x + 2)} + \tfrac{1}{9}\log\frac{x - 1}{x + 2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 7 -->
+        <exercise xml:id="ch5-examples-25-7">
+            <statement>
+                <p><md>
+                    <mrow>\int\frac{x^2\,dx}{(x - a)(x - b)(x - c)} = \frac{a^2}{(a - b)(a - c)}\log(x - a)</mrow>
+                    <mrow>\qquad + \frac{b^2}{(b - c)(b - a)}\log(x - b) + \frac{c^2}{(c - a)(c - b)}\log(x - c).</mrow>
+                </md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 8 -->
+        <exercise xml:id="ch5-examples-25-8">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{1}{b^2 - a^2}\left(\frac{1}{a}\tan^{-1}\frac{x}{a} - \frac{1}{b}\tan^{-1}\frac{x}{b}\right).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 9 -->
+        <exercise xml:id="ch5-examples-25-9">
+            <statement>
+                <p><md><mrow>\int\frac{x\,dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{1}{2(b^2 - a^2)}\log\frac{x^2 + a^2}{x^2 + b^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 10 -->
+        <exercise xml:id="ch5-examples-25-10">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{1}{a^2 - b^2}\left(a\tan^{-1}\frac{x}{a} - b\tan^{-1}\frac{x}{b}\right).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 11 -->
+        <exercise xml:id="ch5-examples-25-11">
+            <statement>
+                <p><md><mrow>\int\frac{x^3\,dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{1}{2(a^2 - b^2)}\{a^2\log(x^2 + a^2) - b^2\log(x^2 + b^2)\}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 12 -->
+        <exercise xml:id="ch5-examples-25-12">
+            <statement>
+                <p><md><mrow>\int\frac{x\,dx}{(x + 1)(x + 2)^2} = -\frac{2}{x + 2} + \log\frac{x + 2}{x + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 13 -->
+        <exercise xml:id="ch5-examples-25-13">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{(x + 1)(x + 2)^2} = \frac{4}{x + 2} + \log(x + 1).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 14 -->
+        <exercise xml:id="ch5-examples-25-14">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^3 - x^2 - x + 1} = \tfrac{1}{4}\log\frac{x + 1}{x - 1} - \frac{1}{2}\,\frac{1}{x - 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 15 -->
+        <exercise xml:id="ch5-examples-25-15">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(x^2 - 1)^2} = -\frac{1}{2}\,\frac{x}{x^2 - 1} + \tfrac{1}{4}\log\frac{x + 1}{x - 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 16 -->
+        <exercise xml:id="ch5-examples-25-16">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^2(1 - x)^2} = \frac{2x - 1}{x(1 - x)} + 2\log\frac{x}{1 - x}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 17 -->
+        <exercise xml:id="ch5-examples-25-17">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{(x^2 - 1)^2} = -\frac{1}{2}\,\frac{x}{x^2 - 1} - \tfrac{1}{4}\log\frac{x + 1}{x - 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 18 -->
+        <exercise xml:id="ch5-examples-25-18">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^2(x^2 - 1)^2} = -\tfrac{3}{4}\log\frac{x - 1}{x + 1} - \frac{1}{x} - \frac{1}{2}\,\frac{x}{x^2 - 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 202 (PDF 222) -->
+        <!-- Original: Examples XXV, 19 -->
+        <exercise xml:id="ch5-examples-25-19">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^3(x + 1)} = -\frac{1}{2x^2} + \frac{1}{x} - \log(x + 1) + \log x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 20 -->
+        <exercise xml:id="ch5-examples-25-20">
+            <statement>
+                <p><md><mrow>\int\frac{3x + 2}{x(x + 1)^3}\,dx = 2\log\frac{x}{x + 1} + \frac{2}{x + 1} - \frac{1}{2(x + 1)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 21 -->
+        <exercise xml:id="ch5-examples-25-21">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(x^2 - 1)^3} = \tfrac{3}{16}\log\frac{x - 1}{x + 1} + \frac{3}{8}\,\frac{x}{x^2 - 1} - \frac{1}{4}\,\frac{x}{(x^2 - 1)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 22 -->
+        <exercise xml:id="ch5-examples-25-22">
+            <statement>
+                <p><md><mrow>\int\frac{1 + x}{x(1 + x^2)}\,dx = \log\frac{x}{\sqrt{(1 + x^2)}} + \tan^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 23 -->
+        <exercise xml:id="ch5-examples-25-23">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 - x^4} = \tfrac{1}{4}\log\frac{1 + x}{1 - x} + \tfrac{1}{2}\tan^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 24 -->
+        <exercise xml:id="ch5-examples-25-24">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{1 - x^4} = \tfrac{1}{4}\log\frac{1 + x}{1 - x} - \tfrac{1}{2}\tan^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 25 -->
+        <exercise xml:id="ch5-examples-25-25">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + x^3} = \tfrac{1}{6}\log\frac{(1 + x)^2}{1 - x + x^2} + \frac{1}{\sqrt{3}}\tan^{-1}\frac{2x - 1}{\sqrt{3}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 26 -->
+        <exercise xml:id="ch5-examples-25-26">
+            <statement>
+                <p><md><mrow>\int\frac{x\,dx}{1 + x^3} = \tfrac{1}{6}\log\frac{1 - x + x^2}{(1 + x)^2} + \frac{1}{\sqrt{3}}\tan^{-1}\frac{2x - 1}{\sqrt{3}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 27 -->
+        <exercise xml:id="ch5-examples-25-27">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(1 + x)(1 + x^2)} = \tfrac{1}{2}\log(1 + x) - \tfrac{1}{4}\log(1 + x^2) + \tfrac{1}{2}\tan^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 28 -->
+        <exercise xml:id="ch5-examples-25-28">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{(1 + x)(1 + x^2)} = \tfrac{1}{2}\log(1 + x) + \tfrac{1}{4}\log(1 + x^2) - \tfrac{1}{2}\tan^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 29 -->
+        <exercise xml:id="ch5-examples-25-29">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{x^4 + x^2 - 2} = \tfrac{1}{6}\log\frac{x - 1}{x + 1} + \frac{\sqrt{2}}{3}\tan^{-1}\frac{x}{\sqrt{2}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 30 -->
+        <exercise xml:id="ch5-examples-25-30">
+            <statement>
+                <p><md><mrow>\int\frac{x^3\,dx}{x^4 + 3x^2 + 2} = \log(x^2 + 2) - \tfrac{1}{2}\log(x^2 + 1).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 31 -->
+        <exercise xml:id="ch5-examples-25-31">
+            <statement>
+                <!-- The minus sign in (x - 1)^2 of the integrand is damaged and looks like ÷; the answer requires x - 1. -->
+                <p><md><mrow>\int\frac{x^2\,dx}{(x - 1)^2(x^2 + 1)} = \tfrac{1}{2}\log(x - 1) - \tfrac{1}{4}\log(x^2 + 1) - \frac{1}{2(x - 1)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 32 -->
+        <exercise xml:id="ch5-examples-25-32">
+            <statement>
+                <p><md><mrow>\int\frac{x^2 - 1}{x^4 + x^2 + 1}\,dx = \tfrac{1}{2}\log\frac{x^2 - x + 1}{x^2 + x + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 33 -->
+        <exercise xml:id="ch5-examples-25-33">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^4(1 + x^2)} = \tan^{-1}x + \frac{1}{x} - \frac{1}{3x^3}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 34 -->
+        <exercise xml:id="ch5-examples-25-34">
+            <statement>
+                <!-- The minus sign after "=" is printed as two short dashes, apparently a broken rule. -->
+                <p><md><mrow>\int\frac{x^3\,dx}{(1 + x^2)^3} = -\frac{1 + 2x^2}{4(1 + x^2)^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- page 203 (PDF 223) -->
+        <!-- Original: Examples XXV, 35 -->
+        <exercise xml:id="ch5-examples-25-35">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^2(1 + x^2)^2} = -\frac{2 + 3x^2}{2x(1 + x^2)} - \tfrac{3}{2}\tan^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 36 -->
+        <exercise xml:id="ch5-examples-25-36">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{1 + x^4} = \frac{1}{4\sqrt{2}}\log\frac{1 + x\sqrt{2} + x^2}{1 - x\sqrt{2} + x^2} + \frac{1}{2\sqrt{2}}\tan^{-1}\frac{x\sqrt{2}}{1 - x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXV, 37 -->
+        <exercise xml:id="ch5-examples-25-37">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{1 + x^4} = \frac{1}{4\sqrt{2}}\log\frac{1 - x\sqrt{2} + x^2}{1 + x\sqrt{2} + x^2} + \frac{1}{2\sqrt{2}}\tan^{-1}\frac{x\sqrt{2}}{1 - x^2}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 85 -->
+    <section xml:id="ch5-art-85">
+        <title>Integration of Irrational Functions</title>
+        <p>
+            The following are the leading results in this connection.
+        </p>
+        <p>
+            1<degree/>. In the case of an algebraic function involving no irrationalities except fractional powers of the variable, we may put
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-85-1" number="yes">x = t^m, \quad dx/dt = mt^{m-1},</mrow>
+            </md>
+            where <m>m</m> is the least common multiple of the denominators of the various fractional indices.
+            The problem is thus reduced to the integration of a rational function of <m>t</m>.
+        </p>
+        <p>
+            2<degree/>. Any rational function of <m>x</m> and <m>X</m>, where
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-85-2" number="yes">X = \sqrt{(a + bx)},</mrow>
+            </md>
+            can be integrated by the substitution
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch5-eq-85-3" number="yes">a + bx = t^2, \quad dx/dt = 2t/b.</mrow>
+            </md>
+            Thus
+            <md>
+                <!-- Original: (4); the mark between the two arguments of F is a small low dot, read as a comma (cf. F(x, X)). -->
+                <mrow xml:id="ch5-eq-85-4" number="yes">\int F(x, X)\,dx = \int F\left(\frac{t^2 - a}{b}, t\right) \cdot \frac{2t\,dt}{b},</mrow>
+            </md>
+            and the function of <m>t</m> which follows the integral-sign is now rational.
+        </p>
+        <!-- Original: Art. 85, Ex. 1 -->
+        <example xml:id="ch5-ex-85-1">
+            <p>
+                To find
+                <md>
+                    <!-- The radical is printed short, over x alone: the working (x = t², 2∫t³dt/(t + 1)) confirms √x + 1. -->
+                    <mrow>\int\frac{x\,dx}{\sqrt{x} + 1}.</mrow>
+                </md>
+                If we put <m>x = t^2</m>, this becomes
+                <md>
+                    <mrow>\amp = 2\int\frac{t^3\,dt}{t + 1} = 2\int(t^2 - t + 1)\,dt - 2\int\frac{dt}{t + 1}</mrow>
+                    <mrow>\amp = \tfrac{2}{3}t^3 - t^2 + 2t - 2\log(t + 1)</mrow>
+                    <mrow>\amp = \tfrac{2}{3}x^{\frac{3}{2}} - x + 2x^{\frac{1}{2}} - 2\log(x^{\frac{1}{2}} + 1).</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 85, Ex. 2 -->
+        <example xml:id="ch5-ex-85-2">
+            <p>
+                To find
+                <md>
+                    <mrow>\int\frac{dx}{(2 + x)\sqrt{(1 + x)}},</mrow>
+                </md>
+                put
+                <md>
+                    <mrow>1 + x = t^2, \quad dx/dt = 2t.</mrow>
+                </md>
+                <!-- page 204 (PDF 224) -->
+                We obtain
+                <md>
+                    <mrow>\int\frac{2t\,dt}{(1 + t^2)t} \amp = 2\int\frac{dt}{1 + t^2}</mrow>
+                    <mrow>\amp = 2\tan^{-1}t = 2\tan^{-1}\sqrt{(1 + x)}.</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            3<degree/>. If <m>X</m> stand for the square root of a quadratic expression, say
+            <md>
+                <mrow>X = \sqrt{(ax^2 + bx + c)},</mrow>
+            </md>
+            the problem of finding
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch5-eq-85-5" number="yes">\int F(x, X)\,dx,</mrow>
+            </md>
+            where <m>F(x, X)</m> is a rational function of <m>x</m> and <m>X</m>, can also be reduced to the integration of a rational function.
+        </p>
+        <p>
+            If <m>a</m> be positive, we may write
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch5-eq-85-6" number="yes">X = \sqrt{a} \cdot \sqrt{(x^2 + px + q)},</mrow>
+            </md>
+            where <m>p = b/a</m>, <m>q = c/a</m>.
+            Now assume
+            <md>
+                <mrow>\sqrt{(x^2 + px + q)} = t - x,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch5-eq-85-7" number="yes">x = \frac{t^2 - q}{2t + p}, \quad \frac{dx}{dt} = \frac{2(t^2 + pt + q)}{(2t + p)^2},</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch5-eq-85-8" number="yes">\sqrt{(x^2 + px + q)} = \frac{t^2 + pt + q}{2t + p}.</mrow>
+            </md>
+            It is evident that by these substitutions the problem is reduced to the integration of a rational function of <m>t</m>.
+        </p>
+        <p>
+            If the factors of <m>x^2 + px + q</m> are real, say
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch5-eq-85-9" number="yes">x^2 + px + q = (x - \alpha)(x - \beta)</mrow>
+            </md>
+            we may also make use of the substitution
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch5-eq-85-10" number="yes">x - \beta = (x - \alpha)t^2,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch5-eq-85-11" number="yes">x = \alpha + \frac{\beta - \alpha}{1 - t^2}, \quad \frac{dx}{dt} = \frac{2(\beta - \alpha)t}{(1 - t^2)^2}</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch5-eq-85-12" number="yes">\sqrt{(x^2 + px + q)} = (x - \alpha)t = \frac{(\beta - \alpha)t}{1 - t^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>a</m> be negative, we may write
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="ch5-eq-85-13" number="yes">X = \sqrt{(-a)} \cdot \sqrt{(q + px - x^2)},</mrow>
+            </md>
+            where <m>p = -b/a</m>, <m>q = -c/a</m>.
+            If the radical is to be real, the factors of <m>q + px - x^2</m> must be real,
+            for otherwise this expression would have the same sign for all values of <m>x</m>,
+            and since it is obviously negative for sufficiently large values of <m>x</m>, it would be always negative.
+            We have, then,
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="ch5-eq-85-14" number="yes">q + px - x^2 = (x - \alpha)(\beta - x),</mrow>
+            </md>
+            <!-- page 205 (PDF 225) -->
+            where <m>\alpha</m>, <m>\beta</m> are real.
+            If we assume
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="ch5-eq-85-15" number="yes">\beta - x = (x - \alpha)t^2,</mrow>
+            </md>
+            we find
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="ch5-eq-85-16" number="yes">x = \alpha + \frac{\beta - \alpha}{1 + t^2}, \quad \frac{dx}{dt} = -\frac{2(\beta - \alpha)t}{(1 + t^2)^2},</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="ch5-eq-85-17" number="yes">\sqrt{(q + px - x^2)} = (x - \alpha)t = \frac{(\beta - \alpha)t}{1 + t^2}.</mrow>
+            </md>
+            These substitutions evidently render
+            <md>
+                <mrow>F(x, X)\frac{dx}{dt}</mrow>
+            </md>
+            a rational function of <m>t</m>.
+        </p>
+        <p>
+            The above investigations are of some importance, as shewing that functions of the given forms can be integrated,
+            and that the results will be of certain mathematical types;
+            but the actual integration, in particular cases, can often be effected much more easily in other ways<!-- Original: footnote * --><fn xml:id="ch5-fn-205">See especially the methods of Arts. <xref ref="ch5-art-75" text="custom">75</xref>, <xref ref="ch5-art-76" text="custom">76</xref>, <xref ref="ch5-art-78" text="custom">78</xref>.</fn>.
+            We have had instances of this fact in the course of the Chapter; and we add one or two further illustrations.
+        </p>
+        <!-- Original: Art. 85, Ex. 3 -->
+        <example xml:id="ch5-ex-85-3">
+            <p>
+                By rationalizing the denominator, we have
+                <md>
+                    <mrow>\int\frac{dx}{\sqrt{(1 + x)} + \sqrt{x}} \amp = \int\{\sqrt{(1 + x)} - \sqrt{x}\}\,dx</mrow>
+                    <mrow>\amp = \tfrac{2}{3}(1 + x)^{\frac{3}{2}} - \tfrac{2}{3}x^{\frac{3}{2}}.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 85, Ex. 4 -->
+        <example xml:id="ch5-ex-85-4">
+            <p>
+                <md>
+                    <mrow>\int\frac{dx}{x + \sqrt{(x^2 - 1)}} \amp = \int\{x - \sqrt{(x^2 - 1)}\}\,dx</mrow>
+                    <mrow>\amp = \tfrac{1}{2}x^2 - \int\sqrt{(x^2 - 1)}\,dx</mrow>
+                    <mrow>\amp = \tfrac{1}{2}x^2 - \tfrac{1}{2}x\sqrt{(x^2 - 1)} + \tfrac{1}{2}\cosh^{-1}x.</mrow>
+                </md>
+            </p>
+            <p>
+                Otherwise, putting <m>x = \cosh u</m>, the integral takes the form
+                <md>
+                    <mrow>\int\frac{\sinh u\,du}{\cosh u + \sinh u} \amp = \int e^{-u}\sinh u\,du</mrow>
+                    <mrow>\amp = \tfrac{1}{2}\int(1 - e^{-2u})\,du = \tfrac{1}{2}u + \tfrac{1}{4}e^{-2u},</mrow>
+                </md>
+                <!-- The l of "result" is broken type. -->
+                which may be easily shewn to differ from the former result only by an additive constant.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 206 (PDF 226) -->
+    <exercises xml:id="ch5-examples-26">
+        <title>Examples. XXVI</title>
+        <!-- Original: Examples XXVI, 1 -->
+        <exercise xml:id="ch5-examples-26-1">
+            <statement>
+                <p><md><mrow>\int x\sqrt{(1 + x)}\,dx = \tfrac{2}{5}(1 + x)^{\frac{5}{2}} - \tfrac{2}{3}(1 + x)^{\frac{3}{2}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 2 -->
+        <exercise xml:id="ch5-examples-26-2">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{(x + a)} + \sqrt{(x + b)}} = \frac{2}{3(a - b)}\{(x + a)^{\frac{3}{2}} - (x + b)^{\frac{3}{2}}\}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 3 -->
+        <exercise xml:id="ch5-examples-26-3">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{\sqrt{x} - 1} = 2\sqrt{x} + 2\log(1 - \sqrt{x}).</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 4 -->
+        <exercise xml:id="ch5-examples-26-4">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(1 - x)\sqrt{x}} = \log\frac{1 + \sqrt{x}}{1 - \sqrt{x}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 5 -->
+        <exercise xml:id="ch5-examples-26-5">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(1 - x)\sqrt{(1 + x)}} = \sqrt{2}\tanh^{-1}\sqrt{\left(\frac{1 + x}{2}\right)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 6 (the number is printed without its full stop) -->
+        <exercise xml:id="ch5-examples-26-6">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(1 + x)\sqrt{(1 - x)}} = -\sqrt{2}\tanh^{-1}\sqrt{\left(\frac{1 - x}{2}\right)}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 7 -->
+        <exercise xml:id="ch5-examples-26-7">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x + \sqrt{(x - 1)}} = \log\{x + \sqrt{(x - 1)}\} - \frac{2}{\sqrt{3}}\tan^{-1}\frac{2\sqrt{(x - 1)} + 1}{\sqrt{3}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 8 -->
+        <exercise xml:id="ch5-examples-26-8">
+            <statement>
+                <p><md><mrow>\int\frac{\sqrt{x}}{x - 1}\,dx = 2\sqrt{x} + \log\frac{\sqrt{x} - 1}{\sqrt{x} + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 9 -->
+        <exercise xml:id="ch5-examples-26-9">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x\sqrt{(1 + x)}} = \log\frac{\sqrt{(1 + x)} - 1}{\sqrt{(1 + x)} + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 10 -->
+        <exercise xml:id="ch5-examples-26-10">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{x^2\sqrt{(1 + x)}} = -\frac{\sqrt{(1 + x)}}{x} - \tfrac{1}{2}\log\frac{\sqrt{(1 + x)} - 1}{\sqrt{(1 + x)} + 1}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 11 -->
+        <exercise xml:id="ch5-examples-26-11">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{\sqrt{(x^2 + 1)}} = \tfrac{1}{2}x\sqrt{(x^2 + 1)} - \tfrac{1}{2}\sinh^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 12 -->
+        <exercise xml:id="ch5-examples-26-12">
+            <statement>
+                <p><md><mrow>\int\frac{x^2\,dx}{(1 + x^2)^{\frac{3}{2}}} = -\frac{x}{\sqrt{(1 + x^2)}} + \sinh^{-1}x.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 13 -->
+        <exercise xml:id="ch5-examples-26-13">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(1 + x^2)\sqrt{(1 - x^2)}} = \frac{1}{\sqrt{2}}\tan^{-1}\frac{x\sqrt{2}}{\sqrt{(1 - x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVI, 14 -->
+        <exercise xml:id="ch5-examples-26-14">
+            <statement>
+                <p><md><mrow>\int\frac{dx}{(1 - x^2)\sqrt{(1 + x^2)}} = \frac{1}{2\sqrt{2}}\log\frac{x\sqrt{2} + \sqrt{(1 + x^2)}}{x\sqrt{2} - \sqrt{(1 + x^2)}}.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <exercises xml:id="ch5-examples-27">
+        <title>Examples. XXVII</title>
+        <!-- Original: Examples XXVII, 1 -->
+        <exercise xml:id="ch5-examples-27-1">
+            <statement>
+                <p>
+                    A particle moves according to the law
+                    <md>
+                        <mrow>\frac{ds}{dt} = u_0 - gt;</mrow>
+                    </md>
+                    prove that the space described before it comes to rest is <m>u_0^2/2g</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 207 (PDF 227) -->
+        <!-- Original: Examples XXVII, 2 -->
+        <exercise xml:id="ch5-examples-27-2">
+            <statement>
+                <p>
+                    If a point start from rest at time <m>t = 0</m> and move with a constant acceleration,
+                    and if <m>v_1</m> be the velocity after any interval and <m>\bar{v}</m> the mean velocity in this interval, then
+                    <md>
+                        <mrow>\bar{v} = \tfrac{1}{2}v_1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVII, 3 -->
+        <exercise xml:id="ch5-examples-27-3">
+            <statement>
+                <p>
+                    If, with the same notation, the acceleration vary as <m>t^n</m>, then
+                    <md>
+                        <mrow>\bar{v} = \frac{1}{n + 2}v_1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVII, 4 -->
+        <exercise xml:id="ch5-examples-27-4">
+            <statement>
+                <p>
+                    A particle moves according to the law
+                    <md>
+                        <mrow>\frac{ds}{dt} = v_0\cos nt;</mrow>
+                    </md>
+                    prove that the space described from time <m>t = 0</m> until it first comes to rest is <m>v_0/n</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVII, 5 -->
+        <exercise xml:id="ch5-examples-27-5">
+            <statement>
+                <p>
+                    If the velocity of a particle moving in a resisting medium be given by
+                    <md>
+                        <mrow>\frac{ds}{dt} = v_0e^{-kt},</mrow>
+                    </md>
+                    prove that the particle never attains a distance <m>v_0/k</m> from its position when <m>t = 0</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVII, 6 -->
+        <exercise xml:id="ch5-examples-27-6">
+            <statement>
+                <p>
+                    A particle moves according to the law
+                    <md>
+                        <mrow>\frac{ds}{dt} = v_0e^{-kt}\cos nt;</mrow>
+                    </md>
+                    prove that the space described from time <m>t = 0</m> until it first comes to rest is
+                    <md>
+                        <mrow>\frac{ne^{-k\pi/2n} + k}{n^2 + k^2}v_0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Examples XXVII, 7 -->
+        <exercise xml:id="ch5-examples-27-7">
+            <statement>
+                <p>
+                    If the angular velocity of a body rotating about a fixed axis be given by
+                    <md>
+                        <mrow>\frac{d\theta}{dt} = 2n\operatorname{sech} nt,</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>\theta = 4\tan^{-1}e^{nt} - \pi,</mrow>
+                    </md>
+                    supposing that <m>\theta</m> vanishes for <m>t = 0</m>.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
