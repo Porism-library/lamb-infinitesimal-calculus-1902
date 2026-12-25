@@ -2,7 +2,3616 @@
 <!-- Original: I. Continuity -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Continuity</title>
-    <p>
-        Not yet transcribed (printed pages 5-8).
-    </p>
+
+    <!-- page 1 (PDF 21) -->
+    <!-- Original: Art. 1 -->
+    <section xml:id="ch1-art-1">
+        <title>Continuous Variation</title>
+
+        <p>
+            In every problem of the Infinitesimal Calculus we have to deal with a number of magnitudes, or quantities,
+            some of which may be constant, whilst others are regarded as variable,
+            and (moreover) as admitting of <em>continuous</em> variation.
+        </p>
+
+        <p>
+            Thus in the applications to Geometry, the magnitudes in question may be lengths, angles, areas, volumes, &amp;c.;
+            in Dynamics they may be masses, times, velocities, forces, &amp;c.
+        </p>
+
+        <p>
+            Algebraically, any such magnitude is represented by a letter, such as <m>a</m> or <m>x</m>,
+            denoting the <em>ratio</em> which it bears to some standard or <sq>unit</sq> magnitude of its own kind.
+            This ratio may be integral, or fractional, or it may be <sq>incommensurable,</sq>
+            <em>i.e.</em> it may not admit of being exactly represented by any fraction
+            whose numerator and denominator are finite integers.
+            Its symbol will in any case be subject to the ordinary rules of Algebra.
+        </p>
+
+        <p>
+            A <sq>constant</sq> magnitude, in any given process, is one which does not change its value.
+            A magnitude to which, in the course of any given process, different values are assigned,
+            is said to be <sq>variable.</sq>
+            The earlier letters <m>a, b, c, \dots</m> of the alphabet are generally used to denote constant,
+            and the later letters <m>\dots u, v, w, x, y, z</m> to denote variable magnitudes.
+        </p>
+
+        <p>
+            Some kinds of magnitude, as for instance lengths, masses, densities, do not admit of variety of sign.
+            Others, such as altitudes, rotations, velocities, may be either positive or negative.
+            <!-- page 2 (PDF 22) -->
+            When we wish to designate the <sq>absolute</sq> value of a magnitude of this latter class,
+            without reference to sign, we enclose the representative symbol between two short vertical lines, thus
+            <md>
+                <mrow>|x|, \qquad |\sin x|, \qquad |\log x|.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is important to notice that, if <m>a</m> and <m>b</m> have the same sign,
+            <md>
+                <!-- Original: Art. 1 (1) -->
+                <mrow xml:id="ch1-eq-1-1" number="yes">|a + b| = |a| + |b|,</mrow>
+            </md>
+            whilst, if they have opposite signs,
+            <md>
+                <!-- Original: Art. 1 (2) -->
+                <mrow xml:id="ch1-eq-1-2" number="yes">|a + b| \lt |a| + |b|.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A geometrical representation of any class of magnitudes is obtained by taking an unlimited straight line <m>X'X</m>,
+            and in it a fixed origin <m>O</m>, and by measuring lengths <m>OM</m> proportional on any convenient scale
+            to the various magnitudes considered.
+            In the case of sign-less magnitudes (such as masses), these lengths are to be measured on one side only of <m>O</m>;
+            in cases where there is a variety of sign, <m>OM</m> must be drawn to the right or left of <m>O</m>
+            according as the magnitude to be represented is positive or negative.
+            To each magnitude of the kind in question will then correspond a definite point <m>M</m> in the line <m>X'X</m>.
+        </p>
+
+        <!-- Original: Fig. 1 -->
+        <figure xml:id="ch1-fig-1">
+            <caption/>
+            <image source="ch1-figure-1" width="80%">
+                <description>
+                    <p>
+                        A horizontal straight line, labelled X' at its left end and X at its right end.
+                        A short vertical stroke crosses it at the origin O, and a tick to the right of O marks the point M.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            When we say that a magnitude admits of <sq>continuous</sq> variation,
+            we mean that the point <m>M</m> may occupy any position whatever in the line <m>X'X</m>
+            within (it may be) a certain range.
+        </p>
+
+        <p>
+            It will be observed that two things are postulated with respect to the magnitudes of the particular kind under consideration,
+            viz. that every possible magnitude of the kind is represented by some point or other of the line <m>X'X</m>,
+            and (conversely) that to every point on the line, within a certain range,
+            there corresponds some magnitude of the kind.
+            These conditions are fulfilled by all the kinds of magnitude with which we meet,
+            either in Geometry, or in Mathematical Physics.
+            It will be found on examination that these all involve in their specification a reference,
+            direct or indirect, to linear magnitude.
+        </p>
+    </section>
+
+    <!-- page 3 (PDF 23) -->
+    <!-- Original: Art. 2 -->
+    <section xml:id="ch1-art-2">
+        <title>Upper or Lower Limit of a Sequence</title>
+
+        <p>
+            Suppose we have an endless sequence of magnitudes of the same kind
+            <md>
+                <!-- Original: Art. 2 (1) -->
+                <mrow xml:id="ch1-eq-2-1" number="yes">x_1, \quad x_2, \quad x_3, \dots,</mrow>
+            </md>
+            each greater than the preceding, so that the differences
+            <md>
+                <mrow>x_2 - x_1, \quad x_3 - x_2, \quad x_4 - x_3, \dots</mrow>
+            </md>
+            are all positive.
+            Suppose, further, that the magnitudes <xref ref="ch1-eq-2-1"/> are all less than some finite quantity <m>a</m>.
+            The sequence will in this case have an <sq>upper limit,</sq> <em>i.e.</em> there will exist a certain quantity <m>\mu</m>,
+            greater than any one of the magnitudes <xref ref="ch1-eq-2-1"/>,
+            but such that if we proceed far enough in the sequence its members will ultimately exceed any assigned magnitude
+            which is less than <m>\mu</m>.
+        </p>
+
+        <p>
+            In the geometrical representation the magnitudes <xref ref="ch1-eq-2-1"/> are represented by a sequence of points
+            <md>
+                <!-- Original: Art. 2 (2) -->
+                <mrow xml:id="ch1-eq-2-2" number="yes">M_1, \quad M_2, \quad M_3, \dots,</mrow>
+            </md>
+            each to the right of the preceding, but all lying to the left of some fixed point <m>A</m>.
+            Hence every point on the line <m>X'X</m>,
+            without exception, belongs to one or other of two mutually exclusive categories.
+            Either it has points of the sequence <xref ref="ch1-eq-2-2"/> to the right of it, or it has not.
+            Moreover, every point in the former category lies to the left of every point of the latter.
+            Hence there must be some point <m>M</m>, say, such that all points on the left of <m>M</m> belong to the former category
+            and all points on the right of it to the latter.
+            Hence if we put <m>\mu = OM</m>, <m>\mu</m> fulfils the definition of an <sq>upper limit</sq> above given.
+        </p>
+
+        <!-- Original: Fig. 2 -->
+        <figure xml:id="ch1-fig-2">
+            <caption/>
+            <image source="ch1-figure-2" width="80%">
+                <description>
+                    <p>
+                        A horizontal straight line ending at X on the right, crossed near its left end by a short vertical stroke at O.
+                        Ticks to the right of O mark the points <m>M_1</m>, <m>M_2</m>, <m>M_3</m>, <m>M_4</m>,
+                        crowding together as they approach a point A, with X beyond A.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In a similar manner we can shew that if we have an endless sequence of magnitudes
+            <md>
+                <!-- Original: Art. 2 (3) -->
+                <mrow xml:id="ch1-eq-2-3" number="yes">x_1, \quad x_2, \quad x_3, \dots,</mrow>
+            </md>
+            each less than the preceding, so that the differences
+            <md>
+                <mrow>x_1 - x_2, \quad x_2 - x_3, \quad x_3 - x_4, \dots</mrow>
+            </md>
+            <!-- page 4 (PDF 24) -->
+            are all positive, whilst the magnitudes all exceed some finite quantity <m>b</m>,
+            there will be a lower limit <m>\nu</m>, such that every magnitude in the sequence is greater than <m>\nu</m>,
+            whilst the members of the sequence ultimately become less than any assigned magnitude which is greater than <m>\nu</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 3 -->
+    <section xml:id="ch1-art-3">
+        <title>Application to Infinite Series. Series with positive terms</title>
+
+        <p>
+            The above has been called the fundamental theorem of the Calculus.
+            An important illustration is furnished by the theory of infinite series whose terms are all of the same sign.
+            In strictness, there is no such thing as the <sq>sum</sq> of an infinite series of terms,
+            since the operations indicated could never be completed,
+            but under a certain condition the series may be taken as defining a particular magnitude.
+        </p>
+
+        <p>
+            Consider a series
+            <md>
+                <!-- Original: Art. 3 (1) -->
+                <mrow xml:id="ch1-eq-3-1" number="yes">u_1 + u_2 + u_3 + \dots + u_n + \dots</mrow>
+            </md>
+            whose terms are all positive, and let
+            <md>
+                <!-- Original: Art. 3 (2) -->
+                <mrow xml:id="ch1-eq-3-2" number="yes">s_1 = u_1, \quad s_2 = u_1 + u_2, \quad \dots\dots \quad s_n = u_1 + u_2 + \dots + u_n, \quad \dots.</mrow>
+            </md>
+            If the sequence
+            <md>
+                <!-- Original: Art. 3 (3) -->
+                <mrow xml:id="ch1-eq-3-3" number="yes">s_1, \quad s_2, \quad \dots\dots \quad s_n, \quad \dots</mrow>
+            </md>
+            has an upper limit <m>S</m>, the series <xref ref="ch1-eq-3-1"/> is said to be <sq>convergent,</sq>
+            and the quantity <m>S</m> is, by convention, called its <sq>sum.</sq>
+        </p>
+
+        <!-- Original: Art. 3, Ex. 1 -->
+        <example xml:id="ch1-art-3-ex-1">
+            <p>
+                The series
+                <md>
+                    <mrow>1 + \tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{8} + \dots</mrow>
+                </md>
+                If in <xref ref="ch1-fig-2" text="custom">Fig. 2</xref> we make <m>OM_1 = 1</m>, <m>OA = 2</m>,
+                and bisect <m>M_1A</m> in <m>M_2</m>, <m>M_2A</m> in <m>M_3</m>, and so on,
+                the points <m>M_1, M_2, M_3, \dots</m> will represent the magnitudes <m>s_1, s_2, s_3, \dots</m>.
+                And since these points all lie to the left of <m>A</m>, whilst <m>M_nA = 1/2^{n-1}</m>
+                and can therefore be made as small as we please by taking <m>n</m> large enough,
+                it appears that the sequence has the upper limit <m>OA, = 2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 3, Ex. 2 -->
+        <example xml:id="ch1-art-3-ex-2">
+            <p>
+                The series
+                <md>
+                    <mrow>\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{n(n + 1)} + \dots</mrow>
+                </md>
+                If we write this in the form
+                <md>
+                    <mrow>\left(1 - \frac{1}{2}\right) + \left(\frac{1}{2} - \frac{1}{3}\right) + \dots + \left(\frac{1}{n} - \frac{1}{n + 1}\right) + \dots,</mrow>
+                </md>
+                <!-- page 5 (PDF 25) -->
+                we see that
+                <md>
+                    <mrow>s_n = 1 - \frac{1}{n + 1},</mrow>
+                </md>
+                which has evidently the upper limit 1.
+            </p>
+        </example>
+
+        <!-- Original: Art. 3, Ex. 3 -->
+        <example xml:id="ch1-art-3-ex-3">
+            <p>
+                Further illustrations are supplied by every arithmetical process
+                in which the digits of a non-terminating decimal are obtained in succession.
+                For example, the ordinary process of extracting the square root of 2 gives the series
+                <md>
+                    <mrow>1.414213\dots</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>1 + \frac{4}{10} + \frac{1}{10^2} + \frac{4}{10^3} + \frac{2}{10^4} + \frac{1}{10^5} + \frac{3}{10^6} + \dots</mrow>
+                </md>
+                Since <m>s_n</m> is always less than 1.5, there is an upper limit.
+            </p>
+        </example>
+
+        <p>
+            Again, if <xref ref="ch1-eq-3-1"/> be a convergent series of positive terms, and if
+            <md>
+                <!-- Original: Art. 3 (4) -->
+                <mrow xml:id="ch1-eq-3-4" number="yes">u_1' + u_2' + u_3' + \dots + u_n' + \dots,</mrow>
+            </md>
+            be a series of positive terms which are respectively less than the corresponding terms in <xref ref="ch1-eq-3-1"/>,
+            <em>i.e.</em> <m>u_n' \lt u_n</m> for all values of <m>n</m>, then <xref ref="ch1-eq-3-4"/> is also convergent.
+            For if <m>s_n'</m> be the sum of the first <m>n</m> terms in <xref ref="ch1-eq-3-4"/>, we have <m>s_n' \lt s_n</m>,
+            and since the magnitudes <m>s_n</m> have by hypothesis an upper limit,
+            the magnitudes <m>s_n'</m> will have one <em>à fortiori</em>.
+        </p>
+
+        <p>
+            Thus the terms of the series
+            <md>
+                <mrow>1 + 1 + \frac{1}{2!} + \frac{1}{3!} + \dots + \frac{1}{n!} + \dots</mrow>
+            </md>
+            are (after the first three) respectively less than those of the series
+            <md>
+                <mrow>1 + 1 + \frac{1}{2} + \frac{1}{2^2} + \dots + \frac{1}{2^{n-1}} + \dots</mrow>
+            </md>
+            The latter series is convergent and has the sum 3.
+            Hence the former is also convergent, and its sum is less than 3.
+        </p>
+    </section>
+
+    <!-- Original: Art. 4 -->
+    <section xml:id="ch1-art-4">
+        <title>Perimeter of a Circle</title>
+
+        <p>
+            Another important example occurs in the definition of the <sq>perimeter</sq> of a circle.
+        </p>
+
+        <p>
+            If we have any number of points on the circumference of a given circle,
+            then by joining them in order we obtain an inscribed polygon,
+            and by drawing the tangents at the points we obtain a circumscribed polygon.
+            Let <m>\Pi_1</m> be the perimeter of the former polygon, and <m>\Pi_1'</m> that of the latter.
+            <!-- page 6 (PDF 26) -->
+            It is plain that <m>\Pi_1 \lt \Pi_1'</m>.
+            By taking additional (intervening) points on the several arcs we can form another inscribed
+            polygon of perimeter <m>\Pi_2</m> (say), and a corresponding circumscribed polygon of perimeter <m>\Pi_2'</m>;
+            and it is evident that <m>\Pi_2 \gt \Pi_1</m>, whilst <m>\Pi_2' \lt \Pi_1'</m>.
+            The process can be continued to any extent, and if we imagine it to be followed out according to some definite law,
+            we obtain an ascending sequence of magnitudes
+            <md>
+                <mrow>\Pi_1, \quad \Pi_2, \quad \Pi_3, \dots,</mrow>
+            </md>
+            and a descending sequence
+            <md>
+                <mrow>\Pi_1', \quad \Pi_2', \quad \Pi_3', \dots.</mrow>
+            </md>
+            Also, every member of the former sequence is less than every member of the second.
+            Hence the former sequence will have an upper limit <m>\Pi</m>, and the latter a lower limit <m>\Pi'</m>,
+            and we can assert that <m>\Pi \ngtr \Pi'</m>.
+        </p>
+
+        <!-- Original: Fig. 3 -->
+        <figure xml:id="ch1-fig-3">
+            <caption/>
+            <image source="ch1-figure-3" width="60%">
+                <description>
+                    <p>
+                        A circle (not itself drawn) with an inscribed quadrilateral drawn in heavy lines and a circumscribed quadrilateral,
+                        formed by the tangents at its four vertices, also in heavy lines.
+                        Lighter lines show a second inscribed polygon with additional vertices on the arcs between those of the first,
+                        and the corresponding circumscribed polygon of tangents.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            We can further shew that if the law of construction of the successive polygons be such that
+            the angle subtended at the centre by any two successive points on the circumference
+            <!-- page 7 (PDF 27) -->
+            is ultimately less than any assignable magnitude, the limits <m>\Pi</m> and <m>\Pi'</m> are identical.
+            For, let <m>PQ</m> be a side of the inscribed polygon, <m>PT</m> and <m>QT</m> the tangents at <m>P</m> and <m>Q</m>.
+            If <m>PQ</m> meets <m>OT</m> in <m>N</m>, we have
+            <md>
+                <mrow>\frac{PQ}{TP + TQ} = \frac{PN}{PT} = \frac{ON}{OP}.</mrow>
+            </md>
+            Now if <m>\Sigma</m> be a symbol of summation extending round the polygons, we have
+            <md>
+                <mrow>\Pi_s = \Sigma(PQ), \quad \Pi_s' = \Sigma(TP + TQ).</mrow>
+            </md>
+            Hence, by a known theorem, the ratio
+            <md>
+                <mrow>\frac{\Pi_s}{\Pi'_s},\ = \frac{\Sigma(PQ)}{\Sigma(TP + TQ)},</mrow>
+            </md>
+            will be intermediate in value between the greatest and least of the ratios
+            <md>
+                <mrow>\frac{ON}{OP}.</mrow>
+            </md>
+            But in the limit, when the angles <m>POQ</m> are indefinitely diminished,
+            each of the ratios <m>ON/OP</m> becomes equal to unity.
+            Hence the limit of <m>\Pi_s</m> is identical with that of <m>\Pi_s'</m>, or <m>\Pi = \Pi'</m>.
+        </p>
+
+        <!-- Original: Fig. 4 -->
+        <figure xml:id="ch1-fig-4">
+            <caption/>
+            <image source="ch1-figure-4" width="60%">
+                <description>
+                    <p>
+                        A long thin kite shape: the centre O at the left, joined to the points P (top) and Q (bottom) on the right.
+                        The chord PQ is vertical and meets OT in N; a short arc from P to Q bulges to the right through A,
+                        and the tangents at P and Q meet in T, just beyond A on the line OT.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Finally, whatever be the law of construction of the successive polygons,
+            subject to the above-mentioned condition,
+            <!-- page 8 (PDF 28) -->
+            the limit obtained is the same.
+            For suppose, for a moment, that in one way we obtain the limit <m>\Pi</m>, and in another the limit <m>P</m>.
+            Regarding <m>\Pi</m> as the limit of an inscribed, and <m>P</m> as that of a circumscribed polygon,
+            it is plain that <m>\Pi \ngtr P</m>.
+            In like manner, regarding <m>P</m> as the limit of an inscribed, and <m>\Pi</m> as that of a circumscribed polygon,
+            it appears that <m>P \ngtr \Pi</m>.
+            Hence <m>\Pi = P</m>.
+        </p>
+
+        <p>
+            The definite limit to which, as we have here proved, the perimeter of an inscribed (or circumscribed) polygon tends,
+            when each side is ultimately less than any assignable magnitude,
+            is adopted by definition as the <sq>perimeter</sq> of the circle.
+            The proof that the ratio (<m>\pi</m>) which this limit bears to the diameter is the same for all circles
+            is given in most books on Trigonometry.
+        </p>
+
+        <p>
+            In a similar manner we may define the length of <em>any</em> arc of a circle less than the whole perimeter,
+            and shew that the length so defined is unique.
+        </p>
+    </section>
+
+    <!-- Original: Art. 5 -->
+    <section xml:id="ch1-art-5">
+        <title>Limiting Value in a Sequence</title>
+
+        <p>
+            Suppose that we have an endless sequence of magnitudes
+            <md>
+                <!-- Original: Art. 5 (1) -->
+                <mrow xml:id="ch1-eq-5-1" number="yes">x_1, \quad x_2, \quad x_3, \dots,</mrow>
+            </md>
+            arranged in any definite order, and that a point in the sequence can always be found
+            beyond which every member of it differs from a certain quantity <m>\mu</m> by a quantity less (in absolute value) than <m>\sigma</m>,
+            where <m>\sigma</m> may be any assigned magnitude, however small.
+            The sequence is then said to have the <sq>limiting value</sq> <m>\mu</m>.
+        </p>
+
+        <p>
+            We have had particular cases of this relation in the upper and lower limits discussed in
+            <xref ref="ch1-art-2" text="custom">Art. 2</xref>,
+            but in the present wider definition it is not implied that the members of the sequence are arranged in order of magnitude,
+            or that they are all greater or all less than the limiting value <m>\mu</m>.
+        </p>
+
+        <p>
+            The point in the sequence after which the difference of each member from <m>\mu</m> is less (in absolute value) than <m>\sigma</m>
+            will in general vary with the value of <m>\sigma</m>,
+            but it is implied in the definition that, however small <m>\sigma</m> be taken, such a point exists.
+        </p>
+
+        <!-- page 9 (PDF 29) -->
+        <!-- Original: Art. 5, Ex. -->
+        <example xml:id="ch1-art-5-ex">
+            <p>
+                Let the sequence be that obtained by putting <m>n = 0, 1, 2, 3, \dots</m> in the formula
+                <md>
+                    <mrow>\frac{1}{2n + 1} \sin \frac{2n + 1}{2} \pi.</mrow>
+                </md>
+                The sine is alternately equal to <m>\pm 1</m>, whilst the first factor diminishes indefinitely.
+                The limiting value is therefore zero.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 6 -->
+    <section xml:id="ch1-art-6">
+        <title>Application to Infinite Series</title>
+
+        <p>
+            If in the infinite series
+            <md>
+                <!-- Original: Art. 6 (1) -->
+                <mrow xml:id="ch1-eq-6-1" number="yes">u_1 + u_2 + \dots + u_n + \dots,</mrow>
+            </md>
+            whose terms are no longer restricted to be all of the same sign, we write
+            <md>
+                <!-- Original: Art. 6 (2) -->
+                <mrow xml:id="ch1-eq-6-2" number="yes">s_1 = u_1, \quad s_2 = u_1 + u_2, \quad \dots\dots \quad s_n = u_1 + u_2 + \dots + u_n, \quad \dots,</mrow>
+            </md>
+            and if the sequence
+            <md>
+                <!-- Original: Art. 6 (3) -->
+                <mrow xml:id="ch1-eq-6-3" number="yes">s_1, \quad s_2, \quad \dots\dots \quad s_n, \quad \dots</mrow>
+            </md>
+            has a limiting value <m>S</m>, the series is said to be <sq>convergent,</sq> and <m>S</m> is called its <sq>sum.</sq>
+        </p>
+
+        <p>
+            The most important theorem in this connection is that if the series
+            <md>
+                <!-- Original: Art. 6 (4) -->
+                <mrow xml:id="ch1-eq-6-4" number="yes">|u_1| + |u_2| + \dots + |u_n| + \dots,</mrow>
+            </md>
+            formed by taking the absolute values of the several terms of <xref ref="ch1-eq-6-1"/>, be convergent,
+            the series <xref ref="ch1-eq-6-1"/> will be convergent.
+            If <xref ref="ch1-eq-6-4"/> be convergent, the positive terms of <xref ref="ch1-eq-6-1"/>
+            must <em>à fortiori</em> form a convergent series, and so also must the negative terms.
+            Let the sum of the positive terms be <m>p</m> and that of the negative terms be <m>-q</m>.
+            Also, let <m>s_{m+n}</m>, the sum of the first <m>m + n</m> terms of <xref ref="ch1-eq-6-1"/>,
+            consist of <m>m</m> positive terms whose sum is <m>p_m</m>, and <m>n</m> negative terms whose sum is <m>-q_n</m>.
+        </p>
+
+        <p>
+            We have, then,
+            <md>
+                <mrow>(p - q) - s_{m+n} \amp = (p - q) - (p_m - q_n)</mrow>
+                <!-- Original: Art. 6 (5) -->
+                <mrow xml:id="ch1-eq-6-5" number="yes">\amp = (p - p_m) - (q - q_n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>m + n</m> be sufficiently great, <m>p - p_m</m> and <m>q - q_n</m> will both be less than <m>\sigma</m>,
+            where <m>\sigma</m> is any assigned magnitude, however small;
+            and the difference of these positive quantities will be <em>à fortiori</em> less than <m>\sigma</m> in absolute value.
+            Hence <m>s_{m+n}</m> has the limiting value <m>p - q</m>.
+        </p>
+
+        <!-- page 10 (PDF 30) -->
+        <p>
+            When the series <xref ref="ch1-eq-6-4"/>, composed of the absolute values of the several terms of <xref ref="ch1-eq-6-1"/>,
+            is convergent, the series <xref ref="ch1-eq-6-1"/> is said to be <sq>absolutely,</sq> or <sq>essentially,</sq>
+            or <sq>unconditionally</sq> convergent.
+        </p>
+
+        <p>
+            It is possible, however, for a series to be convergent,
+            whilst the series formed by taking the absolute values of the terms has no upper limit.
+            In this case, the convergence of the given series is said to be <sq>accidental,</sq> or <sq>conditional.</sq>
+        </p>
+
+        <p>
+            The following very useful theorem holds whether the series considered be essentially or only accidentally convergent:
+        </p>
+
+        <!-- Original: unnumbered theorem in italics, no heading, page 10 -->
+        <theorem xml:id="ch1-art-6-theorem-alternating">
+            <statement>
+                <p>
+                    If the terms of a series are alternately positive and negative, and continually diminish in absolute value,
+                    and tend ultimately to the limit zero, the series is convergent,
+                    and its sum is intermediate between the sum of any finite odd number of terms and that of any finite even number,
+                    counting in each case from the beginning.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let the series be
+            <md>
+                <!-- Original: Art. 6 (6) -->
+                <mrow xml:id="ch1-eq-6-6" number="yes">\alpha_1 - \alpha_2 + \alpha_3 - \alpha_4 + \dots,</mrow>
+            </md>
+            where, by hypothesis,
+            <md>
+                <mrow>\alpha_1 \gt \alpha_2 \gt \alpha_3 \gt \dots.</mrow>
+            </md>
+            In the figure, let
+            <md>
+                <mrow>OM_1 = \alpha_1, \quad M_1M_2 = \alpha_2, \quad M_2M_3 = \alpha_3, \quad M_3M_4 = \alpha_4, \dots.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 5 -->
+        <figure xml:id="ch1-fig-5">
+            <caption/>
+            <image source="ch1-figure-5" width="80%">
+                <description>
+                    <p>
+                        A horizontal straight line crossed near its left end by a short vertical stroke at O.
+                        Ticks to the right mark, from left to right, the points <m>M_2</m>, <m>M_4</m>, <m>M_6</m>, <m>M</m>,
+                        <m>M_5</m>, <m>M_3</m> and, furthest right, <m>M_1</m>:
+                        the even-numbered points approach M from the left and the odd-numbered points from the right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It is plain that the points <m>M_1, M_3, M_5, \dots</m> form a descending sequence,
+            and that the points <m>M_2, M_4, M_6, \dots</m> form an ascending sequence.
+            Also that every point of the former sequence lies to the right of every point of the latter.
+            Hence each sequence has a limiting point, and since
+            <md>
+                <mrow>M_{2n}M_{2n+1} = \alpha_{2n+1},</mrow>
+            </md>
+            and therefore is ultimately less than any assignable magnitude, these two limiting points must coincide, say in <m>M</m>.
+            Then <m>OM</m> represents the sum of the given series <xref ref="ch1-eq-6-6"/>.
+        </p>
+
+        <!-- page 11 (PDF 31) -->
+        <!-- Original: Art. 6, Ex. -->
+        <example xml:id="ch1-art-6-ex">
+            <p>
+                The series
+                <md>
+                    <mrow>1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \dots</mrow>
+                </md>
+                converges to a limit between 1 and <m>1 - \frac{1}{2}</m>.
+            </p>
+
+            <p>
+                This series belongs to the <sq>accidentally</sq> convergent class.
+                It is shewn in books on Algebra that the sum of <m>n</m> terms of the series
+                <md>
+                    <mrow>1 + \tfrac{1}{2} + \tfrac{1}{3} + \tfrac{1}{4} + \dots</mrow>
+                </md>
+                can be made as great as we please by taking <m>n</m> great enough.
+            </p>
+        </example>
+
+        <p>
+            It cannot be too carefully remembered that the word <sq>sum</sq> as applied to an infinite series
+            is used in a purely conventional sense,
+            and that we are not at liberty to assume, without examination,
+            that we may deal with such a series as if it were an expression consisting of a finite number of terms.
+            For example, we may not assume that the sum is unaltered by any rearrangement of the terms.
+            In the case of an essentially convergent series this assumption can be justified,
+            but an accidentally convergent series can be made to converge to any limit we please
+            by a suitable adjustment of the order in which the terms succeed one another.
+            For the proofs of these theorems we must refer to books on Algebra;
+            they are hardly required in the present treatise.
+        </p>
+
+        <p>
+            We shall, however, occasionally require the theorem that if
+            <md>
+                <!-- Original: Art. 6 (7) -->
+                <mrow xml:id="ch1-eq-6-7" number="yes">u_1 + u_2 + \dots + u_n + \dots</mrow>
+                <!-- Original: Art. 6 (8) -->
+                <mrow xml:id="ch1-eq-6-8" number="yes">\text{and} \qquad u_1' + u_2' + \dots + u_n' + \dots</mrow>
+            </md>
+            be two convergent series whose sums are <m>S</m> and <m>S'</m>, respectively, the series
+            <md>
+                <!-- Original: Art. 6 (9) -->
+                <mrow xml:id="ch1-eq-6-9" number="yes">(u_1 \pm u_1') + (u_2 \pm u_2') + \dots + (u_n \pm u_n') + \dots,</mrow>
+            </md>
+            composed of the sums, or the differences, of corresponding terms in <xref ref="ch1-eq-6-7"/> and <xref ref="ch1-eq-6-8"/>,
+            will converge to the sum <m>S \pm S'</m>.
+            This is easily proved.
+            If <m>s_n</m>, <m>s_n'</m> denote the sums of the first <m>n</m> terms of <xref ref="ch1-eq-6-7"/> and <xref ref="ch1-eq-6-8"/> respectively,
+            the sum of the first <m>n</m> terms of <xref ref="ch1-eq-6-9"/> will be <m>s_n \pm s_n'</m>.
+            Now
+            <md>
+                <!-- Original: Art. 6 (10) -->
+                <mrow xml:id="ch1-eq-6-10" number="yes">(S \pm S') - (s_n \pm s_n') = (S - s_n) \pm (S' - s_n').</mrow>
+            </md>
+            By hypothesis, if <m>\sigma</m> be any assigned magnitude, however small,
+            we can find a value of <m>n</m> such that for this and for all higher values we shall have
+            <md>
+                <!-- Original: Art. 6 (11) -->
+                <mrow xml:id="ch1-eq-6-11" number="yes">|S - s_n| \lt \tfrac{1}{2}\sigma, \quad \text{and} \quad |S' - s_n'| \lt \tfrac{1}{2}\sigma,</mrow>
+            </md>
+            <!-- page 12 (PDF 32) -->
+            <md>
+                <!-- Original: Art. 6 (12) -->
+                <mrow xml:id="ch1-eq-6-12" number="yes">\text{and therefore} \qquad |(S \pm S') - (s_n \pm s_n')| \lt \sigma,</mrow>
+            </md>
+            which is the condition that <m>s_n \pm s_n'</m> should have the limiting value <m>S \pm S'</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 7 -->
+    <section xml:id="ch1-art-7">
+        <title>General Definition of a Function</title>
+
+        <p>
+            One variable quantity is said to be a <sq>function</sq> of another when, other things remaining the same,
+            if the value of the latter be fixed that of the former becomes determinate.
+        </p>
+
+        <p>
+            The two quantities thus related are distinguished as the <sq>dependent</sq>
+            and the <sq>independent</sq> variable respectively.
+        </p>
+
+        <p>
+            The notion of a function of a variable quantity is one which presents itself in various branches of Mathematics.
+            Thus, in Arithmetic, the number of permutations of <m>n</m> objects is a function of <m>n</m>;
+            the number of balls in a square or a triangular pile of shot is a function of the number contained in each side of the base;
+            the sum (<m>s_n</m>) of the first <m>n</m> terms of any given series is a function of the number <m>n</m>; and so on.
+            In some of these cases there are definite mathematical formulæ for the functions in question,
+            but it is to be noticed that the idea of functionality does not necessarily require this;
+            for example, the sum of the first <m>n</m> terms of the series
+            <md>
+                <mrow>\frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \frac{1}{4^2} + \dots</mrow>
+            </md>
+            is a definite function of <m>n</m>, although no exact mathematical expression exists for it.
+            So, again, the number of primes not exceeding a given integer <m>n</m> is a definite function of <m>n</m>,
+            although it cannot be represented by a formula.
+        </p>
+
+        <p>
+            In these examples, the independent variable, from its nature, can only change by finite steps.
+            The Infinitesimal Calculus, on the other hand, deals specially with cases where the independent variable is continuous,
+            in the sense of <xref ref="ch1-art-1" text="custom">Art. 1</xref>.
+            For instance, in Geometry the area of a circle, or the volume of a sphere, is a function of the radius;
+            in theoretical Physics the altitude, or the velocity, of a falling particle is regarded as a function of the time;
+            the period of oscillation of a given pendulum as a function of the amplitude;
+            the pressure of a given gas at a given temperature as a function of the density;
+            the pressure of saturated steam as a function of the temperature; and so on.
+            Here, again, the existence or
+            <!-- page 13 (PDF 33) -->
+            non-existence of a mathematical expression for the function is not material;
+            all that is necessary to establish a functional relation between two variables is that,
+            when other things are unaltered, the value of one shall determine that of the other.
+        </p>
+
+        <p>
+            In general investigations it is usual to denote the independent variable by <m>x</m>, and the dependent variable by <m>y</m>.
+            The relation between them is often expressed in such a form as
+            <md>
+                <mrow>y = \phi(x), \quad \text{or} \quad y = f(x), \quad \text{\&amp;c.},</mrow>
+            </md>
+            the symbol <m>\phi(x)</m>, for instance, meaning <sq>some particular function of <m>x</m>.</sq>
+        </p>
+
+        <p>
+            When a quantity varies from one value to another,
+            the amount (positive or negative) by which the new value exceeds the former value
+            is called the <sq>increment</sq> of the quantity.
+            This increment is often denoted by prefixing <m>\delta</m> or <m>\Delta</m> (regarded as a symbol of <em>operation</em>)
+            to the symbol which represents the variable magnitude.
+            Thus we speak of the independent variable changing from <m>x</m> to <m>x + \delta x</m>,
+            and of the dependent variable consequently changing from <m>y</m> to <m>y + \delta y</m>.
+            <md>
+                <!-- Original: Art. 7 (1) -->
+                <mrow xml:id="ch1-eq-7-1" number="yes">\text{Hence if} \amp \amp y \amp = \phi(x),</mrow>
+                <!-- Original: Art. 7 (2) -->
+                <mrow xml:id="ch1-eq-7-2" number="yes">\text{we must have} \amp \amp y + \delta y \amp = \phi(x + \delta x),</mrow>
+                <!-- Original: Art. 7 (3) -->
+                <mrow xml:id="ch1-eq-7-3" number="yes">\text{and therefore} \amp \amp \delta y \amp = \phi(x + \delta x) - \phi(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            At present there is no implication that <m>\delta x</m> or <m>\delta y</m> is small;
+            the increments may have any values subject to the relation <xref ref="ch1-eq-7-2"/>.
+        </p>
+
+        <!-- Original: Art. 7, Ex. -->
+        <example xml:id="ch1-art-7-ex">
+            <p>
+                If <m>y = x^3</m>, then if <m>x = 100</m>, <m>\delta x = 1</m>, we have
+                <md>
+                    <mrow>\delta y = (101)^3 - (100)^3 = 30301.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 8 -->
+    <section xml:id="ch1-art-8">
+        <title>Geometrical Representation of Functions</title>
+
+        <p>
+            We may construct a graphical representation of the relation between two variables <m>x</m>, <m>y</m>,
+            one of which is a function of the other, by taking rectangular coordinate axes <m>OX</m>, <m>OY</m>.
+            If we measure <m>OM</m> along <m>OX</m>, to represent any particular value of the independent variable <m>x</m>,
+            and <m>ON</m> along <m>OY</m> to represent the corresponding value of the function <m>y</m>,
+            and if we complete the rectangle <m>OMPN</m>,
+            the position of the point <m>P</m> will indicate the values of both the associated variables.
+        </p>
+
+        <!-- page 14 (PDF 34) -->
+        <p>
+            Since, by hypothesis, <m>M</m> may occupy any position on <m>OX</m>, between (it may be) certain fixed termini,
+            we obtain in this way an infinite assemblage of points <m>P</m>.
+            A question arises as to the nature of this assemblage;
+            whether, or in what sense, the points constituting it can be regarded as lying on a curve.
+        </p>
+
+        <!-- Original: Fig. 6 -->
+        <figure xml:id="ch1-fig-6">
+            <caption/>
+            <image source="ch1-figure-6" width="50%">
+                <description>
+                    <p>
+                        Rectangular axes OX (horizontal) and OY (vertical) meeting at O.
+                        On OX are marked, from left to right, A, M and B; on OY, from below, H, N and K.
+                        The rectangle OMPN is drawn, with P its corner opposite O.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 7 -->
+        <figure xml:id="ch1-fig-7">
+            <caption/>
+            <image source="ch1-figure-7" width="60%">
+                <description>
+                    <p>
+                        Axes from the origin O, the horizontal one labelled <q>Times</q> and the vertical one <q>Spaces</q>.
+                        A parabola starts from O tangent to the axis of times and rises ever more steeply to the upper right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 15 (PDF 35) -->
+        <p>
+            In many cases, of course, there is no difficulty about the answer.
+            For example, if, to represent the relation between the area of a circle and its radius,
+            we make <m>OM</m> proportional to the radius, and <m>PM</m> proportional to the area,
+            then <m>PM \propto OM^2</m>, and the points <m>P</m> lie on a parabola.
+            The same curve will represent the relation between the space (<m>s</m>) described by a falling body
+            and the time (<m>t</m>) from rest, since <m>s \propto t^2</m>.
+            See <xref ref="ch1-fig-7" text="custom">Fig. 7</xref>.
+        </p>
+
+        <p>
+            The general question must, however, be answered in the negative.
+            The definition of a function given at the beginning of <xref ref="ch1-art-7" text="custom">Art. 7</xref>
+            stipulates that for each value of <m>x</m> there shall be a definite value of <m>y</m>;
+            but there is no necessary relation between the values of <m>y</m> corresponding to different values of <m>x</m>,
+            however close together these may be.
+        </p>
+
+        <p>
+            Without some further qualification the definition referred to is indeed far too wide for our present purposes,
+            the functions ordinarily contemplated in the Calculus being subject to certain very important restrictions.
+        </p>
+
+        <p>
+            The first of these restrictions is that of <sq>continuity.</sq>
+            This implies that, as <m>M</m> ranges over any finite portion <m>AB</m> of the line <m>OX</m>,
+            <m>N</m> ranges over a finite portion <m>HK</m> of the line <m>OY</m>,
+            <em>i.e.</em> <m>N</m> occupies once at least every position between <m>H</m> and <m>K</m>.
+            Further, that if the range <m>AB</m> be continually contracted, the range <m>HK</m> will also contract,
+            and can be made as small as we please by taking <m>AB</m> small enough.
+        </p>
+
+        <p>
+            Since, as we shall see in <xref ref="ch1-art-10" text="custom">Art. 10</xref>,
+            the second of the above properties includes the first,
+            it is adopted as the basis of the formal definition of a <sq>continuous function,</sq> to which we now proceed.
+        </p>
+    </section>
+
+    <!-- Original: Art. 9 -->
+    <section xml:id="ch1-art-9">
+        <title>Definition of a Continuous Function</title>
+
+        <p>
+            Let <m>x</m> and <m>y</m> be corresponding values of the independent variable and of the function.
+            Let <m>\delta x</m> be any admissible increment of <m>x</m>, and <m>\delta y</m> the corresponding increment of <m>y</m>.
+            Then if, <m>\sigma</m> being any positive quantity different from zero,
+            we can always find a positive quantity <m>\epsilon</m>, different from zero,
+            such that for all admissible values of <m>\delta x</m> which are less (in absolute value) than <m>\epsilon</m>
+            the value of <m>\delta y</m> will be less in absolute
+            <!-- page 16 (PDF 36) -->
+            value than <m>\sigma</m>, the function is said to be <sq>continuous</sq>
+            for the particular value <m>x</m> of the independent variable.
+        </p>
+
+        <p>
+            Otherwise, if <m>\phi(x)</m> be the function, the definition requires that it shall be possible to find a quantity <m>\epsilon</m> such that
+            <md>
+                <!-- Original: Art. 9 (1) -->
+                <mrow xml:id="ch1-eq-9-1" number="yes">|\phi(x + h) - \phi(x)| \lt \sigma,</mrow>
+            </md>
+            for all admissible values of <m>h</m> such that <m>|h| \lt \epsilon</m>.
+            The value of <m>\epsilon</m> will in general be limited by that of <m>\sigma</m>,
+            but it is implied that the condition can always be satisfied by <em>some</em> value of <m>\epsilon</m>,
+            however small <m>\sigma</m> may be.
+            The restriction to <sq>admissible</sq> values of <m>\delta x</m> (or <m>h</m>) means that <m>x + \delta x</m>
+            must be within the range of values of the independent variable.
+        </p>
+
+        <p>
+            The above definition is sometimes (imperfectly) summed up in the statement
+            that an infinitely small change in the independent variable produces an infinitely small change in the function.
+        </p>
+
+        <p>
+            It follows from the definition that if <m>x_1, x_2, x_3, \dots</m> be any sequence of admissible values of the independent variable
+            having <m>x</m> for its limit (<xref ref="ch1-art-5" text="custom">Art. 5</xref>),
+            the sequence <m>y_1, y_2, y_3, \dots</m> of the corresponding values of the function will have the limit <m>y</m>.
+            Conversely, if this hold for <em>every</em> admissible sequence <m>x_1, x_2, x_3, \dots</m> having <m>x</m> for its limit,
+            the function will be continuous at <m>x</m>.
+        </p>
+
+        <!-- Original: Art. 9, Ex. 1 -->
+        <example xml:id="ch1-art-9-ex-1">
+            <p>
+                To shew that the function
+                <md>
+                    <!-- Original: Art. 9 (2) -->
+                    <mrow xml:id="ch1-eq-9-2" number="yes">\phi(x) = x^2</mrow>
+                </md>
+                is continuous, according to the above definition, for all values of <m>x</m>.
+            </p>
+
+            <p>
+                We have
+                <md>
+                    <!-- Original: Art. 9 (3) -->
+                    <mrow xml:id="ch1-eq-9-3" number="yes">(x + h)^2 - x^2 = 2xh + h^2.</mrow>
+                </md>
+                Now, <m>x</m> being fixed, and <m>\sigma</m> being any assigned positive quantity, however small,
+                we can always find a positive quantity <m>\epsilon</m> such that
+                <md>
+                    <!-- Original: Art. 9 (4) -->
+                    <mrow xml:id="ch1-eq-9-4" number="yes">2\epsilon|x| + \epsilon^2 = \sigma.</mrow>
+                </md>
+                This is in fact a quadratic equation to find <m>\epsilon</m>, and it is easily seen that one root is positive.
+                And it is evident that if <m>|h|</m> be less than the value of <m>\epsilon</m> thus found, we shall have
+                <md>
+                    <mrow>|\phi(x + h) - \phi(x)| \lt \sigma.</mrow>
+                </md>
+            </p>
+
+            <p>
+                A general investigation of the continuity of rational algebraic functions will be given later
+                (Arts. <xref ref="ch1-art-14" text="custom">14</xref>, <xref ref="ch1-art-15" text="custom">15</xref>).
+            </p>
+        </example>
+
+        <!-- page 17 (PDF 37) -->
+        <!-- Original: Art. 9, Ex. 2 -->
+        <example xml:id="ch1-art-9-ex-2">
+            <p>
+                Let
+                <md>
+                    <!-- Original: Art. 9 (5) -->
+                    <mrow xml:id="ch1-eq-9-5" number="yes">\phi(x) = \sqrt{(1 - x)},</mrow>
+                </md>
+                a function only defined (so long as we recognize only <sq>real</sq> quantities) for <m>x \ngtr 1</m>.
+                We have
+                <md>
+                    <mrow>\phi(1 - h) = \sqrt{(h)},</mrow>
+                </md>
+                which can be made less than any assigned quantity <m>\sigma</m> by making <m>h \lt \sigma^2</m>.
+                The function is therefore continuous for <m>x = 1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 10 -->
+    <section xml:id="ch1-art-10">
+        <title>Property of a Continuous Function</title>
+
+        <!-- Original: unnumbered theorem, no heading, page 17 -->
+        <theorem xml:id="ch1-art-10-theorem">
+            <statement>
+                <p>
+                    If <m>\phi(x)</m> be a function which is continuous from <m>x = a</m> to <m>x = b</m> inclusive,
+                    and if <m>\phi(a)</m> and <m>\phi(b)</m> have opposite signs,
+                    there must be some value of <m>x</m> <em>between</em> <m>a</m> and <m>b</m> for which <m>\phi(x) = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For definiteness we will suppose that <m>\phi(a)</m> is positive and <m>\phi(b)</m> negative.
+            Let <m>A</m>, <m>B</m> be the points of the line <m>X'X</m> for which <m>x = a</m>, <m>x = b</m>, respectively;
+            and let <m>HA</m>, <m>BK</m> represent the corresponding values of the function.
+            In virtue of the continuity of <m>\phi(x)</m> there is a certain range extending to the right of <m>A</m>
+            for every point of which the function differs (in absolute value) from <m>HA</m> by less than <m>HA</m>,
+            and is therefore necessarily positive.
+            Since this range does not extend as far as <m>B</m>, it will terminate at some point <m>C</m> between <m>A</m> and <m>B</m>.
+            Moreover the value of the function at the point <m>C</m> itself must be zero.
+            For if it were positive, then (in virtue of the
+            <!-- page 18 (PDF 38) -->
+            continuity) there would be a certain range extending to the right of <m>C</m> for every point of which the function would be positive;
+            and if it were negative there would be a certain range extending to the left of <m>C</m>
+            for every point of which the function would be negative.
+            Either of these suppositions is inconsistent with the above determination of <m>C</m>.
+        </p>
+
+        <!-- Original: Fig. 8 -->
+        <figure xml:id="ch1-fig-8">
+            <caption/>
+            <image source="ch1-figure-8" width="60%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        On OX are marked A, C and B, from left to right.
+                        At A a vertical line AH rises above the axis; at B a vertical line BK descends below it.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            We may express this theorem shortly by saying that a continuous function cannot change sign
+            except by passing through the value zero.
+        </p>
+
+        <p>
+            It follows that if <m>\phi(x)</m> be a function which is continuous from <m>x = a</m> to <m>x = b</m> inclusive,
+            and if <m>\phi(a)</m>, <m>\phi(b)</m> be unequal,
+            there must be some value of <m>x</m> <em>between</em> <m>a</m> and <m>b</m>, such that <m>\phi(x) = \beta</m>,
+            where <m>\beta</m> may be any quantity intermediate in value to <m>\phi(a)</m> and <m>\phi(b)</m>.
+            For, let
+            <md>
+                <mrow>f(x) = \phi(x) - \beta;</mrow>
+            </md>
+            since <m>\beta</m> is a constant, <m>f(x)</m> also will be continuous.
+            By hypothesis,
+            <md>
+                <mrow>\phi(a) - \beta \quad \text{and} \quad \phi(b) - \beta</mrow>
+            </md>
+            have opposite signs, and therefore <m>f(a)</m> and <m>f(b)</m> have opposite signs.
+            Hence, by the above theorem, there is some value of <m>x</m> between <m>a</m> and <m>b</m> for which <m>f(x) = 0</m>,
+            or <m>\phi(x) = \beta</m>.
+        </p>
+
+        <p>
+            In other words, a continuous function cannot pass from one value to another
+            without assuming once (at least) every intermediate value.
+        </p>
+    </section>
+
+    <!-- Original: Art. 11 -->
+    <section xml:id="ch1-art-11">
+        <title>Graph of a Continuous Function</title>
+
+        <p>
+            It follows from what precedes that the assemblage of points which represents,
+            in the manner explained in <xref ref="ch1-art-8" text="custom">Art. 8</xref>,
+            any <em>continuous</em> function is a <sq>connected</sq> assemblage.
+            By this it is meant that a line cannot be drawn across the assemblage without passing through some point of it.
+        </p>
+
+        <p>
+            For, denoting the function by <m>\phi(x)</m>, and the ordinate of any line by <m>f(x)</m>,
+            then if <m>\phi(x)</m> and <m>f(x)</m> are both continuous the difference
+            <md>
+                <mrow>\phi(x) - f(x)</mrow>
+            </md>
+            will be continuous (<xref ref="ch1-art-13" text="custom">Art. 13</xref>),
+            and therefore cannot change sign without passing through the value zero.
+        </p>
+
+        <!-- page 19 (PDF 39) -->
+        <p>
+            The question whether any connected assemblage of points is to be regarded as lying on a curve
+            is to some extent a verbal one, the answer depending upon what properties are held to be connoted by the term <sq>curve.</sq>
+            We shall have occasion (in Art. 32<!-- XREF: ch2, Art. 32 -->) to return to this question;
+            but in the meantime it is obvious that a good representation of the general course or <sq>march</sq>
+            of any given continuous function can be obtained by actually plotting on paper the positions
+            of a sufficient number of points belonging to the assemblage, and drawing a line through them with a free hand.
+            A figure constructed in this way is called a <sq>graph</sq> of the function.
+        </p>
+
+        <p>
+            The figure shews the method of constructing a graph of the function <m>y = x^2</m>;
+            the series of corresponding values of <m>x</m> and <m>y</m> employed for the purpose being as follows:
+            <md>
+                <mrow>\left\{\begin{array}{llllll} x = 0, \amp \pm .5, \amp \pm 1, \amp \pm 1.5, \amp \pm 2, \amp \pm 2.5, \\ y = 0, \amp .25, \amp 1, \amp 2.25, \amp 4, \amp 6.25. \end{array}\right.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 9 -->
+        <figure xml:id="ch1-fig-9">
+            <caption/>
+            <image source="ch1-figure-9" width="90%">
+                <description>
+                    <p>
+                        The graph of <m>y = x^2</m> on a rectangular grid.
+                        The axis of <m>x</m> is marked <m>-2</m>, <m>-1</m>, <m>1</m>, <m>2</m>;
+                        the vertical axis through the origin is marked 1 to 7.
+                        The plotted points, shown as dots, are joined by a smooth curve
+                        falling from the upper left through the origin and rising to the upper right.
+                        The vertical scale is smaller than the horizontal one.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It will be noticed that different scales have been adopted for <m>x</m> and <m>y</m>, respectively.
+            This is often convenient; indeed in the physical applications of the method
+            the scales of <m>x</m> and <m>y</m> have to be fixed independently.
+        </p>
+
+        <!-- page 20 (PDF 40) -->
+        <p>
+            The method of graphical representation is often used in practice when the mathematical form of the function is unknown;
+            a certain number of corresponding values of the dependent and independent variables being found by observation.
+            An example is furnished by the annexed diagram,
+            which represents the pressure of saturated steam as a function of the temperature (Centigrade).
+        </p>
+
+        <!-- Original: Fig. 10 -->
+        <figure xml:id="ch1-fig-10">
+            <caption/>
+            <image source="ch1-figure-10" width="75%">
+                <description>
+                    <p>
+                        A graph on a rectangular grid.
+                        The horizontal axis is labelled <q>Temperatures</q> and marked 20, 40, 60, …, 180;
+                        the vertical axis is labelled <q>Pressures (in Atmospheres)</q> and marked 1 to 9.
+                        The curve starts almost flat near zero pressure at the left,
+                        passes through about 1 atmosphere at 100 degrees,
+                        and rises ever more steeply, reaching about 10 atmospheres near 180 degrees.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The reader may also be reminded of the meteorological charts
+            which exhibit the height of the barometer or thermometer as a function of the time.
+        </p>
+
+        <p>
+            The substratum of fact underlying a graph constructed in the above manner is of course no more
+            than is contained in a numerical table giving a series of pairs of corresponding values of <m>x</m> and <m>y</m>;
+            but the graphical form appeals far more
+            <!-- page 21 (PDF 41) -->
+            effectively to the mind, by helping us to supply, in imagination, the intermediate values of the function.
+        </p>
+
+        <p>
+            The graphical method will be freely used in this book (as in other elementary treatises on the subject)
+            by way of illustration.
+            It is necessary, however, to point out that, as applied to <em>mathematical</em> functions, it has certain limitations.
+            In the first place, it is obvious that no finite number of isolated values can determine the function completely;
+            and, indeed, unless some judgment is exercised in the choice of the values of <m>x</m>
+            for which the function shall be calculated the result may be seriously misleading.
+            Again, the streak of ink, or graphite, by which we represent the course of the function,
+            has (unlike the ideal mathematical line) a certain breadth,
+            and the same is true of the streak which represents the axis of <m>x</m>;
+            the distance between these streaks is therefore affected by a certain amount of vagueness.
+            For the same reason, we cannot reproduce details of more than a certain degree of minuteness;
+            the method is therefore intrinsically inadequate to the representation of functions (such as can be proved to exist)
+            in which new details reveal themselves <em>ad infinitum</em> as the scale is magnified.
+            Functions of this latter class are not, however, encountered in the ordinary applications of the Calculus.
+        </p>
+
+        <p>
+            In the representation of <em>physical</em> functions, as determined experimentally,
+            the vagueness due to the breadth of the lines is usually no more serious than that due to the imperfection of our senses,
+            errors of observation, and the like.
+        </p>
+    </section>
+
+    <!-- Original: Art. 12 -->
+    <section xml:id="ch1-art-12">
+        <title>Discontinuity</title>
+
+        <p>
+            A function which for any particular value (<m>x_1</m>) of the independent variable
+            fails in any way to satisfy the condition stated at the beginning of <xref ref="ch1-art-9" text="custom">Art. 9</xref>
+            is said to be <sq>discontinuous</sq> for that value of <m>x</m>.
+        </p>
+
+        <p>
+            Functions exist (and can be mathematically defined) which are discontinuous for <em>every</em> value of <m>x</m>
+            within a certain range.
+            But ordinarily, in the applications of the Calculus, we have to deal with functions
+            which are discontinuous (if at all) only for certain isolated values of <m>x</m>.
+        </p>
+
+        <p>
+            This latter kind of discontinuity, again, may occur in various ways.
+            In the first place, the function may become <sq>infinite</sq> for some particular value (<m>x_1</m>) of <m>x</m>.
+            The meaning
+            <!-- page 22 (PDF 42) -->
+            of this is that by taking <m>x</m> sufficiently nearly equal to <m>x_1</m>,
+            the value of the function can be made to exceed (in absolute value) any assigned magnitude, however great.
+        </p>
+
+        <p>
+            Examples of this are furnished by the functions <m>1/x</m>, which becomes infinite for <m>x = 0</m>,
+            and <m>\tan x</m>, which becomes infinite for <m>x = \frac{1}{2}\pi</m>, &amp;c.
+            See <xref ref="ch1-fig-19" text="custom">Fig. 19, p. 34</xref>.
+        </p>
+
+        <p>
+            Again, the time of oscillation of a given pendulum, regarded as a function of the amplitude (<m>\alpha</m>),
+            becomes infinite for <m>\alpha = \pi</m>.
+            A graph of this function is appended.
+        </p>
+
+        <!-- Original: Fig. 11 -->
+        <figure xml:id="ch1-fig-11">
+            <caption/>
+            <image source="ch1-figure-11" width="75%">
+                <description>
+                    <p>
+                        A graph with the horizontal axis labelled <q>Amplitudes</q> and marked
+                        <m>\frac{1}{4}\pi</m>, <m>\frac{1}{2}\pi</m>, <m>\frac{3}{4}\pi</m>, <m>\pi</m>,
+                        and the vertical axis labelled <q>Periods</q> and marked 1, 2, 3.
+                        The curve starts at height 1 at zero amplitude, rises slowly at first and then ever more steeply,
+                        approaching a dotted vertical line at <m>\pi</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Again, it may happen that as <m>x</m> approaches <m>x_1</m>, the function tends to a definite limiting value <m>\lambda</m>
+            (see <xref ref="ch1-art-26" text="custom">Art. 26</xref>),
+            whilst the value actually assigned to the function for <m>x = x_1</m> is different from <m>\lambda</m>.
+        </p>
+
+        <p>
+            Consider, for example, the function defined as equal to 0 for <m>x = 0</m> and equal to 1 for all other values of <m>x</m>.
+        </p>
+
+        <p>
+            Moreover if <m>x_1</m> lie within the range of the independent variable,
+            it may happen that the function tends to different limiting values as <m>x</m> approaches <m>x_1</m>
+            from the right or left, respectively.
+            In this case the value of the function for
+            <!-- page 23 (PDF 43) -->
+            <m>x = x_1</m> (if assigned) cannot be equal to <em>both</em> these limiting values,
+            and there is necessarily a discontinuity.
+        </p>
+
+        <p>
+            An illustration from theoretical dynamics is furnished by the velocity of a particle
+            which at a given instant receives a sudden impulse in the direction of motion.
+            In this case the velocity at the instant of the impulse is undefined.
+        </p>
+
+        <!-- Original: Fig. 12 -->
+        <figure xml:id="ch1-fig-12">
+            <caption/>
+            <image source="ch1-figure-12" width="60%">
+                <description>
+                    <p>
+                        A graph with the horizontal axis from O labelled <q>Times</q> and the vertical axis labelled <q>Velocities</q>.
+                        A horizontal segment at a lower height runs from the vertical axis to a dotted vertical line;
+                        beyond the dotted line a second horizontal segment continues at a greater height.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Other more general varieties of isolated discontinuity are imaginable,
+            but are not met with in the ordinary applications of the subject.
+        </p>
+
+        <p>
+            A sufficient example is afforded by the function
+            <md>
+                <mrow>\sin \frac{1}{x}.</mrow>
+            </md>
+            This is undefined for <m>x = 0</m>, but whatever value we supply to complete the definition,
+            the point <m>x = 0</m> will be a point of discontinuity.
+            For the function oscillates between the values <m>\pm 1</m> an infinite number of times
+            within any interval to the right or left of <m>x = 0</m>, however short,
+            since the angle <m>1/x</m> increases indefinitely.
+        </p>
+    </section>
+
+    <!-- Original: Art. 13 -->
+    <section xml:id="ch1-art-13">
+        <title>Theorems relating to Continuous Functions</title>
+
+        <p>
+            We may now proceed to investigate the continuity, or otherwise, of various functions
+            which have an explicit
+            <!-- page 24 (PDF 44) -->
+            mathematical definition, and to examine the character of their graphical representations.
+        </p>
+
+        <p>
+            For this purpose the following preliminary theorems will be useful:
+        </p>
+
+        <p>
+            1<degree/>. The <em>sum</em> of any finite number of continuous functions is itself a continuous function.
+        </p>
+
+        <p>
+            First suppose we have two functions <m>u</m>, <m>v</m> of the independent variable <m>x</m>.
+            Then
+            <md>
+                <mrow>\delta(u + v) \amp = (u + \delta u + v + \delta v) - (u + v)</mrow>
+                <mrow>\amp = \delta u + \delta v.</mrow>
+            </md>
+            From the definition of continuity it follows that, whatever the value of <m>\sigma</m>,
+            we can find a quantity <m>\epsilon</m> such that for <m>|\delta x| \lt \epsilon</m>
+            we shall have <m>|\delta u| \lt \frac{1}{2}\sigma</m> and <m>|\delta v| \lt \frac{1}{2}\sigma</m>,
+            and therefore (<xref ref="ch1-art-1" text="custom">Art. 1</xref>)
+            <md>
+                <mrow>|\delta u + \delta v| \lt \sigma.</mrow>
+            </md>
+            Hence the function <m>u + v</m> is continuous.
+        </p>
+
+        <p>
+            Next, if we have three continuous functions <m>u</m>, <m>v</m>, <m>w</m>,
+            then <m>u + v</m> is continuous, as we have just seen, and consequently <m>(u + v) + w</m> is continuous.
+            In this way the theorem may be extended, step by step, to the case of any finite number of functions.
+        </p>
+
+        <p>
+            2<degree/>. The <em>product</em> of any finite number of continuous functions is itself a continuous function.
+        </p>
+
+        <p>
+            First, take the case of two functions <m>u</m>, <m>v</m>.
+            We have
+            <md>
+                <mrow>\delta(uv) \amp = (u + \delta u)(v + \delta v) - uv</mrow>
+                <mrow>\amp = v\delta u + u\delta v + \delta u\delta v.</mrow>
+            </md>
+            By hypothesis we can, by taking <m>|\delta x|</m> small enough,
+            make <m>|\delta u|</m> and <m>|\delta v|</m> less than any assigned quantity, however small.
+            Hence, since <m>u</m> and <m>v</m> are finite, <m>|v\delta u|</m> and <m>|u\delta v|</m>
+            can be made less than any assigned quantity, however small.
+            The same is evidently true of <m>|\delta u\delta v|</m>.
+            Hence, also, the value of
+            <md>
+                <mrow>|v\delta u + u\delta v + \delta u\delta v|</mrow>
+            </md>
+            can be made less than any assigned quantity, however small.
+            That is, <m>uv</m> is a continuous function.
+        </p>
+
+        <!-- page 25 (PDF 45) -->
+        <p>
+            Next, suppose we have three continuous functions <m>u</m>, <m>v</m>, <m>w</m>.
+            We have seen that <m>uv</m> is continuous; hence also <m>(uv)w</m> is continuous.
+            And so on for the product of any finite number of continuous functions.
+        </p>
+
+        <p>
+            3<degree/>. The quotient of two continuous functions is a continuous function,
+            except for those values (if any) of the independent variable for which the divisor vanishes.
+        </p>
+
+        <p>
+            We have
+            <md>
+                <mrow>\delta\left(\frac{u}{v}\right) \amp = \frac{u + \delta u}{v + \delta v} - \frac{u}{v}</mrow>
+                <mrow>\amp = \frac{v\delta u - u\delta v}{v(v + \delta v)}.</mrow>
+            </md>
+            By hypothesis <m>v \neq 0</m>;
+            there is therefore a lower limit <m>M</m>, different from zero, to the absolute magnitude of <m>v(v + \delta v)</m>.
+            This makes
+            <md>
+                <mrow>\left|\delta\left(\frac{u}{v}\right)\right| \lt \left|\frac{v}{M}\delta u - \frac{u}{M}\delta v\right|.</mrow>
+            </md>
+            Since <m>v/M</m> and <m>u/M</m> are finite, we can, by taking <m>\delta x</m> small enough,
+            make <m>|v/M \cdot \delta u|</m> and <m>|u/M \cdot \delta v|</m> less than any assigned magnitude, however small.
+            The same will therefore be true of <m>|\delta(u/v)|</m>; <em>i.e.</em> the quotient <m>u/v</m> is continuous.
+        </p>
+
+        <p>
+            4<degree/>. If <m>y</m> be a continuous function of <m>u</m>, where <m>u</m> is a continuous function of <m>x</m>,
+            then <m>y</m> is a continuous function of <m>x</m>.
+        </p>
+
+        <p>
+            For let <m>\delta x</m> be any increment of <m>x</m>, <m>\delta u</m> the consequent increment of <m>u</m>,
+            and <m>\delta y</m> the consequent increment of <m>y</m>.
+            Since <m>y</m> is a continuous function of <m>u</m>, we can find a quantity <m>\epsilon'</m>, such that if
+            <md>
+                <mrow>|\delta u| \lt \epsilon', \quad \text{then} \quad |\delta y| \lt \sigma,</mrow>
+            </md>
+            where <m>\sigma</m> may be any assigned quantity, however small.
+            And since <m>u</m> is a continuous function of <m>x</m>, we can find a quantity <m>\epsilon</m>, such that if
+            <md>
+                <mrow>|\delta x| \lt \epsilon, \quad \text{then} \quad |\delta u| \lt \epsilon'.</mrow>
+            </md>
+            <md>
+                <mrow>\text{Hence if} \qquad |\delta x| \lt \epsilon, \quad \text{we have} \quad |\delta y| \lt \sigma,</mrow>
+            </md>
+            which is the condition of continuity of <m>y</m>, considered as a function of <m>x</m>.
+        </p>
+    </section>
+
+    <!-- page 26 (PDF 46) -->
+    <!-- Original: Art. 14 -->
+    <section xml:id="ch1-art-14">
+        <title>Algebraic Functions. Rational Integral Functions</title>
+
+        <p>
+            An <sq>algebraic</sq> function is one which is obtained by performing with the variable and known constants
+            any finite number of operations of addition, subtraction, multiplication, division, and extraction of integral roots.
+        </p>
+
+        <p>
+            All other functions are classed as <sq>transcendental</sq>;
+            they involve, in one form or another, the notion of a <sq>limiting value</sq>
+            (Arts. <xref ref="ch1-art-5" text="custom">5</xref>, <xref ref="ch1-art-26" text="custom">26</xref>).
+        </p>
+
+        <p>
+            A <sq>rational</sq> algebraic function is one which is formed in like manner by operations of addition,
+            subtraction, multiplication, and division, only.
+            Any such function can be reduced to the form
+            <md>
+                <mrow>\frac{F(x)}{f(x)}</mrow>
+            </md>
+            where the numerator and denominator are rational <sq>integral</sq> functions;
+            <em>i.e.</em> each of them is made up of a finite number of terms of the type
+            <md>
+                <mrow>Ax^m,</mrow>
+            </md>
+            where <m>m</m> is a positive integer, and <m>A</m> is a constant.
+        </p>
+
+        <p>
+            A rational integral function is finite and continuous for all finite values of the variable.
+            For <m>x^m</m>, being the product of a finite number (<m>m</m>) of continuous functions (each equal to <m>x</m>),
+            is finite and continuous.
+            Hence also <m>Ax^m</m> is finite and continuous;
+            and the sum of any finite number of such terms is finite and continuous (<xref ref="ch1-art-13" text="custom">Art. 13</xref>).
+        </p>
+
+        <p>
+            A rational integral function becomes infinite for <m>x = \pm\infty</m>.
+            Let the function be
+            <md>
+                <mrow>A_nx^n + A_{n-1}x^{n-1} + A_{n-2}x^{n-2} + \dots + A_1x + A_0.</mrow>
+            </md>
+            Writing this in the form
+            <md>
+                <mrow>x^n\left(A_n + \frac{A_{n-1}}{x} + \frac{A_{n-2}}{x^2} + \dots + \frac{A_1}{x^{n-1}} + \frac{A_0}{x^n}\right),</mrow>
+            </md>
+            we see that by taking <m>x</m> great enough (in absolute value) we can make the first factor (<m>x^n</m>)
+            as great as we please, whilst
+            <!-- page 27 (PDF 47) -->
+            the second factor can be made as nearly equal to <m>A_n</m> as we please.
+            Hence the product can be made as great as we please.
+            Moreover, if <m>x</m> be positive the sign of the product will be the same as that of <m>A_n</m>,
+            whilst if <m>x</m> be negative the sign will be the same as that of <m>A_n</m>, or the reverse,
+            according as <m>n</m> is even or odd.
+        </p>
+
+        <p>
+            It follows that in the graphical representation of a rational integral function <m>y = f(x)</m>
+            the curve is everywhere at a finite distance from the axis of <m>x</m>,
+            but recedes from it without limit as <m>x</m> is continually increased, whether positively or negatively.
+            In actually constructing the curve, it is convenient if possible to solve the equation <m>f(x) = 0</m>,
+            as this gives the intersections of the curve with the axis of <m>x</m>.
+        </p>
+
+        <!-- Original: Art. 14, Ex. 1 -->
+        <example xml:id="ch1-art-14-ex-1">
+            <p>
+                The graph of the function
+                <md>
+                    <mrow>y = b</mrow>
+                </md>
+                is a straight line parallel to the axis of <m>x</m> at a distance <m>b</m> from it.
+            </p>
+        </example>
+
+        <!-- Original: Art. 14, Ex. 2 -->
+        <example xml:id="ch1-art-14-ex-2">
+            <p>
+                The graph of
+                <md>
+                    <mrow>y = mx + b</mrow>
+                </md>
+                is a straight line.
+                For this reason a rational integral function (such as <m>mx + b</m>) of the first degree
+                is often called a <sq>linear</sq> function.
+            </p>
+
+            <p>
+                The line cuts the axis of <m>y</m> at the point <m>(0, b)</m>, and the axis of <m>x</m> at the point <m>(-b/m, 0)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 14, Ex. 3 -->
+        <example xml:id="ch1-art-14-ex-3">
+            <p>
+                To trace the curve
+                <md>
+                    <mrow>y = x(1 - x).</mrow>
+                </md>
+            </p>
+
+            <!-- Original: Fig. 13 -->
+            <figure xml:id="ch1-fig-13">
+                <caption/>
+                <image source="ch1-figure-13" width="60%">
+                    <description>
+                        <p>
+                            Axes OX and OY, the axis of <m>x</m> marked with small ticks and labelled 0.5 and 1.0.
+                            A parabola, concave downwards, rises from the lower left through the origin,
+                            reaches its highest point above 0.5 (marked by a dotted vertical line),
+                            and falls through the axis again at 1.0, continuing down to the lower right.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
+            <!-- page 28 (PDF 48) -->
+            <p>
+                We note that <m>y = 0</m> for <m>x = 0</m> and for <m>x = 1</m>.
+                Again, for
+                <md>
+                    <mrow>x \amp = -\infty, \amp -2, \amp \quad -1, \amp \quad 0, \amp \quad 1, \amp \quad 2, \amp \quad 3, \amp \quad +\infty,</mrow>
+                    <!-- The page prints ".0" (with a raised point) for the fifth value; kept. -->
+                    <mrow>\text{we find} \quad y \amp = -\infty, \amp -6, \amp \quad -2, \amp \quad 0, \amp \quad .0, \amp \quad -2, \amp \quad -6, \amp \quad -\infty.</mrow>
+                </md>
+                This is sufficient for shewing the general course of the curve except in the interval between <m>x = 0</m> and <m>x = 1</m>.
+                Inserting a few additional values we find
+                <md>
+                    <mrow>\left\{\begin{array}{lllllllll} x = .1, \amp .2, \amp .3, \amp .4, \amp .5, \amp .6, \amp .7, \amp .8, \amp .9, \\ y = .09, \amp .16, \amp .21, \amp .24, \amp .25, \amp .24, \amp .21, \amp .16, \amp .09. \end{array}\right.</mrow>
+                </md>
+                The figure shews the resulting curve.
+            </p>
+
+            <p>
+                The function might also have been studied under the form
+                <md>
+                    <mrow>y = \tfrac{1}{4} - (x - \tfrac{1}{2})^2,</mrow>
+                </md>
+                which shews that the curve is symmetrical with respect to the line <m>x = \frac{1}{2}</m>;
+                and also that the greatest value of <m>y</m> is <m>\frac{1}{4}</m>.<!-- A speck follows the full stop on the page. -->
+                Any other quadratic function may be treated in a similar manner (cf. Art. 52<!-- XREF: ch3, Art. 52 -->).
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 15 -->
+    <section xml:id="ch1-art-15">
+        <title>Rational Fractions</title>
+
+        <p>
+            <md>
+                <!-- Original: Art. 15 (1) -->
+                <mrow xml:id="ch1-eq-15-1" number="yes">\text{A function} \qquad y = \frac{F(x)}{f(x)}</mrow>
+            </md>
+            which is rational but not integral, is finite and continuous for all finite values of <m>x</m>
+            except those which make <m>f(x) = 0</m>.<!-- Original: footnote * --><fn>It is assumed that the fraction has been reduced to its lowest terms.</fn>
+            For the rational integral functions <m>F(x)</m> and <m>f(x)</m> have been proved to be finite and continuous;
+            and it follows, by <xref ref="ch1-art-13" text="custom">Art. 13</xref>,
+            that the quotient will be finite and continuous except when the denominator vanishes.
+        </p>
+
+        <p>
+            The curve represented by <xref ref="ch1-eq-15-1"/> will cut the axis of <m>x</m> in the points (if any) for which <m>F(x) = 0</m>.
+            It will have asymptotes parallel to <m>y</m> wherever <m>f(x) = 0</m>,
+            whilst for all other finite values of <m>x</m>, <m>y</m> will be finite and continuous.
+            The values of <m>y</m> for <m>x = \pm\infty</m> will depend on the relative order of magnitude of <m>F(x)</m> and <m>f(x)</m>.
+            If <m>F(x)</m> be of higher degree than <m>f(x)</m> the ordinates become infinite;
+            if of lower degree the ordinates diminish indefinitely, the axis of <m>x</m> being an asymptote;
+            if the degrees are the same, there is an asymptote parallel to <m>x</m>.
+        </p>
+
+        <!-- page 29 (PDF 49) -->
+        <p>
+            In cases where the degree of the numerator is not less than that of the denominator,
+            it is convenient to perform the division indicated until the remainder is of lower degree than the divisor,
+            and so express <m>y</m> as the sum of an integral function and a <sq>proper</sq> fraction.
+        </p>
+
+        <!-- Original: Art. 15, Ex. 1 -->
+        <example xml:id="ch1-art-15-ex-1">
+            <p>
+                <md>
+                    <mrow>y = \frac{1 - x}{2x} = -\tfrac{1}{2} + \frac{1}{2x}</mrow>
+                </md>
+                This makes <m>y = 0</m> for <m>x = 1</m>, and <m>y = \pm\infty</m> for <m>x = 0</m>.
+                Also <m>y</m> is positive for <m>1 \gt x \gt 0</m>, and negative outside this interval.
+                From the second form of <m>y</m> it appears that for <m>x = \pm\infty</m> we have <m>y = -\frac{1}{2}</m>.
+                We further find, as corresponding values of <m>x</m> and <m>y</m>:
+                <md>
+                    <mrow>\left\{\begin{array}{lllllllllll} x = -\infty, \amp -3, \amp -2, \amp -1, \amp -.5, \amp 0, \amp .5, \amp 1, \amp 2, \amp 3, \amp +\infty, \\ y = -.5, \amp -.67, \amp -.75, \amp -1, \amp -1.5, \amp \mp\infty, \amp .5, \amp 0, \amp -.25, \amp -.33, \amp -.5. \end{array}\right.</mrow>
+                </md>
+                The figure shews the curve.
+            </p>
+
+            <!-- Original: Fig. 14 -->
+            <figure xml:id="ch1-fig-14">
+                <caption/>
+                <image source="ch1-figure-14" width="70%">
+                    <description>
+                        <p>
+                            Axes X'X and Y'Y crossing at O, with a dashed horizontal line a little below the axis of <m>x</m>
+                            (the asymptote <m>y = -\frac{1}{2}</m>).
+                            A hyperbola with two branches: the right branch comes down from high up beside the positive axis of <m>y</m>,
+                            crosses the axis of <m>x</m> just to the right of O and flattens out towards the dashed line from above;
+                            the left branch runs just below the dashed line far to the left and plunges down beside the negative axis of <m>y</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+
+        <!-- page 30 (PDF 50) -->
+        <!-- Original: Art. 15, Ex. 2 -->
+        <example xml:id="ch1-art-15-ex-2">
+            <p>
+                <md>
+                    <mrow>y = \frac{x(1 - x)}{1 + x} = -x + 2 - \frac{2}{1 + x}.</mrow>
+                </md>
+                Here <m>y = 0</m> for <m>x = 0</m> and <m>x = 1</m>, and <m>y = \pm\infty</m> for <m>x = -1</m>.
+                Also <m>y</m> changes sign as <m>x</m> passes through each of these values.
+                For numerically large values of <m>x</m>, whether positive or negative,
+                the curve approximates to the straight line
+                <md>
+                    <mrow>y = -x + 2,</mrow>
+                </md>
+                lying beneath this line for <m>x = +\infty</m>, and above it for <m>x = -\infty</m>.
+                The figure shews the curve.
+            </p>
+
+            <!-- Original: Fig. 15 -->
+            <figure xml:id="ch1-fig-15">
+                <caption/>
+                <image source="ch1-figure-15" width="70%">
+                    <description>
+                        <p>
+                            Axes X'X and Y'Y crossing at O, both marked with small ticks.
+                            A dashed straight line falls from the upper left to the lower right (the asymptote <m>y = -x + 2</m>),
+                            and a dashed vertical line just left of the axis of <m>y</m> marks <m>x = -1</m>.
+                            One branch of the curve comes down above the slanting asymptote from the upper left,
+                            turns at a minimum and rises steeply beside the vertical asymptote.
+                            The other branch rises from far below beside the vertical asymptote, passes through O,
+                            reaches a small maximum, crosses the axis of <m>x</m> at 1,
+                            and runs down to the lower right just beneath the slanting asymptote.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+
+        <!-- page 31 (PDF 51) -->
+        <!-- Original: Art. 15, Ex. 3 -->
+        <example xml:id="ch1-art-15-ex-3">
+            <p>
+                <md>
+                    <mrow>y = \frac{2x}{1 - x^2}.</mrow>
+                </md>
+                Here <m>y</m> vanishes for <m>x = 0</m>, and for <m>x = \pm\infty</m>, and becomes infinite for <m>x = \pm 1</m>.
+                Again, <m>y</m> is positive for <m>1 \gt x \gt 0</m><!-- A short stroke stands over the "1" on the page; read as a mark of the print. -->
+                and negative for <m>x \gt 1</m>.
+                Also, <m>y</m> changes sign with <m>x</m>.
+            </p>
+
+            <!-- Original: Fig. 16 -->
+            <figure xml:id="ch1-fig-16">
+                <caption/>
+                <image source="ch1-figure-16" width="65%">
+                    <description>
+                        <p>
+                            Axes X'X and Y'Y crossing at O, with dashed vertical lines at <m>x = -1</m> and <m>x = 1</m>.
+                            To the left of <m>x = -1</m> the curve rises from just above the axis of <m>x</m> to infinity beside the left asymptote.
+                            Between the asymptotes it rises steeply from far below, through O, to far above.
+                            To the right of <m>x = 1</m> it comes up from far below beside the right asymptote
+                            and approaches the axis of <m>x</m> from beneath.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+
+        <!-- Original: Art. 15, Ex. 4 -->
+        <example xml:id="ch1-art-15-ex-4">
+            <p>
+                <md>
+                    <mrow>y = \frac{2x}{1 + x^2}.</mrow>
+                </md>
+                As in the preceding Ex. <m>y</m> vanishes for <m>x = 0</m> and <m>x = \pm\infty</m>, and changes sign with <m>x</m>.
+                But the denominator does not vanish for any real value of <m>x</m>, so that <m>y</m> is always finite.
+            </p>
+
+            <!-- Original: Fig. 17 -->
+            <figure xml:id="ch1-fig-17">
+                <caption/>
+                <image source="ch1-figure-17" width="75%">
+                    <description>
+                        <p>
+                            Axes X'X and Y'Y crossing at O.
+                            The curve comes from just below the axis of <m>x</m> at the far left, dips to a minimum,
+                            rises steeply through O to a maximum just to the right of the axis of <m>y</m>,
+                            and then falls slowly towards the axis of <m>x</m> at the far right.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+    </section>
+
+    <!-- page 32 (PDF 52) -->
+    <!-- Original: Examples I -->
+    <exercises xml:id="ch1-examples-1">
+        <title>Examples. I</title>
+
+        <!-- Original: Examples I, 1 -->
+        <exercise xml:id="ch1-examples-1-1">
+            <statement>
+                <p>
+                    Draw graphs of the following functions<!-- Original: footnote * --><fn>The curves should be drawn carefully to scale; for this purpose paper ruled into small squares is useful. The numerical tables of squares, square-roots, and reciprocals, given in the Appendix (Tables A, B, C),<!-- XREF: appendix, Tables A, B, C --> will occasionally help to shorten the arithmetical work.</fn>:
+                    <ol marker="(1)">
+                        <li><p><md><mrow>1 - x^2, \quad x^3.</mrow></md></p></li>
+                        <li><p><md><mrow>(x - 1)(x - 2), \quad x^2 - x + 1.</mrow></md></p></li>
+                        <li><p><md><mrow>x(1 - x)^2, \quad x^2(1 - x)^2.</mrow></md></p></li>
+                        <li><p><md><mrow>\frac{1}{x}, \quad x + \frac{1}{x}, \quad x - \frac{1}{x}.</mrow></md></p></li>
+                        <li><p><md><mrow>\sqrt{x}, \quad \frac{1}{\sqrt{x}}.</mrow></md></p></li>
+                        <li><p><md><mrow>\sqrt{(1 - x^2)}, \quad \frac{1}{\sqrt{(1 - x^2)}}.</mrow></md></p></li>
+                        <li><p><md><mrow>\frac{(x - 1)(x - 2)}{x}, \quad \frac{(x - 1)(x - 3)}{x - 2}.</mrow></md></p></li>
+                        <li><p><md><mrow>\frac{x^2}{1 - x^2}, \quad \frac{x^2}{1 + x^2}.</mrow></md></p></li>
+                        <li><p><md><mrow>\frac{1 - x + x^2}{1 + x + x^2}.</mrow></md></p></li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples I, 2 -->
+        <exercise xml:id="ch1-examples-1-2">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\frac{x}{1 - x}, \quad \frac{x}{(1 - x)^2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples I, 3 -->
+        <exercise xml:id="ch1-examples-1-3">
+            <statement>
+                <p>
+                    Prove that the equation
+                    <md>
+                        <mrow>2x^3 + 5x^2 - 5x - 3 = 0</mrow>
+                    </md>
+                    has a root between <m>-\infty</m> and <m>-1</m>, another between <m>-1</m> and 0, and a third between 1 and 2.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples I, 4 -->
+        <exercise xml:id="ch1-examples-1-4">
+            <statement>
+                <p>
+                    Prove that the equation
+                    <md>
+                        <mrow>2x^3 + 7x^2 + 3x - 5 = 0</mrow>
+                    </md>
+                    has three real roots, and find roughly their situations.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples I, 5 -->
+        <exercise xml:id="ch1-examples-1-5">
+            <statement>
+                <p>
+                    Find roughly the situations of the roots of
+                    <md>
+                        <mrow>2x^3 - 3x^2 - 36x + 10 = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples I, 6 -->
+        <exercise xml:id="ch1-examples-1-6">
+            <statement>
+                <p>
+                    Prove that every algebraic equation of odd degree has at least one real root;
+                    and that every equation of even degree, whose first and last coefficients have opposite signs,
+                    has at least two real roots, one positive and one negative.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- page 33 (PDF 53) -->
+    <!-- Original: Art. 16 -->
+    <section xml:id="ch1-art-16">
+        <title>Transcendental Functions. The Circular Functions</title>
+
+        <p>
+            The first place among transcendental functions is claimed by the <sq>circular</sq> functions
+            <md>
+                <mrow>\sin x, \quad \cos x, \quad \tan x, \quad \text{\&amp;c.},</mrow>
+            </md>
+            whose definitions and properties are given in books on Trigonometry.
+        </p>
+
+        <p>
+            The function <m>\sin x</m> is continuous for all values of <m>x</m>.
+            For
+            <md>
+                <mrow>\delta(\sin x) \amp = \sin(x + \delta x) - \sin x</mrow>
+                <mrow>\amp = 2\sin\tfrac{1}{2}\delta x \cdot \cos(x + \tfrac{1}{2}\delta x).</mrow>
+            </md>
+            The last factor is always finite, and the product of the remaining factors can be made as small as we please
+            by taking <m>\delta x</m> small enough.
+        </p>
+
+        <p>
+            In the same way we may shew that <m>\cos x</m> is continuous.
+            This result is, however, included in the former, since
+            <md>
+                <mrow>\cos x = \sin(x + \tfrac{1}{2}\pi).</mrow>
+            </md>
+            <md>
+                <mrow>\text{Again, since} \qquad \tan x = \frac{\sin x}{\cos x},</mrow>
+            </md>
+            the continuity of <m>\sin x</m> and <m>\cos x</m> involves (<xref ref="ch1-art-13" text="custom">Art. 13</xref>)
+            that of <m>\tan x</m>, except for those values of <m>x</m> which make <m>\cos x = 0</m>.
+            These are given by <m>x = (n + \frac{1}{2})\pi</m>, where <m>n</m> is integral.
+        </p>
+
+        <p>
+            In the same way we might treat the cases of <m>\sec x</m>, <m>\operatorname{cosec} x</m>, <m>\cot x</m>.
+        </p>
+
+        <p>
+            The figures on <xref ref="ch1-fig-18" text="custom">p. 34</xref> shew the graphs of <m>\sin x</m> and <m>\tan x</m>.
+            The reader should observe how immediately such relations as
+            <md>
+                <mrow>\sin(-x) \amp = -\sin x, \amp \sin(\pi - x) \amp = \sin x,</mrow>
+                <mrow>\sin(x + \pi) \amp = -\sin x, \amp \tan(x + \pi) \amp = \tan x</mrow>
+            </md>
+            can be read off from the symmetries of the curves.
+        </p>
+
+        <!-- page 34 (PDF 54) -->
+        <!-- Original: Fig. 18 -->
+        <figure xml:id="ch1-fig-18">
+            <caption/>
+            <image source="ch1-figure-18" width="80%">
+                <description>
+                    <p>
+                        The graph of <m>y = \sin x</m> from <m>-2\pi</m> to <m>2\pi</m>, with axes X'X and Y'Y crossing at O.
+                        The axis of <m>x</m> is marked <m>-2\pi</m>, <m>-\pi</m>, <m>\pi</m>, <m>2\pi</m>.
+                        The wave crosses the axis at each multiple of <m>\pi</m>;
+                        dotted vertical lines are drawn from its crests and troughs to the axis.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 19 -->
+        <figure xml:id="ch1-fig-19">
+            <caption/>
+            <image source="ch1-figure-19" width="80%">
+                <description>
+                    <p>
+                        The graph of <m>y = \tan x</m> from 0 to <m>2\pi</m>.
+                        The vertical axis is marked from <m>-4</m> to 4, and the horizontal axis
+                        <m>\frac{1}{2}\pi</m>, <m>\pi</m>, <m>\frac{3}{2}\pi</m>, <m>2\pi</m>.
+                        Dashed vertical lines at <m>\frac{1}{2}\pi</m> and <m>\frac{3}{2}\pi</m> are asymptotes.
+                        The curve rises from 0 at the origin towards the first asymptote,
+                        comes up again from far below it through <m>\pi</m> to the second asymptote,
+                        and comes up again from far below that to 0 at <m>2\pi</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 35 (PDF 55) -->
+    <!-- Original: Art. 17 -->
+    <section xml:id="ch1-art-17">
+        <title>The Exponential Function</title>
+
+        <p>
+            We consider next the <sq>exponential</sq> function.
+            This may be defined in various ways; perhaps the simplest, for our purpose,
+            is to define it as the sum of the infinite series
+            <md>
+                <!-- Original: Art. 17 (1) -->
+                <mrow xml:id="ch1-eq-17-1" number="yes">1 + x + \frac{x^2}{1 \cdot 2} + \frac{x^3}{1 \cdot 2 \cdot 3} + \dots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To see that this series is convergent, and has therefore a definite <sq>sum,</sq> for any given value of <m>x</m>,
+            we notice that the ratio of the <m>(m + 1)</m>th term to the <m>m</m>th is <m>x/m</m>.
+            This ratio can be made as small as we please (in absolute value) by taking <m>m</m> great enough.
+            Hence a point in the series can always be found after which the successive terms will diminish more rapidly
+            than those of any given geometrical progression whatever.
+            The series is therefore convergent, by <xref ref="ch1-art-6" text="custom">Art. 6</xref>.
+            It is, moreover, <sq>absolutely</sq> convergent.
+        </p>
+
+        <p>
+            If we denote the sum of the series <xref ref="ch1-eq-17-1"/> by <m>E(x)</m>, it may be shewn that
+            <md>
+                <!-- Original: Art. 17 (2) -->
+                <mrow xml:id="ch1-eq-17-2" number="yes">E(x) \times E(y) = E(x + y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The proof involves the rule for multiplication of absolutely convergent series.
+            Let
+            <md>
+                <!-- Original: Art. 17 (3) -->
+                <mrow xml:id="ch1-eq-17-3" number="yes">\left.\begin{aligned} \amp u_0 + u_1 + u_2 + \dots + u_n + \dots \\ \text{and} \qquad \amp v_0 + v_1 + v_2 + \dots + v_n + \dots \end{aligned}\right\}</mrow>
+            </md>
+            be two such series, whose sums are <m>U</m> and <m>V</m> respectively; and consider the series
+            <md>
+                <!-- Original: Art. 17 (4) -->
+                <mrow xml:id="ch1-eq-17-4" number="yes">w_0 + w_1 + w_2 + \dots + w_n + \dots,</mrow>
+            </md>
+            where <m>w_n</m> consists of all the products of <sq>weight</sq><!-- Original: footnote * --><fn>The <sq>weight</sq> is the sum of the suffixes.</fn> <m>n</m>
+            which can be formed by multiplying a term of one of the given series <xref ref="ch1-eq-17-3"/> by a term of the other; viz.
+            <md>
+                <mrow>w_0 = u_0v_0, \quad w_1 = u_0v_1 + u_1v_0, \quad \dots\dots \quad w_n \amp = u_0v_n + u_1v_{n-1} + u_2v_{n-2} + \dots</mrow>
+                <!-- Original: Art. 17 (5) -->
+                <mrow xml:id="ch1-eq-17-5" number="yes">\amp + u_{n-1}v_1 + u_nv_0.</mrow>
+            </md>
+            We will first shew that the series <xref ref="ch1-eq-17-4"/> will be absolutely convergent,
+            and that its sum will be <m>UV</m>, the product of the sums of the two former series.
+        </p>
+
+        <p>
+            Let us write
+            <md>
+                <!-- Original: Art. 17 (5), the number printed a second time (the previous display is also numbered (5)) -->
+                <mrow xml:id="ch1-eq-17-5-second" number="yes">\left.\begin{aligned} U_n \amp = u_0 + u_1 + u_2 + \dots + u_n, \\ V_n \amp = v_0 + v_1 + v_2 + \dots + v_n, \\ W_n \amp = w_0 + w_1 + w_2 + \dots + w_n \end{aligned}\right\}.</mrow>
+            </md>
+            <!-- page 36 (PDF 56) -->
+            Then it is evident, from the actual multiplication, that the product <m>U_nV_n</m> includes all the terms of <m>W_n</m>, and others;
+            whilst <m>W_{2n}</m> includes all the terms of the product <m>U_nV_n</m>, and others.
+            Hence in the case where the given series <xref ref="ch1-eq-17-3"/> consist entirely of positive terms, we shall have
+            <md>
+                <!-- Original: Art. 17 (6) -->
+                <mrow xml:id="ch1-eq-17-6" number="yes">W_n \lt U_nV_n \lt UV.</mrow>
+            </md>
+            The ascending sequence of magnitudes <m>W_0, W_1, W_2, \dots</m> will therefore
+            (<xref ref="ch1-art-2" text="custom">Art. 2</xref>) have an upper limit not exceeding <m>UV</m>.
+            Again, since
+            <md>
+                <!-- Original: Art. 17 (7) -->
+                <mrow xml:id="ch1-eq-17-7" number="yes">W_{2n} \gt U_nV_n,</mrow>
+            </md>
+            it is evident that the upper limit in question cannot be less than <m>UV</m>.
+            Hence the series <xref ref="ch1-eq-17-4"/> is convergent, and its sum is <m>UV</m>.
+            It also follows that if we write
+            <md>
+                <!-- Original: Art. 17 (8) -->
+                <mrow xml:id="ch1-eq-17-8" number="yes">U_nV_n = W_n + R_n,</mrow>
+            </md>
+            <md>
+                <!-- Original: Art. 17 (9) -->
+                <mrow xml:id="ch1-eq-17-9" number="yes">\text{where} \qquad R_n = (u_1v_n + u_2v_{n-1} + \dots + u_nv_1) + \dots + u_nv_n,</mrow>
+            </md>
+            then <m>R_n</m> can be made as small as we please by taking <m>n</m> great enough.
+        </p>
+
+        <p>
+            We have still to examine the case where the series <xref ref="ch1-eq-17-3"/>, one or both,
+            contain negative as well as positive terms.
+            With the above definition of <m>R_n</m> it appears that if both series be absolutely convergent,
+            the limiting value of <m>R_n</m> will be zero when all the letters are made positive.
+            That is, the sum of the absolute values of the several terms of <m>R_n</m>
+            can be made less than any assigned magnitude by taking <m>n</m> great enough.
+            It will be <em>à fortiori</em> true that the absolute value of the actual quantity <m>R_n</m>,
+            which includes both positive and negative terms, can be made as small as we please by taking <m>n</m> great enough.
+            It follows from <xref ref="ch1-eq-17-8"/> that the limiting value of <m>W_n</m> will be equal to that of <m>U_nV_n</m>,
+            <em>i.e.</em> it will be equal to <m>UV</m>.
+        </p>
+
+        <p>
+            In the application to the exponential series, we put
+            <md>
+                <mrow>u_n = \frac{x^n}{n!}, \quad v_n = \frac{y^n}{n!},</mrow>
+            </md>
+            with the convention that <m>u_0 = 1</m>, <m>v_0 = 1</m>, so that
+            <md>
+                <mrow>U = E(x), \qquad V = E(y).</mrow>
+            </md>
+            <!-- page 37 (PDF 57) -->
+            Hence <m>w_0 = 1</m>, and (for <m>n \gt 0</m>)
+            <md>
+                <mrow>w_n \amp = \frac{x^n}{n!} \cdot 1 + \frac{x^{n-1}}{(n - 1)!} \cdot \frac{y}{1} + \frac{x^{n-2}}{(n - 2)!} \cdot \frac{y^2}{2!} + \dots + \frac{x}{1} \cdot \frac{y^{n-1}}{(n - 1)!} + 1 \cdot \frac{y^n}{n!}</mrow>
+                <mrow>\amp = \frac{1}{n!}\left\{x^n + \frac{n}{1}x^{n-1}y + \frac{n(n - 1)}{1 \cdot 2}x^{n-2}y^2 + \dots + \frac{n}{1}xy^{n-1} + y^n\right\}</mrow>
+                <mrow>\amp = \frac{(x + y)^n}{n!},</mrow>
+            </md>
+            by the Binomial Theorem.
+            The several terms of the series <xref ref="ch1-eq-17-4"/> coincide therefore with those of the series for <m>E(x + y)</m>.
+            Hence the result <xref ref="ch1-eq-17-2"/>.
+        </p>
+
+        <p>
+            It follows from <xref ref="ch1-eq-17-2"/> that
+            <md>
+                <!-- Original: Art. 17 (10) -->
+                <mrow xml:id="ch1-eq-17-10" number="yes">E(x) \times E(y) \times E(z) = E(x + y) \times E(z) = E(x + y + z),</mrow>
+            </md>
+            and so on for any number of such factors.
+            <md>
+                <!-- Original: Art. 17 (11) -->
+                <mrow xml:id="ch1-eq-17-11" number="yes">\text{Also, since} \amp \amp E(x) \times E(-x) \amp = E(0) = 1,</mrow>
+                <!-- Original: Art. 17 (12) -->
+                <mrow xml:id="ch1-eq-17-12" number="yes">\text{we have} \amp \amp E(-x) \amp = \frac{1}{E(x)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The function <m>E(x)</m> is continuous for all finite values of <m>x</m>.
+            For, writing <m>h</m> for <m>\delta x</m>, we have
+            <md>
+                <mrow>E(x + h) - E(x) \amp = E(x) \cdot E(h) - E(x)</mrow>
+                <mrow>\amp = E(x)\{E(h) - 1\}.</mrow>
+            </md>
+            <md>
+                <mrow>\text{Now} \qquad E(h) - 1 = h\left(1 + \frac{h}{2!} + \frac{h^2}{3!} + \dots\right).</mrow>
+            </md>
+            It is easily seen that the series in brackets is absolutely convergent,
+            and that its sum approaches the limit 1 as <m>h</m> is indefinitely diminished;
+            whilst the factor <m>h</m> can be made as small as we please.
+            Hence <m>E(x + h) - E(x)</m> can be made as small as we please by taking <m>h</m> small enough.
+        </p>
+
+        <p>
+            When <m>x</m> is positive, every term of the series <xref ref="ch1-eq-17-1"/> continually increases with <m>x</m>,
+            and becomes infinite for <m>x = +\infty</m>.
+            The same holds <em>à fortiori</em> for the sum <m>E(x)</m>.
+            Also, in virtue of <xref ref="ch1-eq-17-12"/>, it appears that if <m>x</m> be positive <m>E(-x)</m> is positive
+            and continually diminishes in absolute value as <m>x</m> increases, and vanishes for <m>x = \infty</m>.
+            Hence as <m>x</m> increases from <m>-\infty</m> to <m>+\infty</m>,
+            the function <m>E(x)</m> continually increases from 0 to <m>+\infty</m>,
+            and assumes once, and only once, every intermediate value.
+        </p>
+
+        <!-- page 38 (PDF 58) -->
+        <p>
+            The accompanying figure shews the curve
+            <md>
+                <mrow>y = E(x).</mrow>
+            </md>
+            A column of numerical values of the function <m>E(x)</m> is given in Table E<!-- XREF: appendix, Table E --> at the end of the book.
+        </p>
+
+        <!-- Original: Fig. 20 -->
+        <figure xml:id="ch1-fig-20">
+            <caption/>
+            <image source="ch1-figure-20" width="65%">
+                <description>
+                    <p>
+                        The curve <m>y = E(x)</m> from <m>x = -3</m> to <m>x = 2</m>.
+                        The axis of <m>x</m> is marked <m>-3</m>, <m>-2</m>, <m>-1</m>, 0, 1, 2 and the axis of <m>y</m> 1 to 7.
+                        The curve runs just above the axis of <m>x</m> at the left, crosses the axis of <m>y</m> at height 1,
+                        and rises ever more steeply, reaching about 7 at <m>x = 2</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 39 (PDF 59) -->
+    <!-- Original: Art. 18 -->
+    <section xml:id="ch1-art-18">
+        <title>The number <m>e</m></title>
+
+        <p>
+            If we form the product of <m>n</m> factors, each equal to <m>E(1)</m>, we have,
+            as in <xref ref="ch1-eq-17-10" text="custom">Art. 17, (10)</xref>,
+            <md>
+                <!-- Original: Art. 18 (1) -->
+                <mrow xml:id="ch1-eq-18-1" number="yes">\{E(1)\}^n = E(1 + 1 + \dots \text{ to } n \text{ terms}) = E(n).</mrow>
+            </md>
+            It is usual to denote the quantity <m>E(1)</m>, or
+            <md>
+                <!-- Original: Art. 18 (2) -->
+                <mrow xml:id="ch1-eq-18-2" number="yes">1 + 1 + \frac{1}{2!} + \frac{1}{3!} + \dots,</mrow>
+            </md>
+            by the symbol <m>e</m>.
+            Its value to seven places of decimals is
+            <md>
+                <mrow>e = 2.7182818.</mrow>
+            </md>
+        </p>
+
+        <p>
+            With this notation, we have, if <m>n</m> be a positive integer,
+            <md>
+                <!-- Original: Art. 18 (3) -->
+                <mrow xml:id="ch1-eq-18-3" number="yes">E(n) = e^n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Again, if <m>m/n</m> be an arithmetical fraction (in its lowest terms), we have
+            <md>
+                <mrow>\left\{E\left(\frac{m}{n}\right)\right\}^n = E\left(\frac{m}{n} + \frac{m}{n} + \dots \text{ to } n \text{ terms}\right) = E(m) = e^m,</mrow>
+            </md>
+            <md>
+                <!-- Original: Art. 18 (4) -->
+                <mrow xml:id="ch1-eq-18-4" number="yes">\text{and therefore} \qquad E\left(\frac{m}{n}\right) = e^{\frac{m}{n}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, if <m>x</m> be any positive rational quantity, integral or fractional, we have
+            <md>
+                <!-- Original: Art. 18 (5) -->
+                <mrow xml:id="ch1-eq-18-5" number="yes">E(x) = e^x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It follows, from <xref ref="ch1-eq-17-12" text="custom">Art. 17 (12)</xref>, that
+            <md>
+                <mrow>E(-x) = \frac{1}{e^x} = e^{-x},</mrow>
+            </md>
+            so that the formula <xref ref="ch1-eq-18-5"/> holds for <em>all</em> rational values of <m>x</m>,
+            whether positive or negative.<!-- Original: footnote * --><fn>The investigations of Arts. <xref ref="ch1-art-17" text="custom">17</xref>, <xref ref="ch1-art-18" text="custom">18</xref> are due, substantially, to Cauchy, <pubtitle>Analyse Algébrique</pubtitle> (1821).</fn>
+        </p>
+
+        <!-- page 40 (PDF 60) -->
+        <p>
+            The actual calculation of <m>e</m> is very simple.
+            The first 13 terms of the series <xref ref="ch1-eq-18-2"/> are as follows:
+            <md>
+                <mrow>1 + 1 \amp = 2 \amp \frac{1}{7!} \amp = .000\,198\,413</mrow>
+                <mrow>\frac{1}{2!} \amp = .5 \amp \frac{1}{8!} \amp = .000\,024\,802</mrow>
+                <mrow>\frac{1}{3!} \amp = .166\,666\,667 \amp \frac{1}{9!} \amp = .000\,002\,756</mrow>
+                <mrow>\frac{1}{4!} \amp = .041\,666\,667 \amp \frac{1}{10!} \amp = .000\,000\,276</mrow>
+                <mrow>\frac{1}{5!} \amp = .008\,333\,333 \amp \frac{1}{11!} \amp = .000\,000\,025</mrow>
+                <mrow>\frac{1}{6!} \amp = .001\,388\,889 \amp \frac{1}{12!} \amp = .000\,000\,002</mrow>
+            </md>
+            The sum of these numbers is 2.718281830.
+            The error involved in neglecting the remaining terms is
+            <md>
+                <mrow>\frac{1}{13!} + \frac{1}{14!} + \frac{1}{15!} + \dots,</mrow>
+            </md>
+            which is less than
+            <md>
+                <mrow>\frac{1}{13!}\left(1 + \frac{1}{13} + \frac{1}{13^2} + \frac{1}{13^3} + \dots\right), \quad \text{or} \quad \frac{1}{12 \cdot 12!},</mrow>
+            </md>
+            and therefore does not affect the ninth place of decimals.
+            Hence, allowing for the errors of the last figures in the above table,
+            we may say with confidence that the result just found represents the value of <m>e</m> correctly to seven decimal places.
+        </p>
+
+        <p>
+            In this book we shall have no need to recognize irrational indices,
+            and the symbol <m>e^x</m>, when <m>x</m> is irrational, is therefore to be considered as (so far) undefined.
+            We may now define it as merely another symbol for the sum of the series <m>E(x)</m>.
+            The advantage of this definition is that the notation serves to remind us of the algebraical laws
+            to which the function is subject.
+            Thus we have
+            <md>
+                <mrow>e^x \cdot e^y = E(x) \times E(y) = E(x + y) = e^{x+y},</mrow>
+            </md>
+            whether <m>x</m> and <m>y</m> be rational or irrational.
+        </p>
+    </section>
+
+    <!-- page 41 (PDF 61) -->
+    <!-- Original: Art. 19 -->
+    <section xml:id="ch1-art-19">
+        <title>The Hyperbolic Functions</title>
+
+        <p>
+            There are certain combinations of exponential functions whose properties have a close formal analogy
+            with those of the ordinary trigonometrical functions.
+            They are called the hyperbolic sine, cosine, tangent,
+            &amp;c.<!-- Original: footnote * --><fn>They have in some respects the same relation to the rectangular hyperbola that the circular functions have to the circle. See Art. 98, Ex. 4.<!-- XREF: ch7, Art. 98, Ex. 4 --></fn>,
+            and are defined and denoted as follows:
+            <md>
+                <!-- Original: Art. 19 (1); the footnote mark † printed after the number is attached after the display -->
+                <mrow xml:id="ch1-eq-19-1" number="yes">\left.\begin{aligned} \sinh x \amp = \tfrac{1}{2}(e^x - e^{-x}) = x + \frac{x^3}{3!} + \frac{x^5}{5!} + \dots, \\ \cosh x \amp = \tfrac{1}{2}(e^x + e^{-x}) = 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \dots \end{aligned}\right\},</mrow>
+            </md><!-- Original: footnote † --><fn>The series are added according to the rule proved at the end of <xref ref="ch1-art-6" text="custom">Art. 6</xref>.</fn>
+            <md>
+                <!-- Original: Art. 19 (2) -->
+                <mrow xml:id="ch1-eq-19-2" number="yes">\left.\begin{aligned} \tanh x \amp = \frac{\sinh x}{\cosh x}, \amp \operatorname{sech} x \amp = \frac{1}{\cosh x}, \\ \coth x \amp = \frac{\cosh x}{\sinh x}, \amp \operatorname{cosech} x \amp = \frac{1}{\sinh x} \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We notice that <m>\cosh x</m>, like <m>\cos x</m>, is an <sq>even</sq> function of <m>x</m>;
+            <em>i.e.</em> it is unaltered by writing <m>-x</m> for <m>x</m>;
+            whilst <m>\sinh x</m>, like <m>\sin x</m>, is an <sq>odd</sq> function,
+            <em>i.e.</em> the function is unaltered in absolute value but reversed in sign
+            by the same substitution of <m>-x</m> for <m>x</m>.
+        </p>
+
+        <p>
+            The continuity of <m>\cosh x</m> and <m>\sinh x</m> follows from that of <m>e^x</m> and <m>e^{-x}</m>
+            by a theorem of <xref ref="ch1-art-13" text="custom">Art. 13</xref>.
+            The figure on the next page shews the curves
+            <md>
+                <mrow>y = e^x, \quad y = e^{-x},</mrow>
+            </md>
+            together with the curves
+            <md>
+                <mrow>y = \cosh x, \quad y = \sinh x,</mrow>
+            </md>
+            which are derived from them by taking half the sum, and half the difference, of the ordinates,
+            respectively.<!-- Original: footnote ‡ --><fn>The curve <m>y = \cosh x</m> is known in Statics as the <sq>catenary,</sq> from its being the form assumed by a chain of uniform density hanging freely under gravity.</fn>
+        </p>
+
+        <!-- page 42 (PDF 62) -->
+        <!-- Original: Fig. 21 -->
+        <figure xml:id="ch1-fig-21">
+            <caption/>
+            <image source="ch1-figure-21" width="70%">
+                <description>
+                    <p>
+                        Axes X'X and Y'Y crossing at O, the axis of <m>x</m> marked <m>-2</m>, <m>-1</m>, 1, 2.
+                        Two dashed curves, <m>y = e^x</m> and <m>y = e^{-x}</m>, cross on the axis of <m>y</m> at height 1,
+                        each running close to the axis of <m>x</m> on one side and rising steeply on the other.
+                        A full curve, <m>y = \cosh x</m>, is a U-shaped curve touching the dashed curves' crossing point from above at its lowest point.
+                        A second full curve, <m>y = \sinh x</m>, rises from the lower left through O to the upper right,
+                        approaching the curve of <m>\cosh x</m> at the far right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 43 (PDF 63) -->
+        <p>
+            Since <m>\sinh x</m> and <m>\cosh x</m> are continuous, whilst <m>\cosh x</m> never vanishes,
+            it follows that <m>\tanh x</m> is continuous for all values of <m>x</m>.
+            <xref ref="ch1-fig-22" text="custom">Fig. 22</xref> shews the curve
+            <md>
+                <mrow>y = \tanh x.</mrow>
+            </md>
+            This has the lines <m>y = \pm 1</m> as asymptotes.<!-- Original: footnote * --><fn>The numerical values (to three places) of the functions <m>\cosh x</m>, <m>\sinh x</m>, <m>\tanh x</m>, for values of <m>x</m> ranging from 0 to 2.5 at intervals of 0.1, are given in the Appendix, Table E.<!-- XREF: appendix, Table E --></fn>
+        </p>
+
+        <!-- Original: Fig. 22 -->
+        <figure xml:id="ch1-fig-22">
+            <caption/>
+            <image source="ch1-figure-22" width="75%">
+                <description>
+                    <p>
+                        Axes X'X and Y'Y crossing at O, the axis of <m>x</m> marked <m>-2</m>, <m>-1</m>, 1, 2.
+                        Dashed horizontal lines at <m>y = 1</m> and <m>y = -1</m>.
+                        The curve <m>y = \tanh x</m> rises from just above the lower dashed line at the left,
+                        passes through O, and flattens out just below the upper dashed line at the right.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It is evident from the definitions <xref ref="ch1-eq-19-1"/> that
+            <md>
+                <!-- Original: Art. 19 (3) -->
+                <mrow xml:id="ch1-eq-19-3" number="yes">\cosh x + \sinh x = e^x, \quad \cosh x - \sinh x = e^{-x},</mrow>
+            </md>
+            whence, by multiplication,
+            <md>
+                <!-- Original: Art. 19 (4) -->
+                <mrow xml:id="ch1-eq-19-4" number="yes">\cosh^2 x - \sinh^2 x = 1.</mrow>
+            </md>
+            From this we derive, dividing by <m>\cosh^2 x</m> and <m>\sinh^2 x</m>, respectively,
+            <md>
+                <!-- Original: Art. 19 (5) -->
+                <mrow xml:id="ch1-eq-19-5" number="yes">\left.\begin{aligned} \operatorname{sech}^2 x \amp = 1 - \tanh^2 x, \\ \operatorname{cosech}^2 x \amp = \coth^2 x - 1 \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The formulæ <xref ref="ch1-eq-19-4"/> and <xref ref="ch1-eq-19-5"/> correspond to the trigonometrical formulæ
+            <md>
+                <!-- Original: Art. 19 (6) -->
+                <mrow xml:id="ch1-eq-19-6" number="yes">\cos^2 x + \sin^2 x = 1,</mrow>
+                <!-- Original: Art. 19 (7) -->
+                <mrow xml:id="ch1-eq-19-7" number="yes">\left.\begin{aligned} \sec^2 x \amp = 1 + \tan^2 x, \\ \operatorname{cosec}^2 x \amp = \cot^2 x + 1 \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 44 (PDF 64) -->
+        <p>
+            Again, from <xref ref="ch1-eq-19-1"/> and <xref ref="ch1-eq-19-3"/> we easily find
+            <md>
+                <!-- Original: Art. 19 (8) -->
+                <mrow xml:id="ch1-eq-19-8" number="yes">\left.\begin{aligned} \sinh(x \pm y) \amp = \sinh x\cosh y \pm \cosh x\sinh y, \\ \cosh(x \pm y) \amp = \cosh x\cosh y \pm \sinh x\sinh y, \end{aligned}\right\}</mrow>
+            </md>
+            whence, as particular cases,
+            <md>
+                <!-- Original: Art. 19 (9) -->
+                <mrow xml:id="ch1-eq-19-9" number="yes">\left.\begin{aligned} \sinh 2x \amp = 2\sinh x\cosh x, \\ \cosh 2x \amp = \cosh^2 x + \sinh^2 x, \end{aligned}\right\}</mrow>
+            </md>
+        </p>
+
+        <p>
+            These are the analogues of the trigonometrical formulæ
+            <md>
+                <!-- Original: Art. 19 (10) -->
+                <mrow xml:id="ch1-eq-19-10" number="yes">\left.\begin{aligned} \sin(x \pm y) \amp = \sin x\cos y \pm \cos x\sin y, \\ \cos(x \pm y) \amp = \cos x\cos y \mp \sin x\sin y, \end{aligned}\right\}</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: Art. 19 (11) -->
+                <mrow xml:id="ch1-eq-19-11" number="yes">\left.\begin{aligned} \sin 2x \amp = 2\sin x\cos x, \\ \cos 2x \amp = \cos^2 x - \sin^2 x \end{aligned}\right\}</mrow>
+            </md>
+            respectively.
+        </p>
+    </section>
+
+    <!-- Original: Art. 20 -->
+    <section xml:id="ch1-art-20">
+        <title>Inverse Functions in general</title>
+
+        <p>
+            If <m>y</m> be a continuous function of <m>x</m>, then under certain conditions <m>x</m> will be a continuous function of <m>y</m>.
+            This will be the case whenever the range of <m>x</m> admits of being divided into portions (not infinitely small)
+            such that within each the function <m>y</m> steadily increases, or steadily decreases, as <m>x</m> increases.
+        </p>
+
+        <p>
+            Let us suppose that as <m>x</m> increases from <m>a</m> to <m>b</m> the value of <m>y</m> steadily increases
+            from <m>\alpha</m> to <m>\beta</m>.
+            Then corresponding to any given value of <m>y</m> between <m>\alpha</m> and <m>\beta</m>
+            there will be one and only one value of <m>x</m> between <m>a</m> and <m>b</m>.
+            Hence if we restrict
+            <!-- page 45 (PDF 65) -->
+            ourselves to values of <m>x</m> within this interval, <m>x</m> will be a single-valued function of <m>y</m>.
+            Also, if we give any positive increment <m>\epsilon</m> to <m>x</m>, within the above interval,
+            <m>y</m> will have a certain finite increment <m>\sigma</m>,
+            and for all values of <m>\delta y</m> less than <m>\sigma</m>, we shall have <m>\delta x \lt \epsilon</m>.
+            A similar argument holds if the increment of <m>x</m> be negative.
+            Hence we can find a positive quantity <m>\sigma</m> such that, <m>\epsilon</m> being any assigned positive quantity,
+            however small, <m>|\delta x| \lt \epsilon</m> for all values of <m>\delta y</m> such that <m>|\delta y| \lt \sigma</m>.
+            But this is the condition for the continuity of <m>x</m> regarded as a function of <m>y</m>
+            (<xref ref="ch1-art-9" text="custom">Art. 9</xref>).
+        </p>
+
+        <!-- Original: Fig. 23 -->
+        <figure xml:id="ch1-fig-23">
+            <caption/>
+            <image source="ch1-figure-23" width="45%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        An arc of a curve rises from left to right, ever more steeply.
+                        From two neighbouring points of the arc, lines are drawn horizontally to the axis of <m>y</m>
+                        and vertically down to the axis of <m>x</m>, making two narrow overlapping rectangles with the axes.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The same conclusion obviously holds, if <m>y</m> steadily diminishes in the interval from <m>x = a</m> to <m>x = b</m>.
+        </p>
+
+        <p>
+            If we do not limit ourselves to a range of <m>x</m> within which the function steadily increases, or steadily diminishes,
+            then to any given value of <m>y</m> there may correspond more than one value of <m>x</m>;
+            the inverse function is then said to be <sq>many-valued.</sq>
+            Again, it may (and in general will) happen that through some ranges of <m>y</m> there are no corresponding values of <m>x</m>,
+            <em>i.e.</em> the inverse function does not exist.
+        </p>
+
+        <!-- Original: Art. 20, Ex. -->
+        <example xml:id="ch1-art-20-ex">
+            <p>
+                Let <m>y = x^2</m>.
+                This is a continuous function of <m>x</m>, and, if <m>x</m> be positive, continuously increases with <m>x</m>.
+                Hence <m>x, = \sqrt{y}</m>, is a continuous function of <m>y</m>.
+                If <m>x</m> be unrestricted as to sign, we have two values of <m>x</m> for every positive value of <m>y</m>;
+                these are usually denoted by <m>\pm\sqrt{y}</m>.
+                If <m>y</m> be negative, the inverse function <m>\sqrt{y}</m> does not exist.
+            </p>
+        </example>
+
+        <p>
+            <md>
+                <!-- Original: Art. 20 (1) -->
+                <mrow xml:id="ch1-eq-20-1" number="yes">\text{If} \qquad y = f(x),</mrow>
+            </md>
+            the inverse functional relation is sometimes expressed by
+            <md>
+                <!-- Original: Art. 20 (2) -->
+                <mrow xml:id="ch1-eq-20-2" number="yes">x = f^{-1}(y).</mrow>
+            </md>
+            <md>
+                <!-- Original: Art. 20 (3) -->
+                <mrow xml:id="ch1-eq-20-3" number="yes">\text{We then have} \qquad f\{f^{-1}(y)\} = f(x) = y,</mrow>
+            </md>
+            <em>i.e.</em> the functional symbols <m>f</m> and <m>f^{-1}</m> cancel one another.
+            This is the reason of the notation <xref ref="ch1-eq-20-2"/>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 21 -->
+    <section xml:id="ch1-art-21">
+        <title>The Inverse Circular Functions</title>
+
+        <p>
+            The <sq>goniometric</sq> or <sq>inverse circular</sq> functions
+            <md>
+                <mrow>\sin^{-1} x, \qquad \cos^{-1} x, \qquad \tan^{-1} x, \quad \text{\&amp;c.}</mrow>
+            </md>
+            are many-valued.
+        </p>
+
+        <p>
+            The functions <m>\sin^{-1} x</m>, <m>\cos^{-1} x</m> exist for values of <m>x</m> ranging from <m>-1</m> to <m>+1</m>,
+            but not for values outside these limits.
+        </p>
+
+        <!-- page 46 (PDF 66) -->
+        <p>
+            The function <m>\tan^{-1} x</m> exists for all values of <m>x</m>;
+            it is many-valued, the values forming an arithmetical progression with the common difference <m>\pi</m>.
+        </p>
+
+        <p>
+            The graph of any inverse function is derived from that of the direct function by a mere transposition of <m>x</m> and <m>y</m>.
+            The curves for <m>\sin^{-1} x</m> and <m>\tan^{-1} x</m> are shewn in Art. 41.<!-- XREF: ch2, Art. 41 -->
+        </p>
+    </section>
+
+    <!-- Original: Art. 22 -->
+    <section xml:id="ch1-art-22">
+        <title>The Logarithmic Function</title>
+
+        <p>
+            The <sq>logarithmic</sq> function is defined as the inverse of the exponential function.
+            Thus if
+            <md>
+                <mrow>x = e^y,</mrow>
+            </md>
+            <md>
+                <!-- Original: Art. 22 (1) -->
+                <mrow xml:id="ch1-eq-22-1" number="yes">\text{we have} \qquad y = \log x.</mrow>
+            </md>
+            It appears from <xref ref="ch1-art-17" text="custom">Art. 17</xref> that as <m>y</m> ranges from <m>-\infty</m>
+            through 0 to <m>+\infty</m>, <m>e^y</m> steadily increases from 0 through 1 to <m>+\infty</m>.
+            Hence for every <em>positive</em> value of <m>x</m> there is one and only one value of <m>\log x</m>;
+            moreover this value will be positive or negative, according as <m>x \gtrless 1</m>.
+            Also for <m>x = 0</m> we have <m>y = -\infty</m>, and for <m>x = +\infty</m>, <m>y = +\infty</m>.
+            For negative values of <m>x</m> the logarithmic function does not exist.
+        </p>
+
+        <p>
+            The ordinary properties of the logarithmic function follow from the above definition in the usual manner.
+        </p>
+
+        <p>
+            The full line in <xref ref="ch1-fig-24" text="custom">Fig. 24</xref> shews the graph of <m>\log x</m>.
+            It is of course the same as that of <m>e^x</m> (<xref ref="ch1-fig-20" text="custom">Fig. 20</xref>)
+            with <m>x</m> and <m>y</m> interchanged.<!-- Original: footnote * --><fn>The function <m>\log x</m> is tabulated in the Appendix, Table F.<!-- XREF: appendix, Table F --></fn>
+        </p>
+
+        <p>
+            We can now define the symbol <m>a^x</m>, where <m>a</m> is positive, for the case of <m>x</m> irrational.
+            Since
+            <md>
+                <mrow>a = e^{\log a},</mrow>
+            </md>
+            we have, if <m>x</m> be rational,
+            <md>
+                <!-- Original: Art. 22 (2) -->
+                <mrow xml:id="ch1-eq-22-2" number="yes">a^x = e^{x\log a},</mrow>
+            </md>
+            and the latter form may be adopted as the <em>definition</em> of <m>a^x</m> when <m>x</m> is irrational.
+        </p>
+
+        <p>
+            The logarithm of <m>x</m>, as above defined, is sometimes denoted by <m>\log_e x</m>
+            to distinguish it from the common or <sq>Briggian</sq> logarithm <m>\log_{10} x</m>.
+            The latter may be regarded as defined by the statement that
+            <md>
+                <!-- Original: Art. 22 (3) -->
+                <mrow xml:id="ch1-eq-22-3" number="yes">y = \log_{10} x, \quad \text{if} \quad 10^y = x, \quad \text{or} \quad e^{y\log_e 10} = x.</mrow>
+            </md>
+        </p>
+
+        <!-- page 47 (PDF 67) -->
+        <!-- Original: Fig. 24 -->
+        <figure xml:id="ch1-fig-24">
+            <caption/>
+            <!-- The figure is printed sideways on the page (the axis of x runs up the page); the crop keeps the page's orientation. -->
+            <image source="ch1-figure-24" width="70%">
+                <description>
+                    <p>
+                        Printed sideways on the page.
+                        Axes OX and OY, the axis of <m>x</m> marked 1 to 8 and the axis of <m>y</m> marked 1, 2.
+                        A full curve, the graph of <m>\log x</m>, rises from far below near the axis of <m>y</m>,
+                        crosses the axis of <m>x</m> at 1 and climbs ever more slowly, reaching about 2 at 8.
+                        A dotted curve, the graph of <m>\log_{10} x</m>, also crosses the axis of <m>x</m> at 1,
+                        with all its ordinates smaller than those of the full curve in a constant ratio.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 48 (PDF 68) -->
+        <p>
+            <md>
+                <!-- Original: Art. 22 (4) -->
+                <mrow xml:id="ch1-eq-22-4" number="yes">\text{Hence} \amp \amp y\log_e 10 = \log_e x, \quad \text{or} \quad \log_{10} x \amp = \mu\log_e x,</mrow>
+                <!-- Original: Art. 22 (5) -->
+                <mrow xml:id="ch1-eq-22-5" number="yes">\text{where} \amp \amp \mu \amp = \frac{1}{\log_e 10} = .43429\dots.</mrow>
+            </md><!-- Original: footnote *, its mark printed after ".43429..." in display (5) --><fn>The mode of calculating this quantity will be indicated in <xref ref="ch13" text="custom">Chapter XIII</xref>.</fn>
+            Hence the graph of the function <m>\log_{10} x</m> is obtained from that of <m>\log_e x</m>
+            by diminishing the ordinates in the constant ratio <m>\mu</m>.
+            See the dotted line in the figure.
+        </p>
+
+        <p>
+            In this book we shall always use the symbol <m>\log x</m> in the sense of <m>\log_e x</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 23 -->
+    <section xml:id="ch1-art-23">
+        <title>The Inverse Hyperbolic Functions</title>
+
+        <p>
+            The inverse hyperbolic functions
+            <md>
+                <mrow>\sinh^{-1} x, \quad \cosh^{-1} x, \quad \tanh^{-1} x, \quad \text{\&amp;c.}</mrow>
+            </md>
+            are defined in the manner explained in <xref ref="ch1-art-20" text="custom">Art. 20</xref>;
+            thus the meaning of <m>y = \sinh^{-1} x</m> is that
+            <md>
+                <!-- Original: Art. 23 (1) -->
+                <mrow xml:id="ch1-eq-23-1" number="yes">x = \sinh y,</mrow>
+            </md>
+            and so on.
+        </p>
+
+        <p>
+            These functions can all be expressed in terms of the logarithmic function.
+            Thus if
+            <md>
+                <!-- Original: Art. 23 (2) -->
+                <mrow xml:id="ch1-eq-23-2" number="yes">x \amp = \sinh y = \tfrac{1}{2}(e^y - e^{-y}),</mrow>
+                <!-- Original: Art. 23 (3) -->
+                <mrow xml:id="ch1-eq-23-3" number="yes">\text{we have} \qquad e^{2y} - 2xe^y - 1 \amp = 0.</mrow>
+            </md>
+            Solving this quadratic in <m>e^y</m>, we find
+            <md>
+                <!-- Original: Art. 23 (4) -->
+                <mrow xml:id="ch1-eq-23-4" number="yes">e^y = x \pm \sqrt{(x^2 + 1)}.</mrow>
+            </md>
+            If <m>y</m> is to be real, <m>e^y</m> must be positive, and the upper sign must be taken.
+            Hence
+            <md>
+                <!-- Original: Art. 23 (5) -->
+                <mrow xml:id="ch1-eq-23-5" number="yes">\sinh^{-1} x = \log\{x + \sqrt{(x^2 + 1)}\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In a similar manner we should find that, if <m>x \gt 1</m>,
+            <md>
+                <!-- Original: Art. 23 (6) -->
+                <mrow xml:id="ch1-eq-23-6" number="yes">\cosh^{-1} x = \log\{x \pm \sqrt{(x^2 - 1)}\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Either sign is here admissible; the quantities <m>x \pm \sqrt{(x^2 - 1)}</m> are reciprocals,
+            and their logarithms differ simply in sign.
+            It appears on sketching the graph of <m>\cosh^{-1} x</m> that for every value of <m>x</m> which is <m>\gt 1</m>
+            there are two values of <m>y</m>, equal in magnitude, but opposite in sign.
+        </p>
+
+        <!-- page 49 (PDF 69) -->
+        <p>
+            Similarly, we should find, for <m>x^2 \lt 1</m>,
+            <md>
+                <!-- Original: Art. 23 (7) -->
+                <mrow xml:id="ch1-eq-23-7" number="yes">\tanh^{-1} x = \tfrac{1}{2}\log\frac{1 + x}{1 - x},</mrow>
+            </md>
+            and, for <m>x^2 \gt 1</m>,
+            <md>
+                <!-- Original: Art. 23 (8) -->
+                <mrow xml:id="ch1-eq-23-8" number="yes">\coth^{-1} x = \tfrac{1}{2}\log\frac{x + 1}{x - 1}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Examples II -->
+    <exercises xml:id="ch1-examples-2">
+        <title>Examples. II</title>
+
+        <!-- Original: Examples II, 1 -->
+        <exercise xml:id="ch1-examples-2-1">
+            <statement>
+                <p>
+                    Draw graphs of the following functions:
+                    <ol marker="(1)">
+                        <li><p><md><mrow>\operatorname{cosec} x, \quad \cot x, \quad \cot x + \tan x.</mrow></md></p></li>
+                        <li><p><md><mrow>\operatorname{cosech} x, \quad \coth x, \quad \coth x - \tanh x.</mrow></md></p></li>
+                        <li><p><md><mrow>\sin^2 x, \quad \tan^2 x.</mrow></md></p></li>
+                        <li><p><md><mrow>\sin x + \sin 2x, \quad \sin x + \cos 2x.</mrow></md></p></li>
+                        <li><p><md><mrow>\log_{10}\sin x, \quad \log_{10}\tan x, \quad \text{from } x = 0 \text{ to } x = \tfrac{1}{2}\pi.</mrow></md></p></li>
+                        <li><p><md><mrow>\sin x^2, \quad \sin\sqrt{x}, \quad \sin\frac{1}{x}.</mrow></md></p></li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples II, 2 -->
+        <exercise xml:id="ch1-examples-2-2">
+            <statement>
+                <p>
+                    Prove that the equation
+                    <md>
+                        <mrow>\sin x - x\cos x = 0</mrow>
+                    </md>
+                    has a root between <m>\pi</m> and <m>\frac{3}{2}\pi</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples II, 3 -->
+        <exercise xml:id="ch1-examples-2-3">
+            <statement>
+                <p>
+                    Prove by calculation from the series for <m>e^x</m> that
+                    <md>
+                        <mrow>1/e = .367879, \quad \cosh 1 = 1.5430806, \quad \sinh 1 = 1.1752012.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples II, 4 -->
+        <exercise xml:id="ch1-examples-2-4">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\sqrt{e} \amp = 1.6487213, \amp 1/\sqrt{e} \amp = .6065307,</mrow>
+                        <!-- The first "=" of this line has a speck under it on the page; read as "=". -->
+                        <mrow>\cosh\tfrac{1}{2} \amp = 1.1276260, \amp \sinh\tfrac{1}{2} \amp = .5210953.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples II, 5 -->
+        <exercise xml:id="ch1-examples-2-5">
+            <statement>
+                <p>
+                    If <m>|a| \lt |b|</m> the equation
+                    <md>
+                        <mrow>a\cosh x + b\sinh x = 0</mrow>
+                    </md>
+                    has one, and only one, real root.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples II, 6 -->
+        <exercise xml:id="ch1-examples-2-6">
+            <statement>
+                <p>
+                    Shew that the function
+                    <md>
+                        <mrow>\tanh\frac{1}{x}</mrow>
+                    </md>
+                    is discontinuous for <m>x = 0</m>.
+                </p>
+
+                <p>
+                    Draw a graph of the function.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- page 50 (PDF 70) -->
+    <!-- Original: Examples III -->
+    <exercises xml:id="ch1-examples-3">
+        <title>Examples. III</title>
+
+        <introduction>
+            <p>
+                Prove the following formulæ:
+            </p>
+        </introduction>
+
+        <!-- Original: Examples III, 1 -->
+        <exercise xml:id="ch1-examples-3-1">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\cosh 2x = 2\cosh^2 x - 1 = 1 + 2\sinh^2 x.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 2 -->
+        <exercise xml:id="ch1-examples-3-2">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\sinh 2x = \frac{2\tanh x}{1 - \tanh^2 x}, \qquad \cosh 2x = \frac{1 + \tanh^2 x}{1 - \tanh^2 x},</mrow>
+                        <mrow>\tanh 2x = \frac{2\tanh x}{1 + \tanh^2 x}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 3 -->
+        <exercise xml:id="ch1-examples-3-3">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\cosh^2 x\cos^2 x + \sinh^2 x\sin^2 x \amp = \tfrac{1}{2}(\cosh 2x + \cos 2x),</mrow>
+                        <mrow>\cosh^2 x\sin^2 x + \sinh^2 x\cos^2 x \amp = \tfrac{1}{2}(\cosh 2x - \cos 2x).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 4 -->
+        <exercise xml:id="ch1-examples-3-4">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\cosh^2 x\cos^2 x - \sinh^2 x\sin^2 x \amp = \tfrac{1}{2}(1 + \cosh 2x\cos 2x),</mrow>
+                        <mrow>\cosh^2 x\sin^2 x - \sinh^2 x\cos^2 x \amp = \tfrac{1}{2}(1 - \cosh 2x\cos 2x).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 5 -->
+        <exercise xml:id="ch1-examples-3-5">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\cosh^2 u + \sinh^2 v \amp = \sinh^2 u + \cosh^2 v = \cosh(u + v)\cosh(u - v),</mrow>
+                        <mrow>\cosh^2 u - \cosh^2 v \amp = \sinh^2 u - \sinh^2 v = \sinh(u + v)\sinh(u - v).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 6 -->
+        <exercise xml:id="ch1-examples-3-6">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\sinh^{-1} x = \cosh^{-1}\sqrt{(x^2 + 1)}, \quad \cosh^{-1} x = \sinh^{-1}\sqrt{(x^2 - 1)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 7 -->
+        <exercise xml:id="ch1-examples-3-7">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\operatorname{sech}^{-1} x = \log\frac{1 + \sqrt{(1 - x^2)}}{x}, \qquad \operatorname{cosech}^{-1} x = \log\frac{1 + \sqrt{(1 + x^2)}}{x}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 8 -->
+        <exercise xml:id="ch1-examples-3-8">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\tanh^{-1}\frac{x^2 - 1}{x^2 + 1} = \log x.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 9 -->
+        <exercise xml:id="ch1-examples-3-9">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{If} \amp \amp x \amp = \log\tan(\tfrac{1}{4}\pi + \tfrac{1}{2}\psi),</mrow>
+                        <mrow>\text{then} \amp \amp \sinh x \amp = \tan\psi, \quad \cosh x = \sec\psi, \quad \tanh x = \sin\psi,</mrow>
+                        <mrow>\text{and} \amp \amp \tanh\tfrac{1}{2}x \amp = \tan\tfrac{1}{2}\psi.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 10 -->
+        <exercise xml:id="ch1-examples-3-10">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\sinh u + \sinh v \amp = 2\sinh\tfrac{1}{2}(u + v)\cosh\tfrac{1}{2}(u - v),</mrow>
+                        <mrow>\sinh u - \sinh v \amp = 2\cosh\tfrac{1}{2}(u + v)\sinh\tfrac{1}{2}(u - v),</mrow>
+                        <mrow>\cosh u + \cosh v \amp = 2\cosh\tfrac{1}{2}(u + v)\cosh\tfrac{1}{2}(u - v),</mrow>
+                        <mrow>\cosh u - \cosh v \amp = 2\sinh\tfrac{1}{2}(u + v)\sinh\tfrac{1}{2}(u - v).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 11 -->
+        <exercise xml:id="ch1-examples-3-11">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\tanh\tfrac{1}{2}u \amp = \frac{\sinh u}{\cosh u + 1} = \frac{\cosh u - 1}{\sinh u}</mrow>
+                        <mrow>\amp = \sqrt{\left(\frac{\cosh u - 1}{\cosh u + 1}\right)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples III, 12 -->
+        <exercise xml:id="ch1-examples-3-12">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\sinh 3u \amp = 4\sinh^3 u + 3\sinh u,</mrow>
+                        <mrow>\cosh 3u \amp = 4\cosh^3 u - 3\cosh u.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- page 51 (PDF 71) -->
+    <!-- Original: Art. 24 -->
+    <section xml:id="ch1-art-24">
+        <title>Upper or Lower Limit of an Assemblage</title>
+
+        <p>
+            Before proceeding further with the theory of continuous functions it is convenient to extend the definitions
+            of the terms <sq>upper</sq> and <sq>lower</sq> limit, and <sq>limiting value,</sq> given in
+            Arts. <xref ref="ch1-art-2" text="custom">2</xref> and <xref ref="ch1-art-5" text="custom">5</xref>.
+        </p>
+
+        <p>
+            Consider, in the first place, any assemblage of magnitudes, infinite in number,
+            but all less than some finite magnitude <m>\beta</m>.
+            The assemblage may be defined in any way;
+            all that is necessary is that there should be some criterion by which it can be determined
+            whether a given magnitude belongs to the assemblage or not.
+            For instance, the assemblage may consist of the values which a given function (continuous or not) assumes
+            as the independent variable ranges over any finite or infinite interval.
+        </p>
+
+        <p>
+            In such an assemblage there may or may not be contained a <sq>greatest</sq> magnitude,
+            <em>i.e.</em> one not exceeded by any of the rest;
+            but there will in any case be an <sq>upper limit</sq> to the magnitudes of the assemblage,
+            <em>i.e.</em> there will exist a certain magnitude <m>\mu</m> such that no magnitude in the assemblage exceeds <m>\mu</m>,
+            whilst one (at least) can be found exceeding any magnitude whatever which is less than <m>\mu</m>.
+            And if <m>\mu</m> be not itself one of the magnitudes of the assemblage,
+            then an infinite number of these magnitudes can be found exceeding any magnitude which is less than <m>\mu</m>.
+        </p>
+
+        <p>
+            The proof of these statements follows, as in <xref ref="ch1-art-2" text="custom">Art. 2</xref>,
+            by means of the geometrical representation.
+        </p>
+
+        <p>
+            In the same way, if we have an infinite assemblage of magnitudes, all greater than some finite quantity <m>\alpha</m>,
+            there may or may not be a <sq>least</sq> magnitude in the assemblage;
+            but there will in any case be a <sq>lower limit</sq> <m>\lambda</m> such that no magnitude in the assemblage falls below <m>\lambda</m>,
+            whilst one (at least) can be found below any magnitude whatever which is greater than <m>\lambda</m>.
+            And if <m>\lambda</m> be not itself one of the magnitudes of the assemblage,
+            an infinite number of these magnitudes can be found less than any magnitude which is greater than <m>\lambda</m>.
+        </p>
+    </section>
+
+    <!-- page 52 (PDF 72) -->
+    <!-- Original: Art. 25 -->
+    <section xml:id="ch1-art-25">
+        <title>A Continuous Function has a Greatest and a Least Value</title>
+
+        <p>
+            An important property of a continuous function is that in any finite range of the independent variable
+            the function has both a greatest and a least value.
+        </p>
+
+        <p>
+            More precisely, if <m>y</m> be a function which is continuous from <m>x = a</m> to <m>x = b</m>, inclusively,
+            and if <m>\mu</m> be the upper limit of the values which <m>y</m> assumes in this range,
+            there will be some value of <m>x</m> in the range for which <m>y = \mu</m>.
+            Similarly for the lower limit.
+        </p>
+
+        <p>
+            The theorem is self-evident in the case of a function which steadily increases, or steadily decreases,
+            throughout the range in question, greatest and least values obviously occurring at the extremities of the range.
+            It is therefore true, further, when the function is such that the range can be divided into a <em>finite</em> number of intervals
+            in each of which the function either steadily increases or steadily decreases.
+        </p>
+
+        <p>
+            The functions ordinarily met with in the applications of the subject are, as a matter of fact,
+            found to be all of this character, but the general tests by which in any given case we ascertain this
+            are established by reasoning which assumes the truth of the theorem of the present Art.
+            See Art. 47.<!-- XREF: ch3, Art. 47 -->
+            It is therefore desirable as a matter of logic to have a proof which shall assume nothing concerning the function considered
+            except that it is continuous, according to the definition of <xref ref="ch1-art-9" text="custom">Art. 9</xref>.
+        </p>
+
+        <p>
+            The following is an outline of such a demonstration.
+            In the geometrical representation, let <m>OA = a</m>, <m>OB = b</m>.
+            If at <m>A</m> the value of <m>y</m> is not equal to the upper limit <m>\mu</m>, it will be less than <m>\mu</m>;
+            let us denote it by <m>y_0</m>.
+            We can form, in an infinite number of ways, an ascending sequence of magnitudes
+            <md>
+                <mrow>y_0, \quad y_1, \quad y_2, \dots</mrow>
+            </md>
+            whose upper limit is <m>\mu</m>.
+            For example, we may take <m>y_1</m> equal to the arithmetic mean of <m>y_0</m> and <m>\mu</m>,
+            <m>y_2</m> equal to the arithmetic mean of <m>y_1</m> and <m>\mu</m>, and so on.
+            Since, within the range <m>AB</m>, the value of <m>y</m> varies from <m>y_0</m> to any quantity short of <m>\mu</m>,
+            <!-- page 53 (PDF 73) -->
+            there will (<xref ref="ch1-art-10" text="custom">Art. 10</xref>) be at least one value of <m>x</m>
+            for which <m>y</m> assumes the intermediate value <m>y_1</m>.
+            Let <m>x_1</m> denote this value, or (if there be more than one) the least of such values, of <m>x</m>.
+            Similarly, let <m>x_2</m> be the least value of <m>x</m> for which <m>y = y_2</m>, and so on.
+            It is easily seen that the quantities
+            <md>
+                <mrow>x_1, \quad x_2, \quad x_3, \dots</mrow>
+            </md>
+            (which are represented by the points <m>M_1, M_2, M_3, \dots</m> in the
+            figure<!-- Original: footnote * --><fn>The diagram is intended to be merely illustrative, and is not essential to the proof. It is of course evident that any function which can be <em>adequately</em> represented by a graph is necessarily of the special character above referred to, for which the present demonstration is superfluous. In the figure, <m>OK = \mu</m>, <m>OH = y_0</m>, <m>ON_1 = y_1</m>, <m>ON_2 = y_2, \dots</m>; and, in the mode of forming the sequence <m>y_0, y_1, y_2, \dots</m> which is suggested (as a particular case) in the text, <m>N_1</m> bisects <m>HK</m>, <m>N_2</m> bisects <m>N_1K</m>, <m>N_3</m> bisects <m>N_2K</m>, and so on.<!-- The footnote is printed in two paragraphs, the sequence displayed on a line of its own; a PreTeXt footnote holds no paragraphs or displays. --></fn>)
+            must form an ascending sequence; let <m>M</m> represent the upper limit of this sequence.
+            Since any range, however short, extending to the left of <m>M</m> contains points at which
+            <!-- page 54 (PDF 74) -->
+            <m>y</m> differs from <m>\mu</m> by less than any assignable magnitude,
+            it follows from the continuity of the function that the value of <m>y</m> at the point <m>M</m> itself
+            cannot be other than <m>\mu</m>.
+        </p>
+
+        <!-- Original: Fig. 25 (printed on page 53) -->
+        <figure xml:id="ch1-fig-25">
+            <caption/>
+            <image source="ch1-figure-25" width="65%">
+                <description>
+                    <p>
+                        Axes OX and OY.
+                        On OX are marked A, <m>M_1</m>, <m>M_2</m>, <m>M_3</m>, <m>M_4</m>, M and B;
+                        on OY, from below, H, <m>N_1</m>, <m>N_2</m>, <m>N_3</m>, <m>N_4</m> and K.
+                        A curve rises from a height OH above A to a maximum of height OK above M, and falls again towards B.
+                        From <m>N_1</m>, <m>N_2</m>, <m>N_3</m>, <m>N_4</m> horizontal lines meet the rising part of the curve,
+                        and from the meeting points vertical lines are dropped to <m>M_1</m>, <m>M_2</m>, <m>M_3</m>, <m>M_4</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            To see that the above theorem is not generally true of <em>discontinuous</em> functions,
+            consider a function defined as follows.
+            For values of <m>x</m> <em>other than</em> 0 let the value of the function be <m>(\sin x)/x</m>,
+            and for <m>x = 0</m> let the function have the value 0.
+            This function has the upper limit 1, to which it can be made to approach as closely as we please
+            by taking <m>|x|</m> small enough; but it never actually attains this limit.
+        </p>
+
+        <p>
+            As another example consider the function defined as equal to 0 for all rational values of <m>x</m>,
+            and equal to <m>\sin \pi x</m> for all other values of <m>x</m>.
+            (We have here an instance of a function which is discontinuous for <em>every</em> value of <m>x</m>.)
+        </p>
+    </section>
+
+    <!-- Original: Art. 26 -->
+    <section xml:id="ch1-art-26">
+        <title>Limiting Value of a Function</title>
+
+        <p>
+            Consider the whole assemblage of values which a function <m>y</m> (continuous or not) assumes
+            as the independent variable <m>x</m> ranges over some interval extending on one side of a fixed value <m>x_1</m>.
+            Let us suppose that, as <m>x</m> approaches the value <m>x_1</m>, <m>y</m> approaches a certain fixed magnitude <m>\lambda</m>
+            in such a way that by taking <m>|x - x_1|</m> sufficiently small we can ensure that for this and for all smaller values of <m>|x - x_1|</m>
+            the value of <m>|y - \lambda|</m> shall be less than <m>\sigma</m>, where <m>\sigma</m> may be any assigned magnitude however small.
+            Under these conditions, <m>\lambda</m> is said to be the <sq>limiting value</sq> of <m>y</m>
+            as <m>x</m> approaches the value <m>x_1</m> from the side in question.
+        </p>
+
+        <p>
+            The relation is often expressed thus:
+            <md>
+                <mrow>\lim_{x=x_1} y = \lambda,</mrow>
+            </md>
+            but in strictness the side from which <m>x</m> approaches the value <m>x_1</m> should be specified.
+        </p>
+
+        <p>
+            If we compare with the above the definition of <xref ref="ch1-art-9" text="custom">Art. 9</xref>
+            we see that in the case of a <em>continuous</em> function we have
+            <md>
+                <!-- Original: Art. 26 (1) -->
+                <mrow xml:id="ch1-eq-26-1" number="yes">\lim_{x=x_1} \phi(x) = \phi(x_1),</mrow>
+            </md>
+            or the <sq>limiting value</sq> of the function coincides with the value of the function itself,
+            and that if <m>x_1</m> lie <em>within</em> the range of the independent variable
+            this holds from whichever side <m>x</m> approaches <m>x_1</m>.
+            If, on the other hand, <m>x_1</m> coincides with
+            <!-- page 55 (PDF 75) -->
+            either terminus of the range, <m>x</m> must be supposed to approach <m>x_1</m> from within the range.
+        </p>
+
+        <p>
+            Conversely, a function is not continuous unless the condition <xref ref="ch1-eq-26-1"/> be satisfied.
+        </p>
+
+        <p>
+            Let us next take the case of a function the range of whose independent variable is unlimited on the side of <m>x</m> positive.
+            If as <m>x</m> is continually increased, <m>y</m> tends to a fixed value <m>\lambda</m> in such a way
+            that by taking <m>x</m> sufficiently great we can ensure that for this and for all greater values of <m>x</m>
+            we shall have <m>|y - \lambda|</m> less than <m>\sigma</m>, where <m>\sigma</m> may be any assigned positive quantity, however small,
+            then <m>\lambda</m> is called the limiting value of <m>y</m> for <m>x = \infty</m>, and we write
+            <md>
+                <mrow>\lim_{x=\infty} y = \lambda.</mrow>
+            </md>
+        </p>
+
+        <p>
+            There is a similar definition of
+            <md>
+                <mrow>\lim_{x=-\infty} y,</mrow>
+            </md>
+            when it exists, in the case of an independent variable which is unlimited on the side of <m>x</m> negative.
+        </p>
+    </section>
+
+    <!-- Original: Art. 27 -->
+    <section xml:id="ch1-art-27">
+        <title>General Theorems relating to Limiting Values</title>
+
+        <p>
+            1<degree/>. The limiting value of the sum of any finite number of functions is equal to the sum of the limiting values
+            of the several functions, provided these limiting values be all finite.
+        </p>
+
+        <p>
+            2<degree/>. The limiting value of the product of any finite number of functions is equal to the product of the limiting values
+            of the several functions, provided these limiting values be all finite.
+        </p>
+
+        <p>
+            3<degree/>. The limiting value of the quotient of two functions is equal to the quotient of the limiting values
+            of the separate functions, provided these limiting values be finite, and that the limiting value of the divisor is not zero.
+        </p>
+
+        <p>
+            The proof is by the same method as in <xref ref="ch1-art-13" text="custom">Art. 13</xref>,
+            the theorems of which are in fact particular cases of the above.
+        </p>
+
+        <p>
+            Thus, let <m>u</m>, <m>v</m> be two functions of <m>x</m>, and let us suppose that as <m>x</m> approaches the value <m>x_1</m>,
+            these tend to the limiting values <m>u_1</m>, <m>v_1</m>, respectively.
+            If, then, we write
+            <md>
+                <mrow>u = u_1 + \alpha, \qquad v = v_1 + \beta,</mrow>
+            </md>
+            <!-- page 56 (PDF 76) -->
+            <m>\alpha</m> and <m>\beta</m> will be functions of <m>x</m> whose limiting values are zero.
+            Now
+            <md>
+                <mrow>(u + v) - (u_1 + v_1) \amp = \alpha + \beta,</mrow>
+                <mrow>uv - u_1v_1 \amp = \alpha v_1 + \beta u_1 + \alpha\beta,</mrow>
+                <mrow>\frac{u}{v} - \frac{u_1}{v_1} \amp = \frac{\alpha v_1 - \beta u_1}{v_1(v_1 + \beta)}.</mrow>
+            </md>
+            And, as in <xref ref="ch1-art-13" text="custom">Art. 13</xref>, it appears that by making <m>x</m> sufficiently nearly equal to <m>x_1</m>
+            we can, under the conditions stated, make the right-hand sides less in absolute value
+            than any assigned magnitude however small.
+        </p>
+    </section>
+
+    <!-- Original: Art. 28 -->
+    <section xml:id="ch1-art-28">
+        <title>Illustrations</title>
+
+        <p>
+            We have seen in <xref ref="ch1-art-26" text="custom">Art. 26</xref> that the limiting value of a continuous function
+            for any value <m>x_1</m> of the independent variable <m>x</m>, for which the function exists,
+            is simply the value of the function itself for <m>x = x_1</m>.
+            It may, however, happen that for certain isolated or extreme values of the variable the function does not exist,
+            or is undefined, whilst it is defined for values of <m>x</m> differing infinitely little from these.
+            It is in such cases that the conception of a <sq>limiting value</sq> becomes of special importance.
+        </p>
+
+        <p>
+            For example, consider the period of oscillation of a given pendulum, regarded as a function of the amplitude <m>\alpha</m>.
+            This function has a definite value for all values of <m>\alpha</m> <em>between</em> 0 and <m>\pi</m>,
+            but it does not exist, in any strict sense, for the extreme values 0 and <m>\pi</m>.
+            There is, however, a definite limiting value to which the period tends as <m>\alpha</m> approaches the value zero.
+            This limiting value is known in Dynamics as the <sq>time of oscillation in an infinitely small arc.</sq>
+        </p>
+
+        <p>
+            Some further illustrations are appended.
+        </p>
+
+        <!-- Original: Art. 28, Ex. 1 -->
+        <example xml:id="ch1-art-28-ex-1">
+            <p>
+                Take the function
+                <md>
+                    <mrow>\frac{1 - \sqrt{(1 - x^2)}}{x^2}.</mrow>
+                </md>
+                The algebraical operations here prescribed can all be performed for any value of <m>x</m> between <m>\pm 1</m>,
+                except the value 0, which gives to the fraction the form <m>0/0</m>.
+                Now the definition of a quotient
+                <!-- page 57 (PDF 77) -->
+                <m>a/b</m> is that it is a quantity which, multiplied by <m>b</m>, gives the result <m>a</m>.
+                Since <em>any</em> finite quantity, when multiplied by 0, gives the result 0,
+                it is evident that the quotient <m>0/0</m> may have any value whatever.
+                It is therefore said to be <sq>indeterminate.</sq>
+            </p>
+
+            <p>
+                We may, however, multiplying numerator and denominator of the given fraction by <m>1 + \sqrt{(1 - x^2)}</m>,
+                put the function in the equivalent form
+                <md>
+                    <mrow>\frac{x^2}{x^2\{1 + \sqrt{(1 - x^2)}\}},</mrow>
+                </md>
+                and for all values of <m>x</m> between <m>\pm 1</m>, <em>other than</em> 0, this is equal to
+                <md>
+                    <mrow>\frac{1}{1 + \sqrt{(1 - x^2)}}.</mrow>
+                </md>
+                Since this function is continuous, and exists for <m>x = 0</m>, its limiting value for <m>x = 0</m> is <m>\frac{1}{2}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Art. 28, Ex. 2 -->
+        <example xml:id="ch1-art-28-ex-2">
+            <p>
+                Consider the function
+                <md>
+                    <mrow>\sqrt{(1 + x)} - \sqrt{x}.</mrow>
+                </md>
+                As <m>x</m> is continually increased this tends to assume the indeterminate form <m>\infty - \infty</m>.
+                But, writing the expression in the equivalent form
+                <md>
+                    <mrow>\frac{1}{\sqrt{(1 + x)} + \sqrt{x}},</mrow>
+                </md>
+                we see that its limiting value for <m>x = \infty</m> is 0.
+            </p>
+        </example>
+
+        <!-- Original: Art. 28, Ex. 3 -->
+        <example xml:id="ch1-art-28-ex-3">
+            <p>
+                To find
+                <md>
+                    <mrow>\lim_{x=\infty} xe^{-x}.</mrow>
+                </md>
+                This assumes the indeterminate form <m>\infty \times 0</m>.
+                But since
+                <md>
+                    <mrow>x/e^x = 1 \Big/ \left(\frac{1}{x} + 1 + \frac{x}{2!} + \frac{x^2}{3!} + \dots\right),</mrow>
+                </md>
+                we see that the limiting value for <m>x = \infty</m> is 0.
+            </p>
+
+            <p>
+                If we write <m>z</m> for <m>e^{-x}</m>, and therefore <m>-\log z</m> for <m>x</m>, we infer that
+                <md>
+                    <mrow>\lim_{z=0} z\log z = 0.</mrow>
+                </md>
+            </p>
+
+            <p>
+                In the same way we can prove that
+                <md>
+                    <mrow>\lim_{x=\infty} x^me^{-x} = 0,</mrow>
+                </md>
+                where <m>m</m> is any rational quantity.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 58 (PDF 78) -->
+    <!-- Original: Art. 29 -->
+    <section xml:id="ch1-art-29">
+        <title>Some Special Limiting Values</title>
+
+        <p>
+            The following examples are of special importance in the Differential Calculus.
+        </p>
+
+        <p>
+            1<degree/>. To prove that
+            <md>
+                <!-- Original: Art. 29 (1) -->
+                <mrow xml:id="ch1-eq-29-1" number="yes">\lim_{x=a} \frac{x^m - a^m}{x - a} = ma^{m-1},</mrow>
+            </md>
+            for all rational values of <m>m</m>.
+        </p>
+
+        <p>
+            If <m>m</m> be a positive integer, we have
+            <md>
+                <mrow>\lim_{x=a} \frac{x^m - a^m}{x - a} \amp = \lim_{x=a} (x^{m-1} + ax^{m-2} + \dots + a^{m-2}x + a^{m-1})</mrow>
+                <mrow>\amp = ma^{m-1},</mrow>
+            </md>
+            since, the number (<m>m</m>) of terms being finite, the limiting value of the sum is equal to the sum
+            of the limiting values of the several terms (<xref ref="ch1-art-27" text="custom">Art. 27</xref>).
+        </p>
+
+        <p>
+            If <m>m</m> be a rational fraction, <m>= p/q</m>, say, we put
+            <md>
+                <mrow>x = y^q, \qquad a = b^q,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\frac{x^m - a^m}{x - a} = \frac{y^{mq} - b^{mq}}{y^q - b^q} = \frac{y^p - b^p}{y^q - b^q}.</mrow>
+            </md>
+            This fraction is equal to
+            <md>
+                <!-- The page prints b^q (not b^p) in the upper numerator; kept as printed. -->
+                <mrow>\cfrac{\cfrac{y^p - b^q}{y - b}}{\cfrac{y^q - b^q}{y - b}}.</mrow>
+            </md>
+            The limiting value of the numerator is <m>pb^{p-1}</m>, and that of the denominator is <m>qb^{q-1}</m>,
+            by the preceding case.
+            Hence the required limit is
+            <md>
+                <mrow>\frac{p}{q}b^{p-q}, = \frac{p}{q}a^{p/q-1}, = ma^{m-1},</mrow>
+            </md>
+            as before.
+        </p>
+
+        <p>
+            If <m>m</m> be negative, <m>= -n</m>, say, we have
+            <md>
+                <mrow>\frac{x^m - a^m}{x - a} = \frac{x^{-n} - a^{-n}}{x - a} = -\frac{1}{x^na^n} \cdot \frac{x^n - a^n}{x - a}.</mrow>
+            </md>
+            <!-- page 59 (PDF 79) -->
+            If <m>n</m> be rational, the limiting value of this is
+            <md>
+                <mrow>-\frac{1}{a^{2n}} \cdot na^{n-1}, = -na^{-n-1}, = ma^{m-1},</mrow>
+            </md>
+            by the preceding cases.
+        </p>
+
+        <p>
+            2<degree/>. To prove that
+            <md>
+                <!-- Original: Art. 29 (2) -->
+                <mrow xml:id="ch1-eq-29-2" number="yes">\lim_{\theta=0} \frac{\sin\theta}{\theta} = 1, \qquad \lim_{\theta=0} \frac{\tan\theta}{\theta} = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we recall the definition of the <sq>length</sq> of a circular arc, given in <xref ref="ch1-art-4" text="custom">Art. 4</xref>,
+            these statements are seen to be little more than truisms.
+            If, in <xref ref="ch1-fig-4" text="custom">Fig. 4</xref>, the angle <m>POQ</m> be <m>1/n</m>th of four right angles,
+            then <m>n \cdot PQ</m> will be the perimeter of an inscribed regular polygon of <m>n</m> sides,
+            and <m>n(TP + TQ)</m> will be the perimeter of the corresponding circumscribed polygon.
+            Now, if
+            <md>
+                <mrow>\theta = \angle POA = \pi/n,</mrow>
+            </md>
+            we shall have
+            <md>
+                <!-- Specks beside "PN" and over the second "=" of the next line are marks of the print. -->
+                <mrow>\amp \frac{\text{chord } PQ}{\text{arc } PQ} = \frac{PN}{\text{arc } PA} = \frac{\sin\theta}{\theta},</mrow>
+                <mrow>\text{and} \qquad \amp \frac{TP + TQ}{\text{arc } PQ} = \frac{PT}{\text{arc } PA} = \frac{\tan\theta}{\theta}.</mrow>
+            </md>
+            Hence the fractions
+            <md>
+                <mrow>\frac{\sin\theta}{\theta} \quad \text{and} \quad \frac{\tan\theta}{\theta}</mrow>
+            </md>
+            denote the ratios which the perimeters of the above-mentioned polygons respectively bear to the perimeter of the circle.
+            Hence, as <m>n</m> is continually increased, each fraction tends to the limiting value unity
+            (<xref ref="ch1-art-4" text="custom">Art. 4</xref>).
+        </p>
+
+        <p>
+            In the above argument, it is assumed that <m>\theta</m> is a submultiple of <m>\pi</m>.
+            But, whatever the value of the angle <m>POQ</m> in the figure, we have
+            <md>
+                <mrow>\text{chord } PQ \lt \text{arc } PQ, \quad \text{and} \quad TP + TQ \gt \text{arc } PQ;</mrow>
+            </md>
+            <em>i.e.</em> <m>(\sin\theta)/\theta</m> is less than 1, and <m>(\tan\theta)/\theta \gt 1</m>.
+            Hence these fractions must have respectively an upper and a lower limit;
+            and it follows from the preceding that neither of these limits can be other than unity.
+        </p>
+
+        <!-- page 60 (PDF 80) -->
+        <p>
+            The following numerical table illustrates the way in which the above functions approach their common limiting value
+            as <m>\theta</m> is continually diminished.
+        </p>
+
+        <!-- The table is unnumbered and untitled in the original. -->
+            <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell><m>n</m></cell>
+                    <cell><m>\theta/\pi</m></cell>
+                    <cell><m>(\sin\theta)/\theta</m></cell>
+                    <cell><m>(\tan\theta)/\theta</m></cell>
+                </row>
+                <row>
+                    <cell>4</cell>
+                    <cell>.25</cell>
+                    <cell>.90032</cell>
+                    <cell>1.27324</cell>
+                </row>
+                <row>
+                    <cell>5</cell>
+                    <cell>.20</cell>
+                    <cell>.93549</cell>
+                    <cell>1.15633</cell>
+                </row>
+                <row>
+                    <cell>10</cell>
+                    <cell>.10</cell>
+                    <cell>.98363</cell>
+                    <cell>1.03425</cell>
+                </row>
+                <row>
+                    <cell>20</cell>
+                    <cell>.05</cell>
+                    <cell>.99589</cell>
+                    <cell>1.00831</cell>
+                </row>
+                <row>
+                    <cell>40</cell>
+                    <cell>.025</cell>
+                    <cell>.99897</cell>
+                    <cell>1.00206</cell>
+                </row>
+                <row>
+                    <cell><m>\infty</m></cell>
+                    <cell>0</cell>
+                    <cell>1.00000</cell>
+                    <cell>1.00000</cell>
+                </row>
+            </tabular>
+
+        <p>
+            The third and fourth columns give the ratios which the perimeters of the inscribed and circumscribed regular polygons
+            of <m>n</m> sides respectively bear to the perimeter of the circle.
+        </p>
+
+        <p>
+            3<degree/>. To prove that
+            <md>
+                <!-- Original: Art. 29 (3) -->
+                <mrow xml:id="ch1-eq-29-3" number="yes">\lim_{h=0} \frac{e^h - 1}{h} = 1.</mrow>
+            </md>
+            <md>
+                <mrow>\text{We have} \qquad \frac{e^h - 1}{h} = 1 + \frac{h}{2}\left(1 + \frac{h}{3} + \frac{h^2}{3 \cdot 4} + \dots\right).</mrow>
+            </md>
+            The series in brackets is convergent, and its sum has the limit 1 when <m>h = 0</m>.
+            Hence by taking <m>h</m> small enough, the difference between <m>(e^h - 1)/h</m> and 1 can be made as small as we please.
+        </p>
+
+        <p>
+            <md>
+                <mrow>\text{If we put} \qquad h = \log\left(1 + \frac{z}{n}\right),</mrow>
+            </md>
+            the theorem <xref ref="ch1-eq-29-3"/> takes the form
+            <md>
+                <mrow>\amp \lim_{n=\infty} \frac{\dfrac{z}{n}}{\log\left(1 + \dfrac{z}{n}\right)} = 1,</mrow>
+                <mrow>\text{or} \qquad \amp \lim_{n=\infty} n\log\left(1 + \frac{z}{n}\right) = z,</mrow>
+                <!-- Original: Art. 29 (4) -->
+                <mrow xml:id="ch1-eq-29-4" number="yes">\text{whence} \qquad \amp \lim_{n=\infty} \left(1 + \frac{z}{n}\right)^n = e^z.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 61 (PDF 81) -->
+    <!-- Original: Art. 30 -->
+    <section xml:id="ch1-art-30">
+        <title>Infinitesimals</title>
+
+        <p>
+            A variable quantity which in any process tends to the limiting value zero is said ultimately to vanish,
+            or to be <sq>infinitely small.</sq>
+        </p>
+
+        <p>
+            Two infinitely small quantities are said to be ultimately equal when the limiting value of the ratio of one to the other is unity.
+        </p>
+
+        <p>
+            Thus, in <xref ref="ch1-fig-4" text="custom">Fig. 4, p. 7</xref>, when the angle <m>POQ</m> is indefinitely diminished,
+            <m>NA</m> and <m>AT</m> are ultimately equal.
+            For, by similar triangles,
+            <md>
+                <mrow>\amp \frac{OP}{ON} = \frac{OT}{OP},</mrow>
+                <mrow>\text{and therefore} \qquad \amp \frac{OP - ON}{ON} = \frac{OT - OP}{OP},</mrow>
+                <mrow>\text{or} \qquad \amp \frac{NA}{AT} = \frac{ON}{OP};</mrow>
+            </md>
+            and the limiting value of the ratio <m>ON/OP</m> is unity.
+        </p>
+
+        <p>
+            It is sometimes convenient to distinguish between different orders of infinitely small quantities.
+            Thus if <m>u</m>, <m>v</m> are two quantities which tend simultaneously to the limit zero,
+            and if the limit of the ratio <m>v/u</m> be finite and not zero,
+            then <m>v</m> is said to be an infinitely small quantity of the same order as <m>u</m>.
+            But, if the limit of the ratio <m>v/u</m> be zero,
+            then <m>v</m> is said to be an infinitely small quantity of a higher order than <m>u</m>.
+            More particularly, if the limit of <m>v/u^m</m> be finite and not zero,
+            <m>v</m> is said to be an infinitesimal of the <m>m</m>th order, the standard being <m>u</m>.
+        </p>
+
+        <p>
+            Thus, in the figure referred to, <m>NT</m> is an infinitesimal of the second order, if the standard be <m>PN</m>.
+            For
+            <md>
+                <mrow>\amp PN^2 = ON \cdot NT,</mrow>
+                <mrow>\text{whence} \qquad \amp \frac{NT}{PN^2} = \frac{1}{ON}, = \frac{1}{OA} \text{ in the limit.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In calculations involving quantities which are ultimately made to vanish,
+            only infinitesimals of the lowest order present need as a rule be retained;
+            since the neglect <em>ab initio</em> of any finite number of infinitesimals of higher order
+            will make no difference in the accuracy of the final result.
+            We shall have frequent exemplifications of this principle.
+        </p>
+
+        <!-- page 62 (PDF 82) -->
+        <p>
+            A quantity which in any process finally exceeds any assignable magnitude is said to be <sq>infinitely great.</sq>
+            And if one such quantity <m>u</m> be taken as a standard,
+            any other <m>v</m> is said to be infinitely great of the <m>m</m>th order,
+            when the limit of <m>v/u^m</m> is finite and not zero.
+        </p>
+    </section>
+
+    <!-- Original: Examples IV -->
+    <exercises xml:id="ch1-examples-4">
+        <title>Examples. IV</title>
+
+        <!-- Original: Examples IV, 1 -->
+        <exercise xml:id="ch1-examples-4-1">
+            <statement>
+                <p>
+                    Shew geometrically that the sequence
+                    <md>
+                        <mrow>1, \quad 1 + \frac{p}{p + q}, \quad 1 + \frac{p}{p + q} + \left(\frac{p}{p + q}\right)^2, \quad \dots</mrow>
+                    </md>
+                    <md>
+                        <mrow>\text{has the upper limit} \qquad 1 + \frac{p}{q}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 2 -->
+        <exercise xml:id="ch1-examples-4-2">
+            <statement>
+                <p>
+                    Find the upper and lower limits of the magnitudes
+                    <md>
+                        <mrow>\frac{2n}{n^2 + 1}</mrow>
+                    </md>
+                    where <m>n = 1, 2, 3, \dots</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 3 -->
+        <exercise xml:id="ch1-examples-4-3">
+            <statement>
+                <p>
+                    If <m>a</m> and <m>b</m> be positive, and <m>a \gt b</m>, the function
+                    <md>
+                        <mrow>\frac{ae^x + be^{-x}}{e^x + e^{-x}}</mrow>
+                    </md>
+                    has the upper limit <m>a</m> and the lower limit <m>b</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 4 -->
+        <exercise xml:id="ch1-examples-4-4">
+            <statement>
+                <p>
+                    Find the limiting values, for <m>x = 0</m>, of
+                    <md>
+                        <mrow>\frac{\sin ax}{x} \quad \text{and} \quad \frac{\sinh ax}{x}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 5 -->
+        <exercise xml:id="ch1-examples-4-5">
+            <statement>
+                <p>
+                    Trace the curves
+                    <md>
+                        <mrow>y = \frac{\sin x}{x}, \qquad y = \frac{\sinh x}{x}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 6 -->
+        <exercise xml:id="ch1-examples-4-6">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{Prove that} \qquad \lim_{x=0} \frac{1 - \cos x}{x^2} = \tfrac{1}{2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 7 -->
+        <exercise xml:id="ch1-examples-4-7">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\lim_{x=\frac{1}{2}\pi} (\sec x - \tan x) = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 8 -->
+        <exercise xml:id="ch1-examples-4-8">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{Prove that} \qquad \lim_{x=0} \frac{\sqrt{(1 + x)} - \sqrt{(1 - x)}}{x} = 1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 9 -->
+        <exercise xml:id="ch1-examples-4-9">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\lim_{x=\infty} \{\sqrt{(x^2 + x + 1)} - x\} = \tfrac{1}{2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 63 (PDF 83) -->
+        <!-- Original: Examples IV, 10 -->
+        <exercise xml:id="ch1-examples-4-10">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{Prove that} \amp \amp \lim_{x=\infty} \frac{\log x}{x} \amp = 0,</mrow>
+                        <mrow>\text{and hence shew that} \amp \amp \lim_{n=\infty} \sqrt[n]{n} \amp = 1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 11 -->
+        <exercise xml:id="ch1-examples-4-11">
+            <statement>
+                <p>
+                    Find the limiting values, for <m>x = 0</m>, of
+                    <md>
+                        <mrow>\frac{\sin^{-1} x}{x} \quad \text{and} \quad \frac{\tan^{-1} x}{x}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 12 -->
+        <exercise xml:id="ch1-examples-4-12">
+            <statement>
+                <p>
+                    A straight line <m>AB</m> moves so that the sum of its intercepts <m>OA</m>, <m>OB</m>
+                    on two fixed straight lines <m>OX</m>, <m>OY</m> is constant.
+                    If <m>P</m> be the ultimate intersection of two consecutive positions of <m>AB</m>,
+                    and <m>Q</m> the point where <m>AB</m> is met by the bisector of the angle <m>XOY</m>,
+                    then <m>AP = QB</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 13 -->
+        <exercise xml:id="ch1-examples-4-13">
+            <statement>
+                <p>
+                    Through a point <m>A</m> on a circle a chord <m>AP</m> is drawn,
+                    and on the tangent at <m>A</m> a point <m>T</m> is taken such that <m>AT = AP</m>.
+                    If <m>TP</m> produced meet the diameter through <m>A</m> in <m>Q</m>,
+                    the limiting value of <m>AQ</m> when <m>P</m> moves up to <m>A</m> is double the diameter of the circle.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 14 -->
+        <exercise xml:id="ch1-examples-4-14">
+            <statement>
+                <p>
+                    A straight line <m>AB</m> moves so as to include with two fixed straight lines <m>OX</m>, <m>OY</m>
+                    a triangle <m>AOB</m> of constant area.
+                    Prove that the limiting position of the intersection of two consecutive positions of <m>AB</m>
+                    is the middle point of <m>AB</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 15 -->
+        <exercise xml:id="ch1-examples-4-15">
+            <statement>
+                <p>
+                    A straight line <m>AB</m> of constant length moves with its extremities on two fixed straight lines
+                    <m>OX</m>, <m>OY</m> which are at right angles to one another.
+                    Prove that if <m>P</m> be the ultimate intersection of two consecutive positions of <m>AB</m>,
+                    and <m>N</m> the foot of the perpendicular from <m>O</m> on <m>AB</m>, then <m>AP = NB</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 16 -->
+        <exercise xml:id="ch1-examples-4-16">
+            <statement>
+                <p>
+                    Tangents are drawn to a circular arc at its middle point and at its extremities;
+                    prove that the area of the triangle contained by the three tangents is ultimately one-half
+                    that of the triangle whose vertices are the three points of contact.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples IV, 17 -->
+        <exercise xml:id="ch1-examples-4-17">
+            <statement>
+                <p>
+                    If <m>PCP'</m> be any fixed diameter of an ellipse, and <m>QV</m> any ordinate to this diameter;
+                    and if the tangent at <m>Q</m> meet <m>CP</m> produced in <m>T</m>,
+                    the limiting value of the ratio <m>TP : PV</m>, when <m>PV</m> is infinitely small, is unity.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
