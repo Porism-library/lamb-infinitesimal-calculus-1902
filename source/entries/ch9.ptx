@@ -1,8 +1,3132 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IX. Special curves -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Special curves</title>
-    <p>
-        Not yet transcribed (printed pages 332-393).
-    </p>
+    <title>Special Curves</title>
+    <!-- page 332 (PDF 352) -->
+    <!-- Printed heading: CHAPTER IX. / SPECIAL CURVES. -->
+
+    <!-- Original: Art. 133 -->
+    <section xml:id="ch9-art-133">
+        <title>Algebraic Curves with an Axis of Symmetry</title>
+        <p>
+            The method of tracing algebraic curves of the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-133-1" number="yes">y = f(x),</mrow>
+            </md>
+            where <m>f(x)</m> is a rational function, including the determination of asymptotes, maximum and minimum ordinates, and points of inflexion, has been illustrated in various parts of this book; see Arts. 14, 15<!-- XREF: ch1, Arts. 14, 15 -->, 50<!-- XREF: ch3, Art. 50 -->, 68<!-- XREF: ch4, Art. 68 -->.
+        </p>
+        <p>
+            The study of algebraic curves in general is beyond our limits, but a little space may be devoted to the discussion of curves of the type
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-133-2" number="yes">y^2 = f(x).</mrow>
+            </md>
+            Two points of novelty here present themselves. Since the equation gives two equal, but oppositely-signed, values of <m>y</m> for every value of <m>x</m>, the curve will be symmetrical with respect to the axis of <m>x</m>; also since <m>y^2</m> must be positive, there can be no real part of the curve within those ranges of <m>x</m> (if any) for which <m>f(x)</m> is negative.
+        </p>
+        <p>
+            Thus if <m>f(x)</m> contain a <em>simple</em> factor <m>x - x_1</m>, so that the equation is of the form
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-133-3" number="yes">y^2 = (x - x_1)\,\phi(x),</mrow>
+            </md>
+            the right-hand member will change sign as <m>x</m> passes through
+            <!-- page 333 (PDF 353) -->
+            the value <m>x_1</m>. Hence on one side of the point <m>(x_1, 0)</m> the ordinate is imaginary.
+        </p>
+        <p>
+            Also, we have, at this point,
+            <md>
+                <mrow>\left(\frac{\delta y}{\delta x}\right)^2 = \frac{y^2}{(x - x_1)^2} = \frac{\phi(x)}{x - x_1},</mrow>
+            </md>
+            and therefore, <m>dy/dx = \infty</m>. The tangent is therefore perpendicular to <m>Ox</m>.
+        </p>
+        <p>
+            If, on the other hand, <m>f(x)</m> contain a <em>double</em> factor, say
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-133-4" number="yes">y^2 = (x - x_1)^2\,\phi(x),</mrow>
+            </md>
+            the right-hand side does not change sign as <m>x</m> passes through the value <m>x_1</m>. Hence the ordinate is real on both sides of the point <m>(x_1, 0)</m>, or imaginary on both sides. In the former case we have two branches of the curve intersecting at an angle and forming what is called a <sq>node</sq>; in the latter case <m>(x_1, 0)</m> is an isolated or <sq>conjugate</sq> point on the locus. The directions of the tangent-lines at the node are given by
+            <md>
+                <mrow>\left(\frac{dy}{dx}\right)^2 = \lim\frac{y^2}{(x - x_1)^2} = \phi(x_1).</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>f(x)</m> contain a <em>triple</em> factor, say
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-133-5" number="yes">y^2 = (x - x_1)^3\,\phi(x),</mrow>
+            </md>
+            the right-hand side changes sign at the point <m>(x_1, 0)</m>; the curve is therefore imaginary on one side of this point. Also since <m>dy/dx</m> here <m>= 0</m>, the curve touches the axis of <m>x</m>.
+        </p>
+        <p>
+            We proceed to some examples; beginning with cases where <m>f(x)</m> is integral as well as rational.
+        </p>
+        <!-- Original: Art. 133, Ex. 1 -->
+        <example xml:id="ch9-ex-133-1">
+            <p>
+                In the cases where <m>f(x)</m> is of the first or second degree, say
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-133-6" number="yes">y^2 = Ax + B, \quad y^2 = Ax^2 + Bx + C,</mrow>
+                </md>
+                the curve is a conic having the axis of <m>x</m> as a principal axis.
+            </p>
+        </example>
+        <!-- Original: Art. 133, Ex. 2 -->
+        <example xml:id="ch9-ex-133-2">
+            <p>
+                The cubical curves
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-133-7" number="yes">y^2 = Ax^3 + Bx^2 + Cx + D,</mrow>
+                </md>
+                include some interesting varieties.
+            </p>
+            <!-- page 334 (PDF 354) -->
+            <p>
+                (<m>a</m>) If the linear factors of the right-hand side be real and distinct, we may write
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-133-8" number="yes">ay^2 = (x - \alpha)(x - \beta)(x - \gamma),</mrow>
+                </md>
+                and there is no loss of generality in supposing that <m>a</m> is positive and <m>\alpha \lt \beta \lt \gamma</m>. The ordinates are then imaginary for <m>x \lt \alpha</m>, and for <m>\beta \lt x \lt \gamma</m>. Between <m>(\alpha, 0)</m> and <m>(\beta, 0)</m> there is a maximum value of <m>y^2</m>. The curve consists therefore of a closed oval, and of an infinite branch. For large values of <m>x</m> we have
+                <md>
+                    <mrow>\frac{y^2}{x^2} = \frac{x}{a}\left(1 - \frac{\alpha}{x}\right)\left(1 - \frac{\beta}{x}\right)\left(1 - \frac{\gamma}{x}\right),</mrow>
+                </md>
+                so that the curve tends to become more and more nearly perpendicular to the axis of <m>x</m>.
+            </p>
+            <p>
+                (<m>b</m>) If the expression on the right-hand of <xref ref="ch9-eq-133-7" text="custom">(7)</xref> has only one real factor, we may write
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch9-eq-133-9" number="yes">ay^2 = (x - \alpha)(x^2 + px + q),</mrow>
+                </md>
+                where <m>p^2 \lt 4q</m>. The curve then only meets the axis of <m>x</m> once.
+            </p>
+            <p>
+                (<m>c</m>) The transition from the form <xref ref="ch9-eq-133-8" text="custom">(8)</xref> to the form <xref ref="ch9-eq-133-9" text="custom">(9)</xref> may be imagined to take place in two ways. In the first way, the intermediate critical case is marked by the coalescence of the two greater of the quantities <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, so that
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch9-eq-133-10" number="yes">ay^2 = (x - \alpha)(x - \beta)^2.</mrow>
+                </md>
+                Here <m>y</m> is imaginary for <m>x \lt \alpha</m>, and real for <m>x \gt \alpha</m>, but vanishes for <m>x = \beta</m>. The point <m>(\beta, 0)</m> is here a node; it may be regarded as due to the union of the oval in the former case with the infinite branch.
+            </p>
+            <p>
+                (<m>d</m>) If, however, the two smaller of the quantities <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> coalesce, so that
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch9-eq-133-11" number="yes">ay^2 = (x - \alpha)^2(x - \gamma),</mrow>
+                </md>
+                <m>y</m> will be imaginary for <m>x \lt \gamma</m>, except for <m>x = \alpha</m>, when it vanishes. The point <m>(\alpha, 0)</m> is therefore an isolated point; it may be regarded as due to the evanescence of the oval in the first case.
+            </p>
+            <p>
+                All these cases are illustrated in <xref ref="ch9-fig-74" text="custom">Fig. 74</xref>. Beginning on the right we have a curve of the type <xref ref="ch9-eq-133-9" text="custom">(9)</xref>, consisting of a single infinite branch. Next to it comes the case of an infinite branch associated with an isolated point (at <m>O</m>), the equation being of the type <xref ref="ch9-eq-133-11" text="custom">(11)</xref>. Next in order comes an infinite branch, and with
+                <!-- page 335 (PDF 355) -->
+                it an oval surrounding the point <m>O</m>; the equation is now of the type <xref ref="ch9-eq-133-8" text="custom">(8)</xref>. In the next stage, the oval and the infinite branch have united to form a node with a loop, the corresponding type of equation being <xref ref="ch9-eq-133-10" text="custom">(10)</xref>. Finally, we have a single branch passing outside the loop in the last case; the equation is again of the type <xref ref="ch9-eq-133-9" text="custom">(9)</xref><!-- Original: footnote * --><fn xml:id="ch9-fn-335">The curves in the figure have been traced from the equation <m>y^2 = \frac{1}{4}(x^3 - 3x^2 + C)</m>, where <m>C = -2, 0, 2, 4, 6</m>. The relation between them is most easily conceived by regarding them as successive contour-lines of a surface (Art. 45<!-- XREF: ch2, Art. 45 -->), as in the neighbourhood of a pinnacle on a mountain side.<!-- The equation is a display in the original; a footnote cannot hold one. --></fn>.
+            </p>
+            <!-- Original: Fig. 74 -->
+            <figure xml:id="ch9-fig-74">
+                <caption/>
+                <image source="ch9-figure-74" width="80%">
+                    <description>
+                        <p>Axes X and Y crossing at O. Five symmetrical curves about the axis OX, nested like contour lines. On the right, single branches open to the right, each an infinite branch whose two arms rise and fall steeply away from the axis. On the left, an oval round O, then a curve that crosses itself on the axis to the right of O in a node with a loop round O, and outside it a curve passing round the loop without crossing. The point O is marked as an isolated point.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- page 336 (PDF 356) -->
+            <p>
+                (<m>e</m>) In the very special case where all three quantities <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, in <xref ref="ch9-eq-133-8" text="custom">(8)</xref>, coincide, so that
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch9-eq-133-12" number="yes">ay^2 = (x - \alpha)^3,</mrow>
+                </md>
+                the curve is known as the <sq>semi-cubical parabola.</sq> It has a <sq>cusp</sq> at <m>(\alpha, 0)</m>; this may be regarded as an extreme form of a node, due to the evanescence of the loop. See <xref ref="ch9-fig-75" text="custom">Fig. 75</xref>, where <m>\alpha = 0</m>.
+            </p>
+            <!-- Original: Fig. 75 -->
+            <figure xml:id="ch9-fig-75">
+                <caption/>
+                <image source="ch9-figure-75" width="50%">
+                    <description>
+                        <p>The semi-cubical parabola: two branches leave the origin O tangent to the axis OX, one curving upward to the right and one downward to the right, symmetrical about the axis, meeting at O in a cusp.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <p>
+            If, in the equation <xref ref="ch9-eq-133-2" text="custom">(2)</xref>, <m>f(x)</m> be rational but not integral, the real roots (if any) of the denominator will give asymptotes parallel to <m>y</m>, provided that, for values of <m>x</m> differing infinitely little from these roots, <m>y^2</m> be positive.
+        </p>
+        <!-- Original: Art. 133, Ex. 3 -->
+        <example xml:id="ch9-ex-133-3">
+            <p>
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch9-eq-133-13" number="yes">\frac{y^2}{a^2} = \frac{x - a}{x}.</mrow>
+                </md>
+                The axis of <m>y</m> is an asymptote. Also, for large values of <m>x</m> we have <m>y = \pm a</m>, nearly. There is no real part of the curve between <m>x = 0</m> and <m>x = a</m>. See <xref ref="ch9-fig-76" text="custom">Fig. 76</xref>.
+            </p>
+            <!-- page 337 (PDF 357) -->
+            <!-- Original: Fig. 76 -->
+            <figure xml:id="ch9-fig-76">
+                <caption/>
+                <image source="ch9-figure-76" width="58%">
+                    <description>
+                        <p>The curve of Ex. 3. The axis of y is drawn as a vertical line through a small circle at the origin. To the left of it, two branches approach the vertical axis, one going up and one going down, and flatten out to the left towards two dotted horizontal lines at equal distances above and below the axis of x. To the right, a branch shaped like a parabola opening to the right crosses the axis of x and approaches the same dotted lines.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <!-- Original: Art. 133, Ex. 4 -->
+        <example xml:id="ch9-ex-133-4">
+            <p>
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch9-eq-133-14" number="yes">\frac{y^2}{a^2} = \frac{a - x}{x}.</mrow>
+                </md>
+                Here <m>y</m> is imaginary for <m>x</m> negative, and for <m>x \gt a</m>. See <xref ref="ch9-fig-77" text="custom">Fig. 77</xref>. The curve is known as the <sq>witch</sq> of Agnesi.
+            </p>
+            <!-- Original: Fig. 77 -->
+            <figure xml:id="ch9-fig-77">
+                <caption/>
+                <image source="ch9-figure-77" width="26%">
+                    <description>
+                        <p>The witch of Agnesi with its axis horizontal: a single curve symmetrical about the axis OX, crossing it at a point to the right of O and running up and down towards the vertical axis through O, which it approaches as an asymptote.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+        <!-- Original: Art. 133, Ex. 5 -->
+        <example xml:id="ch9-ex-133-5">
+            <p>
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch9-eq-133-15" number="yes">y^2 = x^2\frac{a + x}{b - x}.</mrow>
+                </md>
+                There is a node at the origin, and the curve cuts the axis of <m>x</m> again at <m>(-a, 0)</m>. For <m>x \gt b</m>, and <m>x \lt -a</m>, <m>y</m> is imaginary. The line <m>x = b</m> is an asymptote. See <xref ref="ch9-fig-78" text="custom">Fig. 78</xref>.
+            </p>
+        </example>
+        <!-- Original: Art. 133, Ex. 6 -->
+        <example xml:id="ch9-ex-133-6">
+            <p>
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch9-eq-133-16" number="yes">y^2 = \frac{x^3}{b - x}.</mrow>
+                </md>
+                This is obtained by putting <m>a = 0</m> in <xref ref="ch9-eq-133-15" text="custom">(15)</xref>. The loop now shrinks into a cusp; see <xref ref="ch9-fig-79" text="custom">Fig. 79</xref>. The curve is known as the <sq>cissoid.</sq><!-- The page prints no closing quotation mark after 'cissoid.'; the sq element supplies one. -->
+            </p>
+            <!-- page 338 (PDF 358) -->
+            <figure xml:id="ch9-figs-78-79">
+                <caption/>
+                <sidebyside widths="38% 22%" margins="auto" valign="bottom">
+                    <!-- Original: Fig. 78 -->
+                    <figure xml:id="ch9-fig-78">
+                        <caption/>
+                        <image source="ch9-figure-78">
+                            <description>
+                                <p>The nodal cubic of Ex. 5: a loop to the left of the origin, lying on the axis of x, and two infinite branches leaving the origin to the right, one up and one down, approaching a dotted vertical asymptote. A vertical axis of y passes through the origin.</p>
+                            </description>
+                        </image>
+                    </figure>
+                    <!-- Original: Fig. 79 -->
+                    <figure xml:id="ch9-fig-79">
+                        <caption/>
+                        <image source="ch9-figure-79">
+                            <description>
+                                <p>The cissoid: two branches leave a cusp at the origin, marked by a small circle, tangent to the axis of x, and rise and fall towards a dotted vertical asymptote on the right.</p>
+                            </description>
+                        </image>
+                    </figure>
+                </sidebyside>
+            </figure>
+        </example>
+        <!-- Original: Art. 133, Ex. 7 -->
+        <example xml:id="ch9-ex-133-7">
+            <p>
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch9-eq-133-17" number="yes">y^2 = x^2\frac{x + a}{x - a}.</mrow>
+                </md>
+                Since <m>y</m> is imaginary for <m>a \gt x \gt -a</m>, except for <m>x = 0</m>, the origin is an isolated point. To find the oblique asymptotes we have
+                <md>
+                    <mrow>\frac{y}{x} = \pm\left(\frac{1 + \dfrac{a}{x}}{1 - \dfrac{a}{x}}\right)^{\frac{1}{2}} \amp = \pm\left(1 + \frac{a}{x}\right)\left(1 - \frac{a^2}{x^2}\right)^{-\frac{1}{2}}</mrow>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch9-eq-133-18" number="yes">\amp = \pm\left(1 + \frac{a}{x} + \frac{1}{2}\frac{a^2}{x^2} + \dots\right).</mrow>
+                </md>
+                Hence the lines
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch9-eq-133-19" number="yes">y = \pm(x + a)</mrow>
+                </md>
+                are asymptotes. See <xref ref="ch9-fig-80" text="custom">Fig. 80</xref>.
+            </p>
+            <!-- page 339 (PDF 359) -->
+            <!-- Original: Fig. 80 -->
+            <figure xml:id="ch9-fig-80">
+                <caption/>
+                <image source="ch9-figure-80" width="48%">
+                    <description>
+                        <p>Axes X'OX and Y'OY. A dotted vertical asymptote stands to the right of the axis of y, and two dotted oblique asymptotes cross each other on the axis of x to the left of O. To the right of the vertical asymptote are two branches, one above and one below the axis of x, each running down (or up) the vertical asymptote and turning to approach an oblique asymptote. To the left, a branch crosses the axis of x vertically where the oblique asymptotes meet, and runs off up and down to the left along them. The origin itself is an isolated point of the curve.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+    </section>
+
+    <!-- Original: Examples XL -->
+    <exercises xml:id="ch9-examples-xl">
+        <title>Examples. XL</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch9-xl-1">
+            <p>
+                Trace the curves
+                <md>
+                    <mrow>y^2 = 4x(1 - x), \quad y^2 = x^2 + x + 1.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch9-xl-2">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>ay^2 = x^2(a - x),</mrow>
+                </md>
+                and shew that it forms a loop of area <m>\frac{8}{15}a^2</m>.
+            </p>
+            <p>
+                Find where the breadth of the loop is greatest. [<m>x = \frac{2}{3}a</m>]
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch9-xl-3">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>a^2y^2 = x^2(a^2 - x^2),</mrow>
+                </md>
+                and shew that it forms two loops, each of area <m>\frac{2}{3}a^2</m>.
+            </p>
+        </exercise>
+        <!-- page 340 (PDF 360) -->
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch9-xl-4">
+            <p>
+                Trace the curves
+                <md>
+                    <mrow>y^2 = x(x^2 - 1), \quad y^2 = x^3(1 - x).</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch9-xl-5">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>a^4y^2 = x^4(a^2 - x^2),</mrow>
+                </md>
+                and shew that it encloses an area <m>\frac{1}{4}\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch9-xl-6">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>a^2y^4 = x^4(a^2 - x^2),</mrow>
+                </md>
+                and shew that it encloses an area <m>\frac{8}{5}a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch9-xl-7">
+            <p>
+                The length of an arc of the curve
+                <md>
+                    <mrow>ay^2 = x^3</mrow>
+                </md>
+                (<xref ref="ch9-fig-75" text="custom">Fig. 75</xref>), from the vertex to the point whose abscissa is <m>x</m>, is
+                <md>
+                    <mrow>\frac{1}{27\sqrt{a}}(9x + 4a)^{\frac{3}{2}} - \frac{8}{27}a.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch9-xl-8">
+            <p>
+                The mass centre of the area included between the curve <m>ay^2 = x^3</m> and the line <m>x = h</m> is at the point <m>(\frac{5}{7}h, 0)</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch9-xl-9">
+            <p>
+                If the curve <m>ay^2 = x^3</m> revolve about the axis of <m>x</m>, the volume included between the surface generated, and any plane perpendicular to the axis, is one-fourth that of a cylinder of the same length on the same circular base.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch9-xl-10">
+            <p>
+                Trace the curves
+                <md>
+                    <mrow>y^2 = \frac{1}{x}, \quad y^2 = \frac{1}{x(1 - x)}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch9-xl-11">
+            <p>
+                The area included between the curve
+                <md>
+                    <mrow>\frac{y^2}{a^2} = \frac{a - x}{x}</mrow>
+                </md>
+                (<xref ref="ch9-fig-77" text="custom">Fig. 77</xref>) and its asymptote is <m>\pi a^2</m>.
+            </p>
+            <p>
+                If the same curve revolve about its asymptote, the volume of the solid generated is <m>\frac{1}{2}\pi^2a^3</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch9-xl-12">
+            <p>
+                Trace the curves
+                <md>
+                    <mrow>y^2 = \frac{x^2 + 1}{x}, \quad y^2 = \frac{x^2 - 1}{x}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 341 (PDF 361) -->
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch9-xl-13">
+            <p>
+                Trace the curves
+                <md>
+                    <mrow>y^2 = \frac{x^2 + 1}{x^2}, \quad y^2 = \frac{x^2 - 1}{x^2}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch9-xl-14">
+            <p>
+                Trace the curves
+                <md>
+                    <mrow>y^2 = \frac{x}{1 + x^2}, \quad y^2 = \frac{x}{1 - x^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Determine the maximum and minimum ordinates (if any), and the points of inflexion.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch9-xl-15">
+            <p>
+                The area included between the curve
+                <md>
+                    <mrow>y^2 = \frac{x^3}{a - x},</mrow>
+                </md>
+                (<xref ref="ch9-fig-79" text="custom">Fig. 79</xref>) and its asymptote is <m>\frac{3}{4}\pi a^2</m>.
+            </p>
+            <p>
+                If the same curve revolve about its asymptote the volume of the solid generated is <m>\frac{1}{4}\pi^2a^3</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch9-xl-16">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>y^2 = \frac{a^2x^2}{a^2 + x^2},</mrow>
+                </md>
+                and shew that the area included between its two branches and either asymptote is <m>2a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch9-xl-17">
+            <p>
+                Shew that the area included between the curve
+                <md>
+                    <mrow>y^2 = x^2\frac{a + x}{a - x},</mrow>
+                </md>
+                (<xref ref="ch9-fig-78" text="custom">Fig. 78</xref>) and its asymptote is <m>\frac{1}{2}(\pi + 4)a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch9-xl-18">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>y^2 = \frac{x^4}{a^2 - x^2},</mrow>
+                </md>
+                and shew that the area included between the curve and either asymptote is <m>\frac{1}{2}\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch9-xl-19">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>y^2 = x^2\frac{a^2 - x^2}{a^2 + x^2},</mrow>
+                </md>
+                and shew that it forms a loop of area <m>\frac{1}{2}(\pi - 2)a^2</m>.
+            </p>
+        </exercise>
+        <!-- page 342 (PDF 362) -->
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch9-xl-20">
+            <p>
+                Trace the curve
+                <md>
+                    <mrow>y^2 = \frac{x^2}{a^2}(2a - x)(x - a),</mrow>
+                </md>
+                and shew that it encloses an area <m>\frac{3}{8}\pi a^2</m>.
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 134 -->
+    <section xml:id="ch9-art-134">
+        <title>Transcendental Curves; Catenary, Tractrix</title>
+        <p>
+            We proceed to the discussion of some important curves, mainly transcendental, which are most conveniently defined by equations of the type already referred to in Art. 54<!-- XREF: ch3, Art. 54 -->, viz.
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-134-1" number="yes">x = \phi(t), \quad y = \chi(t),</mrow>
+            </md>
+            where <m>t</m> is a variable parameter.
+        </p>
+        <p>
+            The <sq>catenary</sq> is the curve in which a uniform chain hangs freely under gravity. It appears from elementary statical principles that if <m>s</m> be the arc of the curve measured from the lowest point (<m>A</m>) up to any point <m>P</m>, and <m>\psi</m> the inclination to the horizontal of the tangent at <m>P</m>, then
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-134-2" number="yes">s = a\tan\psi,</mrow>
+            </md>
+            where <m>a</m> is a constant. Hence if <m>x</m>, <m>y</m> be horizontal and vertical coordinates, we have
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-134-3" number="yes">\left.\begin{aligned} \frac{dx}{d\psi} \amp = \frac{dx}{ds}\frac{ds}{d\psi} = \cos\psi \,.\, a\sec^2\psi = a\sec\psi, \\ \frac{dy}{d\psi} \amp = \frac{dy}{ds}\frac{ds}{d\psi} = \sin\psi \,.\, a\sec^2\psi = a\tan\psi\sec\psi, \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Integrating, we find
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-134-4" number="yes">x = a\log\tan(\tfrac{1}{4}\pi + \tfrac{1}{2}\psi), \quad y = a\sec\psi.</mrow>
+            </md>
+            The omission of the additive constants merely amounts to a special choice of the origin, which was so far undetermined. Since the formulæ <xref ref="ch9-eq-134-4" text="custom">(4)</xref> make, <m>x = 0</m>, <m>y = a</m> for <m>\psi = 0</m>, it appears that the origin is at a distance <m>a</m> vertically beneath <m>A</m>.
+        </p>
+        <p>
+            From <xref ref="ch9-eq-134-4" text="custom">(4)</xref> the Cartesian equation can be deduced without difficulty. We have
+            <md>
+                <mrow>\frac{x}{a} = \log\tan(\tfrac{1}{4}\pi + \tfrac{1}{2}\psi) = \log(\sec\psi + \tan\psi),</mrow>
+            </md>
+            <!-- page 343 (PDF 363) -->
+            whence
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-134-5" number="yes">\left.\begin{aligned} \amp \sec\psi + \tan\psi = e^{x/a}, \\ \text{and therefore} \qquad \amp \sec\psi - \tan\psi = e^{-x/a}. \end{aligned}\right\}</mrow>
+            </md>
+            Hence, by addition and subtraction,
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch9-eq-134-6" number="yes">\left.\begin{aligned} y \amp = a\sec\psi = a\cosh\frac{x}{a}, \\ s \amp = a\tan\psi = a\sinh\frac{x}{a} \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 81 -->
+        <figure xml:id="ch9-fig-81">
+            <caption/>
+            <image source="ch9-figure-81" width="80%">
+                <description>
+                    <p>The catenary: a U-shaped curve symmetrical about a vertical axis through O, with its lowest point A on that axis above O. The horizontal axis passes through O. From a point P on the right-hand branch the tangent PT is drawn down to the horizontal axis at T, close to O; the ordinate PN drops to N on the axis, and the normal PG runs down to G on the axis far to the right. From N the perpendicular NZ is drawn to the tangent, meeting it at Z; the angle at T between the tangent and the axis is marked ψ.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Some further properties follow easily from a figure. If <m>PN</m> be the ordinate, <m>PT</m> the tangent, <m>PG</m> the normal, <m>NZ</m> the perpendicular from the foot of the ordinate on the tangent, we have
+            <md>
+                <mrow>NZ = y\cos\psi = a, \quad PZ = a\tan\psi = s.</mrow>
+            </md>
+        </p>
+        <!-- page 344 (PDF 364) -->
+        <p>
+            Since <m>PZ</m> is equal to the arc of the catenary, it is easily seen that the consecutive position of <m>Z</m> is in <m>ZN</m>; in other words, <m>ZN</m> is a tangent to the locus of <m>Z</m>. Hence this locus possesses the property that its tangent <m>ZN</m> is of constant length. The curve thus characterized is called the <sq>tractrix,</sq> from the fact that it is the path of a heavy particle dragged along a rough horizontal plane by a string, the other end (<m>N</m>) of which is made to describe a straight line (<m>OX</m>).
+        </p>
+        <!-- Original: Fig. 82 -->
+        <figure xml:id="ch9-fig-82">
+            <caption/>
+            <image source="ch9-figure-82" width="72%">
+                <description>
+                    <p>The tractrix: two branches symmetrical about a vertical line through O, meeting at a cusp A on that line and falling away to left and right towards the axis X'OX, which they approach as an asymptote. From a point Z on the right-hand branch the tangent ZN is drawn down to N on the axis.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The curve has a cusp at <m>A</m>, and the axis of <m>x</m> is an asymptote.
+        </p>
+        <p>
+            Many properties of the tractrix follow immediately from the constancy (in length) of the tangent. For example, since two consecutive tangents make an angle <m>\delta\psi</m> with one another, the area swept over by the tangent is given by
+            <md>
+                <mrow>\tfrac{1}{2}\int a^2\,d\psi,</mrow>
+            </md>
+            taken between the proper limits. The whole area between the curve and its asymptote is thus found to be <m>\frac{1}{2}\pi a^2</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 135 -->
+    <section xml:id="ch9-art-135">
+        <title>Lissajous' Curves</title>
+        <p>
+            These curves, which are of importance in Acoustics, result from the composition of two simple-harmonic motions in perpendicular directions. They may therefore be represented by
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-135-1" number="yes">x = a\cos(nt + \epsilon), \quad y = b\cos(n't + \epsilon'),</mrow>
+            </md>
+            and it is further obvious that we may give any convenient value to <em>one</em> of the quantities <m>\epsilon</m>, <m>\epsilon'</m>, since this amounts merely to a special choice of the origin of <m>t</m>.
+        </p>
+        <!-- page 345 (PDF 365) -->
+        <p>
+            When the periods <m>2\pi/n</m>, <m>2\pi/n'</m> are commensurable, we can by elimination of <m>t</m> obtain the relation between <m>x</m> and <m>y</m> in an algebraic form.
+        </p>
+        <!-- Original: Art. 135, Ex. 1 -->
+        <example xml:id="ch9-ex-135-1">
+            <p>
+                In the case <m>n' = n</m>, we may write
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch9-eq-135-2" number="yes">x = a\cos(nt + \epsilon), \quad y = b\cos nt,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\frac{x}{a} - \frac{y}{b}\cos\epsilon = -\sin nt\sin\epsilon, \quad \frac{y}{b}\sin\epsilon = \cos nt\sin\epsilon.</mrow>
+                </md>
+                Squaring, and adding, we find
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch9-eq-135-3" number="yes">\frac{x^2}{a^2} - \frac{2xy}{ab}\cos\epsilon + \frac{y^2}{b^2} = \sin^2\epsilon.</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 83 -->
+            <figure xml:id="ch9-fig-83">
+                <caption/>
+                <image source="ch9-figure-83" width="62%">
+                    <description>
+                        <p>Construction of an ellipse as a Lissajous curve. A dotted semicircle stands above a rectangle and another dotted semicircle lies to its left. Vertical lines are drawn down from equally spaced points on the upper semicircle, and horizontal lines across from equally spaced points on the left one, making a grid over the rectangle. An oblique ellipse, inscribed in the rectangle and touching all four of its sides, passes through grid intersections marked with dots.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                This represents an ellipse. In the special case of <m>\epsilon = 0</m> or <m>\epsilon = \pi</m>, the ellipse degenerates into a straight line
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch9-eq-135-4" number="yes">\frac{x}{a} \mp \frac{y}{b} = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                If the equality of periods be not quite exact, the figure described may be regarded as an ellipse which gradually changes
+                <!-- page 346 (PDF 366) -->
+                its form owing to a continuous variation of the relative phase (<m>\epsilon</m>) of the two component motions.
+            </p>
+            <p>
+                When the ellipse <xref ref="ch9-eq-135-3" text="custom">(3)</xref> is referred to its principal axes, the coordinates of the moving point take the forms
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-135-5" number="yes">x = a\cos(nt + \epsilon), \quad y = b\sin(nt + \epsilon).</mrow>
+                </md>
+                We identify <m>nt + \epsilon</m> with the <sq>eccentric angle</sq>; and since this increases uniformly with the time it appears that the point <m>(x, y)</m> moves like the orthogonal projection of a point describing a circle of radius <m>a</m> with a constant velocity <m>na</m>. Since in the transition from the circle to the ellipse any infinitely small chord is altered in the same ratio as the radius parallel to it, we see that in the elliptic motion the velocity at any point <m>P</m> will be <m>n \,.\, CD</m>, where <m>CD</m> is the semi-diameter conjugate to <m>CP</m>, <m>C</m> being the centre.
+            </p>
+            <p>
+                The type of motion here considered is called <sq>elliptic harmonic.</sq>
+            </p>
+        </example>
+        <!-- Original: Art. 135, Ex. 2 -->
+        <example xml:id="ch9-ex-135-2">
+            <p>
+                If <m>n' = 2n</m>, we may write
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-135-6" number="yes">x = a\cos nt, \quad y = b\cos(2nt + \epsilon).</mrow>
+                </md>
+                Here <m>y</m> goes through its period twice as fast as <m>x</m>, and the point <m>(0, -b\cos\epsilon)</m> is passed through twice as <m>nt</m> increases by <m>2\pi</m>. The curve therefore consists in general of two loops.
+            </p>
+            <p>
+                For <m>\epsilon = \pm\frac{1}{2}\pi</m>, the curve is symmetrical with respect to both axes, the algebraic equation being
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-135-7" number="yes">\frac{y^2}{b^2} = 4\frac{x^2}{a^2}\left(1 - \frac{x^2}{a^2}\right).</mrow>
+                </md>
+                When <m>\epsilon = 0</m>, or <m>\pi</m>, the curve degenerates into an arc of the parabola
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-135-8" number="yes">\frac{y}{b} = \pm\left(2\frac{x^2}{a^2} - 1\right).</mrow>
+                </md>
+                When the relation of the periods is not quite exact the curve oscillates between these two parabolic arcs as extreme forms<!-- Original: footnote * --><fn xml:id="ch9-fn-346">A method of constructing Lissajous' curves is indicated in <xref ref="ch9-fig-83" text="custom">Fig. 83</xref>, where the vertical and horizontal lines, being drawn through equidistant points on the respective auxiliary circles, mark out equal intervals of time. There are numerous optical and mechanical contrivances for producing the curves. For a description of these, and for specimens of the curves described, we must refer to books on experimental Acoustics.<!-- The footnote is two paragraphs in the original, the second beginning 'There are numerous'; a footnote holds one. --></fn>.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 347 (PDF 367) -->
+    <!-- Original: Art. 136 -->
+    <section xml:id="ch9-art-136">
+        <title>The Cycloid</title>
+        <p>
+            The <sq>cycloid</sq> is the curve traced by a point on the circumference of a circle which rolls in contact with a fixed straight line. It evidently consists of an endless succession of exactly congruent portions, each of which represents a complete revolution of the circle. The points (such as <m>A</m> in the figure) where the curve is furthest from the fixed straight line or <sq>base</sq> (<m>BD</m>) are called <sq>vertices</sq>; the points (<m>D</m>) half-way between successive vertices, where the curve meets the base, are the <sq>cusps.</sq> A line (<m>AB</m>) through a vertex and perpendicular to the base is called an <sq>axis</sq> of the curve. It is evidently a line of symmetry.
+        </p>
+        <p>
+            It is convenient to employ the circle described on an axis <m>AB</m> as diameter as a circle of reference. Let <m>IPT</m> be any other position of the rolling circle, <m>I</m> the point of contact with the base, <m>C</m> the centre, <m>T</m> the opposite extremity of the diameter through <m>I</m>, and let <m>P</m> be the position of the tracing-point. Draw <m>PMN</m> parallel to the base, meeting <m>TI</m> and <m>AB</m>
+            <!-- page 348 (PDF 368) -->
+            in <m>M</m> and <m>N</m> respectively, and the circle of reference in <m>Q</m>. If <m>AT</m>, <m>AB</m> be taken as axes of <m>x</m> and <m>y</m>, the coordinates of <m>P</m> will be
+            <md>
+                <mrow>x = NP = BI + MP, \quad y = AN = CT - CM.</mrow>
+            </md>
+            Let <m>a</m> be the radius of the rolling circle, and <m>\theta</m> the angle (<m>PCT</m>) through which it turns as the tracing point travels from <m>A</m> to <m>P</m>. We have, then, <m>BI = a\theta</m>, <m>PM = a\sin\theta</m>, <m>CM = a\cos\theta</m>, and therefore
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-136-1" number="yes">\left.\begin{aligned} x \amp = a(\theta + \sin\theta) \\ y \amp = a(1 - \cos\theta) \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 84 (PDF 367) -->
+        <figure xml:id="ch9-fig-84">
+            <caption/>
+            <image source="ch9-figure-84" width="82%">
+                <description>
+                    <p>The cycloid, drawn with its base BD along the top and its vertex A at the bottom; the axis of y runs up through A and B, and the axis of x runs to the right from A through T. The arch of the curve rises from A on the left to a cusp at D on the upper right. The circle of reference on the diameter AB is drawn, with its centre O and an angle θ at O. A second position of the rolling circle touches the base at I, with centre C and lowest point T on the axis of x. A horizontal line through the tracing point P on the curve meets the diameter TI at M, the circle of reference at Q and AB at N. The chords IP, PT, BQ, QA and the radius CP are drawn.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            From these equations all the properties of the curve can be deduced. Thus if <m>\psi</m> denote the inclination of the tangent to <m>AT</m>, or of the normal to <m>BA</m>, we have
+            <md>
+                <mrow>\tan\psi = \frac{dy}{dx} = \frac{dy}{d\theta}\Big/\frac{dx}{d\theta} = \frac{\sin\theta}{1 + \cos\theta} = \tan\tfrac{1}{2}\theta,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-136-2" number="yes">\psi = \tfrac{1}{2}\theta.</mrow>
+            </md>
+            Since the angle <m>TIP</m> is one-half of <m>TCP</m>, it follows that <m>IP</m> is the normal, and <m>PT</m> the tangent, to the curve at <m>P</m>. Cf. Art. 164<!-- XREF: ch10, Art. 164 -->, below.
+        </p>
+        <p>
+            Again, to find the arc (<m>s</m>) of the curve, we have
+            <md>
+                <mrow>\left(\frac{dx}{d\theta}\right)^2 + \left(\frac{dy}{d\theta}\right)^2 = a^2\{(1 + \cos\theta)^2 + \sin^2\theta\} = 4a^2\cos^2\tfrac{1}{2}\theta,</mrow>
+            </md>
+            whence, by Art. 109<!-- XREF: ch7, Art. 109 -->,
+            <md>
+                <mrow>s = 2a\int\cos\tfrac{1}{2}\theta\,d\theta = 4a\sin\tfrac{1}{2}\theta,</mrow>
+            </md>
+            or, in terms of <m>\psi</m>,
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-136-3" number="yes">s = 4a\sin\psi,</mrow>
+            </md>
+            no additive constant being required, if the origin of <m>s</m> be at <m>A</m>. This relation is important in Dynamics.
+        </p>
+        <p>
+            Since <m>TP = TI\sin\psi</m>, we have
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-136-4" number="yes">\text{arc } AP = 2TP = 2 \text{ chord } AQ.</mrow>
+            </md>
+            In particular, the length of the arc from one cusp to the next is <m>8a</m>.
+        </p>
+        <!-- page 349 (PDF 369) -->
+        <!-- Original: Fig. 85 (PDF 369), a whole page, printed sideways -->
+        <figure xml:id="ch9-fig-85">
+            <caption/>
+            <!-- The crop keeps the page's orientation: the figure is printed sideways, with its base line vertical on the left. -->
+            <image source="ch9-figure-85" width="45%">
+                <description>
+                    <p>Printed sideways on the page. A straight base line, with a circle rolling on it, and one arch of each of three trochoids traced by points on a radius of the circle, drawn through its centre. The plain curve is the cycloid, with cusps on the base. A dashed curve with smaller arches, traced by a point inside the circle, does not reach the base. A heavier dashed curve, traced by a point outside the circle, has a larger arch and forms loops across the base at each end.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 350 (PDF 370) -->
+        <p>
+            If we put
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-136-5" number="yes">y' = IM = a(1 + \cos\theta),</mrow>
+            </md>
+            the area included between the curve and the base is given by
+            <md>
+                <mrow>\int y'\,dx = a^2\int(1 + \cos\theta)^2\,d\theta = 4a^2\int\cos^4\tfrac{1}{2}\theta\,d\theta = 8a^2\int\cos^4\psi\,d\psi.</mrow>
+            </md>
+            Taking this between the limits <m>\mp\frac{1}{2}\pi</m>, we find that the area included between the base and one arch of the curve is three times the area of the generating circle.
+        </p>
+        <!-- The next three paragraphs are set in small type. -->
+        <p>
+            The curve traced by <em>any</em> point fixed relatively to a circle which rolls on a fixed straight line is called a <sq>trochoid.</sq>
+        </p>
+        <p>
+            If, in <xref ref="ch9-fig-84" text="custom">Fig. 84</xref>, the tracing point be in the radius <m>CP</m>, at a distance <m>k</m> from the centre, its coordinates will be
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch9-eq-136-6" number="yes">\left.\begin{aligned} x \amp = a\theta + k\sin\theta \\ y \amp = a - k\cos\theta \end{aligned}\right\}.</mrow>
+            </md>
+            When <m>k \gt a</m> we have loops, which in the particular case (<m>k = a</m>) of the cycloid degenerate into cusps. When <m>k \lt a</m>, the curve does not meet the base. <xref ref="ch9-fig-85" text="custom">Fig. 85</xref> shews the cases <m>k = \frac{1}{2}a</m>, <m>k = a</m>, <m>k = \frac{3}{2}a</m>.
+        </p>
+        <p>
+            It is readily proved from <xref ref="ch9-eq-136-6" text="custom">(6)</xref> that the normal at any point of the trochoid passes through the corresponding position of the point of contact of the rolling circle. Cf. Art. 164<!-- XREF: ch10, Art. 164 -->.
+        </p>
+    </section>
+
+    <!-- Original: Art. 137 -->
+    <section xml:id="ch9-art-137">
+        <title>Epicycloids and Hypocycloids</title>
+        <p>
+            The path traced out by a point on the circumference of a circle which rolls in contact with a fixed circle is called an <sq>epicycloid</sq> or a <sq>hypocycloid</sq> according as the rolling circle is outside or inside the fixed circle<!-- Original: footnote * --><fn xml:id="ch9-fn-350">This is the definition as improved by Proctor in his <pubtitle>Treatise on the Cycloid, etc.</pubtitle> (1878).</fn>. Those epicycloids in which the rolling circle surrounds the fixed circle may be referred to, when a distinction is desired, as <sq>pericycloids.</sq>
+        </p>
+        <p>
+            Let <m>O</m> be the centre of the fixed circle, <m>C</m> that of the rolling circle in any position, <m>I</m> the point of contact, <m>P</m> the tracing point; and suppose that, initially, the other extremity <m>P'</m> of the diameter <m>PCP'</m> was in contact with <m>A</m>. We take
+            <!-- page 351 (PDF 371) -->
+            as our standard case that in which each circle is external to the other. Let
+            <md>
+                <mrow>OA = a, \quad CP = b, \quad \angle IOA = \theta, \quad \angle ICP' = \phi.</mrow>
+            </md>
+            The inclination of <m>CP</m> to <m>OA</m> will be <m>\theta + \phi</m>. Hence if we take <m>O</m> as origin of rectangular coordinates, and <m>OA</m> as axis of <m>x</m>, we find, by orthogonal projections, that the coordinates of <m>P</m> are
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-137-1" number="yes">\left.\begin{aligned} x \amp = (a + b)\cos\theta + b\cos(\theta + \phi), \\ y \amp = (a + b)\sin\theta + b\sin(\theta + \phi) \end{aligned}\right\},</mrow>
+            </md>
+            or, since
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-137-2" number="yes">a\theta = \text{arc } AI = \text{arc } P'I = b\phi,</mrow>
+            </md>
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-137-3" number="yes">\left.\begin{aligned} x \amp = (a + b)\cos\theta + b\cos\frac{a + b}{b}\theta, \\ y \amp = (a + b)\sin\theta + b\sin\frac{a + b}{b}\theta \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 86 (PDF 371) -->
+        <figure xml:id="ch9-fig-86">
+            <caption/>
+            <image source="ch9-figure-86" width="64%">
+                <description>
+                    <p>A large fixed circle with centre O and a smaller circle rolling on it outside, touching it at I. The radius OA of length a lies along the axis OX; the line OI makes the angle θ with it and runs on through the centre C of the rolling circle to the far point T. The diameter PCP' of the rolling circle is drawn, with CP of length b, and the angle φ at C between CI and CP'.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The epicycloid traced out by <m>P'</m> is found by changing the sign of <m>b</m> in the <em>coefficient</em> of the second terms; viz. we have
+            <!-- page 352 (PDF 372) -->
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-137-4" number="yes">\left.\begin{aligned} x \amp = (a + b)\cos\theta - b\cos\frac{a + b}{b}\theta, \\ y \amp = (a + b)\sin\theta - b\sin\frac{a + b}{b}\theta \end{aligned}\right\}.</mrow>
+            </md>
+            This has a cusp at <m>A</m>.
+        </p>
+        <p>
+            In the above standard case the circles lie on opposite sides of the tangent at <m>I</m>. If they lie on the same side, as in the <sq>pericycloids</sq> and <sq>hypocycloids,</sq> we have merely to reverse the sign of <m>b</m> throughout, the formulæ corresponding to <xref ref="ch9-eq-137-3" text="custom">(3)</xref> being then
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-137-5" number="yes">\left.\begin{aligned} x \amp = (a - b)\cos\theta - b\cos\frac{a - b}{b}\theta, \\ y \amp = (a - b)\sin\theta + b\sin\frac{a - b}{b}\theta \end{aligned}\right\}.</mrow>
+            </md>
+            The verification is left to the reader; see <xref ref="ch9-fig-87" text="custom">Fig. 87</xref>. In the hypocycloids we have <m>a \gt b</m>, in the pericycloids <m>a \lt b</m>.
+        </p>
+        <!-- Original: Fig. 87 (PDF 372) -->
+        <figure xml:id="ch9-fig-87">
+            <caption/>
+            <image source="ch9-figure-87" width="62%">
+                <description>
+                    <p>A large fixed circle with centre O and a small circle rolling inside it, touching it at I. The radius OA of length a lies along the horizontal; the line OI makes the angle θ with it and passes through T and the centre C of the small circle. The diameter PCP' of the small circle is drawn, with CP of length b, and the angle φ at C.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Similarly, for the locus of <m>P'</m> we obtain
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch9-eq-137-6" number="yes">\left.\begin{aligned} x \amp = (a - b)\cos\theta + b\cos\frac{a - b}{b}\theta, \\ y \amp = (a - b)\sin\theta - b\sin\frac{a - b}{b}\theta \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- page 353 (PDF 373) -->
+        <p>
+            To find the tangent at any point of an epicycloid, we have from <xref ref="ch9-eq-137-1" text="custom">(1)</xref>, since <m>d\phi/d\theta = a/b</m>,
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch9-eq-137-7" number="yes">\frac{dy}{dx} = -\frac{\cos\theta + \cos(\theta + \phi)}{\sin\theta + \sin(\theta + \phi)} = -\cot(\theta + \tfrac{1}{2}\phi).</mrow>
+            </md>
+            On reference to <xref ref="ch9-fig-86" text="custom">Fig. 86</xref>, we see that <m>\theta + \frac{1}{2}\phi</m> is the inclination of <m>IP</m> to <m>OA</m>. Hence <m>IP</m> is normal to the epicycloid at <m>P</m>. A similar result can be deduced, of course, for the pericycloids and hypocycloids, from the equations <xref ref="ch9-eq-137-5" text="custom">(5)</xref>. Cf. Art. 164<!-- XREF: ch10, Art. 164 -->.
+        </p>
+        <p>
+            Again, from <xref ref="ch9-eq-137-1" text="custom">(1)</xref>,
+            <md>
+                <mrow>\left(\frac{dx}{d\phi}\right)^2 + \left(\frac{dy}{d\phi}\right)^2 = \frac{(a + b)^2b^2}{a^2}(2 + 2\cos\phi) = \frac{4(a + b)^2b^2}{a^2}\cos^2\tfrac{1}{2}\phi,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch9-eq-137-8" number="yes">\frac{ds}{d\phi} = \frac{2(a + b)b}{a}\cos\tfrac{1}{2}\phi.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch9-eq-137-9" number="yes">s = \frac{4(a + b)b}{a}\sin\tfrac{1}{2}\phi,</mrow>
+            </md>
+            no additive constant being necessary, if <m>s = 0</m> for <m>\phi = 0</m>.<!-- The first d of 'additive' is damaged in the print. -->
+        </p>
+        <p>
+            If we denote by <m>\psi</m> the inclination of the normal <m>IP</m> to <m>OA</m>, we have
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch9-eq-137-10" number="yes">\psi = \theta + \tfrac{1}{2}\phi = \frac{a + 2b}{2a}\phi,</mrow>
+            </md>
+            and therefore
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch9-eq-137-11" number="yes">s = \frac{4(a + b)b}{a}\sin\frac{a}{a + 2b}\psi.</mrow>
+            </md>
+        </p>
+        <p>
+            The formula <xref ref="ch9-eq-137-9" text="custom">(9)</xref> has a simple interpretation. It appears from <xref ref="ch9-fig-86" text="custom">Fig. 86</xref> that <m>TP = 2b\sin\frac{1}{2}\phi</m>, whence
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch9-eq-137-12" number="yes">s = 2\frac{a + b}{a} \times \text{chord } TP.</mrow>
+            </md>
+            <!-- Original: footnote *, its mark printed after the equation number (12); a footnote cannot stand inside a display, so it hangs here, after it. --><fn xml:id="ch9-fn-353">Cf. Newton, <pubtitle>Principia</pubtitle>, lib. i., prop. xlix.</fn>
+            In particular, the length of the curve from one cusp to the next is <m>8(a + b)b/a</m>.
+        </p>
+        <p>
+            The corresponding results for the pericycloids and hypocycloids are easily inferred by changing the sign of <m>b</m>.
+        </p>
+        <!-- page 354 (PDF 374) -->
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            The curve traced out by a point of the rolling circle which is not on the circumference is called an <sq>epitrochoid,</sq> or a <sq>hypotrochoid,</sq> as the case may be. If <m>k</m> denote the distance of the tracing point from the centre of the rolling circle, the expressions for the coordinates <m>x</m>, <m>y</m> in the various cases are obtained by writing <m>k</m> for <m>b</m> in the coefficients (only) of the second terms.
+        </p>
+    </section>
+
+    <!-- Original: Art. 138 -->
+    <section xml:id="ch9-art-138">
+        <title>Special Cases</title>
+        <p>
+            1<degree/>. If the radius of the <em>fixed</em> circle be infinitely great we fall back on the case of the cycloid. The corresponding equations are easily deduced from <xref ref="ch9-eq-137-1" text="custom">Art. 137 (1)</xref>, writing <m>x + a</m> for <m>x</m>, <m>a\theta = b\phi</m>, and (finally) <m>\theta = 0</m>.
+        </p>
+        <p>
+            2<degree/>. Again, making the radius of the <em>rolling</em> circle infinite, we get the path described by a point of a straight line which rolls on a fixed circle. The curve thus defined is called the <sq>involute of the circle</sq>; see Art. 161<!-- XREF: ch10, Art. 161 -->. The equations may be obtained as limiting forms of <xref ref="ch9-eq-137-4" text="custom">Art. 137 (4)</xref>, or they may be written down at once from a figure. We find
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-138-1" number="yes">\left.\begin{aligned} x \amp = a\cos\theta + a\theta\sin\theta, \\ y \amp = a\sin\theta - a\theta\cos\theta \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 88 (PDF 374) -->
+        <figure xml:id="ch9-fig-88">
+            <caption/>
+            <image source="ch9-figure-88" width="50%">
+                <description>
+                    <p>A fixed circle with centre O; the radius OA of length a is horizontal, and the radius OI makes the angle θ with it. The involute starts from a cusp at A on the circle and curves outward. The tangent to the circle at I, of length aθ from I, reaches the involute at P and runs on beyond it, a further length h, to the point Q. A second branch from A runs down to the right.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            The corresponding trochoidal curve is
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-138-2" number="yes">\left.\begin{aligned} x \amp = (a + h)\cos\theta + a\theta\sin\theta, \\ y \amp = (a + h)\sin\theta - a\theta\cos\theta \end{aligned}\right\},</mrow>
+            </md>
+            where <m>h = PQ</m> in the figure, <m>Q</m> being the tracing point. The particular case of <m>h = -a</m> gives the <sq>spiral of Archimedes,</sq> see Art. <xref ref="ch9-art-140" text="custom">140</xref>.
+        </p>
+        <!-- page 355 (PDF 375) -->
+        <p>
+            3<degree/>. If the radii <m>a</m>, <m>b</m> be commensurable, then after some exact number of revolutions the tracing point will have returned to its original position, and its subsequent course will be a repetition of the previous path. In such cases the curve is algebraic, since the trigonometrical functions can be eliminated between the expressions for <m>x</m> and <m>y</m>. Sometimes the equation is more conveniently expressed in polar coordinates.
+        </p>
+        <p>
+            Figs. <xref ref="ch9-fig-89" text="custom">89</xref>, <xref ref="ch9-fig-90" text="custom">90</xref>, <xref ref="ch9-fig-91" text="custom">91</xref> shew the epi- and hypo-cycloids in which the ratio of the radius of the rolling circle to that of the fixed circle has the values <m>1</m>, <m>\frac{1}{2}</m>, <m>\frac{1}{3}</m>, respectively.
+        </p>
+        <!-- Original: Fig. 89 (PDF 375) -->
+        <figure xml:id="ch9-fig-89">
+            <caption/>
+            <image source="ch9-figure-89" width="25%">
+                <description>
+                    <p>A cardioid drawn round a fixed circle, its cusp on the circle at the left.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Fig. 90 (PDF 375) -->
+        <figure xml:id="ch9-fig-90">
+            <caption/>
+            <image source="ch9-figure-90" width="43%">
+                <description>
+                    <p>A fixed circle with the epicycloid of two cusps drawn round it, the cusps at the top and bottom of the circle, and the corresponding hypocycloid, the vertical diameter joining the cusps.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 356 (PDF 376) -->
+        <!-- Original: Fig. 91 (PDF 376) -->
+        <figure xml:id="ch9-fig-91">
+            <caption/>
+            <image source="ch9-figure-91" width="35%">
+                <description>
+                    <p>A fixed circle with the epicycloid of three cusps drawn round it, and inside it the hypocycloid of three cusps, whose arcs curve inward between the same three cusps on the circle.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            We proceed to notice in detail one or two of the cases which have specially important properties.
+        </p>
+        <!-- Original: Art. 138, Ex. 1 -->
+        <example xml:id="ch9-ex-138-1">
+            <!-- Printed heading: Ex. 1. The 'cardioid.' -->
+            <title>The <sq>cardioid</sq></title>
+            <p>
+                If in <xref ref="ch9-eq-137-3" text="custom">Art. 137 (3)</xref> we put <m>b = a</m>, we get
+                <md>
+                    <mrow>x = 2a\cos\theta + a\cos 2\theta, \quad y = 2a\sin\theta + a\sin 2\theta,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch9-eq-138-3" number="yes">x + a = 2a(1 + \cos\theta)\cos\theta, \quad y = 2a(1 + \cos\theta)\sin\theta.</mrow>
+                </md>
+                This shews that the radius vector drawn from the point <m>(-a, 0)</m> as pole is given by
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch9-eq-138-4" number="yes">r = 2a(1 + \cos\theta).</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 92 (PDF 376) -->
+            <figure xml:id="ch9-fig-92">
+                <caption/>
+                <image source="ch9-figure-92" width="58%">
+                    <description>
+                        <p>A fixed circle with centre O, and an equal circle rolling on it outside, with centre C, touching it at I. The diameter A'OA lies on the axis OX, A' at the left end. The diameter PCP' of the rolling circle is drawn. A line from A' through N to P makes the angle θ with the axis; OM is perpendicular to A'P, meeting it at M, and IN is perpendicular to it at N. The line OIC joins the centres.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- page 357 (PDF 377) -->
+            <p>
+                This is otherwise evident from <xref ref="ch9-fig-92" text="custom">Fig. 92</xref><!-- The page prints 'Fig,' with a comma. -->, where
+                <md>
+                    <mrow>A'P = 2A'N = 2(OI + A'M).</mrow>
+                </md>
+            </p>
+            <p>
+                The corresponding trochoids are given by
+                <md>
+                    <mrow>x = 2a\cos\theta + k\cos 2\theta, \quad y = 2a\sin\theta + k\sin 2\theta.</mrow>
+                </md>
+                Referred to the point <m>(-k, 0)</m> as pole these formulæ are equivalent to
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-138-5" number="yes">r = 2(a + k\cos\theta),</mrow>
+                </md>
+                which is the polar equation of the <sq>limaçon</sq> (Art. <xref ref="ch9-art-141" text="custom">141</xref>). This equation, again, is easily obtained geometrically.
+            </p>
+        </example>
+        <!-- Original: Art. 138, Ex. 2 -->
+        <example xml:id="ch9-ex-138-2">
+            <p>
+                A circle rolls inside another of twice its radius.
+            </p>
+            <p>
+                If in <xref ref="ch9-eq-137-6" text="custom">Art. 137 (6)</xref> we put <m>b = \frac{1}{2}a</m>, we get
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-138-6" number="yes">x = a\cos\theta, \quad y = 0;</mrow>
+                </md>
+                <ie/> the tracing point on the circumference of the rolling circle traces out a diameter of the fixed circle.
+            </p>
+            <p>
+                Again, the corresponding trochoidal curve is given by
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-138-7" number="yes">x = (b + k)\cos\theta, \quad y = (b - k)\sin\theta,</mrow>
+                </md>
+                and is therefore an ellipse of semi-axes <m>b \pm k</m>. Moreover if the rolling circle have a constant angular velocity, the motion of the tracing point is elliptic-harmonic.
+            </p>
+            <!-- Original: Fig. 93 (PDF 377) -->
+            <figure xml:id="ch9-fig-93">
+                <caption/>
+                <image source="ch9-figure-93" width="48%">
+                    <description>
+                        <p>A fixed circle with centre O and horizontal diameter A'OA, and a vertical diameter. A circle of half its radius rolls inside it, passing through O and touching the fixed circle at I; its centre is C. The diameter PCP' of the small circle is drawn, with P on the horizontal diameter OA and P' on the vertical diameter; the diameter through I is also drawn, and IP is vertical.</p>
+                    </description>
+                </image>
+            </figure>
+            <!-- page 358 (PDF 378) -->
+            <!-- The next paragraph is set in small type. -->
+            <p>
+                These results also follow easily from geometrical considerations. The rolling circle passes always through the centre <m>O</m> of the fixed circle; also, if <m>P</m> be the point of the rolling circle which initially coincides with <m>A</m>, the arc <m>IP</m> is equal to the arc <m>IA</m>. Hence, since the radii are as <m>1 : 2</m>, the angle which the arc <m>IP</m> subtends at the circumference of its circle must be equal to the angle which the arc <m>IA</m> subtends at the centre of <em>its</em> circle; that is, <m>OP</m> and <m>OA</m> coincide in direction, and <m>P</m> describes the fixed diameter <m>OA</m>. Again, since the angle <m>POP'</m> is a right angle, the other extremity of the diameter <m>PP'</m> of the rolling circle describes the diameter of the fixed circle which is perpendicular to <m>OA</m>. Hence <m>PP'</m> is a line of constant length whose extremities move on two fixed straight lines at right angles to one another. It is known that under these circumstances any other point on <m>PP'</m> describes an ellipse. Cf. Art. 163, Ex. 1<!-- XREF: ch10, Art. 163, Ex. 1 -->.
+            </p>
+        </example>
+        <!-- Original: Art. 138, Ex. 3 -->
+        <example xml:id="ch9-ex-138-3">
+            <p>
+                A circle rolls on the outside of a fixed circle of one-half the radius, which it encloses.
+            </p>
+            <p>
+                The formulæ <xref ref="ch9-eq-137-5" text="custom">(5)</xref> of Art. <xref ref="ch9-art-137" text="custom">137</xref> give, for <m>b = 2a</m>,
+                <md>
+                    <mrow>x = -a\cos\theta - 2a\cos\tfrac{1}{2}\theta, \quad y = -a\sin\theta - 2a\sin\tfrac{1}{2}\theta,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-138-8" number="yes">x - a = -2a(1 + \cos\tfrac{1}{2}\theta)\cos\tfrac{1}{2}\theta, \quad y = -2a(1 + \cos\tfrac{1}{2}\theta)\sin\tfrac{1}{2}\theta.</mrow>
+                </md>
+                If we put
+                <md>
+                    <mrow>\theta' = \tfrac{1}{2}\theta + \pi,</mrow>
+                </md>
+                it appears that the pericycloid, referred to the point <m>(a, 0)</m> as pole, has the equation
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch9-eq-138-9" number="yes">r = 2a(1 - \cos\theta'),</mrow>
+                </md>
+                and is therefore a cardioid.
+            </p>
+            <!-- The next paragraph is set in small type. -->
+            <p>
+                The connection between this result and that of <xref ref="ch9-ex-138-1" text="custom">Ex. 1</xref>, above, will appear in Art. 168<!-- XREF: ch10, Art. 168 -->.
+            </p>
+        </example>
+        <!-- Original: Art. 138, Ex. 4 -->
+        <example xml:id="ch9-ex-138-4">
+            <!-- Printed heading: Ex. 4. The 'four-cusped hypocycloid.' -->
+            <title>The <sq>four-cusped hypocycloid</sq></title>
+            <p>
+                If in <xref ref="ch9-eq-137-6" text="custom">Art. 137 (6)</xref> we put <m>b = \frac{1}{4}a</m>, we get
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch9-eq-138-10" number="yes">\left.\begin{aligned} x \amp = \tfrac{3}{4}a\cos\theta + \tfrac{1}{4}a\cos 3\theta = a\cos^3\theta, \\ y \amp = \tfrac{3}{4}a\sin\theta - \tfrac{1}{4}a\sin 3\theta = a\sin^3\theta \end{aligned}\right\},</mrow>
+                </md>
+                from which the curve is easily traced. The Cartesian form is
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch9-eq-138-11" number="yes">x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}.</mrow>
+                </md>
+            </p>
+            <!-- page 359 (PDF 379) -->
+            <p>
+                This curve is sometimes called the <sq>astroid.</sq> It possesses the property that the length of the tangent intercepted between the coordinate axes is constant. If, in <xref ref="ch9-fig-94" text="custom">Fig. 94</xref>, <m>P</m> be the tracing-point, <m>TP</m> is the tangent, and it is easily seen that the angle <m>CTP</m> is double the angle <m>AOC</m>. Hence <m>HK = 2OT = a</m>. See also Fig. 134, p. 438<!-- XREF: ch10, Fig. 134, page 438 (PDF 458) -->.
+            </p>
+            <!-- Original: Fig. 94 (PDF 379) -->
+            <figure xml:id="ch9-fig-94">
+                <caption/>
+                <image source="ch9-figure-94" width="34%">
+                    <description>
+                        <p>One quadrant of the astroid, curving from a cusp B on the vertical axis above O to a cusp A on the horizontal axis to the right of O, with the quadrant of the fixed circle from B to A. A small circle with centre C rolls inside the fixed circle, touching it at I; the line OCI is drawn. The tracing point P on the small circle lies on the astroid; the tangent at P passes through T, the point of the small circle nearest O, and meets the axes at K and H.</p>
+                    </description>
+                </image>
+            </figure>
+        </example>
+    </section>
+
+    <!-- Original: Art. 139 -->
+    <section xml:id="ch9-art-139">
+        <title>Superposition of Circular Motions. Epicyclics</title>
+        <p>
+            The cycloidal and trochoidal curves discussed in Arts. <xref first="ch9-art-136" last="ch9-art-138" text="custom">136<mdash/>138</xref> present themselves in another manner, as the paths of points whose motion is compounded of two uniform circular motions.
+        </p>
+        <p>
+            If an arm <m>OQ</m> revolve about a fixed point <m>O</m> with constant angular velocity <m>n</m>, its projections on rectangular axes through <m>O</m> may be taken to be
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-139-1" number="yes">x = c\cos nt, \quad y = c\sin nt,</mrow>
+            </md>
+            where <m>c = OQ</m>, provided the origin of <m>t</m> be suitably chosen. If another arm <m>OQ'</m> revolve about <m>O</m> with constant angular velocity <m>n'</m>, starting simultaneously with <m>OQ</m> from coincidence with the axis of <m>x</m>, the projections of <m>OQ'</m> will be
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-139-2" number="yes">x = c'\cos n't, \quad y = c'\sin n't,</mrow>
+            </md>
+            where <m>c' = OQ'</m>. If we complete the parallelogram <m>OQPQ'</m>,
+            <!-- page 360 (PDF 380) -->
+            the vector <m>OP</m> will represent the geometric sum of <m>OQ</m> and <m>OQ'</m>, and the coordinates of <m>P</m> will be
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-139-3" number="yes">x = c\cos nt + c'\cos n't, \quad y = c\sin nt + c'\sin n't.</mrow>
+            </md>
+            <!-- Original: footnote *, its mark printed after the equation number (3); a footnote cannot stand inside a display, so it hangs here, after it. --><fn xml:id="ch9-fn-360">If the parallelogram <m>OQPQ'</m> consist of four jointed rods, and if <m>OQ</m>, <m>OQ'</m> be made to revolve at the proper rates about <m>O</m>, the distance of <m>P</m> from any fixed line through <m>O</m> will represent the sum of two simple-harmonic motions of periods <m>2\pi/n</m>, <m>2\pi/n'</m>. This is the principle of Lord Kelvin's <sq>tidal clock,</sq> which performs mechanically the superposition of the solar and lunar tides.</fn>
+        </p>
+        <!-- Original: Fig. 95 (PDF 380) -->
+        <figure xml:id="ch9-fig-95">
+            <caption/>
+            <image source="ch9-figure-95" width="38%">
+                <description>
+                    <p>Two concentric circles about O. The arm OQ reaches the inner circle at Q and the arm OQ' the outer circle at Q'; the parallelogram OQPQ' is completed, its fourth vertex P lying outside the outer circle.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Art. 139, Ex. 1 -->
+        <!-- The example is set in small type. -->
+        <example xml:id="ch9-ex-139-1">
+            <p>
+                If the angular velocities of the component circular motions are equal and opposite (<m>n' = -n</m>), we have
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch9-eq-139-4" number="yes">x = (c + c')\cos nt, \quad y = (c - c')\sin nt,</mrow>
+                </md>
+                so that the resultant motion is elliptic-harmonic. In the particular case of <m>c' = c</m>, the ellipse degenerates into a straight line.
+            </p>
+            <p>
+                This example is of importance in Physical Optics.
+            </p>
+        </example>
+        <p>
+            Since, in the figure, <m>QP</m> is always equal and parallel to <m>OQ'</m>, the path of <m>P</m> is that of a point describing uniformly a circular orbit relatively to a point <m>Q</m> which itself has a uniform circular motion about <m>O</m>. Curves described in this manner are called <sq>epicyclics.</sq> If the angular velocities <m>n</m>, <m>n'</m> have the same sign, the epicyclic is said to be <sq>direct</sq>; if they have opposite signs it is said to be <sq>retrograde.</sq>
+        </p>
+        <!-- page 361 (PDF 381) -->
+        <p>
+            Figs. <xref first="ch9-fig-96" last="ch9-fig-99" text="custom">96<mdash/>99</xref> shew some specimens of direct and retrograde epicyclics<!-- Original: footnote * --><fn xml:id="ch9-fn-361">The variety of such figures is of course endless. Epicyclics are easily described mechanically with a lathe; a number of very interesting diagrams obtained in this manner are reproduced in Proctor's treatise cited on <xref ref="ch9-fn-350" text="custom">p. 350</xref> <em>ante</em>.</fn>.
+        </p>
+        <figure xml:id="ch9-figs-96-99">
+            <caption/>
+            <sbsgroup widths="34% 34%" margins="auto">
+                <sidebyside>
+                    <!-- Original: Fig. 96 (PDF 381) -->
+                    <figure xml:id="ch9-fig-96">
+                        <caption/>
+                        <image source="ch9-figure-96">
+                            <description>
+                                <p>An epicyclic with four small loops, one in each quadrant, inside a rounded outline with four lobes.</p>
+                            </description>
+                        </image>
+                    </figure>
+                    <!-- Original: Fig. 97 (PDF 381) -->
+                    <figure xml:id="ch9-fig-97">
+                        <caption/>
+                        <image source="ch9-figure-97">
+                            <description>
+                                <p>An epicyclic of four large overlapping circular loops, set round the centre so that each crosses its neighbours, within a rounded four-lobed outline.</p>
+                            </description>
+                        </image>
+                    </figure>
+                </sidebyside>
+                <sidebyside>
+                    <!-- Original: Fig. 98 (PDF 381) -->
+                    <figure xml:id="ch9-fig-98">
+                        <caption/>
+                        <image source="ch9-figure-98">
+                            <description>
+                                <p>An epicyclic shaped like a four-cusped star with concave sides, with a small loop at each of its four points.</p>
+                            </description>
+                        </image>
+                    </figure>
+                    <!-- Original: Fig. 99 (PDF 381) -->
+                    <figure xml:id="ch9-fig-99">
+                        <caption/>
+                        <image source="ch9-figure-99">
+                            <description>
+                                <p>A four-leaved rose: four long petal-shaped loops all passing through the centre.</p>
+                            </description>
+                        </image>
+                    </figure>
+                </sidebyside>
+            </sbsgroup>
+        </figure>
+        <p>
+            Since the path of <m>P</m> may be equally well defined as that of a point moving in a circular orbit relatively to a point <m>Q'</m> which itself is in uniform circular motion about <m>O</m>, we see that every epicyclic can be generated in two distinct ways.
+        </p>
+        <p>
+            It is evident that every epi- or hypo-cycloid, and (more generally) every epi- and hypo-trochoid, is an epicyclic, since
+            <!-- page 362 (PDF 382) -->
+            if the rolling circle has a constant angular velocity its centre <m>C</m> will describe a circle uniformly about <m>O</m>, the centre of the fixed circle, whilst the radius <m>CP</m> which contains the tracing point <m>P</m> has a uniform rotation about <m>C</m>. See Figs. <xref ref="ch9-fig-86" text="custom">86</xref>, <xref ref="ch9-fig-87" text="custom">87</xref>.
+        </p>
+        <p>
+            Conversely, it may be proved that every epicyclic is either an epi- or a hypo-trochoid; more particularly that every direct epicyclic is an epitrochoid, and every retrograde epicyclic is a hypotrochoid. This may be shewn by a comparison of <xref ref="ch9-eq-139-3" text="custom">(3)</xref>, above, with the results of Art. <xref ref="ch9-art-137" text="custom">137</xref>. A simple geometrical proof will be given later (Art. 168<!-- XREF: ch10, Art. 168 -->), in connection with the theory of the <sq>instantaneous centre.</sq>
+        </p>
+        <!-- The rest of the article, to the end of Ex. 2, is set in small type. -->
+        <p>
+            The connection of the direct and retrograde epicyclics in Figs. <xref first="ch9-fig-96" last="ch9-fig-99" text="custom">96<mdash/>99</xref> with the four-cusped epi- and hypo-cycloids will be apparent.
+        </p>
+        <p>
+            Epicyclics played a great part in ancient Astronomy. If we ignore the eccentricities and inclinations of the planetary orbits, the Sun may be regarded as describing a circle round the Earth, and any other planet describes a circle in the same plane about the Sun. The path of the planet relatively to the Earth is therefore an epicyclic. This was the accepted view of the matter from the time of Ptolemy down to the sixteenth century, when it was gradually superseded by the simpler mode of describing the phenomena discovered by Copernicus.
+        </p>
+        <p>
+            The relative orbits of the planets have loops, as in <xref ref="ch9-fig-96" text="custom">Fig. 96</xref>. This accounts for the <sq>stationary points</sq> and <sq>retrograde motions,</sq> which were in fact the occasion of Ptolemy's invention of epicyclics.
+        </p>
+        <p>
+            The orbit of the moon relatively to the sun, on the other hand, though an epicyclic, has no loops; it is, moreover, everywhere concave inwards.
+        </p>
+        <!-- Original: Art. 139, Ex. 2 -->
+        <example xml:id="ch9-ex-139-2">
+            <p>
+                The special form assumed by an epicyclic when <m>c' = c</m> may be noticed.
+            </p>
+            <p>
+                The equations <xref ref="ch9-eq-139-3" text="custom">(3)</xref> then become
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-139-5" number="yes">\left.\begin{aligned} x \amp = 2c\cos\tfrac{1}{2}(n + n')t \,.\, \cos\tfrac{1}{2}(n - n')t, \\ y \amp = 2c\sin\tfrac{1}{2}(n + n')t \,.\, \cos\tfrac{1}{2}(n - n')t \end{aligned}\right\},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-139-6" number="yes">x = r\cos\theta, \quad y = r\sin\theta,</mrow>
+                </md>
+                where
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-139-7" number="yes">\theta = \tfrac{1}{2}(n + n')t, \quad r = 2c\cos\frac{n - n'}{n + n'}\theta.</mrow>
+                </md>
+                <!-- page 363 (PDF 383) -->
+                The polar equation of the curve is therefore of the form
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-139-8" number="yes">r = a\cos m\theta,</mrow>
+                </md>
+                where <m>m \lessgtr 1</m>, according as the epicyclic is direct or retrograde.
+            </p>
+            <p>
+                Figs. <xref ref="ch9-fig-97" text="custom">97</xref>, <xref ref="ch9-fig-99" text="custom">99</xref> on <xref ref="ch9-figs-96-99" text="custom">p. 361</xref> correspond to the cases <m>m = \frac{2}{3}</m>, <m>m = 2</m>, respectively.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XLI -->
+    <exercises xml:id="ch9-examples-xli">
+        <title>Examples. XLI</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch9-xli-1">
+            <p>
+                Prove that, in the catenary <m>y = c\cosh x/c</m>,
+                <md>
+                    <mrow>s^2 = y^2 - c^2.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch9-xli-2">
+            <p>
+                Prove that the catenary is the only curve in which the perpendicular from the foot of the ordinate on the tangent is of constant length.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch9-xli-3">
+            <p>
+                Of all the catenaries which pass through two given points at the same level, and have their axes vertical, shew that there is one in which the depth of the directrix below the given points is a minimum.
+            </p>
+            <p>
+                Also prove that in this catenary the tangents at the given points meet on the directrix.
+            </p>
+            <p>
+                If <m>2b</m> be the distance between the given points, the depth of the directrix is <m>b\sinh u</m>, the arc of the curve is <m>b(\sinh u)/u</m>, and the inclination to the horizontal at the given points is <m>\cos^{-1}(\operatorname{sech} u)</m>, where <m>u</m> is the positive root of <m>u\tanh u = 1</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch9-xli-4">
+            <p>
+                The coordinates of any point on the tractrix may be expressed in the forms
+                <md>
+                    <mrow>x = a(u - \tanh u), \quad y = a\operatorname{sech} u,</mrow>
+                </md>
+                where <m>u</m> is a variable parameter.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch9-xli-5">
+            <p>
+                Prove that, in the tractrix,
+                <md>
+                    <mrow>y = ae^{-s/a},</mrow>
+                </md>
+                the arc <m>s</m> being measured from the cusp.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch9-xli-6">
+            <p>
+                The volume of the solid generated by the revolution of the tractrix about its asymptote is <m>\frac{2}{3}\pi a^3</m>.
+            </p>
+            <p>
+                The surface of the same solid is <m>4\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- page 364 (PDF 384) -->
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch9-xli-7">
+            <p>
+                If the coordinates of a moving point be
+                <md>
+                    <mrow>x = a\cosh nt, \quad y = b\sinh nt,</mrow>
+                </md>
+                where <m>t</m> is the time, the path is a hyperbola, and the velocity varies as the length of the semi-conjugate diameter measured up to its intersection with the conjugate hyperbola.
+            </p>
+            <p>
+                Also shew that the area swept over by the radius vector increases uniformly with the time.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch9-xli-8">
+            <p>
+                The area of either loop of the Lissajous' curve
+                <md>
+                    <mrow>x = a\sin 2(nt - \epsilon), \quad y = b\cos nt</mrow>
+                </md>
+                is <m>\frac{4}{3}ab\cos 2\epsilon</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch9-xli-9">
+            <p>
+                Prove that the Lissajous' curve
+                <md>
+                    <mrow>x = a\cos nt, \quad y = b\cos 3nt</mrow>
+                </md>
+                consists of part of the curve
+                <md>
+                    <mrow>\frac{y}{b} = \frac{x}{a}\left(3 - 4\frac{x^2}{a^2}\right).</mrow>
+                </md>
+                Trace this curve.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch9-xli-10">
+            <p>
+                If, in the cycloid, the rolling circle has a constant angular velocity, the velocity of the tracing point <m>P</m> is proportional to the normal <m>IP</m> (see <xref ref="ch9-fig-84" text="custom">Fig. 84</xref>).
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch9-xli-11">
+            <p>
+                The volume generated by the revolution of a cycloid about its base is <m>5\pi^2a^3</m>, if <m>a</m> be the radius of the generating circle.
+            </p>
+            <p>
+                The surface of the same solid is <m>\frac{64}{3}\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch9-xli-12">
+            <p>
+                The portion of a cycloid between two consecutive cusps revolves about the tangent at the vertex; prove that the area of the surface generated is <m>\frac{32}{3}\pi a^2</m>.
+            </p>
+            <p>
+                Also prove that the volume included by the above surface and the planes of the circles described by the cusps is <m>\pi^2a^3</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch9-xli-13">
+            <p>
+                The volume generated by the revolution of a cycloid about its axis is <m>\frac{1}{6}(9\pi^2 - 16)\pi a^3</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch9-xli-14">
+            <p>
+                The surface of the same solid is <m>\frac{8}{3}(3\pi - 4)\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch9-xli-15">
+            <p>
+                The mass-centre of the arc of a cycloid, from cusp to cusp, is at a distance <m>\frac{4}{3}a</m> from the base.
+            </p>
+        </exercise>
+        <!-- page 365 (PDF 385) -->
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch9-xli-16">
+            <p>
+                The mass-centre of the area included between a cycloid and its base is at a distance <m>\frac{5}{6}a</m> from the base.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch9-xli-17">
+            <p>
+                Prove that, in the curve
+                <md>
+                    <mrow>x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}},</mrow>
+                </md>
+                the intercepts made by the tangent at any point on the coordinate axes are <m>a^{\frac{2}{3}}x^{\frac{1}{3}}</m>, <m>a^{\frac{2}{3}}y^{\frac{1}{3}}</m>, respectively.
+            </p>
+            <p>
+                Hence verify that the length of the tangent intercepted by the axes is constant.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch9-xli-18">
+            <p>
+                Prove, from the equations
+                <md>
+                    <mrow>x = a\cos^3\theta, \quad y = a\sin^3\theta,</mrow>
+                </md>
+                that, in the astroid,
+                <md>
+                    <mrow>\frac{ds}{d\theta} = 3a\sin\theta\cos\theta,</mrow>
+                </md>
+                and thence that the whole length of the curve is <m>6a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch9-xli-19">
+            <p>
+                Prove that the area of the astroid is <m>\frac{3}{8}\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch9-xli-20">
+            <p>
+                The volume generated by the revolution of the astroid about the line joining two opposite cusps is <m>\frac{32}{105}\pi a^3</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch9-xli-21">
+            <p>
+                The length of a quadrant of the curve
+                <md>
+                    <mrow>x = a\cos^3\theta, \quad y = b\sin^3\theta,</mrow>
+                </md>
+                is
+                <md>
+                    <!-- A stray dot stands before the opening bracket on the page; it is not transcribed. -->
+                    <mrow>(a^2 + ab + b^2)/(a + b).</mrow>
+                </md>
+            </p>
+            <p>
+                The area enclosed by the same curve is <m>\frac{3}{8}\pi ab</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch9-xli-22">
+            <p>
+                The whole perimeter of an <m>n</m>-cusped epi- or hypo-cycloid is
+                <md>
+                    <mrow>\frac{8(n \pm 1)}{n}a,</mrow>
+                </md>
+                where <m>a</m> is the radius of the fixed circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch9-xli-23">
+            <p>
+                Sketch the curve obtained by compounding two uniform circular motions when the radii of the circles are equal, but the periods slightly different, (i) when the rotations are in the same direction, and (ii) when they are in opposite directions.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch9-xli-24">
+            <p>
+                Prove that in an epicyclic the tangent line cannot pass through the centre unless <m>nc \lt n'c'</m>, where <m>c</m> is the greater of the two quantities <m>c</m>, <m>c'</m>. (Art. <xref ref="ch9-art-139" text="custom">139</xref>.)
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- page 366 (PDF 386) -->
+    <!-- Original: Art. 140 -->
+    <section xml:id="ch9-art-140">
+        <title>Curves referred to Polar Coordinates. The Spirals</title>
+        <p>
+            There are several curves of interest whose equations are most conveniently expressed in polar coordinates. We begin with the <sq>spirals.</sq>
+        </p>
+        <p>
+            1<degree/>. The <sq>equiangular spiral</sq> is defined by the property that the curve makes a constant angle with the radius vector.
+        </p>
+        <p>
+            Denoting this angle by <m>\alpha</m>, we have, by Art. 55<!-- XREF: ch3, Art. 55 -->,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-140-1" number="yes">\frac{1}{r}\frac{dr}{d\theta} = \cot\alpha,</mrow>
+            </md>
+            whence, integrating,
+            <md>
+                <mrow>\log r = \theta\cot\alpha + \text{const.},</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-140-2" number="yes">r = ae^{\theta\cot\alpha}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Fig. 100 (PDF 386) -->
+        <figure xml:id="ch9-fig-100">
+            <caption/>
+            <image source="ch9-figure-100" width="78%">
+                <description>
+                    <p>An equiangular spiral winding outward from the pole through several turns, each turn much larger than the one inside it, with a horizontal initial line drawn through the pole.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            As <m>\theta</m> ranges from <m>-\infty</m> to <m>+\infty</m>, <m>r</m> ranges from <m>0</m> to <m>\infty</m>. See <xref ref="ch9-fig-100" text="custom">Fig. 100</xref>.
+        </p>
+        <!-- page 367 (PDF 387) -->
+        <p>
+            Since, by Art. 110<!-- XREF: ch7, Art. 110 -->, we have <m>dr/ds = \cos\alpha</m>, it appears that the length of the curve, between the radii <m>r_1</m>, <m>r_2</m>, is
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-140-3" number="yes">\int_{r_1}^{r_2}\frac{ds}{dr}\,dr = (r_2 - r_1)\sec\alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            2<degree/>. The <sq>spiral of Archimedes</sq> is the curve described by a point which travels along a straight line with constant velocity, whilst the line rotates with constant angular velocity about a fixed point in it.
+        </p>
+        <p>
+            In symbols,
+            <md>
+                <mrow>r = ut, \quad \theta = nt,</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-140-4" number="yes">r = a\theta,</mrow>
+            </md>
+            if <m>a = u/n</m>.
+        </p>
+        <!-- Original: Fig. 101 (PDF 387) -->
+        <figure xml:id="ch9-fig-101">
+            <caption/>
+            <image source="ch9-figure-101" width="70%">
+                <description>
+                    <p>The spiral of Archimedes: two interlaced spirals, one drawn solid and one dotted, mirror images of each other in a horizontal line, each winding outward from the pole in turns that are equally spaced.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            <xref ref="ch9-fig-101" text="custom">Fig. 101</xref> shews the curve. The dotted branch corresponds to negative values of <m>\theta</m>.
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            Another mode of generation of this curve has been explained in Art. <xref ref="ch9-art-138" text="custom">138</xref>.
+        </p>
+        <!-- page 368 (PDF 388) -->
+        <p>
+            3<degree/>. The <sq>reciprocal spiral</sq> is defined by the equation
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-140-5" number="yes">r = a/\theta.</mrow>
+            </md>
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            If <m>y</m> be the ordinate drawn to the initial line, we have
+            <md>
+                <mrow>y = r\sin\theta = a\frac{\sin\theta}{\theta}.</mrow>
+            </md>
+            As <m>\theta</m> approaches the value zero, <m>r</m> becomes infinite, but <m>y</m> approaches the finite limit <m>a</m>. Hence the line <m>y = a</m> is an asymptote.
+        </p>
+        <!-- Original: Fig. 102 (PDF 388) -->
+        <figure xml:id="ch9-fig-102">
+            <caption/>
+            <image source="ch9-figure-102" width="82%">
+                <description>
+                    <p>The reciprocal spiral, with axes X'OX and OY and a dashed horizontal asymptote above the axis of x. A solid branch comes in from the right just below the asymptote and winds round the pole O; a dotted branch, its mirror image in the axis of y, comes in from the left and also winds round O.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            The dotted part of the curve in <xref ref="ch9-fig-102" text="custom">Fig. 102</xref> corresponds to negative values of <m>\theta</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 141 -->
+    <section xml:id="ch9-art-141">
+        <title>The Limaçon, and Cardioid</title>
+        <p>
+            If a point <m>O</m> on the circumference of a fixed circle of radius <m>\frac{1}{2}a</m> be taken as pole, and the diameter through <m>O</m> as initial line, the radius vector of any point <m>Q</m> on the circumference is given by
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-141-1" number="yes">r = a\cos\theta.</mrow>
+            </md>
+            If on this radius we take two points <m>P</m>, <m>P'</m> at equal constant distances <m>c</m> from <m>Q</m>, the locus of these points is called a <sq>limaçon.</sq> Its equation is evidently
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-141-2" number="yes">r = a\cos\theta + c.</mrow>
+            </md>
+            This includes the paths both of <m>P</m> and of <m>P'</m>, if <m>\theta</m> range from <m>0</m> to <m>2\pi</m>.
+        </p>
+        <!-- page 369 (PDF 389) -->
+        <p>
+            If <m>c \lt a</m>, the curve passes through <m>O</m> when
+            <md>
+                <mrow>\theta = \cos^{-1}(-c/a),</mrow>
+            </md>
+            and forms a loop. See the curve traced by the points <m>P_2</m>, <m>P_2'</m> in <xref ref="ch9-fig-103" text="custom">Fig. 103</xref>. If <m>c \gt a</m>, <m>r</m> cannot vanish; see the curve traced by <m>P_3</m>, <m>P_3'</m> in the figure.
+        </p>
+        <!-- Original: Fig. 103 (PDF 389) -->
+        <figure xml:id="ch9-fig-103">
+            <caption/>
+            <image source="ch9-figure-103" width="75%">
+                <description>
+                    <p>Three limaçons about the pole O, with the dotted circle OQA, of diameter OA on the horizontal initial line. A line through O meets the circle at Q and carries the points P1, P2, P3 beyond Q and P1', P2', P3' on the other side. The innermost limaçon, traced by P2 and P2', has a small loop inside the circle near O; the middle curve, traced by P1 and P1', is a cardioid with its cusp at O; the outermost, traced by P3 and P3', has a dimple on the left but does not pass through O.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            In the critical case of <m>c = a</m>, the loop shrinks into a cusp. The locus is now called a <sq>cardioid</sq> or heart-shaped curve. Its equation is
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-141-3" number="yes">r = a(1 + \cos\theta).</mrow>
+            </md>
+            See the curve traced by <m>P_1</m>, <m>P_1'</m> in the figure. Also <xref ref="ch9-fig-89" text="custom">Fig. 89, p. 355</xref>.
+        </p>
+    </section>
+
+    <!-- page 370 (PDF 390) -->
+    <!-- Original: Art. 142 -->
+    <section xml:id="ch9-art-142">
+        <title>The curves <m>r^n = a^n\cos n\theta</m></title>
+        <p>
+            A number of important curves are included in the type
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-142-1" number="yes">r^n = a^n\cos n\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus if <m>n = \pm 1</m>, we have the circle
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-142-2" number="yes">r = a\cos\theta</mrow>
+            </md>
+            and the straight line
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-142-3" number="yes">r\cos\theta = a.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>n = \pm 2</m> we have the <sq>lemniscate of Bernoulli</sq>
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-142-4" number="yes">r^2 = a^2\cos 2\theta,</mrow>
+            </md>
+            and the rectangular hyperbola
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch9-eq-142-5" number="yes">r^2\cos 2\theta = a^2.</mrow>
+            </md>
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            The equation <xref ref="ch9-eq-142-4" text="custom">(4)</xref> makes <m>r</m> real for values of <m>\theta</m> between <m>\pm\frac{1}{4}\pi</m>, imaginary for values between <m>\frac{1}{4}\pi</m> and <m>\frac{3}{4}\pi</m>, and so on. Also <m>r^2</m> is a maximum for <m>\theta = 0</m>, <m>\theta = \pi</m>, etc. It follows that the lemniscate consists of two loops, with a node at the origin. See <xref ref="ch9-fig-113" text="custom">Fig. 113, p. 389</xref>.
+        </p>
+        <p>
+            If <m>n = \pm\frac{1}{2}</m>, we have the cardioid
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch9-eq-142-6" number="yes">r^{\frac{1}{2}} = a^{\frac{1}{2}}\cos\tfrac{1}{2}\theta, \quad\text{or}\quad r = \tfrac{1}{2}a(1 + \cos\theta),</mrow>
+            </md>
+            and the parabola
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch9-eq-142-7" number="yes">r^{\frac{1}{2}}\cos\tfrac{1}{2}\theta = a^{\frac{1}{2}}, \quad\text{or}\quad r = \frac{2a}{1 + \cos\theta}.</mrow>
+            </md>
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            The curves corresponding to equal, but oppositely-signed, values of <m>n</m>, are <sq>inverse</sq> to one another; see Art. <xref ref="ch9-art-145" text="custom">145</xref>.
+        </p>
+        <p>
+            If we differentiate <xref ref="ch9-eq-142-1" text="custom">(1)</xref> logarithmically, we find, if <m>\phi</m> denote the angle between the tangent and the radius vector,
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch9-eq-142-8" number="yes">\cot\phi = \frac{1}{r}\frac{dr}{d\theta} = -\tan n\theta,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch9-eq-142-9" number="yes">\phi = \tfrac{1}{2}\pi + n\theta.</mrow>
+            </md>
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            The student should examine the meaning of this result in the various special cases mentioned above.
+        </p>
+    </section>
+
+    <!-- page 371 (PDF 391) -->
+    <!-- Original: Art. 143 -->
+    <section xml:id="ch9-art-143">
+        <title>Tangential-Polar Equation</title>
+        <p>
+            If <m>p</m> be the perpendicular from the origin on any tangent, and <m>r</m> the radius vector of the point of contact, <m>p</m> will in general be a function of <m>r</m>. The equation expressing this relation is called the <sq>tangential-polar</sq> equation of the curve.
+        </p>
+        <p>
+            If the ordinary polar equation be given, the tangential-polar equation is to be found by eliminating <m>\theta</m> and <m>\phi</m> between the formulæ
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-143-1" number="yes">p = r\sin\phi, \quad \frac{1}{r}\frac{dr}{d\theta} = \cot\phi</mrow>
+            </md>
+            (for which see Art. 55<!-- XREF: ch3, Art. 55 -->) and the given equation.
+        </p>
+        <p>
+            From <xref ref="ch9-eq-143-1" text="custom">(1)</xref> we obtain
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-143-2" number="yes">\frac{1}{p^2} = \frac{1}{r^2}(1 + \cot^2\phi) = \frac{1}{r^2} + \frac{1}{r^4}\left(\frac{dr}{d\theta}\right)^2.</mrow>
+            </md>
+        </p>
+        <p>
+            It is occasionally convenient to employ the reciprocal of the radius vector instead of the radius itself. If we write
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-143-3" number="yes">u = \frac{1}{r}, \quad\text{we have}\quad \frac{du}{d\theta} = -\frac{1}{r^2}\frac{dr}{d\theta},</mrow>
+            </md>
+            and the formula <xref ref="ch9-eq-143-2" text="custom">(2)</xref> takes the shape
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-143-4" number="yes">\frac{1}{p^2} = u^2 + \left(\frac{du}{d\theta}\right)^2.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 143, Ex. 1 -->
+        <example xml:id="ch9-ex-143-1">
+            <p>
+                In the equiangular spiral, we have
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-143-5" number="yes">p = r\sin\alpha.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 143, Ex. 2 -->
+        <example xml:id="ch9-ex-143-2">
+            <p>
+                In the circle
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-143-6" number="yes">r = 2a\sin\theta</mrow>
+                </md>
+                we have, as in Art. 55<!-- XREF: ch3, Art. 55 -->, <m>\phi = \theta</m>, and therefore <m>p/r = r/2a</m>, or
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-143-7" number="yes">p = r^2/2a.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 143, Ex. 3 -->
+        <example xml:id="ch9-ex-143-3">
+            <p>
+                In the parabola
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-143-8" number="yes">r = a\sec^2\tfrac{1}{2}\theta,</mrow>
+                </md>
+                where the focus is the pole, we find <m>\phi = \frac{1}{2}\pi - \frac{1}{2}\theta</m>, <m>p = r\cos\frac{1}{2}\theta</m>, whence
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch9-eq-143-9" number="yes">p^2 = ar.</mrow>
+                </md>
+                This is a well-known property of the curve.
+            </p>
+            <!-- page 372 (PDF 392) -->
+            <p>
+                This example, like the preceding, is included in a general result embracing all curves of the type
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch9-eq-143-10" number="yes">r^n = a^n\cos n\theta.</mrow>
+                </md>
+                By <xref ref="ch9-eq-142-9" text="custom">Art. 142 (9)</xref> we have
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch9-eq-143-11" number="yes">p = r\sin\phi = r\cos n\theta,</mrow>
+                </md>
+                whence, eliminating <m>\theta</m>,
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch9-eq-143-12" number="yes">p = r^{n+1}/a^n.</mrow>
+                </md>
+            </p>
+            <p>
+                Thus in the case of the cardioid (<m>n = \frac{1}{2}</m>), we have
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch9-eq-143-13" number="yes">p^2 = r^3/a.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 143, Ex. 4 -->
+        <!-- Exx. 4 and 5 are set in small type. -->
+        <example xml:id="ch9-ex-143-4">
+            <p>
+                The tangential-polar equations of the central conics may be given here, as they are sometimes employed in Dynamics, although the proofs will not require the use of the Calculus.
+            </p>
+            <p>
+                First, let the origin be at the centre. The Cartesian equation of the conic being
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch9-eq-143-14" number="yes">\frac{x^2}{a^2} \pm \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                we have, if <m>\beta</m> be the semi-conjugate diameter,
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch9-eq-143-15" number="yes">p\beta = ab, \quad\text{and}\quad \beta^2 \pm r^2 = b^2 \pm a^2,</mrow>
+                </md>
+                by known properties of central conics. Hence
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch9-eq-143-16" number="yes">\frac{a^2b^2}{p^2} = b^2 \pm a^2 \mp r^2.</mrow>
+                </md>
+            </p>
+            <p>
+                In the particular case of the rectangular hyperbola we have
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch9-eq-143-17" number="yes">pr = a^2,</mrow>
+                </md>
+                since <m>\beta = r</m>. This is also obtained by making <m>n = -2</m> in <xref ref="ch9-eq-143-12" text="custom">(12)</xref> above.
+            </p>
+        </example>
+        <!-- Original: Art. 143, Ex. 5 -->
+        <example xml:id="ch9-ex-143-5">
+            <p>
+                Again, taking a focus as pole, let us denote the perpendicular and radius vector corresponding to the other focus by <m>p'</m> and <m>r'</m>. Since the tangent makes equal angles with the two focal radii, we have <m>p/r = p'/r'</m>, and therefore
+                <md>
+                    <mrow>\frac{p^2}{r^2} = \frac{pp'}{rr'}.</mrow>
+                </md>
+                Now <m>pp' = b^2</m>, and, in the ellipse, <m>r + r' = 2a</m>. Hence, for this curve,
+                <md>
+                    <mrow>p^2/r = b^2/(2a - r),</mrow>
+                </md>
+                or, if <m>l</m> denote the semi-latus rectum (<m>b^2/a</m>),
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch9-eq-143-18" number="yes">\frac{l}{p^2} = \frac{2}{r} - \frac{1}{a}.</mrow>
+                </md>
+                <!-- page 373 (PDF 393) -->
+                In the hyperbola, we find
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch9-eq-143-19" number="yes">\frac{l}{p^2} = \pm\frac{2}{r} + \frac{1}{a},</mrow>
+                </md>
+                the upper sign relating to the branch nearest to the origin, the lower to the further branch.
+            </p>
+        </example>
+        <p>
+            It is important, with a view to some applications in Dynamics, to notice that if the tangential-polar equation be given, say
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="ch9-eq-143-20" number="yes">p = f(r),</mrow>
+            </md>
+            the curve is determinate save as to orientation. For we have
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="ch9-eq-143-21" number="yes">r\frac{d\theta}{dr} = \tan\phi = \frac{p}{\sqrt{(r^2 - p^2)}},</mrow>
+            </md>
+            whence
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="ch9-eq-143-22" number="yes">\theta - \alpha = \int\frac{p\,dr}{r\sqrt{(r^2 - p^2)}}.</mrow>
+            </md>
+            A variation of the additive constant <m>\alpha</m> has merely the effect of turning the curve bodily through an angle about <m>O</m>.
+        </p>
+        <!-- Original: Art. 143, Ex. 6 -->
+        <example xml:id="ch9-ex-143-6">
+            <p>
+                To find the curve in which
+                <md>
+                    <!-- Original: (23) -->
+                    <mrow xml:id="ch9-eq-143-23" number="yes">p = r^3/a^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Substituting in <xref ref="ch9-eq-143-21" text="custom">(21)</xref>, and integrating, we find<!-- The letter i of 'in' is damaged in the print. -->
+                <md>
+                    <mrow>\theta - \alpha = \int\frac{r\,dr}{\sqrt{(a^4 - r^4)}} = \tfrac{1}{2}\sin^{-1}\frac{r^2}{a^2},</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch9-eq-143-24" number="yes">r^2 = a^2\sin 2(\theta - \alpha),</mrow>
+                </md>
+                a lemniscate.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XLII -->
+    <exercises xml:id="ch9-examples-xlii">
+        <title>Examples. XLII</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch9-xlii-1">
+            <p>
+                Prove that all equiangular spirals of the same angle are identically equal.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch9-xlii-2">
+            <p>
+                Prove that in an equiangular spiral of angle <m>\alpha</m> the area swept over by the radius vector (<m>r</m>) is
+                <md>
+                    <mrow>\tfrac{1}{4}(r_2^2 - r_1^2)\tan\alpha,</mrow>
+                </md>
+                where <m>r_1</m>, <m>r_2</m> are the extreme values of <m>r</m>.
+            </p>
+        </exercise>
+        <!-- page 374 (PDF 394) -->
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch9-xlii-3">
+            <p>
+                Prove that in the spiral of Archimedes the angle (<m>\phi</m>) between the tangent and the radius vector is given by
+                <md>
+                    <mrow>\cos\phi = \frac{a}{\sqrt{(a^2 + r^2)}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch9-xlii-4">
+            <p>
+                Prove that in the reciprocal spiral the area swept over by the radius increases proportionally to the radius.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch9-xlii-5">
+            <p>
+                Shew that all chords drawn through the pole of a cardioid are of the same length.
+            </p>
+            <p>
+                Does the same hold of the limaçon?
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch9-xlii-6">
+            <p>
+                The area of the cardioid
+                <md>
+                    <mrow>r = a(1 + \cos\theta)</mrow>
+                </md>
+                is <m>\frac{3}{2}\pi a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch9-xlii-7">
+            <p>
+                Prove that, in the cardioid,
+                <md>
+                    <mrow>\frac{ds}{d\theta} = 2a\cos\tfrac{1}{2}\theta,</mrow>
+                </md>
+                and thence that the whole perimeter is <m>8a</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch9-xlii-8">
+            <p>
+                The volume generated by the revolution of the cardioid about its axis is <m>\frac{8}{3}\pi a^3</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch9-xlii-9">
+            <p>
+                Prove that, in the cardioid, the maximum breadth (perpendicular to the axis) is <m>\frac{3}{2}\sqrt{3}a</m>, and that the double tangent cuts the axis at a distance <m>\frac{1}{4}a</m> from the pole.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch9-xlii-10">
+            <p>
+                Find the maximum ordinate, and the minimum abscissa, in the limaçon
+                <md>
+                    <mrow>r = a\cos\theta + c.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch9-xlii-11">
+            <p>
+                The area of the limaçon
+                <md>
+                    <mrow>r = a\cos\theta + c,</mrow>
+                </md>
+                when <m>c \gt a</m>, is
+                <md>
+                    <mrow>\pi(c^2 + \tfrac{1}{2}a^2).</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch9-xlii-12">
+            <p>
+                Prove geometrically that if two straight lines, touching two fixed circles, make a constant angle with one another, their intersection traces out a limaçon.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch9-xlii-13">
+            <p>
+                The whole area of the lemniscate
+                <md>
+                    <mrow>r^2 = a^2\cos 2\theta</mrow>
+                </md>
+                is <m>a^2</m>.
+            </p>
+        </exercise>
+        <!-- page 375 (PDF 395) -->
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch9-xlii-14">
+            <p>
+                The perimeter of either loop of the same curve is
+                <md>
+                    <mrow>2a\int_0^{\frac{1}{4}\pi}\frac{d\theta}{\sqrt{(1 - 2\sin^2\theta)}}.</mrow>
+                </md>
+                Prove that, in the notation of elliptic integrals (Art. 109<!-- XREF: ch7, Art. 109 -->), this is equal to
+                <md>
+                    <mrow>\sqrt{2}aF_1\left(\frac{1}{\sqrt{2}}\right)</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch9-xlii-15">
+            <p>
+                The mass-centre of the area of either loop of the lemniscate is at a distance <m>\frac{1}{8}\sqrt{2}\pi a</m> from the pole.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch9-xlii-16">
+            <p>
+                Shew that the area included by one loop of the epicyclic
+                <md>
+                    <mrow>r = a\sin m\theta</mrow>
+                </md>
+                is <m>\pi a^2/4m</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch9-xlii-17">
+            <p>
+                Trace the curve <m>r^2 = a^2\cos\theta</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch9-xlii-18">
+            <p>
+                Prove the following properties of the <sq>solid of greatest attraction</sq> (viz. the figure generated by the revolution of the curve <m>r^2 = a^2\cos\theta</m> about the initial line):
+            </p>
+            <p>
+                (1) The volume is <m>\frac{4}{15}\pi a^3</m>;
+            </p>
+            <p>
+                (2) The greatest breadth is <m>1.2408a</m>, at a distance <m>.4389a</m> from the pole;
+            </p>
+            <p>
+                (3) The mass-centre of the volume is at a distance <m>\frac{15}{32}a</m> from the pole.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch9-xlii-19">
+            <p>
+                If the <sq>polar subtangent</sq> of a curve be defined to be the length intercepted by the tangent, on a perpendicular drawn to the radius vector from the pole, prove that it is equal to <m>r^2d\theta/dr</m>.
+            </p>
+            <p>
+                Prove that in the reciprocal spiral the polar subtangent is constant.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch9-xlii-20">
+            <p>
+                The tangential-polar equation of the involute of a circle of radius <m>a</m> is
+                <md>
+                    <mrow>p^2 = r^2 - a^2,</mrow>
+                </md>
+                the centre being pole.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch9-xlii-21">
+            <p>
+                Shew that in the spiral of Archimedes (<xref ref="ch9-fig-101" text="custom">Fig. 101</xref>)
+                <md>
+                    <mrow>p^2 = \frac{r^4}{a^2 + r^2}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 376 (PDF 396) -->
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch9-xlii-22">
+            <p>
+                Shew that in the reciprocal spiral (<xref ref="ch9-fig-102" text="custom">Fig. 102</xref>)
+                <md>
+                    <mrow>\frac{1}{p^2} = \frac{1}{r^2} + \frac{1}{a^2}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch9-xlii-23">
+            <p>
+                Shew that in the curve
+                <md>
+                    <mrow>r = \frac{a}{\cos m\theta},</mrow>
+                    <mrow>\frac{1}{p^2} = \frac{1 - m^2}{r^2} + \frac{m^2}{a^2}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch9-xlii-24">
+            <p>
+                Shew that in the curves
+                <md>
+                    <mrow>r = \frac{a}{\cosh m\theta}, \quad r = \frac{a}{\sinh m\theta},</mrow>
+                    <mrow>\frac{1}{p^2} = \frac{1 + m^2}{r^2} \mp \frac{m^2}{a^2},</mrow>
+                </md>
+                respectively.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch9-xlii-25">
+            <p>
+                Prove that, in the epicycloid (Art. <xref ref="ch9-art-137" text="custom">137</xref>),
+                <md>
+                    <mrow>r^2 = a^2 + \frac{4(a + b)b}{(a + 2b)^2}p^2.</mrow>
+                </md>
+            </p>
+            <p>
+                What is the corresponding formula for the hypocycloid?
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch9-xlii-26">
+            <p>
+                Prove the formula
+                <md>
+                    <mrow>s = \int\frac{r\,dr}{\sqrt{(r^2 - p^2)}}</mrow>
+                </md>
+                for the arc of a curve whose tangential-polar equation is given.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch9-xlii-27">
+            <p>
+                Prove the formula
+                <md>
+                    <mrow>p\,ds = r^2\,d\theta,</mrow>
+                </md>
+                and give its geometrical interpretation.
+            </p>
+            <p>
+                Hence shew that if the area swept over by the radius vector of a moving point increase uniformly with the time, the velocity will vary inversely as the perpendicular from the origin on the tangent to the path.
+            </p>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 144 -->
+    <section xml:id="ch9-art-144">
+        <title>Associated Curves. Similarity</title>
+        <p>
+            There are several methods of associating with a given curve another curve connected with it by a definite relation.
+        </p>
+        <!-- page 377 (PDF 397) -->
+        <p>
+            The simplest relation is that of similarity. Two plane figures are said to be <sq>similar</sq> when they differ only in scale. More precisely, it is implied that to every point <m>P</m> of one figure corresponds a point <m>P'</m> of the other, and that the distance <m>PQ</m> between any two points of the one bears a constant ratio to the distance <m>P'Q'</m> between the corresponding points in the other.
+        </p>
+        <p>
+            It follows that if <m>P</m>, <m>Q</m>, <m>R</m> be any three points of the one figure, and <m>P'</m>, <m>Q'</m>, <m>R'</m> the corresponding points of the other, the triangles <m>PQR</m> and <m>P'Q'R'</m> will be equiangular to one another. Hence straight lines in one figure will correspond to straight lines in the other, and angles in the one figure to equal angles in the other.
+        </p>
+        <p>
+            If we take rectangular axes <m>OX</m>, <m>OY</m> in the one figure, and the corresponding axes <m>O'X'</m>, <m>O'Y'</m> in the other, the coordinates <m>x</m>, <m>y</m> of any point <m>P</m> in the one figure will be connected with the coordinates <m>x'</m>, <m>y'</m> of the corresponding point <m>P'</m> of the other by the relations
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-144-1" number="yes">x' = mx, \quad y' = my,</mrow>
+            </md>
+            where <m>m</m> is a constant ratio.
+        </p>
+        <p>
+            If by a displacement of either figure in its own plane <m>O'X'</m> and <m>O'Y'</m> can be made to coincide with <m>OX</m> and <m>OY</m>, respectively, the two figures are said to be <sq>directly</sq> similar. In the new position, any two corresponding points <m>P</m>, <m>P'</m> are in a straight line with <m>O</m>; moreover <m>OP' = m \,.\, OP</m>, and any two corresponding straight lines are parallel. The same statements hold if either figure be turned about <m>O</m> through two right angles, until <m>OX'</m> coincides with <m>XO</m> produced, and <m>OY'</m> with <m>YO</m> produced. In either of these two relative positions the figures are said to be <sq>similarly situated,</sq> and the origin is called the <sq>centre of similitude.</sq> If
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-144-2" number="yes">r = f(\theta)</mrow>
+            </md>
+            be the polar equation of any curve in the one figure, the equation of the corresponding curve in the other will be
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-144-3" number="yes">r = \pm mf(\theta).</mrow>
+            </md>
+        </p>
+        <p>
+            It may happen, however, that when <m>O'X'</m> is brought into coincidence with <m>OX</m>, the line <m>O'Y'</m> coincides, not with <m>OY</m>
+            <!-- page 378 (PDF 398) -->
+            but with <m>YO</m> produced. The two figures may be said, in this case, to be <sq>perversely</sq> similar. To the curve <xref ref="ch9-eq-144-2" text="custom">(2)</xref> would now correspond
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-144-4" number="yes">r = mf(-\theta).</mrow>
+            </md>
+            We shall not have occasion to consider this kind of relation.
+        </p>
+        <!-- Original: Art. 144, Ex. 1 -->
+        <!-- The examples of this article are set in small type. -->
+        <example xml:id="ch9-ex-144-1">
+            <p>
+                Conics of the same excentricity are similar.
+            </p>
+            <p>
+                Let the two conics be placed so as to have a common focus, and the perpendiculars on the corresponding directrices coincident in direction. The polar equations will then be of the forms
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-144-5" number="yes">\frac{l}{r} = 1 + e\cos\theta, \quad \frac{l'}{r} = 1 + e\cos\theta,</mrow>
+                </md>
+                whence it follows that radii drawn in the same direction are in the constant ratio <m>l : l'</m>.
+            </p>
+        </example>
+        <!-- Original: Art. 144, Ex. 2 -->
+        <example xml:id="ch9-ex-144-2">
+            <p>
+                All catenaries are similar curves.
+            </p>
+            <p>
+                For the equation
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-144-6" number="yes">y = c\cosh x/c</mrow>
+                </md>
+                is unaltered when <m>x</m>, <m>y</m>, <m>c</m> are all altered in any the same ratio.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 145 -->
+    <section xml:id="ch9-art-145">
+        <title>Inversion</title>
+        <p>
+            If from a fixed origin <m>O</m> we draw a radius vector <m>OP</m> to any given curve, and in <m>OP</m> take a point <m>P'</m> such that
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-145-1" number="yes">OP \,.\, OP' = \pm k^2,</mrow>
+            </md>
+            where <m>k</m> is a given constant, the locus of <m>P'</m> is said to be the <sq>inverse</sq> of that of <m>P</m>. The point <m>O</m> is called the <sq>centre,</sq> and <m>\pm k^2</m> is called the <sq>constant,</sq> of inversion.
+        </p>
+        <!-- Original: Fig. 104 (PDF 398) -->
+        <figure xml:id="ch9-fig-104">
+            <caption/>
+            <image source="ch9-figure-104" width="37%">
+                <description>
+                    <p>Two lines drawn from a point O at the lower left, diverging slightly. On the lower line lie P and, much further out, P'; on the upper line lie Q and, further out, Q'. Short arcs of the curve join P to Q, and Q' to P'.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            A curve and its inverse make supplementary angles with the radius vector. For if <m>P</m>, <m>Q</m> be consecutive points of a
+            <!-- page 379 (PDF 399) -->
+            curve, and <m>P'</m>, <m>Q'</m> the corresponding points on the inverse curve, we have <m>OP \,.\, OP' = OQ \,.\, OQ'</m>, and therefore
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-145-2" number="yes">OP : OQ = OQ' : OP'.</mrow>
+            </md>
+            Hence the triangles <m>POQ</m>, <m>Q'OP'</m> are similar, and the angles <m>OPQ</m>, <m>OP'Q'</m> are supplementary. In the limit, when <m>Q</m> is infinitely close to <m>P</m>, these are the angles which the respective tangents make with the radius vector.
+        </p>
+        <p>
+            The curves obtained from a given curve, with the same centre but different constants of inversion, are similar. For if
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-145-3" number="yes">rr_1 = \text{const.}, \quad rr_2 = \text{const.},</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch9-eq-145-4" number="yes">r_1 : r_2 = \text{const.}</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 145, Ex. 1 -->
+        <!-- The examples of this article are set in small type. -->
+        <example xml:id="ch9-ex-145-1">
+            <p>
+                The inverse of a straight line is a circle through the centre of inversion, and <em>vice versâ</em>.
+            </p>
+            <p>
+                First let the constant of inversion be equal to the square of the perpendicular distance <m>OA</m> of the origin <m>O</m> from the given straight line. If <m>P</m> be any point on the line, and if <m>OP</m> meet the circle on <m>OA</m> as diameter in <m>P'</m>, we have
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-145-5" number="yes">OP \,.\, OP' = OA^2 = k^2,</mrow>
+                </md>
+                that is, the straight line inverts into the circle.
+            </p>
+            <!-- Original: Fig. 105 (PDF 399) -->
+            <figure xml:id="ch9-fig-105">
+                <caption/>
+                <image source="ch9-figure-105" width="33%">
+                    <description>
+                        <p>A circle on the diameter OA, horizontal, and a vertical straight line touching the circle at A. A line from O meets the circle at P' and the straight line at P. The chord P'A is drawn.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                If the constant of inversion be changed we get a similar curve, which will still be a circle through the centre of similitude <m>O</m>.
+            </p>
+        </example>
+        <!-- page 380 (PDF 400) -->
+        <!-- Original: Art. 145, Ex. 2 -->
+        <example xml:id="ch9-ex-145-2">
+            <p>
+                More generally, the inverse of any circle is a circle.
+            </p>
+            <!-- Original: Fig. 106 (PDF 400) -->
+            <figure xml:id="ch9-fig-106">
+                <caption/>
+                <image source="ch9-figure-106" width="61%">
+                    <description>
+                        <p>Two diagrams side by side, each a circle with centre C. On the left, the point O is outside the circle, and a line from O cuts the circle at P and, further on, at P'. On the right, O is inside the circle, between its edge and C, and a chord through O has its ends at P, upper right, and P', lower left.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Let <m>O</m> be the centre of inversion, <m>C</m> the centre of the given circle, <m>a</m> its radius; and let
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-145-6" number="yes">k^2 = OC^2 - a^2.</mrow>
+                </md>
+                If, then, we draw any chord <m>OPP'</m> through <m>O</m>, it is known from Geometry that
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-145-7" number="yes">OP \,.\, OP' = OC^2 - a^2 = k^2</mrow>
+                </md>
+                Hence <m>P'</m> traces out the inverse of the locus of <m>P</m>; <ie/> the circle inverts into itself.
+            </p>
+            <p>
+                And by changing the constant of inversion we get a similar curve, and therefore a circle.
+            </p>
+            <p>
+                If, as in the right-hand figure, <m>O</m> be within the given circle, the constant in <xref ref="ch9-eq-145-7" text="custom">(7)</xref> is negative. This means that <m>P'</m> and <m>P</m> are now on opposite sides of <m>O</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 146 -->
+    <section xml:id="ch9-art-146">
+        <title>Mechanical Inversion</title>
+        <p>
+            There are various devices by which the inverse of a given curve can be traced mechanically.
+        </p>
+        <paragraphs xml:id="ch9-art-146-peaucellier">
+            <title>1<degree/>. Peaucellier's Linkage</title>
+            <p>
+                This consists of a rhombus <m>PAQB</m> formed of four rods freely jointed at their extremities, and of two equal bars connecting two opposite corners <m>A</m>, <m>B</m> to a fixed pivot at <m>O</m>.
+            </p>
+            <p>
+                It is evident that, whatever shape and position the linkage assumes, the points <m>P</m>, <m>Q</m> will always be in a straight
+                <!-- page 381 (PDF 401) -->
+                line with <m>O</m>. If <m>N</m> be the intersection of the diagonals of the rhombus, we have
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch9-eq-146-1" number="yes">OP \,.\, OQ = ON^2 \sim PN^2 = OA^2 \sim AP^2 = \text{const.}</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 107 (PDF 401) -->
+            <figure xml:id="ch9-fig-107">
+                <caption/>
+                <image source="ch9-figure-107" width="74%">
+                    <description>
+                        <p>Two positions of Peaucellier's linkage. In each, a rhombus PAQB of heavy rods has the opposite corners A and B joined by two equal bars to the fixed pivot O; the dotted diagonals AB and PQ cross at N, and O, P, Q lie on one dotted straight line. On the left O lies outside the rhombus, beyond P; on the right O lies inside it, between P and N.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Hence if <m>P</m> (or <m>Q</m>) be made to describe any curve, <m>Q</m> (or <m>P</m>) will describe the inverse curve with respect to <m>O</m>.
+            </p>
+            <!-- The next paragraph is set in small type. -->
+            <p>
+                In particular if, by a link, <m>P</m> be pivoted to a fixed point <m>S</m>, such that <m>SO = SP</m>, the locus of <m>P</m> is a circle through <m>O</m>, and consequently the locus of <m>Q</m> will be a straight line perpendicular to <m>OS</m>. This gives an exact solution of the important mechanical problem of converting circular into rectilinear motion by means of link-work.
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="ch9-art-146-hart">
+            <title>2<degree/>. Hart's Linkage</title>
+            <p>
+                This consists of a <sq>crossed parallelogram</sq> <m>ABCD</m> formed
+                <!-- page 382 (PDF 402) -->
+                of four rods jointed at their extremities, the alternate sides being equal. A point <m>O</m> in one side <m>AB</m> is made a fixed pivot, and <m>P</m>, <m>Q</m> are points in <m>AD</m> and <m>BC</m> such that
+                <md>
+                    <mrow>AP : PD = CQ : QB = AO : OB, = m : n, \text{ say.}</mrow>
+                </md>
+                Evidently <m>O</m>, <m>P</m>, <m>Q</m> will lie in a straight line parallel to <m>AC</m> and <m>BD</m>. If <m>H</m>, <m>K</m> be the orthogonal projections of <m>A</m>, <m>C</m> on <m>BD</m>, and if <m>N</m> be the middle point of <m>BD</m>, we have
+                <md>
+                    <mrow>AC \,.\, BD = 2NH \,.\, 2NB = DH^2 - BH^2 = AD^2 - AB^2.</mrow>
+                </md>
+                Now
+                <md>
+                    <mrow>OP : BD = AO : AB = m : m + n,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>OQ : AC = BO : AB = n : m + n.</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch9-eq-146-2" number="yes">OP \,.\, OQ = \frac{mn}{(m + n)^2}(AD^2 - AB^2) = \text{const.}</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 108 (PDF 401) -->
+            <figure xml:id="ch9-fig-108">
+                <caption/>
+                <image source="ch9-figure-108" width="65%">
+                    <description>
+                        <p>Hart's linkage: a crossed parallelogram of heavy rods AB, BC, CD, DA, with BC and DA crossing. The point O on AB, the point P on AD and the point Q on BC lie on a dotted straight line. A dotted rectangle is drawn round the figure, with corners at A and C and the projections H and K of A and C on the line BD produced; N is the middle point of BD.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Hence <m>P</m> and <m>Q</m> describe inverse curves with respect to <m>O</m>.
+            </p>
+            <!-- The next paragraph is set in small type. -->
+            <p>
+                As before, by connecting <m>P</m> to a fixed pivot <m>S</m> by a link <m>PS</m> equal to <m>SO</m>, we can convert circular into rectilinear motion.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Art. 147 -->
+    <section xml:id="ch9-art-147">
+        <title>Pedal Curves</title>
+        <p>
+            If a perpendicular <m>OZ</m> be drawn from a fixed point <m>O</m> on the tangent to a curve, the locus of the foot <m>Z</m> of this perpendicular is called the <sq>pedal</sq> of the original curve with respect to the origin <m>O</m>.
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            Thus: the pedal of a parabola with respect to the focus is the tangent at the vertex. The pedal of an ellipse or hyperbola with respect to either focus is the <sq>auxiliary circle.</sq>
+        </p>
+        <p>
+            If <m>OZ = p</m>, and if <m>\psi</m> be the angle which <m>OZ</m> makes with any fixed straight line, then <m>p</m>, <m>\psi</m> may be taken to be the polar coordinates of <m>Z</m> with respect to <m>O</m> as pole. Hence if the relation between <m>p</m> and <m>\psi</m> can be found, the polar equation of the pedal can be at once written down.
+        </p>
+        <!-- Original: Art. 147, Ex. 1 -->
+        <!-- Exx. 1 and 2 are set in small type. -->
+        <example xml:id="ch9-ex-147-1">
+            <p>
+                If the origin be at the centre of the conic
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch9-eq-147-1" number="yes">\frac{x^2}{a^2} \pm \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                and <m>\psi</m> be the angle which <m>p</m> makes with <m>Ox</m>, it is shewn in books on Conic Sections that
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch9-eq-147-2" number="yes">p^2 = a^2\cos^2\psi \pm b^2\sin^2\psi.</mrow>
+                </md>
+                <!-- page 383 (PDF 403) -->
+                Hence the polar equation of the pedal is
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch9-eq-147-3" number="yes">r^2 = a^2\cos^2\theta \pm b^2\sin^2\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                In the case of the rectangular hyperbola
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch9-eq-147-4" number="yes">x^2 - y^2 = a^2</mrow>
+                </md>
+                the pedal is the lemniscate
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-147-5" number="yes">r^2 = a^2\cos 2\theta.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Art. 147, Ex. 2 -->
+        <example xml:id="ch9-ex-147-2">
+            <p>
+                In the case of a circle of radius <m>a</m>, the pole <m>O</m> being at a distance <m>c</m> from the centre <m>C</m>, and the line <m>OC</m> being the origin of <m>\psi</m>, we have at once from a figure
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-147-6" number="yes">p = a + c\cos\psi.</mrow>
+                </md>
+                Hence the pedal is the limaçon
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-147-7" number="yes">r = a + c\cos\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                If <m>O</m> be on the circumference, we have <m>c = a</m>, and the pedal is the cardioid
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-147-8" number="yes">r = a(1 + \cos\theta).</mrow>
+                </md>
+            </p>
+        </example>
+        <p>
+            The angle which the tangent makes with the radius vector at corresponding points is the same for a curve and its pedal. For let <m>OZ</m>, <m>OZ'</m> be the perpendiculars from <m>O</m> on two consecutive tangents <m>PZ</m>, <m>PZ'</m>, and let <m>OU</m> be drawn perpendicular to <m>ZZ'</m> produced. The points <m>Z</m>, <m>Z'</m> lie on the circle described on <m>OP</m> as diameter. Hence the exterior angle <m>OZU</m> of the quadrilateral <m>OZZ'P</m> is equal to the interior and opposite <m>OPZ'</m>. In the limit these are the angles which <m>OZ</m> and <m>OP</m> make with the tangent to the pedal, and with the tangent to the original curve, respectively.
+        </p>
+        <!-- Original: Fig. 109 (PDF 403) -->
+        <figure xml:id="ch9-fig-109">
+            <caption/>
+            <image source="ch9-figure-109" width="24%">
+                <description>
+                    <p>From a point O at the lower left, lines run to P at the top and to Z and Z' on the right. Two consecutive tangents of a curve cross at P, one through Z and one through Z'; OZ and OZ' are perpendicular to them, and OZ' crosses PZ at N. A dotted line through Z and Z' meets at U a dotted horizontal line from O.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Also, by similar triangles, we have
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch9-eq-147-9" number="yes">OU : OZ = OZ' : OP.</mrow>
+            </md>
+            Hence if <m>r</m> be the radius vector of the original curve, <m>p</m> the
+            <!-- page 384 (PDF 404) -->
+            perpendicular from <m>O</m> on the tangent, and <m>p'</m> the perpendicular from <m>O</m> on the tangent to the pedal, we have, ultimately,
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch9-eq-147-10" number="yes">p'/p = p/r, \quad\text{or}\quad p' = p^2/r.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, if <m>OZ'</m> meet <m>PZ</m> in <m>N</m>, we may write,
+            <md>
+                <mrow>OZ = p, \quad OZ' = p + \delta p, \quad \angle ZOZ' = \angle ZPZ' = \delta\psi.</mrow>
+            </md>
+            Neglecting small quantities of the second order, we have
+            <md>
+                <mrow>\delta p = NZ' = PZ'\delta\psi.</mrow>
+            </md>
+            Hence, proceeding to the limit, when <m>PZ'</m> coincides with <m>PZ</m>, we obtain an expression for the projection of the radius vector on the tangent to a curve, viz.
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch9-eq-147-11" number="yes">PZ = \frac{dp}{d\psi}.</mrow>
+            </md>
+        </p>
+        <p>
+            This result enables us easily to solve the problem of <sq>negative pedals,</sq> viz. to find the curve having a given pedal. Taking <m>O</m> as origin, and the initial line of <m>\psi</m> as axis of <m>x</m>, the coordinates of the point of contact <m>P</m> are given by
+            <md>
+                <mrow>x = OZ\cos\psi - ZP\sin\psi, \quad y = OZ\sin\psi + ZP\cos\psi,</mrow>
+            </md>
+            or
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch9-eq-147-12" number="yes">\left.\begin{aligned} x \amp = p\cos\psi - \frac{dp}{d\psi}\sin\psi, \\ y \amp = p\sin\psi + \frac{dp}{d\psi}\cos\psi \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- Original: Art. 147, Ex. 3 -->
+        <example xml:id="ch9-ex-147-3">
+            <p>
+                To find the curve whose pedal is the cardioid
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch9-eq-147-13" number="yes">r = a(1 + \cos\theta).</mrow>
+                </md>
+            </p>
+            <p>
+                Writing
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch9-eq-147-14" number="yes">p = a(1 + \cos\psi),</mrow>
+                </md>
+                the formulæ <xref ref="ch9-eq-147-12" text="custom">(12)</xref> make
+                <md>
+                    <mrow>x = a\cos\psi + a, \quad y = a\sin\psi,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch9-eq-147-15" number="yes">(x - a)^2 + y^2 = a^2,</mrow>
+                </md>
+                a circle through the origin.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 148 -->
+    <section xml:id="ch9-art-148">
+        <title>Reciprocal Polars</title>
+        <p>
+            The locus of the pole of the tangent to a curve <m>S</m>, with respect to a fixed conic <m>\Sigma</m>, is called the <sq>reciprocal polar</sq> of
+            <!-- page 385 (PDF 405) -->
+            <m>S</m>. It is proved in books on Conics that if <m>S'</m> be the locus of the poles of the tangents to <m>S</m> then <m>S</m> is the locus of the poles of the tangents to <m>S'</m>. This explains the use of the word <sq>reciprocal.</sq>
+        </p>
+        <p>
+            We shall here only notice the case where the fixed conic <m>\Sigma</m> is a circle. If <m>O</m> be the centre of this circle, and <m>k</m> denote its radius, the pole <m>P'</m> of any tangent to the curve <m>S</m> is found by drawing <m>OZ</m> perpendicular to this tangent, and by taking in <m>OZ</m> a point <m>P'</m> such that
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-148-1" number="yes">OZ \,.\, OP' = k^2.</mrow>
+            </md>
+            Hence the reciprocal polar is in this case the <em>inverse of the pedal</em> of the given curve, with respect to the point <m>O</m>.
+        </p>
+        <!-- Original: Fig. 110 (PDF 405) -->
+        <figure xml:id="ch9-fig-110">
+            <caption/>
+            <image source="ch9-figure-110" width="37%">
+                <description>
+                    <p>From the centre O at the bottom, a line runs up through Z to P' at the upper right, and another runs up to P and Z' at the upper left. The tangent to the original curve at P passes through Z, where OZ is perpendicular to it; the tangent to the locus of P' at P' passes through Z', where OZ' is perpendicular to it.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            By the reciprocal property above cited, the original curve must be the inverse of the pedal of the locus of <m>P'</m>. This is easily verified; for if <m>P</m> be the point of contact of the tangent to the original curve, and if <m>OP</m> meet the tangent to the locus of <m>P'</m> in <m>Z'</m>, the angles <m>OP'Z'</m> and <m>OPZ</m> will be equal, by Art. <xref ref="ch9-art-147" text="custom">147</xref>. Hence <m>OZ'P'</m> is a right angle, and <m>Z'</m> traces out the pedal of <m>P'</m>. And, since <m>PZP'Z'</m> is a cyclic quadrilateral, we have
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-148-2" number="yes">OP \,.\, OZ' = OZ \,.\, OP' = k^2.</mrow>
+            </md>
+            Hence <m>P</m> describes the inverse of the locus of <m>Z'</m>.
+        </p>
+        <!-- page 386 (PDF 406) -->
+        <!-- Original: Art. 148, Ex. 1 -->
+        <example xml:id="ch9-ex-148-1">
+            <p>
+                The reciprocal polar of a circle with respect to any origin is a conic having the origin as focus.
+            </p>
+            <p>
+                As in <xref ref="ch9-ex-147-2" text="custom">Art. 147, Ex. 2</xref>, the formula for the pedal of the circle is
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch9-eq-148-3" number="yes">p = a + c\cos\psi.</mrow>
+                </md>
+                Writing <m>\theta</m> for <m>\psi</m>, and <m>k^2/r</m> for <m>p</m>, we get the equation of the reciprocal polar in the form
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch9-eq-148-4" number="yes">\frac{k^2}{r} = a + c\cos\theta,</mrow>
+                </md>
+                which represents a conic, having its focus at the origin, of eccentricity <m>c/a</m>. Hence the conic is an ellipse, parabola, or hyperbola, according as the origin is inside, on, or outside the circle.
+            </p>
+        </example>
+        <!-- Original: Art. 148, Ex. 2 -->
+        <example xml:id="ch9-ex-148-2">
+            <p>
+                The pedal of the conic
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-148-5" number="yes">\frac{x^2}{a^2} \pm \frac{y^2}{b^2} = 1,</mrow>
+                </md>
+                with respect to the centre, is given by
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-148-6" number="yes">p^2 = a^2\cos^2\psi \pm b^2\sin^2\psi.</mrow>
+                </md>
+                Hence the reciprocal polar is
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-148-7" number="yes">\frac{k^4}{r^2} = a^2\cos^2\theta \pm b^2\sin^2\theta,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-148-8" number="yes">a^2x^2 \pm b^2y^2 = k^4,</mrow>
+                </md>
+                a concentric conic.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 149 -->
+    <section xml:id="ch9-art-149">
+        <title>Bipolar Coordinates</title>
+        <p>
+            A curve may be defined by a relation between the distances (<m>r</m>, <m>r'</m>) of any point <m>P</m> on it from two fixed points, or foci, <m>S</m>, <m>S'</m>; thus
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch9-eq-149-1" number="yes">f(r, r') = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            If we denote the angles <m>PSS'</m>, <m>PS'S</m> by <m>\theta</m>, <m>\theta'</m>, respectively, and the angles which the radii <m>r</m>, <m>r'</m> make with the tangent by <m>\phi</m>, <m>\phi'</m>, we have, as in Art. 110<!-- XREF: ch7, Art. 110 -->,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch9-eq-149-2" number="yes">\left.\begin{aligned} \frac{dr}{ds} \amp = \cos\phi, \amp \frac{dr'}{ds} \amp = \cos\phi', \\ r\frac{d\theta}{ds} \amp = \sin\phi, \amp r'\frac{d\theta'}{ds} \amp = \sin\phi' \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+        <!-- page 387 (PDF 407) -->
+        <p>
+            We have, in addition, the relations
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch9-eq-149-3" number="yes">r\sin\theta = r'\sin\theta', \quad r\cos\theta + r'\cos\theta' = 2c,</mrow>
+            </md>
+            where <m>c = \frac{1}{2}SS'</m>.
+        </p>
+        <!-- Original: Fig. 111 (PDF 407) -->
+        <figure xml:id="ch9-fig-111">
+            <caption/>
+            <image source="ch9-figure-111" width="42%">
+                <description>
+                    <p>A triangle with base S'S, its middle point O marked and each half labelled c. Lines from S' and S meet at P above, making the angles θ' at S' and θ at S with the base. A tangent line through P is drawn, with the angles φ' and φ at P between it and the lines PS' and PS.</p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Art. 149, Ex. 1 -->
+        <example xml:id="ch9-ex-149-1">
+            <p>
+                In the ellipse we have
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch9-eq-149-4" number="yes">r + r' = 2a,</mrow>
+                </md>
+                and therefore
+                <md>
+                    <mrow>\frac{dr}{ds} + \frac{dr'}{ds} = 0,</mrow>
+                </md>
+                that is,
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch9-eq-149-5" number="yes">\cos\phi + \cos\phi' = 0, \quad\text{or}\quad \phi' = \pi - \phi.</mrow>
+                </md>
+                The focal distances therefore make supplementary angles with the curve.
+            </p>
+            <p>
+                Similarly, in the hyperbola
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch9-eq-149-6" number="yes">r \sim r' = 2a,</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch9-eq-149-7" number="yes">\cos\phi = \cos\phi',</mrow>
+                </md>
+                or, the focal distances make equal angles with the curve on opposite sides.
+            </p>
+        </example>
+        <!-- Original: Art. 149, Ex. 2 -->
+        <example xml:id="ch9-ex-149-2">
+            <p>
+                To find the form which a reflecting or refracting surface must have in order that incident rays whose directions pass through a fixed point <m>S</m> may be reflected or refracted in directions passing through a fixed point <m>S'</m>.
+            </p>
+            <p>
+                The case of <em>reflection</em> is merely the converse of <xref ref="ch9-ex-149-1" text="custom">Ex. 1</xref>. The surface must have the form generated by the revolution of an ellipse or hyperbola about the line joining the foci (<m>S</m>, <m>S'</m>).
+            </p>
+            <!-- page 388 (PDF 408) -->
+            <p>
+                In the case of <em>refraction</em>, we have, if <m>\mu</m> and <m>\mu'</m> be the refractive indices of the two media,
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch9-eq-149-8" number="yes">\mu\sin\chi = \mu'\sin\chi',</mrow>
+                </md>
+                where
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch9-eq-149-9" number="yes">\chi = \pm(\tfrac{1}{2}\pi - \phi), \quad \chi' = \pm(\tfrac{1}{2}\pi - \phi').</mrow>
+                </md>
+                Hence
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch9-eq-149-10" number="yes">\mu\cos\phi \pm \mu'\cos\phi' = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch9-eq-149-11" number="yes">\frac{d}{ds}(\mu r \pm \mu' r') = 0.</mrow>
+                </md>
+                Integrating, we have
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch9-eq-149-12" number="yes">\mu r \pm \mu' r' = \text{const.}</mrow>
+                </md>
+            </p>
+            <p>
+                These curves, in which the sum (or difference) of given multiples of the two radii is constant, are called <sq>Cartesian ovals,</sq> after Descartes, by whom the optical problem was first discussed.
+            </p>
+            <!-- Original: Fig. 112 (PDF 408) -->
+            <figure xml:id="ch9-fig-112">
+                <caption/>
+                <image source="ch9-figure-112" width="57%">
+                    <description>
+                        <p>A circle with centre O, drawn solid on the left and dotted on the right; the points O, S', A and S lie on a horizontal line, S' and A inside and on the circle, S outside it. From P on the upper left of the circle, a line runs to S and a dotted line to S'; a ray through P is drawn, and the angles χ and χ' at P between the normal through O and the lines are marked.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                When the lower sign in <xref ref="ch9-eq-149-12" text="custom">(12)</xref> is taken, the family includes the <em>circle</em>
+                <md>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch9-eq-149-13" number="yes">r/r' = \mu/\mu'.</mrow>
+                </md>
+                See <xref ref="ch9-fig-112" text="custom">Fig. 112</xref>.
+            </p>
+        </example>
+        <!-- page 389 (PDF 409) -->
+        <!-- Original: Art. 149, Ex. 3 -->
+        <example xml:id="ch9-ex-149-3">
+            <p>
+                The <sq>ovals of Cassini</sq> are defined by
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch9-eq-149-14" number="yes">rr' = k^2,</mrow>
+                </md>
+                <m>k</m> being a given constant. Since for a point <m>P</m> in <m>SS'</m> the greatest value of <m>rr'</m> is <m>c^2</m>, it follows that the curve will consist of two detached ovals surrounding <m>S</m>, <m>S'</m>, respectively, or of a single oval embracing both points, according as <m>k \lessgtr c</m>.
+            </p>
+            <!-- Original: Fig. 113 (PDF 409) -->
+            <figure xml:id="ch9-fig-113">
+                <caption/>
+                <image source="ch9-figure-113" width="73%">
+                    <description>
+                        <p>Ovals of Cassini about the foci S' and S on a horizontal axis, with a vertical axis through the middle point. Inside, two detached ovals surround S' and S; the lemniscate, shaped like a figure eight, crosses itself at the middle point; outside it, single ovals enclose both foci, the inner one pinched in at the middle.</p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                In the critical case of <m>k = c</m> the curve is known as the <sq>lemniscate of Bernoulli</sq>; this presents itself in various mathematical problems. If <m>O</m>, the middle point of <m>S'S</m>, be taken as pole, and <m>OS</m> as initial line, of a system of coordinates <m>r_1</m>, <m>\theta_1</m>, we have
+                <md>
+                    <mrow>r^2 = r_1^2 + c^2 - 2cr_1\cos\theta_1, \quad r'^2 = r_1^2 + c^2 + 2cr_1\cos\theta_1;</mrow>
+                </md>
+                the equation of the lemniscate is therefore
+                <md>
+                    <mrow>(r_1^2 + c^2)^2 - 4c^2r_1^2\cos^2\theta_1 = c^4,</mrow>
+                </md>
+                which reduces to
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch9-eq-149-15" number="yes">r_1^2 = 2c^2\cos 2\theta_1.</mrow>
+                </md>
+                Cf. Art. <xref ref="ch9-art-142" text="custom">142</xref>.
+            </p>
+        </example>
+        <!-- Original: Art. 149, Ex. 4 -->
+        <example xml:id="ch9-ex-149-4">
+            <title>The magnetic curves</title>
+            <p>
+                If <m>S</m>, <m>S'</m> be the N. and S. poles of a magnet, the forces at any point <m>P</m> may be represented by <m>\mu/r^2</m> along <m>SP</m>, and <m>\mu/r'^2</m> along <m>PS'</m>. A <sq>line of force</sq> is a line drawn from point to point always in the direction of the resultant force. Expressing that the total force at right angles to the line is zero, we have
+                <md>
+                    <mrow>\frac{\mu}{r^2}\sin\phi + \frac{\mu}{r'^2}\sin\phi' = 0,</mrow>
+                </md>
+                <!-- page 390 (PDF 410) -->
+                or
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch9-eq-149-16" number="yes">\frac{1}{r}\frac{d\theta}{ds} + \frac{1}{r'}\frac{d\theta'}{ds} = 0.</mrow>
+                </md>
+                Hence, since <m>r\sin\theta = r'\sin\theta'</m>, we have
+                <md>
+                    <mrow>\sin\theta\frac{d\theta}{ds} + \sin\theta'\frac{d\theta'}{ds} = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch9-eq-149-17" number="yes">\cos\theta + \cos\theta' = \text{const.}</mrow>
+                </md>
+            </p>
+            <p>
+                An <sq>equipotential line</sq> is a line such that no work is done on a magnetic pole describing it. Expressing that the total force in the direction of the line is zero, we find
+                <md>
+                    <mrow>\frac{\mu}{r^2}\cos\phi - \frac{\mu}{r'^2}\cos\phi' = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch9-eq-149-18" number="yes">\frac{1}{r^2}\frac{dr}{ds} - \frac{1}{r'^2}\frac{dr'}{ds} = 0,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch9-eq-149-19" number="yes">\frac{1}{r} - \frac{1}{r'} = \text{const.}</mrow>
+                </md>
+                The equipotential lines will necessarily cut the lines of force at right angles.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XLIII -->
+    <exercises xml:id="ch9-examples-xliii">
+        <title>Examples. XLIII</title>
+        <!-- Original: Ex. 1 -->
+        <exercise xml:id="ch9-xliii-1">
+            <p>
+                The inverse of an equiangular spiral with respect to the pole is an equal spiral.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 2 -->
+        <exercise xml:id="ch9-xliii-2">
+            <p>
+                The inverse of a hyperbola with respect to the centre has a node at the centre.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 3 -->
+        <exercise xml:id="ch9-xliii-3">
+            <p>
+                The inverse of a rectangular hyperbola with respect to the centre is a lemniscate of Bernoulli.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 4 -->
+        <exercise xml:id="ch9-xliii-4">
+            <p>
+                Prove by means of the polar equations that the inverse of a straight line is a circle through the pole of inversion, and conversely.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 5 -->
+        <exercise xml:id="ch9-xliii-5">
+            <p>
+                Prove by means of the polar equation that the inverse of a circle is a circle.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 6 -->
+        <exercise xml:id="ch9-xliii-6">
+            <p>
+                The inverse of a parabola with respect to the focus is a cardioid.
+            </p>
+            <p>
+                The inverse of any conic with respect to a focus is a limaçon.
+            </p>
+        </exercise>
+        <!-- page 391 (PDF 411) -->
+        <!-- Original: Ex. 7 -->
+        <exercise xml:id="ch9-xliii-7">
+            <p>
+                Prove that the inverse of the ellipse
+                <md>
+                    <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</mrow>
+                </md>
+                with respect to the centre is the curve
+                <md>
+                    <mrow>(x^2 + y^2)^2 = k^4\left(\frac{x^2}{a^2} + \frac{y^2}{b^2}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Also shew that the curve, where it cuts the axis of <m>y</m>, will be concave or convex to the origin according as <m>b^2 \lessgtr 2a^2</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 8 -->
+        <exercise xml:id="ch9-xliii-8">
+            <p>
+                From the fact that the cardioid is the inverse of a parabola with respect to the focus, or otherwise, prove that the normals at the extremities of any chord through the cusp are at right angles, and that the line joining their intersection to the cusp is perpendicular to the chord.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 9 -->
+        <exercise xml:id="ch9-xliii-9">
+            <p>
+                Prove by inversion, or otherwise, that the cardioids
+                <md>
+                    <mrow>r = a(1 + \cos\theta), \quad r = b(1 - \cos\theta)</mrow>
+                </md>
+                cut one another at right angles.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 10 -->
+        <exercise xml:id="ch9-xliii-10">
+            <p>
+                If <m>ds</m>, <m>ds'</m> be corresponding elements of a curve and its inverse,
+                <md>
+                    <mrow>ds : ds' = r^2 : k^2 = k^2 : r'^2,</mrow>
+                </md>
+                where <m>r</m>, <m>r'</m> are the radii.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 11 -->
+        <exercise xml:id="ch9-xliii-11">
+            <p>
+                The pedal of a parabola with respect to its vertex is the cissoid (<xref ref="ch9-eq-133-16" text="custom">Art. 133 (16)</xref>).
+            </p>
+        </exercise>
+        <!-- Original: Ex. 12 -->
+        <exercise xml:id="ch9-xliii-12">
+            <p>
+                If two tangents to a curve make a constant angle with one another, the locus of their intersection (<m>P</m>) touches the circle through <m>P</m> and the two points of contact.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 13 -->
+        <exercise xml:id="ch9-xliii-13">
+            <p>
+                Prove that the area of a pedal curve is given by the formula
+                <md>
+                    <mrow>\tfrac{1}{2}\int p^2\,d\psi.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 14 -->
+        <exercise xml:id="ch9-xliii-14">
+            <p>
+                Prove that the arc of a pedal curve is expressed by
+                <md>
+                    <mrow>\int r\,d\psi.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 15 -->
+        <exercise xml:id="ch9-xliii-15">
+            <p>
+                The area of the pedal of an ellipse, the centre being pole, is
+                <md>
+                    <mrow>\tfrac{1}{2}\pi(a^2 + b^2),</mrow>
+                </md>
+                where <m>a</m>, <m>b</m> are the semi-axes.
+            </p>
+        </exercise>
+        <!-- page 392 (PDF 412) -->
+        <!-- Original: Ex. 16 -->
+        <exercise xml:id="ch9-xliii-16">
+            <p>
+                The pedal of the hyperbola
+                <md>
+                    <mrow>\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1</mrow>
+                </md>
+                with respect to the centre consists of two loops, each of area
+                <md>
+                    <mrow>\tfrac{1}{2}ab + \tfrac{1}{2}(a^2 - b^2)\tan^{-1}\frac{a}{b}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 17 -->
+        <exercise xml:id="ch9-xliii-17">
+            <p>
+                If <m>p_0</m>, <m>p_1</m> be perpendiculars on the tangent to a curve from the origin of (rectangular) coordinates, and from the point <m>(x_1, y_1)</m> respectively, prove that
+                <md>
+                    <mrow>p_1 = p_0 - x_1\cos\psi - y_1\sin\psi,</mrow>
+                </md>
+                where <m>\psi</m> is the inclination of the perpendiculars to the axis of <m>x</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 18 -->
+        <exercise xml:id="ch9-xliii-18">
+            <p>
+                If <m>A_0</m>, <m>A_1</m> be the areas of the pedals of a closed oval curve with respect to the origin <m>O</m> and with respect to the point <m>(x_1, y_1)</m>, both these points being within the curve, prove that
+                <md>
+                    <mrow>A_1 = A_0 - x_1\int_0^{2\pi}p_0\cos\psi\,d\psi - y_1\int_0^{2\pi}p_0\sin\psi\,d\psi + \tfrac{1}{2}\pi(x_1^2 + y_1^2).</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 19 -->
+        <exercise xml:id="ch9-xliii-19">
+            <p>
+                Prove that the locus of a point such that the pedal of a given closed oval curve with respect to it as pole has a given constant area is a circle; and that the circles corresponding to different values of the constant are concentric.
+            </p>
+            <p>
+                Also that, if <m>O</m> be the common centre, the area of the pedal with respect to any other point <m>P</m> exceeds the area of the pedal with respect to <m>O</m> by the area of the circle whose radius is <m>OP</m>.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 20 -->
+        <exercise xml:id="ch9-xliii-20">
+            <p>
+                The negative pedal of the parabola
+                <md>
+                    <mrow>y^2 = 4ax</mrow>
+                </md>
+                with respect to the vertex is the curve
+                <md>
+                    <mrow>27ay^2 = (x - 4a)^3.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 21 -->
+        <exercise xml:id="ch9-xliii-21">
+            <p>
+                In what case is
+                <md>
+                    <mrow>p = a\cos\psi?</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 22 -->
+        <exercise xml:id="ch9-xliii-22">
+            <p>
+                Prove that the curve for which
+                <md>
+                    <mrow>p = a\sin\psi\cos\psi</mrow>
+                </md>
+                is the astroid
+                <md>
+                    <mrow>x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- page 393 (PDF 413) -->
+        <!-- Original: Ex. 23 -->
+        <exercise xml:id="ch9-xliii-23">
+            <p>
+                State what property follows by differentiation with respect to the arc (<m>s</m>) from the equation
+                <md>
+                    <mrow>r^2 + r'^2 = k^2,</mrow>
+                </md>
+                and verify the result geometrically.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 24 -->
+        <exercise xml:id="ch9-xliii-24">
+            <p>
+                Prove the following construction for the normal at any point <m>P</m> of a Cassini's oval: In <m>PS</m>, <m>PS'</m> take points <m>Q</m>, <m>Q'</m>, respectively, such that <m>PQ = PS'</m>, and <m>PQ' = PS</m>; the line joining <m>P</m> to the middle point of <m>QQ'</m> is the required normal.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 25 -->
+        <exercise xml:id="ch9-xliii-25">
+            <p>
+                A system of parallel rays is to be reflected so as to pass through a fixed point; prove that the reflecting curve must be a parabola.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 26 -->
+        <exercise xml:id="ch9-xliii-26">
+            <p>
+                A system of parallel rays is to be refracted so that their directions pass through a fixed point; prove that the refracting curve must be a conic, and that the eccentricity of the conic will be equal to the ratio of the refractive indices.
+            </p>
+        </exercise>
+        <!-- Original: Ex. 27 -->
+        <exercise xml:id="ch9-xliii-27">
+            <p>
+                Prove that the equation of a Cartesian oval, referred to either focus as pole, is of the form
+                <md>
+                    <mrow>r^2 - 2(a + b\cos\theta)r + c^2 = 0.</mrow>
+                </md>
+            </p>
+        </exercise>
+        <!-- Original: Ex. 28 -->
+        <exercise xml:id="ch9-xliii-28">
+            <p>
+                Prove that a Cartesian oval is necessarily closed, if we except the case where the curve is a branch of a hyperbola.
+            </p>
+        </exercise>
+    </exercises>
 </chapter>
