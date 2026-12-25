@@ -1,8 +1,2170 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. Definite integrals -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Definite integrals</title>
-    <p>
-        Not yet transcribed (printed pages 208-240).
-    </p>
+    <title>Definite Integrals</title>
+    <!-- page 208 (PDF 228) -->
+    <!-- Printed heading: CHAPTER VI. / DEFINITE INTEGRALS. -->
+
+    <!-- Original: Art. 86 -->
+    <section xml:id="ch6-art-86">
+        <title>Definition, and Notation</title>
+        <p>
+            Let <m>y, = \phi(x)</m>, be a function of <m>x</m> which is regarded as given (and therefore finite) for all values of <m>x</m> ranging from <m>a</m> to <m>b</m>, inclusively.
+            Let the range <m>b - a</m> be subdivided into a number of intervals
+            <md>
+                <!-- Original: Art. 86 (1) -->
+                <mrow xml:id="ch6-eq-86-1" number="yes">h_1, h_2, \ldots\ldots h_n,</mrow>
+            </md>
+            all of the same sign, so that
+            <md>
+                <!-- Original: Art. 86 (2) -->
+                <mrow xml:id="ch6-eq-86-2" number="yes">h_1 + h_2 + \ldots + h_n = b - a.</mrow>
+            </md>
+            Let <m>y_1</m> be one of the values which <m>y</m> assumes in the interval <m>h_1</m>, <m>y_2</m> one of the values which it assumes in the interval <m>h_2</m>, and so on; and let
+            <md>
+                <!-- Original: Art. 86 (3) -->
+                <mrow xml:id="ch6-eq-86-3" number="yes">\Sigma = y_1h_1 + y_2h_2 + \ldots + y_nh_n.</mrow>
+            </md>
+            The value of this sum will in general vary with the mode of subdivision of the range <m>b - a</m>, and with the choice of the values <m>y_1, y_2, \ldots, y_n</m> within the respective intervals <xref ref="ch6-eq-86-1" text="custom">(1)</xref>.
+            But if we introduce the condition that none of these intervals is to exceed some assigned magnitude <m>k</m>, then in certain cases, which include all the types of function ordinarily met with in the applications of the Calculus (and more), the value of <m>\Sigma</m> will tend, as <m>k</m> is diminished, to some definite limiting value <m>S</m>, in the sense that by taking <m>k</m> small enough we can ensure that <m>\Sigma</m> shall differ from <m>S</m> by less than any assigned magnitude, however small.
+        </p>
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            If the function <m>\phi(x)</m> admit of graphical representation, <m>\Sigma</m> will be represented by the sum of a series of rectangles, whose bases
+            <!-- page 209 (PDF 229) -->
+            <m>h_1, h_2, \ldots\ldots h_n</m> make up the range <m>b - a</m>, and whose altitudes are ordinates of the curve at arbitrarily chosen points in these bases.
+            And the limiting value <m>S</m>, to which <m>\Sigma</m> tends as the breadths of the rectangles are indefinitely diminished, is known as the <sq>area</sq> included between the curve, the axis of <m>x</m>, and the extreme ordinates <m>x = a</m>, <m>x = b</m>.
+            See <xref ref="ch6-fig-46" text="custom">Fig. 46</xref>.
+        </p>
+
+        <!-- Original: Fig. 46 -->
+        <figure xml:id="ch6-fig-46">
+            <caption/>
+            <image source="ch6-figure-46" width="55%">
+                <description>
+                    <p>
+                        Axes OX and OY. A curve rises from left to right above the axis of x between the ordinates at A and B.
+                        The range AB is divided into narrow intervals of unequal breadth, and on each interval stands a rectangle whose top meets the curve at a point within the interval, so that the tops form a staircase that crosses the curve.
+                        Dotted vertical lines mark the divisions.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The sum which we have denoted by <m>\Sigma</m> is more fully expressed by
+            <md>
+                <!-- Original: Art. 86 (4) -->
+                <mrow xml:id="ch6-eq-86-4" number="yes">\Sigma_a^b y\,\delta x \quad \text{or} \quad \Sigma_a^b \phi(x)\,\delta x,</mrow>
+            </md>
+            <m>\delta x</m> standing for the increments <m>h_1, h_2, \ldots\ldots h_n</m> of <m>x</m>.
+            The limiting value (when it exists) to which this sum converges, as the increments <m>\delta x</m> are all indefinitely diminished, and their number in consequence indefinitely increased, is called the <sq>definite integral</sq> of the function <m>\phi(x)</m> between the limits <m>a</m>, and <m>b</m><!-- Original: footnote * --><fn xml:id="ch6-fn-209">It is a little unfortunate that the word <sq>limit</sq> has to be used in several different senses. The word <sq>terminus</sq> might perhaps be substituted in the present case.</fn>, and is denoted by
+            <md>
+                <!-- Original: Art. 86 (5) -->
+                <mrow xml:id="ch6-eq-86-5" number="yes">\int_a^b y\,dx \quad \text{or} \quad \int_a^b \phi(x)\,dx,</mrow>
+            </md>
+            <!-- page 210 (PDF 230) -->
+            the object of this notation being to recall the steps by which the limiting value was approached<!-- Original: footnote * --><fn xml:id="ch6-fn-210">The symbol <m>\int</m> is a specialized form of <m>S</m>, the sign of summation employed by the earlier analysts. The mode of indicating the range of integration was introduced by Fourier.</fn>.
+        </p>
+        <p>
+            The connection of the notation <xref ref="ch6-eq-86-5" text="custom">(5)</xref> with the notation for an indefinite integral used in the preceding chapter has of course yet to be explained.
+            See Art. <xref ref="ch6-art-92" text="custom">92</xref>.
+        </p>
+        <p>
+            Problems in which we require the limiting value of a sum of the type <xref ref="ch6-eq-86-3" text="custom">(3)</xref> occur in almost every branch of Mathematics.
+            The area of a curve has already been used as an illustration; other simple instances are: the length of a curved arc, regarded as the limit of an inscribed (or circumscribed) polygon; the volume of a solid of revolution, and so on.
+            These will be considered more particularly in <xref ref="ch7" text="custom">Chap. VII</xref>.
+        </p>
+        <p>
+            Again, in Dynamics, the <sq>impulse</sq> of a variable force, in any interval of time, is defined as the <sq>time-integral</sq> of the force over that interval; viz. if <m>F</m> be the force, considered as a function of the time <m>t</m>, the impulse in the interval <m>t_1 - t_0</m> is the limiting value of the sum
+            <md>
+                <!-- Original: Art. 86 (6) -->
+                <mrow xml:id="ch6-eq-86-6" number="yes">F_1\tau_1 + F_2\tau_2 + \ldots + F_n\tau_n,</mrow>
+            </md>
+            where <m>\tau_1, \tau_2, \ldots, \tau_n</m> are subdivisions of the interval <m>t_1 - t_0</m>, such that
+            <md>
+                <!-- Original: Art. 86 (7) -->
+                <mrow xml:id="ch6-eq-86-7" number="yes">\tau_1 + \tau_2 + \ldots + \tau_n = t_1 - t_0,</mrow>
+            </md>
+            whilst <m>F_1, F_2, \ldots, F_n</m> denote values of the force in these respective intervals.
+            Hence, in our present notation, the impulse is
+            <md>
+                <!-- Original: Art. 86 (8) -->
+                <mrow xml:id="ch6-eq-86-8" number="yes">\int_{t_0}^{t_1} F\,dt.</mrow>
+            </md>
+        </p>
+        <p>
+            Newton's Second Law of Motion asserts that the change of momentum of any mass (<m>m</m>) is equal to the impulse which it receives, or
+            <md>
+                <!-- Original: Art. 86 (9) -->
+                <mrow xml:id="ch6-eq-86-9" number="yes">mv_1 - mv_0 = \int_{t_0}^{t_1} F\,dt,</mrow>
+            </md>
+            where <m>v_0</m>, <m>v_1</m> are the initial and final velocities.
+        </p>
+        <p>
+            Again, the work done by a variable force is defined as the space-integral of the force.
+            If <m>F</m> denote the force, regarded now as a function of the position (<m>s</m>) of the body, the work done as <m>s</m> changes from <m>s_0</m> to <m>s_1</m> is
+            <md>
+                <!-- Original: Art. 86 (10) -->
+                <mrow xml:id="ch6-eq-86-10" number="yes">\int_{s_0}^{s_1} F\,ds.</mrow>
+            </md>
+        </p>
+        <!-- page 211 (PDF 231) -->
+        <p>
+            For example, the work done by unit mass of a gas as it expands from volume <m>v_0</m> to volume <m>v_1</m> is
+            <md>
+                <!-- Original: Art. 86 (11) -->
+                <mrow xml:id="ch6-eq-86-11" number="yes">\int_{v_0}^{v_1} p\,dv,</mrow>
+            </md>
+            if <m>p</m> be the pressure when the volume is <m>v</m>.
+            This is seen by supposing the gas to be enclosed, by a piston, in a cylinder of sectional area unity.
+        </p>
+        <p>
+            The graphical representation of the integral <xref ref="ch6-eq-86-10" text="custom">(10)</xref> or <xref ref="ch6-eq-86-11" text="custom">(11)</xref> is frequently employed in practice.
+            Thus, in the case of <xref ref="ch6-eq-86-10" text="custom">(10)</xref>, if a curve be constructed with <m>s</m> as abscissa and <m>F</m> as ordinate, the work is represented by the area included between the curve, the axis of <m>s</m>, and the ordinates corresponding to <m>s_0</m> and <m>s_1</m>.
+            This is the principle of Watt's indicator-diagram<!-- Original: footnote * --><fn xml:id="ch6-fn-211-1">See Maxwell, <pubtitle>Theory of Heat</pubtitle>, c. v.; Rankine, <pubtitle>The Steam-Engine</pubtitle>, Art. 43.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 87 -->
+    <section xml:id="ch6-art-87">
+        <title>Proof of Convergence</title>
+        <p>
+            Whenever the sum <m>\Sigma</m> has a definite limiting value, in the manner above explained, the function <m>\phi(x)</m> is said to be <sq>integrable.</sq>
+            It may be shewn that every continuous function is integrable <em>in this sense</em><!-- Original: footnote † --><fn xml:id="ch6-fn-211-2">It is not implied that a mathematical formula for the integral can be found.</fn>, but as regards the formal proof we shall confine ourselves to the particular case where the range of the independent variable can be divided into a finite number of intervals within each of which the function either steadily increases or steadily decreases.
+            This will be sufficient for all practical purposes.
+        </p>
+        <p>
+            Before, however, introducing any restriction (beyond that of finiteness) we may note that two fixed limits can be assigned between which <m>\Sigma</m> must necessarily lie.
+            For if <m>A</m> and <m>B</m> be the lower and upper limits (Art. 24<!-- XREF: ch1, Art. 24 -->) of the values which the function <m>\phi(x)</m> can assume in the interval <m>b - a</m>, it is evident that <m>\Sigma</m> will lie between
+            <md>
+                <mrow>\amp A(h_1 + h_2 + \ldots + h_n), = A(b - a),</mrow>
+                <mrow>\text{and} \qquad \amp B(h_1 + h_2 + \ldots + h_n), = B(b - a).</mrow>
+            </md>
+        </p>
+        <p>
+            We will now suppose, for definiteness, that <m>b \gt a</m>, and
+            <!-- page 212 (PDF 232) -->
+            that <m>\phi(x)</m> steadily increases as <m>x</m> increases from <m>a</m> to <m>b</m>.
+            Consider any particular mode of subdivision
+            <md>
+                <!-- Original: Art. 87 (1) -->
+                <mrow xml:id="ch6-eq-87-1" number="yes">h_1, h_2, \ldots\ldots h_n,</mrow>
+            </md>
+            of the range <m>b - a</m>, and let
+            <md>
+                <!-- Original: Art. 87 (2) -->
+                <mrow xml:id="ch6-eq-87-2" number="yes">\Sigma = y_1h_1 + y_2h_2 + \ldots + y_nh_n,</mrow>
+            </md>
+            where, as in Art. <xref ref="ch6-art-86" text="custom">86</xref>, <m>y_r</m> denotes some value which the function assumes in the interval <m>h_r</m>.
+        </p>
+        <p>
+            Now if in <xref ref="ch6-eq-87-2" text="custom">(2)</xref> we replace <m>y_1, y_2, \ldots y_n</m> by the values which the function has at the <em>beginnings</em> of the respective intervals, none of the terms will be increased; and if the resulting sum be denoted by <m>\Sigma'</m>, we shall have
+            <md>
+                <!-- Original: Art. 87 (3) -->
+                <mrow xml:id="ch6-eq-87-3" number="yes">\Sigma' \ngtr \Sigma.</mrow>
+            </md>
+            Again, if we replace <m>y_1, y_2, \ldots y_n</m> by the values which the function has at the <em>ends</em> of the respective intervals, none of the terms will be decreased; hence if the resulting sum be <m>\Sigma''</m>, we shall have
+            <md>
+                <!-- Original: Art. 87 (4) -->
+                <mrow xml:id="ch6-eq-87-4" number="yes">\Sigma'' \nless \Sigma.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 47 -->
+        <figure xml:id="ch6-fig-47">
+            <caption/>
+            <image source="ch6-figure-47" width="55%">
+                <description>
+                    <p>
+                        Axes OX and OY. A curve rises from H, above A on the axis of x, to K, above B.
+                        The range AB is divided into intervals by points such as M and N, and two sets of rectangles stand on the intervals: lower rectangles whose tops pass through the curve at the beginning of each interval, such as the one with top-left corner P over MN, and higher rectangles whose tops pass through the curve at the end of each interval, such as the one with top-left corner S over MN, Q being the point of the curve above N.
+                        The small rectangle between them on the interval, with corners S and R, is the difference of the two.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 213 (PDF 233) -->
+        <p>
+            In <xref ref="ch6-fig-47" text="custom">Fig. 47</xref> the quantity <m>\Sigma'</m> is represented by the sum of a series of rectangles such as <m>PN</m>, and <m>\Sigma''</m> by the sum of a series of rectangles such as <m>SN</m>.
+            Hence the difference <m>\Sigma'' - \Sigma'</m> is represented by the sum of a series of rectangles such as <m>SR</m>.
+            The sum of the altitudes of these latter rectangles is <m>KB - HA</m>, or <m>\phi(b) - \phi(a)</m>, and if <m>k</m> be the greatest of the bases, <ie/> the greatest of the intervals <xref ref="ch6-eq-87-1" text="custom">(1)</xref>, we shall have
+            <md>
+                <!-- Original: Art. 87 (5) -->
+                <mrow xml:id="ch6-eq-87-5" number="yes">\Sigma'' - \Sigma' \ngtr k\{\phi(b) - \phi(a)\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now, considering all possible modes of subdivision of the range <m>b - a</m>, the sums <m>\Sigma'</m>, being always less than <m>B(b - a)</m>, will have an upper limit, which we will denote by <m>S'</m>, and the sums <m>\Sigma''</m>, being always greater than <m>A(b - a)</m>, will have a lower limit, which we will denote by <m>S''</m>, and it is further evident that <m>S'' \nless S'</m>.
+            It follows, from <xref ref="ch6-eq-87-5" text="custom">(5)</xref>, that the difference <m>S'' - S'</m> must lie between <m>0</m> and <m>k\{\phi(b) - \phi(a)\}</m>; and since, in this statement, <m>k</m> may be as small as we please, it appears that <m>S'</m> and <m>S''</m> cannot but be equal.
+            We will denote their common value by <m>S</m>.
+        </p>
+        <p>
+            Finally, it is evident that
+            <md>
+                <!-- Original: Art. 87 (6) -->
+                <mrow xml:id="ch6-eq-87-6" number="yes">|\Sigma - S| \lt \Sigma'' - \Sigma' \lt k\{\phi(b) - \phi(a)\};</mrow>
+            </md>
+            hence by taking <m>k</m> small enough we can ensure that <m>|\Sigma - S|</m> shall be less than any assigned quantity, however small<!-- Original: footnote * --><fn xml:id="ch6-fn-213">The proof is a development of that given by Newton, <pubtitle>Principia</pubtitle>, lib. i., sect. i., lemma iii. (1687). It would be easy to eliminate all geometrical considerations and present the argument in a purely quantitative form.</fn>.
+        </p>
+        <p>
+            A similar proof obviously applies if the function <m>\phi(x)</m> steadily decreases throughout the range <m>b - a</m>.
+        </p>
+        <p>
+            It follows that the final result also holds when the range admits of being broken up into a finite number of smaller intervals within each of which the function either steadily increases or steadily decreases.
+            See <xref ref="ch6-fig-48" text="custom">Fig. 48</xref>.
+        </p>
+        <p>
+            It has been supposed that <m>b \gt a</m>.
+            If <m>b \lt a</m>, the intervals <m>h_1, h_2, \ldots, h_n</m> will be negative, but the argument is substantially unaltered.
+        </p>
+
+        <!-- page 214 (PDF 234) -->
+        <!-- Original: Fig. 48 -->
+        <figure xml:id="ch6-fig-48">
+            <caption/>
+            <image source="ch6-figure-48" width="60%">
+                <description>
+                    <p>
+                        Axes OX and OY. A wavy curve above the axis of x rises to a high maximum, falls, rises to a lower maximum, falls again, and finally rises.
+                        Vertical ordinates are drawn at the two ends and at each maximum and minimum, dividing the range into intervals within each of which the curve steadily rises or steadily falls.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: Art. 88 -->
+    <section xml:id="ch6-art-88">
+        <title>Examples of Definite Integrals calculated <foreign xml:lang="la">ab initio</foreign></title>
+        <p>
+            The meaning of a definite integral may be further illustrated by the study of a few cases in which the limiting value can be calculated from first principles.
+            The methods to which we are obliged to have recourse for this purpose will at all events enable the student to appreciate the enormous simplification which was introduced into the subject by the invention of the special rule of the Integral Calculus, to which we afterwards proceed (Art. <xref ref="ch6-art-92" text="custom">92</xref>).
+        </p>
+
+        <!-- Original: Art. 88, Ex. 1 -->
+        <example xml:id="ch6-art-88-ex-1">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 88 (1) -->
+                    <mrow xml:id="ch6-eq-88-1" number="yes">\int_a^b x\,dx.</mrow>
+                </md>
+            </p>
+            <p>
+                This is equivalent to finding the area of the trapezium <m>PABQ</m> in the figure, where <m>OA = a</m>, <m>OB = b</m>, and <m>OPQ</m> is the straight line <m>y = x</m>.
+            </p>
+
+        <!-- Original: Fig. 49 -->
+        <figure xml:id="ch6-fig-49">
+            <caption/>
+            <image source="ch6-figure-49" width="45%">
+                <description>
+                    <p>
+                        Axes OX and OY. The straight line y = x runs up from O through P and Q.
+                        The ordinates AP and BQ stand at A and B on the axis of x, and the trapezium PABQ between them, under the line, is shaded.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 215 (PDF 235) -->
+        <p>
+            Take
+            <md>
+                <mrow>h_1 = h_2 = \ldots\ldots = h_n, = h, \text{ say,}</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>nh = b - a,</mrow>
+            </md>
+            and let <m>y_1, y_2, \ldots\ldots y_n</m>, be the values which the function to be integrated has at the beginnings of the successive intervals, viz.
+            <md>
+                <!-- As printed: the third value is labelled y_2 (for y_3); checked at 600 dpi. -->
+                <mrow>y_1 = a, \quad y_2 = a + h, \quad y_2 = a + 2h, \quad \ldots\ldots\ y_n = a + (n - 1)h.</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>\Sigma \amp = ah + (a + h)h + (a + 2h)h + \ldots + \{a + (n - 1)h\}h</mrow>
+                <mrow>\amp = nah + \{1 + 2 + \ldots + (n - 1)\}h^2 = nah + \tfrac{1}{2}n(n - 1)h^2</mrow>
+                <mrow>\amp = a(b - a) + \tfrac{1}{2}\left(1 - \frac{1}{n}\right)(b - a)^2.</mrow>
+            </md>
+            When <m>h = 0</m>, we have <m>n = \infty</m>, and the limiting value of the above expression is
+            <md>
+                <mrow>a(b - a) + \tfrac{1}{2}(b - a)^2 = \tfrac{1}{2}(b^2 - a^2).</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: Art. 88 (2) -->
+                <mrow xml:id="ch6-eq-88-2" number="yes">\int_a^b x\,dx = \tfrac{1}{2}(b^2 - a^2).</mrow>
+            </md>
+        </p>
+        </example>
+
+        <!-- Original: Art. 88, Ex. 2 -->
+        <example xml:id="ch6-art-88-ex-2">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 88 (3) -->
+                    <mrow xml:id="ch6-eq-88-3" number="yes">\int_a^b x^2\,dx.</mrow>
+                </md>
+            </p>
+            <p>
+                This is equivalent to finding the area included between the parabola <m>y = x^2</m>, the axis of <m>x</m>, and the ordinates <m>x = a</m>, <m>x = b</m>.
+            </p>
+
+        <!-- Original: Fig. 50 -->
+        <figure xml:id="ch6-fig-50">
+            <caption/>
+            <image source="ch6-figure-50" width="45%">
+                <description>
+                    <p>
+                        Axes OX and OY. The parabola y = x squared rises from O, touching the axis of x there, through P and Q.
+                        The ordinates AP and BQ stand at A and B on the axis of x, and the area between them under the curve is shaded.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Putting
+            <md>
+                <mrow>h_1 = h_2 = \ldots = h_n, = h,</mrow>
+                <mrow>y_1 = a^2, \quad y_2 = (a + h)^2, \quad y_3 = (a + 2h)^2, \quad \ldots\ldots\ y_n = \{a + (n - 1)h\}^2,</mrow>
+            </md>
+            we have
+            <md>
+                <!-- As printed: the last term of the first row ends "{a + (n - 1) h}^2", without the factor h; checked at 600 dpi. -->
+                <mrow>\Sigma \amp = a^2h + (a + h)^2h + (a + 2h)^2h + \ldots + \{a + (n - 1)h\}^2</mrow>
+                <mrow>\amp = na^2h + 2\{1 + 2 + \ldots + (n - 1)\}ah^2 + \{1^2 + 2^2 + \ldots + (n - 1)^2\}h^3</mrow>
+                <mrow>\amp = na^2h + n(n - 1)ah^2 + \tfrac{1}{6}(n - 1)n(2n - 1)h^3</mrow>
+                <mrow>\amp = a^2(b - a) + \left(1 - \frac{1}{n}\right)a(b - a)^2 + \tfrac{1}{3}\left(1 - \frac{1}{n}\right)\left(1 - \frac{1}{2n}\right)(b - a)^3.</mrow>
+            </md>
+            <!-- page 216 (PDF 236) -->
+            The limiting value of this for <m>n = \infty</m> is
+            <md>
+                <mrow>a^2(b - a) + a(b - a)^2 + \tfrac{1}{3}(b - a)^3, \quad \text{or} \quad \tfrac{1}{3}(b^3 - a^3).</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: Art. 88 (4) -->
+                <mrow xml:id="ch6-eq-88-4" number="yes">\int_a^b x^2\,dx = \tfrac{1}{3}(b^3 - a^3).</mrow>
+            </md>
+        </p>
+        </example>
+
+        <!-- Original: Art. 88, Ex. 3 -->
+        <example xml:id="ch6-art-88-ex-3">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 88 (5) -->
+                    <mrow xml:id="ch6-eq-88-5" number="yes">\int_a^b e^{kx}\,dx.</mrow>
+                </md>
+            </p>
+            <p>
+                This is the limit, for <m>n = \infty</m>, of
+                <md>
+                    <mrow>\Sigma, = he^{ka} + he^{k(a+h)} + he^{k(a+2h)} + \ldots + he^{k(a+(n-1)h)},</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>h = (b - a)/n.</mrow>
+                </md>
+                Now
+                <md>
+                    <mrow>\Sigma \amp = he^{ka}(1 + e^{kh} + e^{2kh} + \ldots + e^{(n-1)kh})</mrow>
+                    <!-- Original: Art. 88 (6) -->
+                    <mrow xml:id="ch6-eq-88-6" number="yes">\amp = he^{ka} \cdot \frac{e^{nkh} - 1}{e^{kh} - 1} = \frac{kh}{e^{kh} - 1} \cdot \frac{1}{k}(e^{kb} - e^{ka}).</mrow>
+                </md>
+                And, by Art. 29,<!-- XREF: ch1, Art. 29 --> the limiting value of the first factor, for <m>kh = 0</m>, is unity.
+                Hence
+                <md>
+                    <!-- Original: Art. 88 (7) -->
+                    <mrow xml:id="ch6-eq-88-7" number="yes">\int_a^b e^{kx}\,dx = \frac{1}{k}(e^{kb} - e^{ka}).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 88, Ex. 4 -->
+        <example xml:id="ch6-art-88-ex-4">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 88 (8) -->
+                    <mrow xml:id="ch6-eq-88-8" number="yes">\int_\alpha^\beta \sin x\,dx.</mrow>
+                </md>
+            </p>
+            <p>
+                This is the limit of
+                <md>
+                    <mrow>\Sigma, = \{\sin(\alpha + \tfrac{1}{2}h) + \sin(\alpha + \tfrac{3}{2}h) + \ldots + \sin(\beta - \tfrac{3}{2}h) + \sin(\beta - \tfrac{1}{2}h)\}h,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>h = (\beta - \alpha)/n,</mrow>
+                </md>
+                and the values of <m>\sin x</m> at the middles of the respective intervals have been taken.
+                Now
+                <md>
+                    <mrow>\frac{\sin\frac{1}{2}h}{\frac{1}{2}h} \cdot \Sigma \amp = 2\sin\tfrac{1}{2}h\sin(\alpha + \tfrac{1}{2}h) + 2\sin\tfrac{1}{2}h\sin(\alpha + \tfrac{3}{2}h) + \ldots</mrow>
+                    <mrow>\amp \qquad + 2\sin\tfrac{1}{2}h\sin(\beta - \tfrac{3}{2}h) + 2\sin\tfrac{1}{2}h\sin(\beta - \tfrac{1}{2}h)</mrow>
+                    <mrow>\amp = \cos\alpha \amp \amp - \cos(\alpha + h)</mrow>
+                    <mrow>\amp + \cos(\alpha + h) \amp \amp - \cos(\alpha + 2h)</mrow>
+                    <mrow>\amp + \cdots\cdots</mrow>
+                    <mrow>\amp + \cos(\beta - 2h) \amp \amp - \cos(\beta - h)</mrow>
+                    <mrow>\amp + \cos(\beta - h) \amp \amp - \cos\beta</mrow>
+                    <!-- Original: Art. 88 (9) -->
+                    <mrow xml:id="ch6-eq-88-9" number="yes">\amp = \cos\alpha \amp \amp - \cos\beta.</mrow>
+                </md>
+                <!-- page 217 (PDF 237) -->
+                Hence, proceeding to the limit (<m>h = 0</m>), we find
+                <md>
+                    <!-- Original: Art. 88 (10) -->
+                    <mrow xml:id="ch6-eq-88-10" number="yes">\int_\alpha^\beta \sin x\,dx = \cos\alpha - \cos\beta.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 89 -->
+    <section xml:id="ch6-art-89">
+        <title>Properties of <m>\int_a^b \phi(x)\,dx</m></title>
+        <p xml:id="ch6-art-89-1">
+            1<degree/>.
+            If we compare the integrals
+            <md>
+                <mrow>\int_a^b \phi(x)\,dx \quad \text{and} \quad \int_b^a \phi(x)\,dx,</mrow>
+            </md>
+            we see that they may be regarded as limits of the same summation, with this difference, that in one case the increments <m>h_1, h_2, \ldots h_n</m> of <m>x</m>, which make up the interval <m>b - a</m> (or <m>a - b</m>) have the opposite sign to that which they have in the other.
+            Hence
+            <md>
+                <!-- As printed: no "dx" on the left-hand side; checked at 400 dpi. -->
+                <!-- Original: Art. 89 (1) -->
+                <mrow xml:id="ch6-eq-89-1" number="yes">\int_b^a \phi(x) = -\int_a^b \phi(x)\,dx.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch6-art-89-2">
+            2<degree/>.
+            Again, it follows from the definition that
+            <md>
+                <!-- Original: Art. 89 (2) -->
+                <mrow xml:id="ch6-eq-89-2" number="yes">\int_a^c \phi(x)\,dx = \int_a^b \phi(x)\,dx + \int_b^c \phi(x)\,dx.</mrow>
+            </md>
+            This is illustrated graphically in <xref ref="ch6-fig-51" text="custom">Fig. 51</xref>.
+        </p>
+
+        <!-- Original: Fig. 51 -->
+        <figure xml:id="ch6-fig-51">
+            <caption/>
+            <image source="ch6-figure-51" width="40%">
+                <description>
+                    <p>
+                        Axes OX and OY. A curve rises steeply and then flattens, above the axis of x.
+                        Ordinates are drawn to the curve from three points A, B and C on the axis of x, in that order from the left, so that the area over AC is divided at B into the areas over AB and BC.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p xml:id="ch6-art-89-3">
+            3<degree/>.
+            If <m>A</m>, <m>B</m> be the least and greatest values which <m>\phi(x)</m> assumes as <m>x</m> ranges from <m>a</m> to <m>b</m>, the integral
+            <md>
+                <mrow>\int_a^b \phi(x)\,dx,</mrow>
+            </md>
+            being intermediate in value to <m>A(b - a)</m> and <m>B(b - a)</m>, must be equal to
+            <md>
+                <mrow>C(b - a),</mrow>
+            </md>
+            <!-- page 218 (PDF 238) -->
+            where <m>C</m> is some quantity intermediate to <m>A</m>, <m>B</m>.
+            If, as we suppose, <m>\phi(x)</m> is continuous, it assumes within the range <m>b - a</m> <em>all</em> values intermediate to <m>A</m>, <m>B</m>.
+            Hence there must be some value (<m>c</m>) of <m>x</m>, between <m>a</m> and <m>b</m>, such that
+            <md>
+                <mrow>\phi(c) = C.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 52 (set beside the text) -->
+        <figure xml:id="ch6-fig-52">
+            <caption/>
+            <image source="ch6-figure-52" width="35%">
+                <description>
+                    <p>
+                        Axes OX and OY. A curve rises, concave downwards, from P, above A on the axis of x, to Q, above B.
+                        A horizontal line through the point R of the curve, above C between A and B, meets the ordinates at A and B and completes a rectangle on the base AB; a dotted line joins R to C.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In the graphical representation, <xref ref="ch6-fig-52" text="custom">Fig. 52</xref>, the area <m>PABQ</m> is equal to a rectangle, on the base <m>AB</m>, whose altitude is equal to the ordinate at some point <m>C</m> of the range <m>AB</m>.
+        </p>
+        <p>
+            We may evidently write
+            <md>
+                <mrow>c = a + \theta(b - a),</mrow>
+            </md>
+            where <m>\theta</m> is some quantity between <m>0</m> and <m>1</m>.
+            On this understanding,
+            <md>
+                <!-- Original: Art. 89 (3) -->
+                <mrow xml:id="ch6-eq-89-3" number="yes">\int_a^b \phi(x)\,dx = (b - a)\,\phi(a + \theta\,\overline{b - a}).</mrow>
+            </md>
+        </p>
+        <p xml:id="ch6-art-89-4">
+            4<degree/>.
+            More generally, if <m>u</m>, <m>v</m>, <m>y</m> be three functions such that for values of <m>x</m> ranging from <m>a</m> to <m>b</m>,
+            <md>
+                <!-- Original: Art. 89 (4) -->
+                <mrow xml:id="ch6-eq-89-4" number="yes">u \gt y \gt v,</mrow>
+            </md>
+            then the integral
+            <md>
+                <!-- Original: Art. 89 (5) -->
+                <mrow xml:id="ch6-eq-89-5" number="yes">\int_a^b y\,dx</mrow>
+            </md>
+            will be intermediate in value to
+            <md>
+                <!-- Original: Art. 89 (6) -->
+                <mrow xml:id="ch6-eq-89-6" number="yes">\int_a^b u\,dx \quad \text{and} \quad \int_a^b v\,dx.</mrow>
+            </md>
+        </p>
+        <p>
+            Suppose, first, that <m>b \gt a</m>.
+            We have
+            <md>
+                <mrow>\int_a^b u\,dx - \int_a^b y\,dx = \int_a^b (u - y)\,dx.</mrow>
+            </md>
+            In virtue of <xref ref="ch6-eq-89-4" text="custom">(4)</xref>, every term of the sum, of which the latter integral is the limit, will be positive.
+            Hence
+            <md>
+                <!-- Original: Art. 89 (7) -->
+                <mrow xml:id="ch6-eq-89-7" number="yes">\int_a^b y\,dx \lt \int_a^b u\,dx.</mrow>
+            </md>
+            <!-- page 219 (PDF 239) -->
+            Similarly
+            <md>
+                <!-- Original: Art. 89 (8) -->
+                <mrow xml:id="ch6-eq-89-8" number="yes">\int_a^b y\,dx \gt \int_a^b v\,dx.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>b \lt a</m>, the inequalities in <xref ref="ch6-eq-89-7" text="custom">(7)</xref> and <xref ref="ch6-eq-89-8" text="custom">(8)</xref> must be reversed.
+        </p>
+    </section>
+
+    <!-- Original: Examples XXVIII -->
+    <exercises xml:id="ch6-examples-28">
+        <title>Examples. XXVIII</title>
+
+        <!-- Original: Examples XXVIII, 1 -->
+        <exercise xml:id="ch6-examples-28-1">
+            <statement>
+                <p>
+                    Prove by the method of Art. <xref ref="ch6-art-88" text="custom">88</xref> that
+                    <md>
+                        <mrow>\int_a^b x^3\,dx = \tfrac{1}{4}(b^4 - a^4).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXVIII, 2 -->
+        <exercise xml:id="ch6-examples-28-2">
+            <statement>
+                <p>
+                    Prove from first principles that
+                    <md>
+                        <mrow>\int_\alpha^\beta \cos x\,dx = \sin\beta - \sin\alpha.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXVIII, 3 -->
+        <exercise xml:id="ch6-examples-28-3">
+            <statement>
+                <p>
+                    Shew from graphical considerations that
+                    <md>
+                        <mrow>\int_a^b k\phi(x)\,dx = k\int_a^b \phi(x)\,dx,</mrow>
+                        <mrow>\int_a^b \phi(x)\,dx = \int_0^{b-a} \phi(x + a)\,dx,</mrow>
+                        <mrow>\int_a^b \phi(kx)\,dx = \frac{1}{k}\int_{ka}^{kb} \phi(x)\,dx.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXVIII, 4 -->
+        <exercise xml:id="ch6-examples-28-4">
+            <statement>
+                <p>
+                    By dividing the range <m>b - a</m> into <m>n</m> intervals such that the abscissæ of the points of division are in <em>geometric</em> progression, and finally making <m>n</m> infinite, prove that
+                    <md>
+                        <mrow>\int_a^b x^m\,dx = \frac{1}{m + 1}(b^{m+1} - a^{m+1}). \qquad \text{(Wallis' method.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 90 -->
+    <section xml:id="ch6-art-90">
+        <title>Differentiation of a Definite Integral with respect to either Limit</title>
+        <p>
+            Let
+            <md>
+                <!-- Original: Art. 90 (1) -->
+                <mrow xml:id="ch6-eq-90-1" number="yes">I = \int_a^b \phi(x)\,dx.</mrow>
+            </md>
+            Evidently, <m>I</m> is a function of the <sq>limits of integration</sq> <m>a</m>, <m>b</m>, and will in general vary when either of these varies.
+            <!-- page 220 (PDF 240) -->
+            Regarding <m>a</m> as fixed, let us form the derived function of <m>I</m> with respect to the upper limit <m>b</m>.
+            We have
+            <md>
+                <mrow>I + \delta I \amp = \int_a^{b+\delta b} \phi(x)\,dx</mrow>
+                <!-- Original: Art. 90 (2) -->
+                <mrow xml:id="ch6-eq-90-2" number="yes">\amp = \int_a^b \phi(x)\,dx + \int_b^{b+\delta b} \phi(x)\,dx,</mrow>
+            </md>
+            by <xref ref="ch6-art-89-2" text="custom">Art 89, 2<degree/></xref>.
+            Hence
+            <md>
+                <!-- Original: Art. 90 (3) -->
+                <mrow xml:id="ch6-eq-90-3" number="yes">\delta I = \int_b^{b+\delta b} \phi(x)\,dx = \delta b \cdot \phi(b + \theta\,\delta b),</mrow>
+            </md>
+            by <xref ref="ch6-art-89-3" text="custom">Art. 89, 3<degree/></xref>.
+            This shews that <m>\delta I</m> vanishes with <m>\delta b</m>, so that <m>I</m> is a continuous function of <m>b</m>.
+            Also, since
+            <md>
+                <!-- Original: Art. 90 (4) -->
+                <mrow xml:id="ch6-eq-90-4" number="yes">\frac{\delta I}{\delta b} = \phi(b + \theta\,\delta b),</mrow>
+            </md>
+            we have, on proceeding to the limit (<m>\delta b = 0</m>),
+            <md>
+                <!-- Original: Art. 90 (5) -->
+                <mrow xml:id="ch6-eq-90-5" number="yes">\frac{dI}{db} = \phi(b).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Fig. 53 -->
+        <figure xml:id="ch6-fig-53">
+            <caption/>
+            <image source="ch6-figure-53" width="55%">
+                <description>
+                    <p>
+                        Axes OX and OY. A curve rises from left to right above the axis of x, starting over the point A.
+                        Ordinates stand at A, at B and at B', a little to the right of B; the narrow strip between the ordinates at B and B' is drawn as a rectangle, with a dotted line inside it.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In the figure, <m>OA = a</m>, <m>OB = b</m>, <m>BB' = \delta b</m>, and <m>\delta I</m> is represented by the rectangle having <m>BB'</m> as its base.
+        </p>
+        <!-- page 221 (PDF 241) -->
+        <p>
+            In the same way, if we regard the upper limit <m>b</m> as fixed, and the lower limit <m>a</m> as variable, we find that <m>I</m> is a continuous function of <m>a</m>, and that
+            <md>
+                <!-- Original: Art. 90 (6) -->
+                <mrow xml:id="ch6-eq-90-6" number="yes">\frac{dI}{da} = -\phi(a).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 91 -->
+    <section xml:id="ch6-art-91">
+        <title>Existence of an Indefinite Integral</title>
+        <p>
+            We can now shew that any function <m>\phi(x)</m>, having the character postulated in Art. <xref ref="ch6-art-87" text="custom">87</xref>, has an indefinite integral, <ie/> there exists a definable (but not necessarily calculable) function <m>\psi(x)</m> such that
+            <md>
+                <!-- Original: Art. 91 (1) -->
+                <mrow xml:id="ch6-eq-91-1" number="yes">\amp \psi'(x) = \phi(x),</mrow>
+                <!-- Original: Art. 91 (2) -->
+                <mrow xml:id="ch6-eq-91-2" number="yes">\text{or} \qquad \amp \psi(x) = D^{-1}\phi(x).</mrow>
+            </md>
+        </p>
+        <p>
+            For if we write
+            <md>
+                <!-- Original: Art. 91 (3) -->
+                <mrow xml:id="ch6-eq-91-3" number="yes">\psi(\xi) = \int_a^\xi \phi(x)\,dx,</mrow>
+            </md>
+            the expression on the right hand is, by Art. <xref ref="ch6-art-87" text="custom">87</xref>, a determinate function of <m>\xi</m>, and the investigation just given shews that it satisfies the condition
+            <md>
+                <!-- Original: Art. 91 (4) -->
+                <mrow xml:id="ch6-eq-91-4" number="yes">\psi'(\xi) = \phi(\xi).</mrow>
+            </md>
+        </p>
+        <p>
+            The lower limit of integration in <xref ref="ch6-eq-91-3" text="custom">(3)</xref> is, from the present point of view, arbitrary, and the function <m>\psi(\xi)</m> is therefore indeterminate to the extent of an additive constant.
+            For, by <xref ref="ch6-art-89-2" text="custom">Art. 89, 2<degree/></xref>, the substitution of <m>a'</m> for <m>a</m>, as the lower limit in <xref ref="ch6-eq-91-3" text="custom">(3)</xref>, is equivalent to the addition of
+            <md>
+                <mrow>\int_{a'}^a \phi(x)\,dx</mrow>
+            </md>
+            to the right-hand side.
+            Cf. Art. 71.<!-- XREF: ch5, Art. 71 -->
+        </p>
+    </section>
+
+    <!-- Original: Art. 92 -->
+    <section xml:id="ch6-art-92">
+        <title>Rule for calculating a Definite Integral</title>
+        <p>
+            Whenever the analytical form of a function <m>\psi(x)</m>, which has a given function <m>\phi(x)</m> as its derivative, has been discovered, the value of the definite integral
+            <md>
+                <!-- Original: Art. 92 (1) -->
+                <mrow xml:id="ch6-eq-92-1" number="yes">I = \int_a^b \phi(x)\,dx,</mrow>
+            </md>
+            <!-- page 222 (PDF 242) -->
+            can be written down at once.
+            For, if we regard <m>a</m> as fixed, we have, by Art. <xref ref="ch6-art-90" text="custom">90</xref>,
+            <md>
+                <mrow>\frac{dI}{db} \amp = \phi(b)</mrow>
+                <!-- Original: Art. 92 (2) -->
+                <mrow xml:id="ch6-eq-92-2" number="yes">\amp = \psi'(b),</mrow>
+            </md>
+            by hypothesis.
+            It follows by Art. 56<!-- XREF: ch3, Art. 56 --> that <m>I</m> and <m>\psi(b)</m> can only differ by a <sq>constant,</sq> <ie/> a quantity independent of <m>b</m>; thus
+            <md>
+                <!-- Original: Art. 92 (3) -->
+                <mrow xml:id="ch6-eq-92-3" number="yes">\int_a^b \phi(x)\,dx = \psi(b) + C.</mrow>
+            </md>
+        </p>
+        <p>
+            To find the value of <m>C</m> we may, since it does not vary with <m>b</m>, put <m>b = a</m>, whence
+            <md>
+                <!-- Original: Art. 92 (4) -->
+                <mrow xml:id="ch6-eq-92-4" number="yes">\psi(a) + C = \int_a^a \phi(x)\,dx = 0.</mrow>
+            </md>
+            Hence <m>C = -\psi(a)</m>, and
+            <md>
+                <!-- Original: Art. 92 (5) -->
+                <mrow xml:id="ch6-eq-92-5" number="yes">\int_a^b \phi(x)\,dx = \psi(b) - \psi(a).</mrow>
+            </md>
+        </p>
+        <p>
+            This is the fundamental proposition of the Integral Calculus.
+            It reduces the problem of finding the definite integral of a given function <m>\phi(x)</m> to the discovery of the inverse function <m>\psi(x)</m>, or <m>D^{-1}\phi(x)</m>.
+            The reason why this inverse function is usually denoted by
+            <md>
+                <!-- Original: Art. 92 (6) -->
+                <mrow xml:id="ch6-eq-92-6" number="yes">\textstyle\int \phi(x)\,dx</mrow>
+            </md>
+            is now apparent.
+            The form <xref ref="ch6-eq-92-6" text="custom">(6)</xref> is simply an abbreviation for
+            <md>
+                <!-- Original: Art. 92 (7) -->
+                <mrow xml:id="ch6-eq-92-7" number="yes">\int_a^x \phi(x)\,dx,</mrow>
+            </md>
+            where <m>a</m> is arbitrary.
+            We have seen that a change in <m>a</m> is equivalent to the addition of a constant.
+        </p>
+        <p>
+            The notation
+            <md>
+                <!-- Original: Art. 92 (8) -->
+                <mrow xml:id="ch6-eq-92-8" number="yes">\Big[\psi(b)\Big]_a^b</mrow>
+            </md>
+            is often used as an abbreviation for <m>\psi(b) - \psi(a)</m>.
+        </p>
+
+        <!-- Original: Art. 92, Ex. 1 -->
+        <example xml:id="ch6-art-92-ex-1">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 92 (9) -->
+                    <mrow xml:id="ch6-eq-92-9" number="yes">\int_a^b x\,dx,</mrow>
+                </md>
+                Here
+                <md>
+                    <mrow>\phi(x) = x, \quad \psi(x) = \tfrac{1}{2}x^2,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 92 (10) -->
+                    <mrow xml:id="ch6-eq-92-10" number="yes">\int_a^b x\,dx = \psi(b) - \psi(a) = \tfrac{1}{2}(b^2 - a^2).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 223 (PDF 243) -->
+        <!-- Original: Art. 92, Ex. 2 -->
+        <example xml:id="ch6-art-92-ex-2">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 92 (11) -->
+                    <mrow xml:id="ch6-eq-92-11" number="yes">\int_a^b x^2\,dx.</mrow>
+                </md>
+                Here
+                <md>
+                    <mrow>\phi(x) = x^2, \quad \psi(x) = \tfrac{1}{3}x^3,</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 92 (12) -->
+                    <mrow xml:id="ch6-eq-92-12" number="yes">\int_a^b x^2\,dx = \tfrac{1}{3}(b^3 - a^3).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 92, Ex. 3 -->
+        <example xml:id="ch6-art-92-ex-3">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 92 (13) -->
+                    <mrow xml:id="ch6-eq-92-13" number="yes">\int_a^b e^{kx}\,dx.</mrow>
+                </md>
+                Here
+                <md>
+                    <mrow>\phi(x) = e^{kx}, \quad \psi(x) = \frac{1}{k}e^{kx},</mrow>
+                </md>
+                whence
+                <md>
+                    <!-- Original: Art. 92 (14) -->
+                    <mrow xml:id="ch6-eq-92-14" number="yes">\int_a^b e^{kx}\,dx = \frac{1}{k}(e^{kb} - e^{ka}).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            The above results agree with those obtained, by much greater labour, in Art. <xref ref="ch6-art-88" text="custom">88</xref>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 93 -->
+    <section xml:id="ch6-art-93">
+        <title>Cases where the function <m>\phi(x)</m>, or the limits of integration, become infinite</title>
+        <p>
+            Before proceeding to further examples, it will be convenient to extend somewhat the definition of an integral given in Art. <xref ref="ch6-art-86" text="custom">86</xref>.
+            It was there assumed that the limits of integration <m>a</m>, <m>b</m> were finite, and also that the function <m>\phi(x)</m> was finite throughout the range <m>b - a</m>.
+            We proceed to explain how, under certain conditions, these conditions may be relaxed.
+        </p>
+        <p xml:id="ch6-art-93-1">
+            1<degree/>.
+            Suppose <m>\phi(x)</m> to be finite and continuous for values of <m>x</m> ranging from <m>a</m> to <m>\infty</m>, and consider the integral
+            <md>
+                <!-- Original: Art. 93 (1) -->
+                <mrow xml:id="ch6-eq-93-1" number="yes">\int_a^\omega \phi(x)\,dx,</mrow>
+            </md>
+            where <m>\omega \gt a</m>.
+            If, as <m>\omega</m> is increased indefinitely, the integral tends to a definite limiting value, this value is denoted by
+            <md>
+                <!-- Original: Art. 93 (2) -->
+                <mrow xml:id="ch6-eq-93-2" number="yes">\int_a^\infty \phi(x)\,dx.</mrow>
+            </md>
+        </p>
+        <p>
+            The integral <xref ref="ch6-eq-93-1" text="custom">(1)</xref> is then said to be <sq>convergent</sq> for <m>\omega = \infty</m>.
+            As might be anticipated from the theory of infinite series (Art. 6)<!-- XREF: ch1, Art. 6 --> it is not a sufficient condition for convergence that
+            <md>
+                <!-- Original: Art. 93 (3) -->
+                <mrow xml:id="ch6-eq-93-3" number="yes">\lim_{x=\infty} \phi(x) = 0;</mrow>
+            </md>
+            this condition is moreover not essential, for there may even be convergence when <m>\phi(x)</m> has no definite limiting value for <m>x = \infty</m>.
+        </p>
+        <!-- page 224 (PDF 244) -->
+        <p>
+            A similar definition of
+            <md>
+                <!-- Original: Art. 93 (4) -->
+                <mrow xml:id="ch6-eq-93-4" number="yes">\int_{-\infty}^b \phi(x)\,dx</mrow>
+            </md>
+            can obviously be framed.
+        </p>
+
+        <!-- Original: Art. 93, Ex. 1 -->
+        <example xml:id="ch6-art-93-ex-1">
+            <p>
+                <md>
+                    <!-- Original: Art. 93 (5) -->
+                    <mrow xml:id="ch6-eq-93-5" number="yes">\int_0^\omega e^{-ax}\,dx = \left[-\frac{1}{a}e^{-ax}\right]_0^\omega = \frac{1 - e^{-a\omega}}{a}.</mrow>
+                </md>
+                As <m>\omega</m> increases this tends to the limit <m>1/a</m>.
+                Hence we say that
+                <md>
+                    <!-- Original: Art. 93 (6) -->
+                    <mrow xml:id="ch6-eq-93-6" number="yes">\int_0^\infty e^{-ax}\,dx = \frac{1}{a}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 93, Ex. 2 -->
+        <example xml:id="ch6-art-93-ex-2">
+            <p>
+                <md>
+                    <!-- Original: Art. 93 (7) -->
+                    <mrow xml:id="ch6-eq-93-7" number="yes">\int_1^\omega \frac{dx}{x} = \Big[\log x\Big]_1^\omega = \log\omega.</mrow>
+                </md>
+                This increases without limit with <m>\omega</m>.
+                Hence there is no limiting value for <m>\omega = \infty</m>, although
+                <md>
+                    <!-- Original: Art. 93 (8) -->
+                    <mrow xml:id="ch6-eq-93-8" number="yes">\lim_{x=\infty} \frac{1}{x} = 0.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p xml:id="ch6-art-93-2">
+            2<degree/>.
+            Let <m>\phi(x)</m> become infinite at or between the limits of integration.
+        </p>
+        <p>
+            It will be sufficient to consider the case where there is only one value of <m>x</m> for which <m>\phi(x) = \infty</m>.
+            The general case can be reduced to this by breaking up the range <m>b - a</m> into smaller intervals<!-- Original: footnote * --><fn xml:id="ch6-fn-224">It being assumed that <m>\phi(x)</m> becomes infinite only at a finite number of isolated points.</fn>.
+        </p>
+        <p>
+            If <m>\phi(x)</m> become infinite at the upper limit (only), we consider in the first place the integral
+            <md>
+                <!-- Original: Art. 93 (9) -->
+                <mrow xml:id="ch6-eq-93-9" number="yes">\int_a^{b-\epsilon} \phi(x)\,dx,</mrow>
+            </md>
+            where <m>\epsilon</m> is positive.
+            If, as <m>\epsilon</m> is diminished indefinitely, this integral tends to a definite limiting value, this value is adopted as the definition of
+            <md>
+                <mrow>\int_a^b \phi(x)\,dx.</mrow>
+            </md>
+        </p>
+        <p>
+            A similar definition applies to the case where <m>\phi(x)</m> becomes infinite at the lower limit <m>a</m>.
+        </p>
+
+        <!-- page 225 (PDF 245) -->
+        <!-- Original: Art. 93, Ex. 3 -->
+        <example xml:id="ch6-art-93-ex-3">
+            <p>
+                <md>
+                    <!-- Original: Art. 93 (10) -->
+                    <mrow xml:id="ch6-eq-93-10" number="yes">\int_0^1 \frac{dx}{\sqrt{(1 - x)}}.</mrow>
+                </md>
+                The function <m>1/\sqrt{(1 - x)}</m> becomes infinite for <m>x = 1</m>, but
+                <md>
+                    <!-- Original: Art. 93 (11) -->
+                    <mrow xml:id="ch6-eq-93-11" number="yes">\int_0^{1-\epsilon} \frac{dx}{\sqrt{(1 - x)}} = \Big[-2\sqrt{(1 - x)}\Big]_0^{1-\epsilon} = 2 - 2\sqrt{\epsilon},</mrow>
+                </md>
+                and as <m>\epsilon</m> is indefinitely diminished this tends to the limit <m>2</m>.
+                Hence
+                <md>
+                    <!-- Original: Art. 93 (12) -->
+                    <mrow xml:id="ch6-eq-93-12" number="yes">\int_0^1 \frac{dx}{\sqrt{(1 - x)}} = 2.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            If <m>\phi(x)</m> becomes infinite <em>between</em> the limits <m>a</m>, <m>b</m>, say for <m>x = c</m>, we consider the sum
+            <md>
+                <!-- Original: Art. 93 (13) -->
+                <mrow xml:id="ch6-eq-93-13" number="yes">\int_a^{c-\epsilon} \phi(x)\,dx + \int_{c+\epsilon'}^b \phi(x)\,dx.</mrow>
+            </md>
+            If, with diminishing <m>\epsilon</m> (and <m>\epsilon'</m>) each of these integrals tends to a finite limiting value, the sum of these values is adopted as the definition of
+            <md>
+                <!-- The footnote mark * is printed after this display, before its full stop. -->
+                <mrow>\int_a^b \phi(x)\,dx.</mrow>
+            </md>
+            <!-- Original: footnote * (on the display above). The two integrals the footnote displays are set inline here. -->
+            <fn xml:id="ch6-fn-225">Cases may arise in which each of the integrals <m>\displaystyle\int_a^{c-\epsilon} \phi(x)\,dx \quad \text{and} \quad \int_{c+\epsilon'}^b \phi(x)\,dx</m> is ultimately infinite, whilst, <em>if some special relation be assumed</em> between the ultimately vanishing quantities <m>\epsilon</m>, <m>\epsilon'</m>, the infinite elements of the two integrals cancel in such a way that the sum remains finite. The value of the sum will then depend on the nature of the assumed relation. The consideration of such cases is, however, beyond the scope of the present treatise. They do not often occur in physical problems.</fn>
+        </p>
+        <p>
+            The cases where <m>\phi(x)</m> becomes infinite, or is discontinuous, at a finite number of isolated points, are dealt with by dividing the range into shorter intervals bounded by the points of discontinuity.
+        </p>
+    </section>
+
+    <!-- Original: Art. 94 -->
+    <section xml:id="ch6-art-94">
+        <title>Applications of the Rule of Art. <xref ref="ch6-art-92" text="custom">92</xref></title>
+        <p>
+            We give a few more typical examples of the evaluation of definite integrals.
+        </p>
+
+        <!-- page 226 (PDF 246) -->
+        <!-- Original: Art. 94, Ex. 1 -->
+        <example xml:id="ch6-art-94-ex-1">
+            <p>
+                <md>
+                    <!-- Original: Art. 94 (1) -->
+                    <mrow xml:id="ch6-eq-94-1" number="yes">\int_0^{\frac{1}{2}\pi} \sin x\,dx = \Big[-\cos x\Big]_0^{\frac{1}{2}\pi} = 1;</mrow>
+                    <!-- Original: Art. 94 (2) -->
+                    <mrow xml:id="ch6-eq-94-2" number="yes">\int_0^{\frac{1}{2}\pi} \cos x\,dx = \Big[\sin x\Big]_0^{\frac{1}{2}\pi} = 1;</mrow>
+                    <!-- Original: Art. 94 (3) -->
+                    <mrow xml:id="ch6-eq-94-3" number="yes">\int_0^{\frac{1}{2}\pi} \sin x\cos x\,dx = \Big[\tfrac{1}{2}\sin^2 x\Big]_0^{\frac{1}{2}\pi} = \tfrac{1}{2}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 94, Ex. 2 -->
+        <!-- Letter alpha: the numerators and the text ("If α be positive") show the open Greek alpha; the denominators alpha^2 + beta^2 look more like an italic a. Read as alpha throughout (it is paired with beta); see notes. -->
+        <example xml:id="ch6-art-94-ex-2">
+            <p>
+                By Art. 79,<!-- XREF: ch5, Art. 79 --> we have
+                <md>
+                    <mrow>\int_0^\omega e^{-\alpha x}\sin\beta x\,dx \amp = -\left[\frac{\alpha\sin\beta x + \beta\cos\beta x}{\alpha^2 + \beta^2}e^{-\alpha x}\right]_0^\omega</mrow>
+                    <mrow>\amp = \frac{\beta}{\alpha^2 + \beta^2} - \frac{\alpha\sin\beta\omega + \beta\cos\beta\omega}{\alpha^2 + \beta^2}e^{-\alpha\omega}.</mrow>
+                </md>
+                If <m>\alpha</m> be positive the last term tends, as <m>\omega</m> is increased indefinitely, to the limiting value <m>0</m>.
+                Hence
+                <md>
+                    <!-- Original: Art. 94 (4) -->
+                    <mrow xml:id="ch6-eq-94-4" number="yes">\int_0^\infty e^{-\alpha x}\sin\beta x\,dx = \frac{\beta}{\alpha^2 + \beta^2}.</mrow>
+                </md>
+                Similarly
+                <md>
+                    <!-- Original: Art. 94 (5) -->
+                    <mrow xml:id="ch6-eq-94-5" number="yes">\int_0^\infty e^{-\alpha x}\cos\beta x\,dx = \frac{\alpha}{\alpha^2 + \beta^2}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 94, Ex. 3 -->
+        <example xml:id="ch6-art-94-ex-3">
+            <p>
+                We have
+                <md>
+                    <mrow>\int_0^\omega \frac{dx}{1 + x^2} = \Big[\tan^{-1} x\Big]_0^\omega = \tan^{-1}\omega - \tan^{-1} 0.</mrow>
+                </md>
+                The function <m>\tan^{-1} x</m> is many-valued (Art. 21<!-- XREF: ch1, Art. 21 -->), but it is immaterial which value we take, provided we suppose it to change continuously as <m>x</m> varies through the range of integration.
+                Hence if we take <m>\tan^{-1} 0 = 0</m>, we must understand by <m>\tan^{-1}\omega</m> that value which increases continuously from <m>0</m> with <m>\omega</m>.
+                As <m>\omega</m> increases indefinitely, this value tends to the limit <m>\frac{1}{2}\pi</m>, so that
+                <md>
+                    <!-- Original: Art. 94 (6) -->
+                    <mrow xml:id="ch6-eq-94-6" number="yes">\int_0^\infty \frac{dx}{1 + x^2} = \tfrac{1}{2}\pi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 94, Ex. 4 -->
+        <!-- Letter alpha: as in Ex. 2, the glyph of "α sin^2 θ" looks more like an italic a, the others like alpha. Read as alpha throughout; see notes. -->
+        <example xml:id="ch6-art-94-ex-4">
+            <p>
+                By Art. 77, 4<degree/><!-- XREF: ch5, Art. 77, 4° --> we have
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} \frac{d\theta}{\alpha\sin^2\theta + \beta\cos^2\theta} = \left[\frac{1}{\sqrt{(\alpha\beta)}}\tan^{-1}\left(\sqrt{\frac{\alpha}{\beta}} \cdot \tan\theta\right)\right]_0^{\frac{1}{2}\pi}.</mrow>
+                </md>
+                Now, as <m>\theta</m> increases from <m>0</m> to <m>\frac{1}{2}\pi</m>, <m>\sqrt{(\alpha/\beta)} \cdot \tan\theta</m> increases from <m>0</m>
+                <!-- page 227 (PDF 247) -->
+                to <m>\infty</m>, and we may therefore suppose that <m>\tan^{-1}\{\sqrt{(\alpha/\beta)} \cdot \tan\theta\}</m> increases from <m>0</m> to <m>\frac{1}{2}\pi</m>.
+                Hence
+                <md>
+                    <!-- Original: Art. 94 (7) -->
+                    <mrow xml:id="ch6-eq-94-7" number="yes">\int_0^{\frac{1}{2}\pi} \frac{d\theta}{\alpha\sin^2\theta + \beta\cos^2\theta} = \frac{\pi}{2\sqrt{(\alpha\beta)}}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            The student may have remarked in the course of the preceding Chapter that when an <sq>indefinite</sq> integration is effected by a change of variable (Arts. 76, 78<!-- XREF: ch5, Arts. 76, 78 -->) the most troublesome part of the process consists often in the translation back to the original variable.
+            This part is, however, unnecessary when the object is merely to find the definite integral between given limits.
+            It is then sufficient to substitute the <em>altered</em> limits in the indefinite integral as first obtained.
+        </p>
+
+        <!-- Original: Art. 94, Ex. 5 -->
+        <example xml:id="ch6-art-94-ex-5">
+            <p>
+                To find
+                <md>
+                    <!-- Original: Art. 94 (8) -->
+                    <mrow xml:id="ch6-eq-94-8" number="yes">\int_0^a \sqrt{(a^2 - x^2)}\,dx.</mrow>
+                </md>
+            </p>
+            <p>
+                We found (Art. 78<!-- XREF: ch5, Art. 78 -->), putting <m>x = a\sin\theta</m>, that
+                <md>
+                    <mrow>\textstyle\int \sqrt{(a^2 - x^2)}\,dx = a^2 \int \cos^2\theta\,d\theta = \tfrac{1}{2}a^2(\theta + \tfrac{1}{2}\sin 2\theta).</mrow>
+                </md>
+                Now, if <m>\theta</m> increase from <m>0</m> to <m>\frac{1}{2}\pi</m>, <m>x</m> will increase from <m>0</m> to <m>a</m>.
+                Hence
+                <md>
+                    <!-- Original: Art. 94 (9) -->
+                    <mrow xml:id="ch6-eq-94-9" number="yes">\int_0^a \sqrt{(a^2 - x^2)}\,dx = \tfrac{1}{2}a^2\Big[\theta + \tfrac{1}{2}\sin 2\theta\Big]_0^{\frac{1}{2}\pi} = \tfrac{1}{4}\pi a^2.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XXIX -->
+    <exercises xml:id="ch6-examples-29">
+        <title>Examples. XXIX</title>
+
+        <!-- Original: Examples XXIX, 1 -->
+        <exercise xml:id="ch6-examples-29-1">
+            <statement>
+                <p><md><mrow>\int_0^1 \sqrt{x}\,dx = \tfrac{2}{3}, \qquad \int_0^1 \frac{dx}{\sqrt{x}} = 2, \qquad \int_0^1 \frac{dx}{\sqrt{(3 - 2x)}} = \sqrt{3} - 1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 2 -->
+        <exercise xml:id="ch6-examples-29-2">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{dx}{\sqrt{(1 - x^2)}} = \tfrac{1}{2}\pi, \qquad \int_0^{1/\sqrt{3}} \frac{dx}{\sqrt{(2 - 3x^2)}} = \frac{\pi}{4\sqrt{3}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 3 -->
+        <exercise xml:id="ch6-examples-29-3">
+            <statement>
+                <p><md><mrow>\int_0^\infty \frac{dx}{a^2 + b^2x^2} = \frac{\pi}{2ab}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 4 -->
+        <exercise xml:id="ch6-examples-29-4">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{x\,dx}{\sqrt{(1 - x^2)}} = 1, \qquad \int_0^1 \frac{x\,dx}{\sqrt{(1 + x^2)}} = \sqrt{2} - 1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 5 -->
+        <exercise xml:id="ch6-examples-29-5">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{dx}{\sqrt{(x^2 + 1)}} = \log(1 + \sqrt{2}), \qquad \int_1^2 \frac{dx}{\sqrt{(x^2 - 1)}} = \log(2 + \sqrt{3}).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 6 -->
+        <exercise xml:id="ch6-examples-29-6">
+            <statement>
+                <p><md><mrow>\int_1^\infty \frac{dx}{x(1 + x)} = \log 2, \qquad \int_1^\infty \frac{dx}{x(1 + x^2)} = \tfrac{1}{2}\log 2.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- page 228 (PDF 248) -->
+        <!-- Original: Examples XXIX, 7 -->
+        <exercise xml:id="ch6-examples-29-7">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{dx}{x^2 - x + 1} = \frac{2\pi}{3\sqrt{3}}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 8 -->
+        <exercise xml:id="ch6-examples-29-8">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{1 - x^2}{1 + x^2}\,dx = \tfrac{1}{2}\pi - 1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 9 -->
+        <exercise xml:id="ch6-examples-29-9">
+            <statement>
+                <p><md><mrow>\int_0^\infty \frac{dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{\pi}{2ab(a + b)}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 10 -->
+        <exercise xml:id="ch6-examples-29-10">
+            <statement>
+                <p><md><mrow>\int_0^\infty \frac{x^2\,dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{\pi}{2(a + b)}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 11 -->
+        <exercise xml:id="ch6-examples-29-11">
+            <statement>
+                <p><md><mrow>\int_0^\infty \frac{x\,dx}{(x^2 + a^2)(x^2 + b^2)} = \frac{1}{a^2 - b^2}\log\frac{a}{b}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 12 -->
+        <exercise xml:id="ch6-examples-29-12">
+            <statement>
+                <p><md><mrow>\int_1^\infty \frac{dx}{x^2(1 + x)} = 1 - \log 2, \qquad \int_1^\infty \frac{dx}{x(1 + x)^2} = \log 2 - \tfrac{1}{2}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 13 -->
+        <exercise xml:id="ch6-examples-29-13">
+            <statement>
+                <p><md><mrow>\int_0^\infty \frac{dx}{(1 + x^2)^2} = \tfrac{1}{4}\pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 14 -->
+        <exercise xml:id="ch6-examples-29-14">
+            <statement>
+                <p><md><mrow>\int_1^\infty \frac{dx}{x\sqrt{(x^2 - 1)}} = \tfrac{1}{2}\pi, \qquad \int_1^\infty \frac{dx}{x\sqrt{(x^2 + 1)}} = \log(1 + \sqrt{2}).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 15 -->
+        <exercise xml:id="ch6-examples-29-15">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{dx}{\sqrt{\{x(1 - x)\}}} = \pi, \qquad \int_0^1 \sqrt{\left(\frac{x}{1 - x}\right)}\,dx = \tfrac{1}{2}\pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 16 -->
+        <exercise xml:id="ch6-examples-29-16">
+            <statement>
+                <p><md><mrow>\int_{-1}^1 \sqrt{\left(\frac{1 - x}{1 + x}\right)}\,dx = \pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 17 -->
+        <exercise xml:id="ch6-examples-29-17">
+            <statement>
+                <p><md><mrow>\int_\alpha^\beta \frac{dx}{\sqrt{\{(x - \alpha)(\beta - x)\}}} = \pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 18 -->
+        <exercise xml:id="ch6-examples-29-18">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{4}\pi} \sec^2\theta\,d\theta = 1, \qquad \int_0^{\frac{1}{4}\pi} \tan^2\theta\,d\theta = 1 - \tfrac{1}{4}\pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 19 -->
+        <exercise xml:id="ch6-examples-29-19">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{2}\pi} \sin 2\theta\,d\theta = 1, \qquad \int_0^{\frac{1}{2}\pi} \cos 2\theta\,d\theta = 0.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 20 -->
+        <exercise xml:id="ch6-examples-29-20">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{2}\pi} \frac{\cos\theta}{1 + \sin^2\theta}\,d\theta = \int_0^{\frac{1}{2}\pi} \frac{\sin\theta}{1 + \cos^2\theta}\,d\theta = \tfrac{1}{4}\pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 21 -->
+        <exercise xml:id="ch6-examples-29-21">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{4}\pi} \sec^4\theta\,d\theta = \tfrac{4}{3}, \qquad \int_0^{\frac{1}{4}\pi} \tan^4\theta\,d\theta = \tfrac{1}{4}\pi - \tfrac{2}{3}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 22 -->
+        <exercise xml:id="ch6-examples-29-22">
+            <statement>
+                <p><md><mrow>\int_0^\pi \frac{d\theta}{1 + e\cos\theta} = \frac{\pi}{\sqrt{(1 - e^2)}}, \qquad [e \lt 1].</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 23 -->
+        <exercise xml:id="ch6-examples-29-23">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{2}\pi} \frac{d\theta}{1 + \cos\theta} = \int_0^{\frac{1}{2}\pi} \frac{d\theta}{1 + \sin\theta} = 1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 24 -->
+        <exercise xml:id="ch6-examples-29-24">
+            <statement>
+                <p><md><mrow>\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi} \tan\theta\,d\theta = 0, \qquad \int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi} \sec\theta\,d\theta = \log(3 + 2\sqrt{2}).</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- page 229 (PDF 249) -->
+        <!-- Original: Examples XXIX, 25 -->
+        <exercise xml:id="ch6-examples-29-25">
+            <statement>
+                <p><md><mrow>\int_0^1 \log x\,dx = -1, \qquad \int_0^1 x\log x\,dx = -\tfrac{1}{4}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 26 -->
+        <exercise xml:id="ch6-examples-29-26">
+            <statement>
+                <p><md><mrow>\int_0^1 \sin^{-1} x\,dx = \tfrac{1}{2}\pi - 1, \qquad \int_0^1 \tan^{-1} x\,dx = \tfrac{1}{4}\pi - \tfrac{1}{2}\log 2.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 27 -->
+        <exercise xml:id="ch6-examples-29-27">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{2}\pi} \theta\sin\theta\,d\theta = 1, \qquad \int_0^{\frac{1}{2}\pi} \theta\cos\theta\,d\theta = \tfrac{1}{2}\pi - 1.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 28 -->
+        <exercise xml:id="ch6-examples-29-28">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{2}\pi} \theta^2\sin\theta\,d\theta = \pi - 2, \qquad \int_0^{\frac{1}{2}\pi} \theta^2\cos\theta\,d\theta = \tfrac{1}{4}\pi^2 - 2.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 29 -->
+        <exercise xml:id="ch6-examples-29-29">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{4}\pi} \theta\sec^2\theta\,d\theta = \tfrac{1}{4}\pi - \tfrac{1}{2}\log 2.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 30 -->
+        <exercise xml:id="ch6-examples-29-30">
+            <statement>
+                <p><md><mrow>\int_0^\infty e^{-x}\cos(x + \tfrac{1}{4}\pi)\,dx = 0.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXIX, 31 -->
+        <exercise xml:id="ch6-examples-29-31">
+            <statement>
+                <p><md><mrow>\int_{-\infty}^\infty \frac{du}{\cosh u} = \pi.</mrow></md></p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Art. 95 -->
+    <section xml:id="ch6-art-95">
+        <title>Formulæ of Reduction</title>
+        <p>
+            The methods of Arts. 80, 81,<!-- XREF: ch5, Arts. 80, 81 --> when applied to the reduction of <em>definite</em> integrals, sometimes lead to specially simple results, owing to the vanishing of the integrated terms at both limits.
+        </p>
+        <p xml:id="ch6-art-95-1">
+            1<degree/>.
+            If
+            <md>
+                <!-- Original: Art. 95 (1) -->
+                <mrow xml:id="ch6-eq-95-1" number="yes">u_n = \int_0^{\frac{1}{2}\pi} \cos^n\theta\,d\theta,</mrow>
+            </md>
+            we have, by Art. 81 (2),<!-- XREF: ch5, Art. 81 (2) -->
+            <md>
+                <!-- Original: Art. 95 (2) -->
+                <mrow xml:id="ch6-eq-95-2" number="yes">u_n = \left[\frac{1}{n}\sin\theta\cos^{n-1}\theta\right]_0^{\frac{1}{2}\pi} + \frac{n - 1}{n}u_{n-2}.</mrow>
+            </md>
+            If <m>n \gt 1</m>, the first part vanishes, since
+            <md>
+                <mrow>\sin 0 = 0, \quad \cos\tfrac{1}{2}\pi = 0.</mrow>
+            </md>
+            Hence
+            <md>
+                <!-- Original: Art. 95 (3) -->
+                <mrow xml:id="ch6-eq-95-3" number="yes">\int_0^{\frac{1}{2}\pi} \cos^n\theta\,d\theta = \frac{n - 1}{n}\int_0^{\frac{1}{2}\pi} \cos^{n-2}\theta\,d\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly, from Art. 81 (6),<!-- XREF: ch5, Art. 81 (6) -->
+            <md>
+                <!-- Original: Art. 95 (4) -->
+                <mrow xml:id="ch6-eq-95-4" number="yes">\int_0^{\frac{1}{2}\pi} \sin^n\theta\,d\theta = \frac{n - 1}{n}\int_0^{\frac{1}{2}\pi} \sin^{n-2}\theta\,d\theta.</mrow>
+            </md>
+        </p>
+        <!-- page 230 (PDF 250) -->
+        <p>
+            If <m>n</m> be a positive integer, we can, by successive applications of <xref ref="ch6-eq-95-3" text="custom">(3)</xref>, express
+            <md>
+                <mrow>\int_0^{\frac{1}{2}\pi} \cos^n\theta\,d\theta</mrow>
+            </md>
+            in terms of either
+            <md>
+                <!-- Original: Art. 95 (5) -->
+                <mrow xml:id="ch6-eq-95-5" number="yes">\int_0^{\frac{1}{2}\pi} \cos\theta\,d\theta, = 1, \quad \text{or} \quad \int_0^{\frac{1}{2}\pi} d\theta, = \tfrac{1}{2}\pi,</mrow>
+            </md>
+            according as <m>n</m> is odd or even.
+            In the same way
+            <md>
+                <mrow>\int_0^{\frac{1}{2}\pi} \sin^n\theta\,d\theta</mrow>
+            </md>
+            can be made to depend either on
+            <md>
+                <!-- Original: Art. 95 (6) -->
+                <mrow xml:id="ch6-eq-95-6" number="yes">\int_0^{\frac{1}{2}\pi} \sin\theta\,d\theta, = 1, \quad \text{or on} \quad \int_0^{\frac{1}{2}\pi} d\theta, = \tfrac{1}{2}\pi.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 95, Ex. 1 -->
+        <example xml:id="ch6-art-95-ex-1">
+            <p>
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} \cos^5\theta\,d\theta \amp = \tfrac{4}{5}\int_0^{\frac{1}{2}\pi} \cos^3\theta\,d\theta</mrow>
+                    <mrow>\amp = \tfrac{4}{5} \cdot \tfrac{2}{3}\int_0^{\frac{1}{2}\pi} \cos\theta\,d\theta = \tfrac{8}{15}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            After working out one or two examples in this way, the student will be able to supply the successive steps mentally, and write down at once the factors of the result; thus
+            <md>
+                <mrow>\int_0^{\frac{1}{2}\pi} \cos^6\theta\,d\theta = \tfrac{5}{6} \cdot \tfrac{3}{4} \cdot \tfrac{1}{2} \cdot \tfrac{1}{2}\pi = \tfrac{5}{32}\pi.</mrow>
+            </md>
+        </p>
+        <p>
+            The general values of the preceding integrals can be written down without difficulty.
+            Thus, if <m>n</m> be odd, we have
+            <md>
+                <!-- Original: Art. 95 (7) -->
+                <mrow xml:id="ch6-eq-95-7" number="yes">\int_0^{\frac{1}{2}\pi} \cos^n\theta\,d\theta = \int_0^{\frac{1}{2}\pi} \sin^n\theta\,d\theta = \frac{(n - 1)(n - 3)\ldots 2}{n(n - 2)\ldots 3};</mrow>
+            </md>
+            whilst, if <m>n</m> be even,
+            <md>
+                <!-- Original: Art. 95 (8) -->
+                <mrow xml:id="ch6-eq-95-8" number="yes">\int_0^{\frac{1}{2}\pi} \cos^n\theta\,d\theta = \int_0^{\frac{1}{2}\pi} \sin^n\theta\,d\theta = \frac{(n - 1)(n - 3)\ldots 1}{n(n - 2)\ldots 2} \cdot \frac{\pi}{2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Integrals of this type are of frequent occurrence in the physical applications of the Calculus.
+        </p>
+        <!-- page 231 (PDF 251) -->
+        <p xml:id="ch6-art-95-2">
+            2<degree/>.
+            If
+            <md>
+                <!-- Original: Art. 95 (9) -->
+                <mrow xml:id="ch6-eq-95-9" number="yes">u_{m,n} = \int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^n\theta\,d\theta,</mrow>
+            </md>
+            we have, by Art. 81 (10),<!-- XREF: ch5, Art. 81 (10) -->
+            <md>
+                <!-- Original: Art. 95 (10) -->
+                <mrow xml:id="ch6-eq-95-10" number="yes">u_{m,n} = \left[\frac{1}{m + n}\sin^{m+1}\theta\cos^{n-1}\theta\right]_0^{\frac{1}{2}\pi} + \frac{n - 1}{m + n}u_{m,n-2}.</mrow>
+            </md>
+            If <m>n \gt 1</m>, the expression in <m>[\ ]</m> vanishes at both limits, and we have
+            <md>
+                <!-- Original: Art. 95 (11) -->
+                <mrow xml:id="ch6-eq-95-11" number="yes">\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^n\theta\,d\theta = \frac{n - 1}{m + n}\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^{n-2}\theta\,d\theta.</mrow>
+            </md>
+            In the same way from Art. 81 (11)<!-- XREF: ch5, Art. 81 (11) --> we obtain, if <m>m \gt 1</m>,
+            <md>
+                <!-- Original: Art. 95 (12) -->
+                <mrow xml:id="ch6-eq-95-12" number="yes">\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^n\theta\,d\theta = \frac{m - 1}{m + n}\int_0^{\frac{1}{2}\pi} \sin^{m-2}\theta\cos^n\theta\,d\theta.</mrow>
+            </md>
+        </p>
+        <p>
+            By means of these formulæ, either index can be reduced by 2, and by repetitions of this process we can, if <m>m</m>, <m>n</m> be positive integers, make the integral <xref ref="ch6-eq-95-9" text="custom">(9)</xref> depend on one in which each index is 1 or 0.
+            The result therefore finally involves one or other of the following forms:
+            <md>
+                <!-- Original: Art. 95 (13) -->
+                <mrow xml:id="ch6-eq-95-13" number="yes">\left.\begin{aligned} \int_0^{\frac{1}{2}\pi} \sin\theta\cos\theta\,d\theta, = \tfrac{1}{2}; \quad \amp \int_0^{\frac{1}{2}\pi} d\theta, = \tfrac{1}{2}\pi; \\ \int_0^{\frac{1}{2}\pi} \sin\theta\,d\theta, = 1; \quad \amp \int_0^{\frac{1}{2}\pi} \cos\theta\,d\theta, = 1 \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 95, Ex. 2 -->
+        <example xml:id="ch6-art-95-ex-2">
+            <p>
+                We have
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} \sin^5\theta\cos^3\theta\,d\theta = \tfrac{4}{8}\int_0^{\frac{1}{2}\pi} \sin^3\theta\cos^3\theta\,d\theta = \tfrac{4}{8} \cdot \tfrac{2}{6}\int_0^{\frac{1}{2}\pi} \sin\theta\cos^3\theta\,d\theta,</mrow>
+                </md>
+                by <xref ref="ch6-eq-95-12" text="custom">(12)</xref>.
+                Again, by <xref ref="ch6-eq-95-11" text="custom">(11)</xref>,
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} \sin\theta\cos^3\theta\,d\theta = \tfrac{2}{4} \cdot \int_0^{\frac{1}{2}\pi} \sin\theta\cos\theta\,d\theta = \tfrac{2}{4} \cdot \tfrac{1}{2}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} \sin^5\theta\cos^3\theta\,d\theta = \tfrac{4}{8} \cdot \tfrac{2}{6} \cdot \tfrac{2}{4} \cdot \tfrac{1}{2} = \tfrac{1}{24}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- The next paragraph is set in small type. -->
+        <p>
+            After a little practice, the result can be written down immediately.
+            Thus
+            <md>
+                <mrow>\int_0^{\frac{1}{2}\pi} \sin^6\theta\cos^2\theta\,d\theta = \tfrac{5}{8} \cdot \tfrac{3}{6} \cdot \tfrac{1}{4} \cdot \tfrac{1}{2} \cdot \tfrac{1}{2}\pi = \tfrac{5}{256}\pi.</mrow>
+            </md>
+        </p>
+        <!-- page 232 (PDF 252) -->
+        <p>
+            The formulæ <xref ref="ch6-eq-95-11" text="custom">(11)</xref> and <xref ref="ch6-eq-95-12" text="custom">(12)</xref>, as well as <xref ref="ch6-eq-95-3" text="custom">(3)</xref> and <xref ref="ch6-eq-95-4" text="custom">(4)</xref>, are often required in practice, and should be remembered.
+        </p>
+        <p>
+            Again, the algebraic integral
+            <md>
+                <!-- Original: Art. 95 (14) -->
+                <mrow xml:id="ch6-eq-95-14" number="yes">\int_0^1 x^m(1 - x)^n\,dx,</mrow>
+            </md>
+            is reduced by the substitution <m>x = \sin^2\theta</m> to the form
+            <md>
+                <!-- Original: Art. 95 (15) -->
+                <mrow xml:id="ch6-eq-95-15" number="yes">2\int_0^{\frac{1}{2}\pi} \sin^{2m+1}\theta\cos^{2n+1}\theta\,d\theta,</mrow>
+            </md>
+            and can therefore be evaluated by means of the formulæ given above, whenever <m>2m + 1</m> and <m>2n + 1</m> are positive integers or null.
+        </p>
+        <p>
+            Similarly, if we put <m>x = \sin\theta</m>, the integral
+            <md>
+                <!-- Original: Art. 95 (16) -->
+                <mrow xml:id="ch6-eq-95-16" number="yes">\int_0^1 x^m(1 - x^2)^n\,dx</mrow>
+            </md>
+            takes the form
+            <md>
+                <!-- Original: Art. 95 (17) -->
+                <mrow xml:id="ch6-eq-95-17" number="yes">\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^{2n+1}\theta\,d\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 95, Ex. 3 -->
+        <example xml:id="ch6-art-95-ex-3">
+            <p>
+                <md>
+                    <mrow>\int_0^1 x^2(1 - x)^{\frac{3}{2}}\,dx \amp = 2\int_0^{\frac{1}{2}\pi} \sin^5\theta\cos^4\theta\,d\theta</mrow>
+                    <mrow>\amp = 2 \cdot \tfrac{4}{9} \cdot \tfrac{2}{7} \cdot \tfrac{3}{5} \cdot \tfrac{1}{3} \cdot 1 = \tfrac{16}{315}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Art. 95, Ex. 4 -->
+        <example xml:id="ch6-art-95-ex-4">
+            <p>
+                <md>
+                    <!-- As printed: no "dx" after the first integrand. -->
+                    <mrow>\int_0^1 x^2(1 - x^2)^{\frac{3}{2}} \amp = \int_0^{\frac{1}{2}\pi} \sin^2\theta\cos^4\theta\,d\theta</mrow>
+                    <mrow>\amp = \tfrac{1}{6} \cdot \tfrac{3}{4} \cdot \tfrac{1}{2} \cdot \tfrac{1}{2}\pi = \tfrac{1}{32}\pi.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Art. 96 -->
+    <section xml:id="ch6-art-96">
+        <title>Related Integrals</title>
+        <p>
+            There are various theorems concerning definite integrals which follow almost intuitively from the definition of Art. <xref ref="ch6-art-86" text="custom">86</xref>.
+        </p>
+        <p>
+            For example,
+            <md>
+                <!-- Original: Art. 96 (1) -->
+                <mrow xml:id="ch6-eq-96-1" number="yes">\int_0^a \phi(x)\,dx = \int_0^a \phi(a - x)\,dx.</mrow>
+            </md>
+            This is proved by writing
+            <md>
+                <mrow>x = a - x', \quad dx = -dx',</mrow>
+            </md>
+            <!-- page 233 (PDF 253) -->
+            the new limits of integration being <m>x' = a</m>, <m>x' = 0</m>, corresponding to <m>x = 0</m>, <m>x = a</m>, respectively.
+            Thus
+            <md>
+                <mrow>\int_0^a \phi(x)\,dx = -\int_a^0 \phi(a - x')\,dx' = \int_0^a \phi(a - x)\,dx,</mrow>
+            </md>
+            the accent being dropped in the end, as no longer necessary.
+        </p>
+        <p>
+            This process is equivalent to transferring the origin to the point <m>x = a</m>, and reversing the direction of the axis of <m>x</m>.
+            The areas represented by the integrals in <xref ref="ch6-eq-96-1" text="custom">(1)</xref> are thus seen to be identical.
+        </p>
+        <p>
+            An important case of <xref ref="ch6-eq-96-1" text="custom">(1)</xref> is
+            <md>
+                <!-- Original: Art. 96 (2) -->
+                <mrow xml:id="ch6-eq-96-2" number="yes">\int_0^{\frac{1}{2}\pi} f(\sin\theta)\,d\theta = \int_0^{\frac{1}{2}\pi} f(\cos\theta)\,d\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Art. 96, Ex. 1 -->
+        <example xml:id="ch6-art-96-ex-1">
+            <p>
+                Thus
+                <md>
+                    <mrow>\int_0^{\frac{1}{2}\pi} \sin^2\theta\,d\theta = \int_0^{\frac{1}{2}\pi} \cos^2\theta\,d\theta.</mrow>
+                </md>
+                Hence each of these integrals
+                <md>
+                    <mrow>= \tfrac{1}{2}\int_0^{\frac{1}{2}\pi} (\sin^2\theta + \cos^2\theta)\,d\theta = \tfrac{1}{2}\int_0^{\frac{1}{2}\pi} d\theta = \tfrac{1}{4}\pi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            Again, if <m>\phi(x)</m> be an <sq>even</sq> function of <m>x</m>, that is
+            <md>
+                <!-- Original: Art. 96 (3) -->
+                <mrow xml:id="ch6-eq-96-3" number="yes">\phi(-x) = \phi(x),</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: Art. 96 (4) -->
+                <mrow xml:id="ch6-eq-96-4" number="yes">\int_{-a}^a \phi(x)\,dx = 2\int_0^a \phi(x)\,dx,</mrow>
+            </md>
+            the area represented by the former integral being obviously bisected by the axis of <m>y</m>.
+        </p>
+
+        <!-- Original: Fig. 54 -->
+        <figure xml:id="ch6-fig-54">
+            <caption/>
+            <image source="ch6-figure-54" width="45%">
+                <description>
+                    <p>
+                        Axes X'X and OY. A curve, symmetrical about the axis of y, rises from the left to a maximum on the axis of y and falls again to the right.
+                        The area between the curve and the axis of x, bounded by two ordinates at equal distances on either side of O, is shaded; the axis of y divides it into two equal halves.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 234 (PDF 254) -->
+        <p>
+            On the other hand, if <m>\phi(x)</m> be an <sq>odd</sq> function of <m>x</m>, so that
+            <md>
+                <!-- Original: Art. 96 (5) -->
+                <mrow xml:id="ch6-eq-96-5" number="yes">\phi(-x) = -\phi(x),</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: Art. 96 (6) -->
+                <mrow xml:id="ch6-eq-96-6" number="yes">\int_{-a}^a \phi(x)\,dx = 0,</mrow>
+            </md>
+            since in the sum, of which the definite integral is the limit (Art. <xref ref="ch6-art-86" text="custom">86</xref>), the element <m>\phi(x)\,\delta x</m> is cancelled by the oppositely-signed element <m>\phi(-x)\,\delta x</m>.
+        </p>
+
+        <!-- Original: Fig. 55 -->
+        <figure xml:id="ch6-fig-55">
+            <caption/>
+            <image source="ch6-figure-55" width="45%">
+                <description>
+                    <p>
+                        Axes X'X and Y'Y crossing at O. A curve passes through O, rising to the right above the axis of x and falling to the left below it, symmetrically about O.
+                        The area between the curve and the axis of x is shaded on both sides, between two ordinates at equal distances from O: the part on the right lies above the axis and the part on the left, equal to it, below.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Art. 96, Ex. 2 -->
+        <example xml:id="ch6-art-96-ex-2">
+            <p>
+                We have
+                <md>
+                    <mrow>\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \sin^2\theta\cos^3\theta\,d\theta = 2\int_0^{\frac{1}{2}\pi} \sin^2\theta\cos^3\theta\,d\theta = 2 \cdot \tfrac{1}{5} \cdot \tfrac{2}{3} \cdot 1 = \tfrac{4}{15};</mrow>
+                </md>
+                whilst
+                <md>
+                    <mrow>\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \sin^3\theta\cos^2\theta\,d\theta = 0,</mrow>
+                </md>
+                since <m>\sin^3\theta</m> changes sign with <m>\theta</m>.
+            </p>
+        </example>
+
+        <p>
+            For similar reasons, if
+            <md>
+                <!-- Original: Art. 96 (7) -->
+                <mrow xml:id="ch6-eq-96-7" number="yes">\phi(a - x) = \phi(x),</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: Art. 96 (8) -->
+                <mrow xml:id="ch6-eq-96-8" number="yes">\int_0^a \phi(x)\,dx = 2\int_0^{\frac{1}{2}a} \phi(x)\,dx;</mrow>
+            </md>
+            whilst if
+            <md>
+                <!-- Original: Art. 96 (9) -->
+                <mrow xml:id="ch6-eq-96-9" number="yes">\phi(a - x) = -\phi(x),</mrow>
+            </md>
+            we have
+            <md>
+                <!-- Original: Art. 96 (10) -->
+                <mrow xml:id="ch6-eq-96-10" number="yes">\int_0^a \phi(x)\,dx = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            As a particular case of <xref ref="ch6-eq-96-8" text="custom">(8)</xref>, we have
+            <md>
+                <!-- Original: Art. 96 (11) -->
+                <mrow xml:id="ch6-eq-96-11" number="yes">\int_0^\pi f(\sin\theta)\,d\theta = 2\int_0^{\frac{1}{2}\pi} f(\sin\theta)\,d\theta,</mrow>
+            </md>
+            since
+            <md>
+                <mrow>\sin(\pi - \theta) = \sin\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- page 235 (PDF 255) -->
+        <!-- Original: Art. 96, Ex. 3 -->
+        <example xml:id="ch6-art-96-ex-3">
+            <p>
+                <md>
+                    <mrow>\int_0^\pi \sin^3\theta\cos^2\theta\,d\theta = 2\int_0^{\frac{1}{2}\pi} \sin^3\theta\cos^2\theta\,d\theta = 2 \cdot \tfrac{2}{5} \cdot \tfrac{1}{3} \cdot 1 = \tfrac{4}{15};</mrow>
+                </md>
+                whilst
+                <md>
+                    <!-- The integral sign of this display is broken in the print: only its foot, with the lower limit 0, and the upper limit π are visible. Supplied. -->
+                    <mrow>\int_0^\pi \sin^2\theta\cos^3\theta\,d\theta = 0.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: Examples XXX -->
+    <exercises xml:id="ch6-examples-30">
+        <title>Examples. XXX</title>
+
+        <!-- Original: Examples XXX, 1 -->
+        <exercise xml:id="ch6-examples-30-1">
+            <statement>
+                <p>
+                    Write down the values of the following integrals:
+                    <md>
+                        <mrow>\text{(1)} \quad \amp \int_0^{\frac{1}{2}\pi} \sin^3\theta\,d\theta, \quad \int_0^{\frac{1}{2}\pi} \cos^4\theta\,d\theta, \quad \int_0^{\frac{1}{2}\pi} \sin^7\theta\,d\theta.</mrow>
+                        <mrow>\text{(2)} \quad \amp \int_0^{\frac{1}{2}\pi} \sin^2\theta\cos\theta\,d\theta, \quad \int_0^{\frac{1}{2}\pi} \sin^3\theta\cos^3\theta\,d\theta, \quad \int_0^{\frac{1}{2}\pi} \sin^5\theta\cos^6\theta\,d\theta.</mrow>
+                        <!-- The lower limit of the second integral of (3) is broken in the print (a speck); read as 0, like its neighbours. -->
+                        <mrow>\text{(3)} \quad \amp \int_0^\pi \sin^5\theta\,d\theta, \quad \int_0^\pi \cos^5\theta\,d\theta, \quad \int_0^\pi \sin^3\theta\cos^4\theta\,d\theta.</mrow>
+                        <mrow>\text{(4)} \quad \amp \int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \sin^4\theta\,d\theta, \quad \int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \sin^5\theta\,d\theta, \quad \int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \cos^5\theta\,d\theta,</mrow>
+                        <mrow>\amp \qquad \int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \sin^3\theta\cos^3\theta\,d\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 2 -->
+        <exercise xml:id="ch6-examples-30-2">
+            <statement>
+                <p>
+                    Prove from first principles that
+                    <md>
+                        <mrow>\int_0^1 x^m(1 - x)^n\,dx = \int_0^1 x^n(1 - x)^m\,dx.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Prove that the common value is
+                    <md>
+                        <mrow>\frac{m!\,n!}{(m + n + 1)!}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 3 -->
+        <exercise xml:id="ch6-examples-30-3">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_{-a}^a \phi(x^2)\,dx = 2\int_0^a \phi(x^2)\,dx, \qquad \int_{-a}^a \phi(x^2)\,x\,dx = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 4 -->
+        <exercise xml:id="ch6-examples-30-4">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\amp \int_{-a}^a \phi(x)\,dx = \int_0^a \{\phi(x) + \phi(-x)\}\,dx,</mrow>
+                        <mrow>\text{and} \qquad \amp \int_{-a}^a \{\phi(x) - \phi(-x)\}\,dx = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 236 (PDF 256) -->
+        <!-- Original: Examples XXX, 5 -->
+        <exercise xml:id="ch6-examples-30-5">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>u_n = \int_0^{\frac{1}{4}\pi} \tan^n\theta\,d\theta,</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>u_n = \frac{1}{n - 1} - u_{n-2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 6 -->
+        <exercise xml:id="ch6-examples-30-6">
+            <statement>
+                <p><md><mrow>\int_0^1 x^3(1 - x^2)^{\frac{5}{2}}\,dx = \tfrac{2}{63}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 7 -->
+        <exercise xml:id="ch6-examples-30-7">
+            <statement>
+                <p><md><mrow>\int_0^1 x^3(1 - x)^3\,dx = \tfrac{1}{140}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 8 -->
+        <exercise xml:id="ch6-examples-30-8">
+            <statement>
+                <p><md><mrow>\int_0^1 x^{\frac{3}{2}}(1 - x)^{\frac{3}{2}}\,dx = \tfrac{3}{128}\pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 9 -->
+        <exercise xml:id="ch6-examples-30-9">
+            <statement>
+                <p><md><mrow>\int_0^1 \frac{x^5\,dx}{\sqrt{(1 - x^2)}} = \tfrac{8}{15}, \qquad \int_0^1 \frac{x^6\,dx}{\sqrt{(1 - x^2)}} = \tfrac{5}{32}\pi.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 10 -->
+        <exercise xml:id="ch6-examples-30-10">
+            <statement>
+                <p><md><mrow>\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \theta\sin\theta\cos\theta\,d\theta = \tfrac{1}{4}\pi, \qquad \int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \theta\sin^2\theta\,d\theta = 0.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 11 -->
+        <exercise xml:id="ch6-examples-30-11">
+            <statement>
+                <p><md><mrow>\int_0^\pi \theta\sin\theta\cos^2\theta\,d\theta = \tfrac{1}{3}\pi, \qquad \int_0^\pi \theta\sin^2\theta\cos\theta\,d\theta = -\tfrac{4}{9}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 12 -->
+        <exercise xml:id="ch6-examples-30-12">
+            <statement>
+                <p><md><mrow>\int_0^{\frac{1}{2}\pi} \frac{\sin 3\theta}{\sin\theta}\,d\theta = \tfrac{1}{2}\pi, \qquad \int_0^{\frac{1}{2}\pi} \frac{\sin 4\theta}{\sin\theta}\,d\theta = \tfrac{4}{3}.</mrow></md></p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, *13 (the asterisk is the mark of the footnote) -->
+        <exercise xml:id="ch6-examples-30-13">
+            <statement>
+                <p>
+                    <!-- Original: footnote * on the exercise number "*13."; hung on the first words of the exercise. -->
+                    <fn xml:id="ch6-fn-236">The Examples which follow are of a more difficult character, and may be passed over on a first reading of the subject.</fn>Prove that
+                    <md>
+                        <mrow>\int_0^\infty \frac{dx}{(1 + x^2)^n} = \frac{2n - 3}{2n - 2}\int_0^\infty \frac{dx}{(1 + x^2)^{n-1}}.</mrow>
+                    </md>
+                    [Put <m>x = \tan\theta</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 14 -->
+        <exercise xml:id="ch6-examples-30-14">
+            <statement>
+                <p>
+                    Prove that, if <m>n \gt 1</m>,
+                    <md>
+                        <mrow>\int_0^\infty \frac{dx}{\{x + \sqrt{(x^2 + 1)}\}^n} = \frac{n}{n^2 - 1}.</mrow>
+                    </md>
+                    [Put <m>x = \sinh u</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 15 -->
+        <exercise xml:id="ch6-examples-30-15">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_{-1}^1 (1 + x)^m(1 - x)^n\,dx = 2^{m+n+2}\int_0^{\frac{1}{2}\pi} \sin^{2n+1}\theta\cos^{2m+1}\theta\,d\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 16 -->
+        <exercise xml:id="ch6-examples-30-16">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_0^\infty \frac{du}{\cosh^n u} = \frac{n - 2}{n - 1}\int_0^\infty \frac{du}{\cosh^{n-2} u}.</mrow>
+                    </md>
+                    [Put <m>\cosh u = \sec\theta</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 237 (PDF 257) -->
+        <!-- Original: Examples XXX, 17 -->
+        <exercise xml:id="ch6-examples-30-17">
+            <statement>
+                <p>
+                    Prove from first principles that
+                    <md>
+                        <mrow>\int_0^{\frac{1}{2}\pi} \sin^{n+1}\theta\,d\theta \lt \int_0^{\frac{1}{2}\pi} \sin^n\theta\,d\theta.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Hence show that <m>\frac{1}{2}\pi</m> lies between
+                    <md>
+                        <mrow>\frac{2 \cdot 2 \cdot 4 \cdot 4 \cdot 6 \cdot 6 \ldots 2n \cdot 2n}{1 \cdot 3 \cdot 3 \cdot 5 \cdot 5 \cdot 7 \ldots (2n - 1)(2n + 1)}</mrow>
+                    </md>
+                    and the fraction obtained by omitting the last factors in the numerator and denominator.
+                    (Wallis.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 18 -->
+        <exercise xml:id="ch6-examples-30-18">
+            <statement>
+                <p>
+                    Prove from first principles that
+                    <md>
+                        <mrow>\int_0^{\frac{1}{4}\pi} \tan^{n+1}\theta\,d\theta \lt \int_0^{\frac{1}{4}\pi} \tan^n\theta\,d\theta.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Hence, using the result of Ex. <xref ref="ch6-examples-30-5" text="custom">5</xref>, shew that
+                    <md>
+                        <mrow>\int_0^{\frac{1}{4}\pi} \tan^n\theta\,d\theta</mrow>
+                    </md>
+                    lies between
+                    <md>
+                        <mrow>\frac{1}{2(n - 1)} \quad \text{and} \quad \frac{1}{2(n + 1)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 19 -->
+        <exercise xml:id="ch6-examples-30-19">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^\infty \sin\theta\,d\theta \quad \text{and} \quad \int_0^\infty \cos\theta\,d\theta</mrow>
+                    </md>
+                    are indeterminate.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 20 -->
+        <exercise xml:id="ch6-examples-30-20">
+            <statement>
+                <p>
+                    Shew from graphical considerations that
+                    <md>
+                        <mrow>\int_0^\infty \frac{\sin\theta}{\theta}\,d\theta</mrow>
+                    </md>
+                    is finite and determinate.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 21 -->
+        <exercise xml:id="ch6-examples-30-21">
+            <statement>
+                <p>
+                    Prove that if <m>\phi(x)</m> be finite and continuous for values of <m>x</m> ranging from <m>0</m> to <m>a</m>, except for <m>x = 0</m>, when it becomes infinite, the integral
+                    <md>
+                        <mrow>\int_0^a \phi(x)\,dx</mrow>
+                    </md>
+                    <!-- The n of "finite" is faint in the print. -->
+                    will be finite, provided a positive quantity <m>m</m> can be found, less than unity, and such that
+                    <md>
+                        <mrow>\lim_{x=0} x^m\,\phi(x)</mrow>
+                    </md>
+                    is finite.
+                    [Put <m>x = t^n</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 238 (PDF 258) -->
+        <!-- Original: Examples XXX, 22 -->
+        <exercise xml:id="ch6-examples-30-22">
+            <statement>
+                <p>
+                    If <m>\phi(x)</m> be finite and continuous for all values of <m>x</m>, the integral
+                    <md>
+                        <mrow>\int_0^\infty \phi(x)\,dx</mrow>
+                    </md>
+                    will be finite, provided a quantity <m>m</m> can be found, greater than unity, and such that
+                    <md>
+                        <mrow>\lim_{x=\infty} x^m\,\phi(x)</mrow>
+                    </md>
+                    is finite.
+                    [Put <m>x = t^{-n}</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 23 -->
+        <exercise xml:id="ch6-examples-30-23">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_0^\infty \cos x^2\,dx \quad \text{and} \quad \int_0^\infty \sin x^2\,dx</mrow>
+                    </md>
+                    are finite and determinate.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 24 -->
+        <exercise xml:id="ch6-examples-30-24">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_0^\infty xe^{-x^2}\,dx = \tfrac{1}{2}, \qquad \int_{-\infty}^\infty xe^{-x^2}\,dx = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 25 -->
+        <exercise xml:id="ch6-examples-30-25">
+            <statement>
+                <p>
+                    Prove that the integral
+                    <md>
+                        <mrow>\int_0^\infty x^ne^{-x^2}\,dx</mrow>
+                    </md>
+                    (where <m>n \gt -1</m>) is finite and determinate.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 26 -->
+        <exercise xml:id="ch6-examples-30-26">
+            <statement>
+                <p>
+                    Prove that, if <m>n \gt 1</m>,
+                    <md>
+                        <mrow>\int_0^\infty x^ne^{-x^2}\,dx = \tfrac{1}{2}(n - 1)\int_0^\infty x^{n-2}e^{-x^2}\,dx.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Hence shew that, if <m>n</m> be a positive integer,
+                    <md>
+                        <mrow>\int_0^\infty x^{2n+1}e^{-x^2}\,dx = \tfrac{1}{2} \cdot n!.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 27 -->
+        <exercise xml:id="ch6-examples-30-27">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>u_n = \int_0^\infty x^ne^{-ax}\,dx,</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>u_n = \frac{n}{a}u_{n-1},</mrow>
+                    </md>
+                    <m>n</m> being positive.
+                </p>
+                <p>
+                    Hence shew that, if <m>n</m> be integral,
+                    <md>
+                        <mrow>\int_0^\infty x^ne^{-ax}\,dx = \frac{n!}{a^{n+1}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 239 (PDF 259) -->
+        <!-- Original: Examples XXX, 28 -->
+        <exercise xml:id="ch6-examples-30-28">
+            <statement>
+                <p>
+                    If <m>f(x)</m> and <m>\phi(x)</m> be finite and continuous, and if <m>\phi(x)</m> retain the same sign, throughout the interval from <m>x = a</m> to <m>x = b</m>, then
+                    <md>
+                        <mrow>\int_a^b f(x)\,\phi(x)\,dx = f[a + \theta(b - a)]\int_a^b \phi(x)\,dx,</mrow>
+                    </md>
+                    where <m>1 \gt \theta \gt 0</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 29 -->
+        <exercise xml:id="ch6-examples-30-29">
+            <statement>
+                <p>
+                    Shew how it follows from the equality
+                    <md>
+                        <mrow>\int_1^x \frac{dx}{x} = \log x</mrow>
+                    </md>
+                    that the sum of <m>n</m> terms of the harmonic series
+                    <md>
+                        <mrow>1 + \tfrac{1}{2} + \tfrac{1}{3} + \ldots</mrow>
+                    </md>
+                    lies between <m>\log(n + 1)</m> and <m>1 + \log n</m>.
+                </p>
+                <p>
+                    Shew that the sum of a million terms of this series lies between 13.8 and 14.8.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXX, 30 -->
+        <exercise xml:id="ch6-examples-30-30">
+            <statement>
+                <p>
+                    Shew from graphical considerations that if <m>f(x)</m> steadily diminishes, as <m>x</m> increases from <m>0</m> to <m>\infty</m>, the series
+                    <md>
+                        <mrow>f(1) + f(2) + f(3) + \ldots</mrow>
+                    </md>
+                    is convergent, and that its sum lies between <m>I</m> and <m>I + f(1)</m>, provided the integral
+                    <md>
+                        <mrow>I, = \int_1^\infty f(x)\,dx,</mrow>
+                    </md>
+                    be finite.
+                </p>
+                <p>
+                    Apply this to the series
+                    <md>
+                        <mrow>\frac{1}{(n + 1)^2} + \frac{1}{(n + 2)^2} + \frac{1}{(n + 3)^2} + \ldots</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
+    <!-- Original: Examples XXXI -->
+    <exercises xml:id="ch6-examples-31">
+        <title>Examples. XXXI</title>
+
+        <!-- Original: Examples XXXI, 1 -->
+        <exercise xml:id="ch6-examples-31-1">
+            <statement>
+                <p>
+                    Prove that if the pressure (<m>p</m>) and volume (<m>v</m>) of a gas be connected by the relation
+                    <md>
+                        <mrow>pv = \text{const.},</mrow>
+                    </md>
+                    the work done in expanding from volume <m>v_0</m> to volume <m>v_1</m> is
+                    <md>
+                        <mrow>p_0v_0\log\frac{v_1}{v_0}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 240 (PDF 260) -->
+        <!-- Original: Examples XXXI, 2 -->
+        <exercise xml:id="ch6-examples-31-2">
+            <statement>
+                <p>
+                    Prove also that if the relation be
+                    <md>
+                        <mrow>pv^\gamma = \text{const.},</mrow>
+                    </md>
+                    the work done is
+                    <md>
+                        <mrow>\frac{1}{\gamma - 1}(p_0v_0 - p_1v_1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXI, 3 -->
+        <exercise xml:id="ch6-examples-31-3">
+            <statement>
+                <p>
+                    If the tension of an elastic string vary as the increase over the natural length, prove that the work done in stretching the string from one length to another is the same as if the tension had been constant and equal to half the sum of the initial and final tensions.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Examples XXXI, 4 -->
+        <exercise xml:id="ch6-examples-31-4">
+            <statement>
+                <p>
+                    Prove that the work done by gravity on a pound of matter, as it is brought from an infinite distance to the surface of the Earth, is <m>n</m> foot-lbs., where <m>n</m> is the number of feet in the Earth's radius.
+                    [Assume that the force varies inversely as the square of the distance from the Earth's centre.]
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
