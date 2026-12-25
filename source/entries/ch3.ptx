@@ -517,7 +517,7 @@
         <p>
             This condition is necessary, but it is not sufficient.
             To investigate the matter further, we will suppose that on each side of the point <m>x_1</m>
-            there is a certain interval throughout which <m>\phi'(x)</m> is altogether positive or altogether negative<!-- Original: footnote * --><fn xml:id="ch3-fn-1">That is, we exclude cases where <m>\phi'(x)</m> changes sign an infinite number of times within any interval including <m>x_1</m>, however short. The point <m>x = 0</m> in the function <m>x^2\sin 1/x</m> is an instance.</fn>.
+            there is a certain interval throughout which <m>\phi'(x)</m> is altogether positive or altogether negative<!-- Original: footnote * --><fn xml:id="ch3-fn-1">That is, we exclude cases where <m>\phi'(x)</m> changes sign an infinite number of times within any interval including <m>x_1</m>, however short. The point <m>x = 0</m> in the function <m>x^2\sin 1/x</m> is an instance.</fn><!-- Sic: no full stop after the footnote mark in the original -->
             Now if <m>\phi'(x)</m> be positive for all values of <m>x</m> between <m>x_1 - \epsilon</m> and <m>x_1</m>,
             <m>\phi(x)</m> will (<xref ref="ch3-art-47" text="custom">Art. 47</xref>) steadily increase throughout the interval thus defined;
             and if <m>\phi'(x)</m> be negative for all values of <m>x</m> between <m>x_1</m> and <m>x_1 + \epsilon'</m>,
