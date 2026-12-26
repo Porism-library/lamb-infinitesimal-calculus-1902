@@ -136,7 +136,7 @@
         </p>
         <p>
             Before, however, introducing any restriction (beyond that of finiteness) we may note that two fixed limits can be assigned between which <m>\Sigma</m> must necessarily lie.
-            For if <m>A</m> and <m>B</m> be the lower and upper limits (Art. 24<!-- XREF: ch1, Art. 24 -->) of the values which the function <m>\phi(x)</m> can assume in the interval <m>b - a</m>, it is evident that <m>\Sigma</m> will lie between
+            For if <m>A</m> and <m>B</m> be the lower and upper limits (<xref ref="ch1-art-24" text="custom">Art. 24</xref>) of the values which the function <m>\phi(x)</m> can assume in the interval <m>b - a</m>, it is evident that <m>\Sigma</m> will lie between
             <md>
                 <mrow>\amp A(h_1 + h_2 + \ldots + h_n), = A(b - a),</mrow>
                 <mrow>\text{and} \qquad \amp B(h_1 + h_2 + \ldots + h_n), = B(b - a).</mrow>
@@ -379,7 +379,7 @@
                     <!-- Original: Art. 88 (6) -->
                     <mrow xml:id="ch6-eq-88-6" number="yes">\amp = he^{ka} \cdot \frac{e^{nkh} - 1}{e^{kh} - 1} = \frac{kh}{e^{kh} - 1} \cdot \frac{1}{k}(e^{kb} - e^{ka}).</mrow>
                 </md>
-                And, by Art. 29,<!-- XREF: ch1, Art. 29 --> the limiting value of the first factor, for <m>kh = 0</m>, is unity.
+                And, by <xref ref="ch1-art-29" text="custom">Art. 29</xref>, the limiting value of the first factor, for <m>kh = 0</m>, is unity.
                 Hence
                 <md>
                     <!-- Original: Art. 88 (7) -->
@@ -708,7 +708,7 @@
                 <mrow>\int_{a'}^a \phi(x)\,dx</mrow>
             </md>
             to the right-hand side.
-            Cf. Art. 71.<!-- XREF: ch5, Art. 71 -->
+            Cf. <xref ref="ch5-art-71" text="custom">Art. 71</xref>.
         </p>
     </section>
 
@@ -730,7 +730,7 @@
                 <mrow xml:id="ch6-eq-92-2" number="yes">\amp = \psi'(b),</mrow>
             </md>
             by hypothesis.
-            It follows by Art. 56<!-- XREF: ch3, Art. 56 --> that <m>I</m> and <m>\psi(b)</m> can only differ by a <sq>constant,</sq> <ie/> a quantity independent of <m>b</m>; thus
+            It follows by <xref ref="ch3-art-56" text="custom">Art. 56</xref> that <m>I</m> and <m>\psi(b)</m> can only differ by a <sq>constant,</sq> <ie/> a quantity independent of <m>b</m>; thus
             <md>
                 <!-- Original: Art. 92 (3) -->
                 <mrow xml:id="ch6-eq-92-3" number="yes">\int_a^b \phi(x)\,dx = \psi(b) + C.</mrow>
@@ -864,7 +864,7 @@
         </p>
         <p>
             The integral <xref ref="ch6-eq-93-1" text="custom">(1)</xref> is then said to be <sq>convergent</sq> for <m>\omega = \infty</m>.
-            As might be anticipated from the theory of infinite series (Art. 6)<!-- XREF: ch1, Art. 6 --> it is not a sufficient condition for convergence that
+            As might be anticipated from the theory of infinite series (<xref ref="ch1-art-6" text="custom">Art. 6</xref>) it is not a sufficient condition for convergence that
             <md>
                 <!-- Original: Art. 93 (3) -->
                 <mrow xml:id="ch6-eq-93-3" number="yes">\lim_{x=\infty} \phi(x) = 0;</mrow>
@@ -1004,7 +1004,7 @@
         <!-- Letter alpha: the numerators and the text ("If α be positive") show the open Greek alpha; the denominators alpha^2 + beta^2 look more like an italic a. Read as alpha throughout (it is paired with beta); see notes. -->
         <example xml:id="ch6-art-94-ex-2">
             <p>
-                By Art. 79,<!-- XREF: ch5, Art. 79 --> we have
+                By <xref ref="ch5-art-79" text="custom">Art. 79</xref>, we have
                 <md>
                     <mrow>\int_0^\omega e^{-\alpha x}\sin\beta x\,dx \amp = -\left[\frac{\alpha\sin\beta x + \beta\cos\beta x}{\alpha^2 + \beta^2}e^{-\alpha x}\right]_0^\omega</mrow>
                     <mrow>\amp = \frac{\beta}{\alpha^2 + \beta^2} - \frac{\alpha\sin\beta\omega + \beta\cos\beta\omega}{\alpha^2 + \beta^2}e^{-\alpha\omega}.</mrow>
@@ -1030,7 +1030,7 @@
                 <md>
                     <mrow>\int_0^\omega \frac{dx}{1 + x^2} = \Big[\tan^{-1} x\Big]_0^\omega = \tan^{-1}\omega - \tan^{-1} 0.</mrow>
                 </md>
-                The function <m>\tan^{-1} x</m> is many-valued (Art. 21<!-- XREF: ch1, Art. 21 -->), but it is immaterial which value we take, provided we suppose it to change continuously as <m>x</m> varies through the range of integration.
+                The function <m>\tan^{-1} x</m> is many-valued (<xref ref="ch1-art-21" text="custom">Art. 21</xref>), but it is immaterial which value we take, provided we suppose it to change continuously as <m>x</m> varies through the range of integration.
                 Hence if we take <m>\tan^{-1} 0 = 0</m>, we must understand by <m>\tan^{-1}\omega</m> that value which increases continuously from <m>0</m> with <m>\omega</m>.
                 As <m>\omega</m> increases indefinitely, this value tends to the limit <m>\frac{1}{2}\pi</m>, so that
                 <md>
@@ -1060,7 +1060,7 @@
         </example>
 
         <p>
-            The student may have remarked in the course of the preceding Chapter that when an <sq>indefinite</sq> integration is effected by a change of variable (Arts. 76, 78<!-- XREF: ch5, Arts. 76, 78 -->) the most troublesome part of the process consists often in the translation back to the original variable.
+            The student may have remarked in the course of the preceding Chapter that when an <sq>indefinite</sq> integration is effected by a change of variable (<xref ref="ch5-art-76" text="custom">Arts. 76</xref>, <xref ref="ch5-art-78" text="custom">78</xref>) the most troublesome part of the process consists often in the translation back to the original variable.
             This part is, however, unnecessary when the object is merely to find the definite integral between given limits.
             It is then sufficient to substitute the <em>altered</em> limits in the indefinite integral as first obtained.
         </p>
@@ -1075,7 +1075,7 @@
                 </md>
             </p>
             <p>
-                We found (Art. 78<!-- XREF: ch5, Art. 78 -->), putting <m>x = a\sin\theta</m>, that
+                We found (<xref ref="ch5-art-78" text="custom">Art. 78</xref>), putting <m>x = a\sin\theta</m>, that
                 <md>
                     <mrow>\textstyle\int \sqrt{(a^2 - x^2)}\,dx = a^2 \int \cos^2\theta\,d\theta = \tfrac{1}{2}a^2(\theta + \tfrac{1}{2}\sin 2\theta).</mrow>
                 </md>
@@ -1317,7 +1317,7 @@
     <section xml:id="ch6-art-95">
         <title>Formulæ of Reduction</title>
         <p>
-            The methods of Arts. 80, 81,<!-- XREF: ch5, Arts. 80, 81 --> when applied to the reduction of <em>definite</em> integrals, sometimes lead to specially simple results, owing to the vanishing of the integrated terms at both limits.
+            The methods of <xref ref="ch5-art-80" text="custom">Arts. 80</xref>, <xref ref="ch5-art-81" text="custom">81</xref>, when applied to the reduction of <em>definite</em> integrals, sometimes lead to specially simple results, owing to the vanishing of the integrated terms at both limits.
         </p>
         <p xml:id="ch6-art-95-1">
             1<degree/>.
@@ -1326,7 +1326,7 @@
                 <!-- Original: Art. 95 (1) -->
                 <mrow xml:id="ch6-eq-95-1" number="yes">u_n = \int_0^{\frac{1}{2}\pi} \cos^n\theta\,d\theta,</mrow>
             </md>
-            we have, by Art. 81 (2),<!-- XREF: ch5, Art. 81 (2) -->
+            we have, by <xref ref="ch5-art-81" text="custom">Art. 81</xref> (2),
             <md>
                 <!-- Original: Art. 95 (2) -->
                 <mrow xml:id="ch6-eq-95-2" number="yes">u_n = \left[\frac{1}{n}\sin\theta\cos^{n-1}\theta\right]_0^{\frac{1}{2}\pi} + \frac{n - 1}{n}u_{n-2}.</mrow>
@@ -1342,7 +1342,7 @@
             </md>
         </p>
         <p>
-            Similarly, from Art. 81 (6),<!-- XREF: ch5, Art. 81 (6) -->
+            Similarly, from <xref ref="ch5-art-81" text="custom">Art. 81</xref> (6),
             <md>
                 <!-- Original: Art. 95 (4) -->
                 <mrow xml:id="ch6-eq-95-4" number="yes">\int_0^{\frac{1}{2}\pi} \sin^n\theta\,d\theta = \frac{n - 1}{n}\int_0^{\frac{1}{2}\pi} \sin^{n-2}\theta\,d\theta.</mrow>
@@ -1411,7 +1411,7 @@
                 <!-- Original: Art. 95 (9) -->
                 <mrow xml:id="ch6-eq-95-9" number="yes">u_{m,n} = \int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^n\theta\,d\theta,</mrow>
             </md>
-            we have, by Art. 81 (10),<!-- XREF: ch5, Art. 81 (10) -->
+            we have, by <xref ref="ch5-art-81" text="custom">Art. 81</xref> (10),
             <md>
                 <!-- Original: Art. 95 (10) -->
                 <mrow xml:id="ch6-eq-95-10" number="yes">u_{m,n} = \left[\frac{1}{m + n}\sin^{m+1}\theta\cos^{n-1}\theta\right]_0^{\frac{1}{2}\pi} + \frac{n - 1}{m + n}u_{m,n-2}.</mrow>
@@ -1421,7 +1421,7 @@
                 <!-- Original: Art. 95 (11) -->
                 <mrow xml:id="ch6-eq-95-11" number="yes">\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^n\theta\,d\theta = \frac{n - 1}{m + n}\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^{n-2}\theta\,d\theta.</mrow>
             </md>
-            In the same way from Art. 81 (11)<!-- XREF: ch5, Art. 81 (11) --> we obtain, if <m>m \gt 1</m>,
+            In the same way from <xref ref="ch5-art-81" text="custom">Art. 81</xref> (11) we obtain, if <m>m \gt 1</m>,
             <md>
                 <!-- Original: Art. 95 (12) -->
                 <mrow xml:id="ch6-eq-95-12" number="yes">\int_0^{\frac{1}{2}\pi} \sin^m\theta\cos^n\theta\,d\theta = \frac{m - 1}{m + n}\int_0^{\frac{1}{2}\pi} \sin^{m-2}\theta\cos^n\theta\,d\theta.</mrow>

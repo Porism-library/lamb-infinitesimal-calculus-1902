@@ -28,7 +28,7 @@
             respectively.
         </p>
         <p>
-            If the number of terms in <xref ref="ch13-eq-193-1" text="custom">(1)</xref> were <em>finite</em>, the statements in question would need no proof, beyond what has already been indicated in the course of this work (see Arts. 36<!-- XREF: ch2, Art. 36 -->, 73<!-- XREF: ch5, Art. 73 -->), but it must be remembered that the word <sq>sum</sq> as applied to an infinite series bears an artificial sense, and that we are not entitled to assume without examination that statements which are true when the word has one meaning remain true when it is used in another.
+            If the number of terms in <xref ref="ch13-eq-193-1" text="custom">(1)</xref> were <em>finite</em>, the statements in question would need no proof, beyond what has already been indicated in the course of this work (see <xref ref="ch2-art-36" text="custom">Arts. 36</xref>, <xref ref="ch5-art-73" text="custom">73</xref>), but it must be remembered that the word <sq>sum</sq> as applied to an infinite series bears an artificial sense, and that we are not entitled to assume without examination that statements which are true when the word has one meaning remain true when it is used in another.
         </p>
         <p>
             <!-- page 542 (PDF 562) -->
@@ -54,7 +54,7 @@
                 <!-- Original: (7) -->
                 <mrow xml:id="ch13-eq-193-7" number="yes">S_1(x),\quad S_2(x),\quad S_3(x), \ldots</mrow>
             </md>
-            has (Art. 6<!-- XREF: ch1, Art. 6 -->) the limiting value <m>S(x)</m>. It follows that the sequence
+            has (<xref ref="ch1-art-6" text="custom">Art. 6</xref>) the limiting value <m>S(x)</m>. It follows that the sequence
             <md>
                 <!-- Original: (8) -->
                 <mrow xml:id="ch13-eq-193-8" number="yes">R_1(x),\quad R_2(x),\quad R_3(x), \ldots</mrow>
@@ -96,7 +96,7 @@
                 <mrow xml:id="ch13-eq-193-13" number="yes">\int_0^x \{\lim_{n=\infty} S_n(x)\}\,dx = \lim_{n=\infty} \int_0^x S_n(x)\,dx,</mrow>
             </md>
             <!-- page 543 (PDF 563) -->
-            respectively. Since a derived function is the limit of a quotient, and an integral is the limit of a sum, these forms also come under the description of a double limit.<!-- Original: footnote * --><fn xml:id="ch13-fn-543">For further examples see Art. 114 (11)<!-- XREF: ch7, Art. 114 (11) --> and Art. 210<!-- XREF: ch14, Art. 210 -->.</fn>
+            respectively. Since a derived function is the limit of a quotient, and an integral is the limit of a sum, these forms also come under the description of a double limit.<!-- Original: footnote * --><fn xml:id="ch13-fn-543">For further examples see Art. 114 (11)<!-- XREF: ch7, Art. 114 (11) --> and <xref ref="ch14-art-210" text="custom">Art. 210</xref>.</fn>
         </p>
     </section>
 
@@ -116,7 +116,7 @@
                 <!-- Original: (2) -->
                 <mrow xml:id="ch13-eq-194-2" number="yes">A_0,\ A_1\alpha,\ A_2\alpha^2,\ \ldots\ldots\ A_n\alpha^n, \ldots</mrow>
             </md>
-            do not increase indefinitely (in absolute magnitude), the series <xref ref="ch13-eq-194-1" text="custom">(1)</xref> will be <sq>essentially</sq> convergent (see Art. 6<!-- XREF: ch1, Art. 6 -->) for all values of <m>x</m> such that
+            do not increase indefinitely (in absolute magnitude), the series <xref ref="ch13-eq-194-1" text="custom">(1)</xref> will be <sq>essentially</sq> convergent (see <xref ref="ch1-art-6" text="custom">Art. 6</xref>) for all values of <m>x</m> such that
             <md>
                 <mrow>|x| \lt |\alpha|.</mrow>
             </md>
@@ -241,14 +241,14 @@
         </example>
         <p>
             <!-- page 546 (PDF 566) -->
-                The question may be illustrated graphically<!-- Original: footnote * --><fn xml:id="ch13-fn-546">The author is indebted, here and in Arts. <xref ref="ch13-art-196" text="custom">196</xref>, <xref ref="ch13-art-198" text="custom">198</xref>, to a paper by Prof. W. F. Osgood, <q>A Geometrical Method for the Treatment of Uniform Convergence and Certain Double Limits,</q> <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 2nd ser., t. 3 (1896).</fn> by drawing the curve <m>y = S(x)</m>, and also the <sq>approximation-curves</sq> <m>y = S_n(x)</m>, for <m>n = 1, 2, 3, \ldots</m><!-- Original: footnote † --><fn xml:id="ch13-fn-546-2">See for example Fig. 152, Art. 203<!-- XREF: ch14, Art. 203, Fig. 152 -->.</fn>. If the series be uniformly convergent, then, however small the value of <m>\sigma</m>, from some finite value of <m>n</m> onwards the approximation-curves will all lie within the strip of the plane <m>xy</m> bounded by the curves
+                The question may be illustrated graphically<!-- Original: footnote * --><fn xml:id="ch13-fn-546">The author is indebted, here and in Arts. <xref ref="ch13-art-196" text="custom">196</xref>, <xref ref="ch13-art-198" text="custom">198</xref>, to a paper by Prof. W. F. Osgood, <q>A Geometrical Method for the Treatment of Uniform Convergence and Certain Double Limits,</q> <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 2nd ser., t. 3 (1896).</fn> by drawing the curve <m>y = S(x)</m>, and also the <sq>approximation-curves</sq> <m>y = S_n(x)</m>, for <m>n = 1, 2, 3, \ldots</m><!-- Original: footnote † --><fn xml:id="ch13-fn-546-2">See for example <xref ref="ch14-fig-152" text="custom">Fig. 152</xref>, <xref ref="ch14-art-203" text="custom">Art. 203</xref>.</fn>. If the series be uniformly convergent, then, however small the value of <m>\sigma</m>, from some finite value of <m>n</m> onwards the approximation-curves will all lie within the strip of the plane <m>xy</m> bounded by the curves
                 <md>
                     <!-- Original: (18) -->
                     <mrow xml:id="ch13-eq-194-18" number="yes">y = S(x) \pm \sigma.</mrow>
                 </md>
             </p>
             <p>
-                In the above Ex. the approximation-curve <m>y = S_n(x)</m> is derived from Fig. 17, p. 31<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->, by contracting all the abscissae in the ratio <m>1/n</m><!-- As printed: no full stop after "1/n" (checked at 600 dpi). --> The curves tend ultimately to lie between the limits <m>y = \pm\sigma</m> for the greater part of their course, but (if <m>\sigma \lt 1</m>) they will always transgress these boundaries in the neighbourhood of the origin. See <xref ref="ch13-fig-149" text="custom">Fig. 149</xref>.
+                In the above Ex. the approximation-curve <m>y = S_n(x)</m> is derived from <xref ref="ch1-fig-17" text="custom">Fig. 17</xref>, p. 31, by contracting all the abscissae in the ratio <m>1/n</m><!-- As printed: no full stop after "1/n" (checked at 600 dpi). --> The curves tend ultimately to lie between the limits <m>y = \pm\sigma</m> for the greater part of their course, but (if <m>\sigma \lt 1</m>) they will always transgress these boundaries in the neighbourhood of the origin. See <xref ref="ch13-fig-149" text="custom">Fig. 149</xref>.
             </p>
         <!-- Original: Fig. 149 -->
         <figure xml:id="ch13-fig-149">
@@ -272,7 +272,7 @@
                     <!-- Original: (20) -->
                     <mrow xml:id="ch13-eq-194-20" number="yes">S(x) = \lim_{n=\infty} \tanh nx = -1,\ 0,\ +1,</mrow>
                 </md>
-                according as <m>x</m> is negative, zero, or positive; see Fig. 22, p. 43<!-- XREF: ch1, Fig. 22, page 43 (PDF 63) -->. The annexed <xref ref="ch13-fig-150" text="custom">Fig. 150</xref><!-- The page prints "Fig:"; the stop is broken into a colon-like mark. --> shews that no approximation-curve lies
+                according as <m>x</m> is negative, zero, or positive; see <xref ref="ch1-fig-22" text="custom">Fig. 22</xref>, p. 43. The annexed <xref ref="ch13-fig-150" text="custom">Fig. 150</xref><!-- The page prints "Fig:"; the stop is broken into a colon-like mark. --> shews that no approximation-curve lies
                 <!-- page 547 (PDF 567) -->
                 wholly within the required limits, in the immediate neighbourhood of the origin.
             </p>
@@ -323,7 +323,7 @@
             </md>
         </p>
         <p>
-            Again, <m>n</m> being chosen so as to satisfy this condition, <m>S_n(x)</m> is a rational integral function of finite degree <m>n</m>, and is therefore continuous for all values of <m>x</m>, by Art. 14<!-- XREF: ch1, Art. 14 -->. It follows that a quantity <m>\delta x</m> exists such that
+            Again, <m>n</m> being chosen so as to satisfy this condition, <m>S_n(x)</m> is a rational integral function of finite degree <m>n</m>, and is therefore continuous for all values of <m>x</m>, by <xref ref="ch1-art-14" text="custom">Art. 14</xref>. It follows that a quantity <m>\delta x</m> exists such that
             <md>
                 <!-- Original: (4) -->
                 <mrow xml:id="ch13-eq-195-4" number="yes">|S_n(x') - S_n(x)| \lt \tfrac{1}{3}\sigma,</mrow>
@@ -375,7 +375,7 @@
             </md>
         </p>
         <p>
-            Now let <m>\xi</m> be any quantity within the range of convergence of the original series, and let <m>\sigma</m> be the upper limit to the absolute values of the function <m>R_n(x)</m> over the range from <m>0</m> to <m>\xi</m>. If we refer to the fundamental definition of Art. 86<!-- XREF: ch6, Art. 86 -->, it will appear that the process there described, when applied to the function on the right-hand of <xref ref="ch13-eq-196-3" text="custom">(3)</xref>, leads to a result which is so far determinate that it must be intermediate in value to the two quantities
+            Now let <m>\xi</m> be any quantity within the range of convergence of the original series, and let <m>\sigma</m> be the upper limit to the absolute values of the function <m>R_n(x)</m> over the range from <m>0</m> to <m>\xi</m>. If we refer to the fundamental definition of <xref ref="ch6-art-86" text="custom">Art. 86</xref>, it will appear that the process there described, when applied to the function on the right-hand of <xref ref="ch13-eq-196-3" text="custom">(3)</xref>, leads to a result which is so far determinate that it must be intermediate in value to the two quantities
             <md>
                 <!-- Original: (5) -->
                 <mrow xml:id="ch13-eq-196-5" number="yes">\int_0^\xi S_n(x)\,dx \pm \sigma\xi.</mrow>
@@ -420,7 +420,7 @@
         <!-- Original: Art. 196, Ex. 1 -->
         <example xml:id="ch13-ex-196-1">
             <p>
-                It was shewn in Art. 109<!-- XREF: ch7, Art. 109 --> that the perimeter of an ellipse whose semi-major axis is <m>a</m> and eccentricity <m>e</m> is
+                It was shewn in <xref ref="ch7-art-109" text="custom">Art. 109</xref> that the perimeter of an ellipse whose semi-major axis is <m>a</m> and eccentricity <m>e</m> is
                 <md>
                     <!-- Original: (11) -->
                     <mrow xml:id="ch13-eq-196-11" number="yes">4a\int_0^{\frac{1}{2}\pi} (1 - e^2\sin^2\phi)^{\frac{1}{2}}\,d\phi.</mrow>
@@ -430,7 +430,7 @@
                     <!-- Original: (12) -->
                     <mrow xml:id="ch13-eq-196-12" number="yes">1 - \frac{1}{2}e^2\sin^2\phi - \frac{1.1}{2.4}e^4\sin^4\phi - \frac{1.1.3}{2.4.6}e^6\sin^6\phi - \ldots,</mrow>
                 </md>
-                which is uniformly convergent from <m>\phi = 0</m> to <m>\phi = \frac{1}{2}\pi</m>, since <m>e^2 \lt 1</m>. Integrating this term by term, and making use of the formula (8) of Art. 95<!-- XREF: ch6, Art. 95 (8) -->, we obtain, for the value of the perimeter, the expression
+                which is uniformly convergent from <m>\phi = 0</m> to <m>\phi = \frac{1}{2}\pi</m>, since <m>e^2 \lt 1</m>. Integrating this term by term, and making use of the formula (8) of <xref ref="ch6-art-95" text="custom">Art. 95</xref>, we obtain, for the value of the perimeter, the expression
                 <md>
                     <!-- Original: (13) -->
                     <mrow xml:id="ch13-eq-196-13" number="yes">2\pi a\left(1 - \frac{1}{2^2}e^2 - \frac{1^2.3}{2^2.4^2}e^4 - \frac{1^2.3^2.5}{2^2.4^2.6^2}e^6 - \ldots\right).</mrow>
@@ -449,7 +449,7 @@
                 <md>
                     <mrow>S(x) = \lim_{n=\infty} nxe^{-nx^2} = \frac{1}{x}\lim_{z=\infty} ze^{-z} = 0,</mrow>
                 </md>
-                by Art. 28, Ex. 3<!-- XREF: ch1, Art. 28, Ex. 3 -->, whilst it is obvious that <m>S_n(0) = 0</m> and therefore <m>S(0) = 0</m>. Hence, <m>\omega</m> being any quantity,
+                by <xref ref="ch1-art-28" text="custom">Art. 28</xref>, Ex. 3, whilst it is obvious that <m>S_n(0) = 0</m> and therefore <m>S(0) = 0</m>. Hence, <m>\omega</m> being any quantity,
                 <md>
                     <!-- Original: (15) -->
                     <mrow xml:id="ch13-eq-196-15" number="yes">\int_0^\omega S(x)\,dx = 0.</mrow>
@@ -505,7 +505,7 @@
             The proof applies only for <m>|x| \lt 1</m>; and we cannot assert without examination that the result is valid for <m>x = \pm 1</m>.
         </p>
         <p>
-            For <m>x = 1</m>, the terms on the right-hand of <xref ref="ch13-eq-197-2" text="custom">(2)</xref> are alternately positive and negative, and diminish continually, and without limit, in absolute value. Hence, by a known theorem (Art. 6<!-- XREF: ch1, Art. 6 -->), the sum is finite, and the remainder after <m>n</m> terms is in absolute value less than <m>1/(n + 1)</m>. Hence this remainder can be made less than any assigned magnitude by taking <m>n</m> sufficiently great. The same result holds <em>à fortiori</em> when <m>x</m> is positive and <m>\lt 1</m>. Hence the series on the right-hand of <xref ref="ch13-eq-197-2" text="custom">(2)</xref> is uniformly convergent up to the point <m>x = 1</m> inclusive; it follows by the method of Art. <xref ref="ch13-art-195" text="custom">195</xref> that the sum is continuous for values of <m>x</m> ranging up to unity, inclusive. The two sides of <xref ref="ch13-eq-197-2" text="custom">(2)</xref> are therefore finite and continuous up to <m>x = 1</m>, and since they have been proved equal for values of <m>x</m> which may be taken as nearly equal to unity as we please, it follows that they are rigorously equal for <m>x = 1</m>. Hence
+            For <m>x = 1</m>, the terms on the right-hand of <xref ref="ch13-eq-197-2" text="custom">(2)</xref> are alternately positive and negative, and diminish continually, and without limit, in absolute value. Hence, by a known theorem (<xref ref="ch1-art-6" text="custom">Art. 6</xref>), the sum is finite, and the remainder after <m>n</m> terms is in absolute value less than <m>1/(n + 1)</m>. Hence this remainder can be made less than any assigned magnitude by taking <m>n</m> sufficiently great. The same result holds <em>à fortiori</em> when <m>x</m> is positive and <m>\lt 1</m>. Hence the series on the right-hand of <xref ref="ch13-eq-197-2" text="custom">(2)</xref> is uniformly convergent up to the point <m>x = 1</m> inclusive; it follows by the method of Art. <xref ref="ch13-art-195" text="custom">195</xref> that the sum is continuous for values of <m>x</m> ranging up to unity, inclusive. The two sides of <xref ref="ch13-eq-197-2" text="custom">(2)</xref> are therefore finite and continuous up to <m>x = 1</m>, and since they have been proved equal for values of <m>x</m> which may be taken as nearly equal to unity as we please, it follows that they are rigorously equal for <m>x = 1</m>. Hence
             <md>
                 <!-- Original: (3) -->
                 <mrow xml:id="ch13-eq-197-3" number="yes">\log 2 = 1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \ldots.</mrow>
@@ -884,7 +884,7 @@
                 <!-- Original: (5) -->
                 <mrow xml:id="ch13-eq-199-5" number="yes">y = A_0E(x),</mrow>
             </md>
-            where, as in Art. 17<!-- XREF: ch1, Art. 17 -->,
+            where, as in <xref ref="ch1-art-17" text="custom">Art. 17</xref>,
             <md>
                 <!-- Original: (6) -->
                 <mrow xml:id="ch13-eq-199-6" number="yes">E(x) = 1 + x + \frac{x^2}{1.2} + \ldots + \frac{x^n}{n!} + \ldots,</mrow>
@@ -942,7 +942,7 @@
             The series in brackets are easily seen to be convergent, and their sums therefore continuous, for all values of <m>x</m>.
         </p>
         <p>
-            It has been shewn in Art. 182<!-- XREF: ch12, Art. 182 --> that the complete solution of <xref ref="ch13-eq-199-10" text="custom">(10)</xref> is
+            It has been shewn in <xref ref="ch12-art-182" text="custom">Art. 182</xref> that the complete solution of <xref ref="ch13-eq-199-10" text="custom">(10)</xref> is
             <md>
                 <!-- Original: (14) -->
                 <mrow xml:id="ch13-eq-199-14" number="yes">y = A\cos x + B\sin x.</mrow>
@@ -1104,7 +1104,7 @@
                 <!-- Original: (16), with a footnote mark after the number: "(16)*," -->
                 <mrow xml:id="ch13-eq-200-16" number="yes">\sqrt{(1 - x^2)}\,.\,y = \sin^{-1}x + A,</mrow>
             </md>
-            <!-- Original: footnote * ; the mark stands after the equation number (16), and PreTeXt allows no fn in display mathematics. --><fn xml:id="ch13-fn-565">See also Art. 177, Ex. 2<!-- XREF: ch11, Art. 177, Ex. 2 -->.</fn>
+            <!-- Original: footnote * ; the mark stands after the equation number (16), and PreTeXt allows no fn in display mathematics. --><fn xml:id="ch13-fn-565">See also <xref ref="ch11-art-177" text="custom">Art. 177</xref>, Ex. 2.</fn>
             or
             <md>
                 <!-- Original: (17) -->

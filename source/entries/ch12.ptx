@@ -139,7 +139,7 @@
                 <mrow xml:id="ch12-eq-182-6" number="yes">\frac{dy}{\sqrt{\{2\int f(y)\,dy + 2A\}}} = \pm dx.</mrow>
             </md>
             <!-- page 493 (PDF 513) -->
-            The variables are here separated (Art. 173<!-- XREF: ch11, Art. 173 -->); but on account mainly of the occurrence of the radical the further integration is often impracticable, even with comparatively simple forms of the function <m>f(y)</m>.
+            The variables are here separated (<xref ref="ch11-art-173" text="custom">Art. 173</xref>); but on account mainly of the occurrence of the radical the further integration is often impracticable, even with comparatively simple forms of the function <m>f(y)</m>.
         </p>
         <p>
             A very important case is where <m>f(y)</m> is a linear function of <m>y</m>, so that the equation takes the shape
@@ -225,7 +225,7 @@
             which is the <sq>equation of energy.</sq>
         </p>
         <p>
-            The second method consists in writing <m>v</m> for <m>dx/dt</m>, and therefore <m>v\,dv/dx</m> for <m>d^2x/dt^2</m>; cf. Art. 39<!-- XREF: ch2, Art. 39 -->. Thus
+            The second method consists in writing <m>v</m> for <m>dx/dt</m>, and therefore <m>v\,dv/dx</m> for <m>d^2x/dt^2</m>; cf. <xref ref="ch2-art-39" text="custom">Art. 39</xref>. Thus
             <md>
                 <mrow>v\frac{dv}{dx} = f(x).</mrow>
             </md>
@@ -289,7 +289,7 @@
                     <!-- Original: (25) -->
                     <mrow xml:id="ch12-eq-182-25" number="yes">\frac{d^2x}{dt^2} = -\frac{\mu}{x^2},</mrow>
                 </md>
-                whence, as in Art. 173, Ex. 3<!-- XREF: ch11, Art. 173, Ex. 3 -->,
+                whence, as in <xref ref="ch11-art-173" text="custom">Art. 173</xref>, Ex. 3,
                 <md>
                     <!-- Original: (26) -->
                     <mrow xml:id="ch12-eq-182-26" number="yes">\tfrac{1}{2}\left(\frac{dx}{dt}\right)^2 = \frac{\mu}{x} + C.</mrow>
@@ -360,7 +360,7 @@
                 To find the curves whose radius of curvature is constant (<m>= a</m>, say).
             </p>
             <p>
-                By Art. 152<!-- XREF: ch10, Art. 152 --> we have
+                By <xref ref="ch10-art-152" text="custom">Art. 152</xref> we have
                 <md>
                     <!-- Original: (3) -->
                     <mrow xml:id="ch12-eq-183-3" number="yes">\frac{\dfrac{d^2y}{dx^2}}{\left\{1 + \left(\dfrac{dy}{dx}\right)^2\right\}^{\frac{3}{2}}} = \pm\frac{1}{a},</mrow>
@@ -370,7 +370,7 @@
                     <!-- Original: (4) -->
                     <mrow xml:id="ch12-eq-183-4" number="yes">\frac{dp}{(1 + p^2)^{\frac{3}{2}}} = \pm\frac{dx}{a}.</mrow>
                 </md>
-                Integrating this we have (Art. 76 (13)<!-- XREF: ch5, Art. 76, equation (13) -->)
+                Integrating this we have (<xref ref="ch5-art-76" text="custom">Art. 76</xref> (13))
                 <md>
                     <!-- Original: (5) -->
                     <mrow xml:id="ch12-eq-183-5" number="yes">\frac{p}{(1 + p^2)^{\frac{1}{2}}} = \pm\frac{x - \alpha}{a},</mrow>
@@ -420,7 +420,7 @@
                     <!-- Original: (11) -->
                     <mrow xml:id="ch12-eq-183-11" number="yes">\frac{dv}{dt} = -kv,</mrow>
                 </md>
-                whence, by Art. 176<!-- XREF: ch11, Art. 176 -->,
+                whence, by <xref ref="ch11-art-176" text="custom">Art. 176</xref>,
                 <md>
                     <!-- Original: (12) -->
                     <mrow xml:id="ch12-eq-183-12" number="yes">\frac{dx}{dt} = v = Ae^{-kt}, \qquad x = -\frac{1}{k}Ae^{-kt} + B.</mrow>
@@ -470,7 +470,7 @@
                 <!-- Original: (18) -->
                 <mrow xml:id="ch12-eq-183-18" number="yes">\frac{dx}{dt} + kx = C,</mrow>
             </md>
-            and therefore, by Art. 176<!-- XREF: ch11, Art. 176 -->,
+            and therefore, by <xref ref="ch11-art-176" text="custom">Art. 176</xref>,
             <md>
                 <!-- Original: (19) -->
                 <mrow xml:id="ch12-eq-183-19" number="yes">x = \frac{C}{k} + De^{-kt},</mrow>
@@ -630,7 +630,7 @@
                 To find the curves in which the radius of curvature is equal to the normal, but lies on the opposite side of the curve.
             </p>
             <p>
-                Referring to Arts. 53, 152<!-- XREF: ch3, Art. 53; ch10, Art. 152 -->, we see that the expression of the above condition is
+                Referring to <xref ref="ch3-art-53" text="custom">Arts. 53</xref>, <xref ref="ch10-art-152" text="custom">152</xref>, we see that the expression of the above condition is
                 <md>
                     <!-- Original: (17) -->
                     <mrow xml:id="ch12-eq-184-17" number="yes">\frac{\left\{1 + \left(\dfrac{dy}{dx}\right)^2\right\}^{\frac{3}{2}}}{\dfrac{d^2y}{dx^2}} = y\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}^{\frac{1}{2}}.</mrow>
@@ -660,7 +660,7 @@
                     <!-- Original: (22) -->
                     <mrow xml:id="ch12-eq-184-22" number="yes">y = c\cosh\frac{x - \alpha}{c},</mrow>
                 </md>
-                a family of catenaries. Cf. Art. 151, Ex. 1<!-- XREF: ch10, Art. 151, Ex. 1 -->.
+                a family of catenaries. Cf. <xref ref="ch10-art-151" text="custom">Art. 151</xref>, Ex. 1.
             </p>
         </example>
     </section>
@@ -1268,7 +1268,7 @@
             A special variety is the linear equation with constant coefficients. The treatment of this is much facilitated by the use of a few simple properties of the operator <m>D</m>, or <m>d/dx</m>, where <m>x</m> is the independent variable.
         </p>
         <p>
-            It has been shewn in Art. 36<!-- XREF: ch2, Art. 36 --> that the operation indicated by <m>D</m> is <sq>distributive,</sq> viz. <m>u</m>, <m>v</m> being any functions of <m>x</m>, we have
+            It has been shewn in <xref ref="ch2-art-36" text="custom">Art. 36</xref> that the operation indicated by <m>D</m> is <sq>distributive,</sq> viz. <m>u</m>, <m>v</m> being any functions of <m>x</m>, we have
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch12-eq-186-1" number="yes">D(u + v) = Du + Dv.</mrow>
@@ -1346,7 +1346,7 @@
                 <!-- Original: (12) -->
                 <mrow xml:id="ch12-eq-186-12" number="yes">(D - \lambda_1)z = 0,</mrow>
             </md>
-            a linear equation of the first order. The solution of this is, by Art. 176<!-- XREF: ch11, Art. 176 -->,
+            a linear equation of the first order. The solution of this is, by <xref ref="ch11-art-176" text="custom">Art. 176</xref>,
             <md>
                 <!-- Original: (13) -->
                 <mrow xml:id="ch12-eq-186-13" number="yes">z = Ae^{\lambda_1x}.</mrow>
@@ -1534,7 +1534,7 @@
                     <!-- Original: (32) -->
                     <mrow xml:id="ch12-eq-186-32" number="yes">x = (A + Bt)e^{-\frac{1}{2}kt}.</mrow>
                 </md>
-                The first factor increases (in absolute value) indefinitely with <m>t</m>, whilst the second diminishes. The decrease of the second factor prevails however over the increase of the first, and the limiting value of the product, for <m>t = \infty</m>, is zero. Cf. Art. 28, Ex. 3<!-- XREF: ch1, Art. 28, Ex. 3 -->.
+                The first factor increases (in absolute value) indefinitely with <m>t</m>, whilst the second diminishes. The decrease of the second factor prevails however over the increase of the first, and the limiting value of the product, for <m>t = \infty</m>, is zero. Cf. <xref ref="ch1-art-28" text="custom">Art. 28</xref>, Ex. 3.
             </p>
         </example>
     </section>
@@ -1894,7 +1894,7 @@
         </p>
         <!-- Original: Art. 188, 3° -->
         <p xml:id="ch12-art-188-3">
-            3<degree/>. If <m>\psi(D)</m> contain only even powers of <m>D</m>, it may be denoted by <m>\phi(D^2)</m>. It appears from Art. 63<!-- XREF: ch4, Art. 63 --> that if
+            3<degree/>. If <m>\psi(D)</m> contain only even powers of <m>D</m>, it may be denoted by <m>\phi(D^2)</m>. It appears from <xref ref="ch4-art-63" text="custom">Art. 63</xref> that if
             <md>
                 <!-- Original: (6) -->
                 <mrow xml:id="ch12-eq-188-6" number="yes">u = A\cos\alpha x + B\sin\alpha x,</mrow>
@@ -1948,7 +1948,7 @@
             </md>
         </p>
         <p>
-            By a theorem of Algebra, already referred to in Art. 84<!-- XREF: ch5, Art. 84 -->, the function <m>f(D)</m> can be resolved (if its coefficients be real) into real factors of the first and second degrees, the sum of the degrees of the several factors being equal to the degree (<m>n</m>, say) of the function. Moreover the factors of the first degree are of the forms
+            By a theorem of Algebra, already referred to in <xref ref="ch5-art-84" text="custom">Art. 84</xref>, the function <m>f(D)</m> can be resolved (if its coefficients be real) into real factors of the first and second degrees, the sum of the degrees of the several factors being equal to the degree (<m>n</m>, say) of the function. Moreover the factors of the first degree are of the forms
             <md>
                 <mrow>D - \lambda_1, \quad D - \lambda_2, \quad D - \lambda_3, \dots</mrow>
             </md>

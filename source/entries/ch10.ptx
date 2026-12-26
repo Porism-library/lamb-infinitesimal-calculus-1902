@@ -86,15 +86,15 @@
             In modern geometry a curve is regarded as generated in a two-fold way, first as the locus of a point, and secondly as the envelope of a straight line (see Art. <xref ref="ch10-art-158" text="custom">158</xref>). Considering any continuous succession of these associated elements, the straight line is at any instant rotating about the point, and the point is travelling along the straight line; and the curvature <m>d\psi/ds</m> expresses the relation between these two motions.
         </p>
         <p>
-            If at any point the curvature is zero, the rotation of the tangent is momentarily arrested, and we have what is called a <sq>stationary tangent.</sq> The simplest instance of this is at a point of inflexion (Art. 68<!-- XREF: ch4, Art. 68 (point of inflexion) -->), where the direction of the rotation of the tangent is reversed after the stoppage.
+            If at any point the curvature is zero, the rotation of the tangent is momentarily arrested, and we have what is called a <sq>stationary tangent.</sq> The simplest instance of this is at a point of inflexion (<xref ref="ch4-art-68" text="custom">Art. 68</xref>), where the direction of the rotation of the tangent is reversed after the stoppage.
         </p>
         <p>
-            If at any point the radius of curvature (<m>ds/d\psi</m>) vanishes, the motion of the point along the line is momentarily arrested, and we have a <sq>stationary point.</sq> The simplest instance of this is at a <sq>cusp</sq> such as we have met with in Figs. 75, 79, 84, 88<!-- XREF: ch9, Figs. 75, 79, 84, 88 -->, etc. The direction of motion of the point is in such cases reversed after the stoppage. In the examples of Art. 133<!-- XREF: ch9, Art. 133 --> a cusp was regarded as due to the evanescence of a loop: this shews in another way why the radius of curvature should vanish there.
+            If at any point the radius of curvature (<m>ds/d\psi</m>) vanishes, the motion of the point along the line is momentarily arrested, and we have a <sq>stationary point.</sq> The simplest instance of this is at a <sq>cusp</sq> such as we have met with in <xref ref="ch9-fig-75" text="custom">Figs. 75</xref>, <xref ref="ch9-fig-79" text="custom">79</xref>, <xref ref="ch9-fig-84" text="custom">84</xref>, <xref ref="ch9-fig-88" text="custom">88</xref>, etc. The direction of motion of the point is in such cases reversed after the stoppage. In the examples of <xref ref="ch9-art-133" text="custom">Art. 133</xref> a cusp was regarded as due to the evanescence of a loop: this shews in another way why the radius of curvature should vanish there.
         </p>
         <p>
             The consideration of curvature is of importance in numerous dynamical and physical problems. For example, in Dynamics, if the force acting on a moving particle be resolved into two
             <!-- page 397 (PDF 417) -->
-            components, along the tangent and normal to the path, respectively, the former component affects the velocity, and the latter the direction of motion. If from a fixed origin we draw a vector <m>OV</m> to represent the velocity at any instant, the polar coordinates of <m>V</m> may be taken to be <m>v</m>, <m>\psi</m>, where <m>v = ds/dt</m>. Hence the radial and transverse velocities of <m>V</m> will (see Art. 110 (8)<!-- XREF: ch7, Art. 110, equation (8) -->) be
+            components, along the tangent and normal to the path, respectively, the former component affects the velocity, and the latter the direction of motion. If from a fixed origin we draw a vector <m>OV</m> to represent the velocity at any instant, the polar coordinates of <m>V</m> may be taken to be <m>v</m>, <m>\psi</m>, where <m>v = ds/dt</m>. Hence the radial and transverse velocities of <m>V</m> will (see <xref ref="ch7-art-110" text="custom">Art. 110</xref> (8)) be
             <md>
                 <!-- Original: (5) -->
                 <mrow xml:id="ch10-eq-150-5" number="yes">\frac{dv}{dt} \text{ and } v\frac{d\psi}{dt},</mrow>
@@ -137,14 +137,14 @@
                     <!-- Original: (4) -->
                     <mrow xml:id="ch10-eq-151-4" number="yes">\rho = a\sec^2\psi = y\sec\psi,</mrow>
                 </md>
-                the notation being as in Art. 134<!-- XREF: ch9, Art. 134 (the catenary) -->. On reference to the figure there given it appears that the radius of curvature is equal to the normal <m>PG</m>.
+                the notation being as in <xref ref="ch9-art-134" text="custom">Art. 134</xref>. On reference to the figure there given it appears that the radius of curvature is equal to the normal <m>PG</m>.
             </p>
         </example>
         <!-- page 398 (PDF 418) -->
         <!-- Original: Art. 151, Ex. 2 -->
         <example xml:id="ch10-ex-151-2">
             <p>
-                In the cycloid (Art. 136<!-- XREF: ch9, Art. 136 (the cycloid) -->) we have
+                In the cycloid (<xref ref="ch9-art-136" text="custom">Art. 136</xref>) we have
                 <md>
                     <!-- Original: (5) -->
                     <mrow xml:id="ch10-eq-151-5" number="yes">s = 4a\sin\psi,</mrow>
@@ -154,13 +154,13 @@
                     <!-- Original: (6) -->
                     <mrow xml:id="ch10-eq-151-6" number="yes">\rho = 4a\cos\psi.</mrow>
                 </md>
-                Hence in Fig. 84, p. 347<!-- XREF: page 347 (PDF 367), ch9, Fig. 84 (cycloid) -->, we have <m>\rho = 2PI</m>, or the radius of curvature is double the normal.
+                Hence in <xref ref="ch9-fig-84" text="custom">Fig. 84</xref>, p. 347, we have <m>\rho = 2PI</m>, or the radius of curvature is double the normal.
             </p>
         </example>
         <!-- Original: Art. 151, Ex. 3 -->
         <example xml:id="ch10-ex-151-3">
             <p>
-                Again, in the epicycloid we have (Art. 137 (11)<!-- XREF: ch9, Art. 137, equation (11) -->)
+                Again, in the epicycloid we have (<xref ref="ch9-art-137" text="custom">Art. 137</xref> (11))
                 <md>
                     <!-- Original: (7) -->
                     <mrow xml:id="ch10-eq-151-7" number="yes">s = \frac{4(a+b)b}{a}\sin\frac{a}{a+2b}\psi,</mrow>
@@ -170,7 +170,7 @@
                     <!-- Original: (8) -->
                     <mrow xml:id="ch10-eq-151-8" number="yes">\rho = \frac{4(a+b)b}{a+2b}\cos\frac{a}{a+2b}\psi = \frac{4(a+b)b}{a+2b}\cos\tfrac{1}{2}\phi.</mrow>
                 </md>
-                Hence, on reference to Fig. 86, p. 351<!-- XREF: page 351 (PDF 371), ch9, Fig. 86 (epicycloid) -->, it appears that
+                Hence, on reference to <xref ref="ch9-fig-86" text="custom">Fig. 86</xref>, p. 351, it appears that
                 <md>
                     <!-- Original: (9) -->
                     <mrow xml:id="ch10-eq-151-9" number="yes">\rho = \frac{2(a+b)}{a+2b}PI,</mrow>
@@ -184,7 +184,7 @@
         <!-- Original: Art. 151, Ex. 4 -->
         <example xml:id="ch10-ex-151-4">
             <p>
-                In the parabola <m>y^2 = 4ax</m> we have, by Art. 53 (9)<!-- XREF: ch3, Art. 53, equation (9) -->,
+                In the parabola <m>y^2 = 4ax</m> we have, by <xref ref="ch3-art-53" text="custom">Art. 53</xref> (9),
                 <md>
                     <!-- Original: (10) -->
                     <mrow xml:id="ch10-eq-151-10" number="yes">y = 2a\cot\psi,</mrow>
@@ -269,7 +269,7 @@
         <!-- Original: Art. 151, Ex. 6 -->
         <example xml:id="ch10-ex-151-6">
             <p>
-                In the equiangular spiral (Art. 140<!-- XREF: ch9, Art. 140 (the spirals) -->), we have
+                In the equiangular spiral (<xref ref="ch9-art-140" text="custom">Art. 140</xref>), we have
                 <md>
                     <!-- Original: (21) -->
                     <mrow xml:id="ch10-eq-151-21" number="yes">\psi = \theta + \alpha,</mrow>
@@ -346,7 +346,7 @@
             The form <xref ref="ch10-eq-152-5" text="custom">(5)</xref> is an obvious transcript of <m>d\psi/ds</m>, since when <m>\psi</m> is small we may write <m>dy/dx</m> (<m>= \tan\psi</m>) for <m>\psi</m>, and <m>d/dx</m> for <m>d/ds</m>.
         </p>
         <p>
-            The approximate formula <xref ref="ch10-eq-152-5" text="custom">(5)</xref> has many important practical applications, <eg/> to the theory of flexure of bars (see Art. 130<!-- XREF: ch8, Art. 130 (flexure of bars) -->). If the axis of <m>x</m> be parallel to the length, and if <m>y</m> be the lateral
+            The approximate formula <xref ref="ch10-eq-152-5" text="custom">(5)</xref> has many important practical applications, <eg/> to the theory of flexure of bars (see <xref ref="ch8-art-130" text="custom">Art. 130</xref>). If the axis of <m>x</m> be parallel to the length, and if <m>y</m> be the lateral
             <!-- page 401 (PDF 421) -->
             deflection at any point, the <sq>bending moment,</sq> or <sq>flexural couple,</sq> is
             <md>
@@ -355,7 +355,7 @@
             </md>
         </p>
         <p xml:id="ch10-art-152-2">
-            2<degree/>. It was proved in Art. 147<!-- XREF: ch9, Art. 147 (pedal curves) --> that the projection (<m>t</m>) of the radius on the tangent is given by
+            2<degree/>. It was proved in <xref ref="ch9-art-147" text="custom">Art. 147</xref> that the projection (<m>t</m>) of the radius on the tangent is given by
             <md>
                 <!-- Original: (7) -->
                 <mrow xml:id="ch10-eq-152-7" number="yes">t = \frac{dp}{d\psi}.</mrow>
@@ -380,7 +380,7 @@
             </image>
         </figure>
         <p xml:id="ch10-art-152-3">
-            3<degree/>. With the notation of Arts. 110, 147<!-- XREF: ch7, Art. 110; ch9, Art. 147 --> we have
+            3<degree/>. With the notation of <xref ref="ch7-art-110" text="custom">Arts. 110</xref>, <xref ref="ch9-art-147" text="custom">147</xref> we have
             <md>
                 <!-- Original: (9) -->
                 <mrow xml:id="ch10-eq-152-9" number="yes">\frac{t}{r} = \cos\phi = \frac{dr}{ds}.</mrow>
@@ -395,7 +395,7 @@
                 <!-- Original: (10) -->
                 <mrow xml:id="ch10-eq-152-10" number="yes">\rho = r\frac{dr}{dp},</mrow>
             </md>
-            a form which is very convenient of application when the <!-- Misprint kept as printed: "taugential" (turned n) for "tangential" -->taugential-polar equation (Art. 143<!-- XREF: ch9, Art. 143 (tangential-polar equations) -->) is given.
+            a form which is very convenient of application when the <!-- Misprint kept as printed: "taugential" (turned n) for "tangential" -->taugential-polar equation (<xref ref="ch9-art-143" text="custom">Art. 143</xref>) is given.
         </p>
         <!-- Original: Art. 152, Ex. 2 -->
         <example xml:id="ch10-ex-152-2">
@@ -415,7 +415,7 @@
         <!-- Original: Art. 152, Ex. 3 -->
         <example xml:id="ch10-ex-152-3">
             <p>
-                In the central conics we have (Art. 143, Ex. 4<!-- XREF: ch9, Art. 143, Ex. 4 -->)
+                In the central conics we have (<xref ref="ch9-art-143" text="custom">Art. 143</xref>, Ex. 4)
                 <md>
                     <!-- Original: (13) -->
                     <mrow xml:id="ch10-eq-152-13" number="yes">\frac{a^2b^2}{p^2} = b^2 \pm a^2 \mp r^2,</mrow>
@@ -447,7 +447,7 @@
         </figure>
         <!-- page 403 (PDF 423) -->
         <p>
-            We can easily shew that in the limit the circle becomes identical with the <sq>circle of curvature</sq> at <m>P</m>, as defined in Art. <xref ref="ch10-art-150" text="custom">150</xref>. For if <m>C</m> be the centre, then, since <m>CP = CQ</m>, there will be some point (<m>P'</m>) on the curve, between <m>P</m> and <m>Q</m>, such that its distance from <m>C</m> is a maximum or minimum, and therefore<!-- Original: footnote * --><fn xml:id="ch10-fn-403">See Art. 55, Ex. 2.<!-- XREF: ch3, Art. 55, Ex. 2 --></fn> such that <m>CP'</m> is normal to the curve. In the limit <m>P'</m> approaches <m>P</m> indefinitely, and <m>C</m>, being the intersection of consecutive normals, will coincide with the <sq>centre of curvature</sq> (Art. <xref ref="ch10-art-150" text="custom">150</xref>).
+            We can easily shew that in the limit the circle becomes identical with the <sq>circle of curvature</sq> at <m>P</m>, as defined in Art. <xref ref="ch10-art-150" text="custom">150</xref>. For if <m>C</m> be the centre, then, since <m>CP = CQ</m>, there will be some point (<m>P'</m>) on the curve, between <m>P</m> and <m>Q</m>, such that its distance from <m>C</m> is a maximum or minimum, and therefore<!-- Original: footnote * --><fn xml:id="ch10-fn-403">See <xref ref="ch3-art-55" text="custom">Art. 55</xref>, Ex. 2.</fn> such that <m>CP'</m> is normal to the curve. In the limit <m>P'</m> approaches <m>P</m> indefinitely, and <m>C</m>, being the intersection of consecutive normals, will coincide with the <sq>centre of curvature</sq> (Art. <xref ref="ch10-art-150" text="custom">150</xref>).
         </p>
         <p>
             Newton's method leads to a very simple formula for the radius of curvature. Let <m>Q'QT</m> be drawn perpendicular to the tangent at <m>P</m>, meeting the circle again in <m>Q'</m>, and the tangent in <m>T</m>. Since
@@ -554,7 +554,7 @@
             </p>
         </example>
         <p>
-            Newton's method, combined with the result of Art. 66, 2<degree/><!-- XREF: ch4, Art. 66, 2<degree/> -->, leads to a general formula for the chord of curvature parallel to the axis of <m>y</m>, and thence to the Cartesian expression for the radius of curvature. Denoting the chord in question by <m>q</m>, we have, in Fig. 43, p. 155<!-- XREF: page 155 (PDF 175), ch4, Fig. 43 -->,
+            Newton's method, combined with the result of Art. 66, 2<degree/><!-- XREF: ch4, Art. 66, 2<degree/> -->, leads to a general formula for the chord of curvature parallel to the axis of <m>y</m>, and thence to the Cartesian expression for the radius of curvature. Denoting the chord in question by <m>q</m>, we have, in <xref ref="ch4-fig-43" text="custom">Fig. 43</xref>, p. 155,
             <md>
                 <!-- Original: (9) -->
                 <mrow xml:id="ch10-eq-153-9" number="yes">\frac{1}{q} = \lim\frac{QV}{PV^2} = \lim\frac{QV}{AH^2} \cdot \cos^2\psi = \tfrac{1}{2}\phi''(a)\cos^2\psi,</mrow>
@@ -605,7 +605,7 @@
             </p>
         </example>
         <p>
-            If in Fig. 42, p. 153<!-- XREF: page 153 (PDF 173), ch4, Fig. 42 -->, <m>QV</m> meet the circle through <m>P</m>, <m>Q</m>, <m>P'</m> again in <m>W</m>, we have
+            If in <xref ref="ch4-fig-42" text="custom">Fig. 42</xref>, p. 153, <m>QV</m> meet the circle through <m>P</m>, <m>Q</m>, <m>P'</m> again in <m>W</m>, we have
             <md>
                 <mrow>VW = PV^2/QV,</mrow>
             </md>
@@ -699,7 +699,7 @@
                 <md>
                     <mrow>s = k\sin\psi</mrow>
                 </md>
-                is a cycloid. (Use the method of Art. 134 (3).<!-- XREF: ch9, Art. 134, equation (3) -->)
+                is a cycloid. (Use the method of <xref ref="ch9-art-134" text="custom">Art. 134</xref> (3).)
             </p>
         </exercise>
         <!-- Original: Ex. 8 -->
@@ -1262,7 +1262,7 @@
         </p>
         <!-- page 417 (PDF 437) -->
         <p>
-            If we assign any particular values to <m>x</m>, <m>y</m>, the equation determines <m>\alpha</m>, that is, it determines what curves of the system pass through the given point (<m>x</m>, <m>y</m>). If the equation be of the <m>n</m>th degree in <m>\alpha</m>, the number of these curves (real or imaginary) will be <m>n</m>, and these <m>n</m> curves will in general be distinct. But if the point in question be at the intersection of two consecutive curves, two of the values of <m>\alpha</m> will be coincident. Now it was shewn in Art. 49<!-- XREF: ch3, Art. 49 --> that the condition for a double root of the equation in <m>\alpha</m> is
+            If we assign any particular values to <m>x</m>, <m>y</m>, the equation determines <m>\alpha</m>, that is, it determines what curves of the system pass through the given point (<m>x</m>, <m>y</m>). If the equation be of the <m>n</m>th degree in <m>\alpha</m>, the number of these curves (real or imaginary) will be <m>n</m>, and these <m>n</m> curves will in general be distinct. But if the point in question be at the intersection of two consecutive curves, two of the values of <m>\alpha</m> will be coincident. Now it was shewn in <xref ref="ch3-art-49" text="custom">Art. 49</xref> that the condition for a double root of the equation in <m>\alpha</m> is
             <md>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch10-eq-157-2" number="yes">\frac{\partial}{\partial\alpha}\phi(x, y, \alpha) = 0.</mrow>
@@ -1396,7 +1396,7 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="ch10-eq-158-6" number="yes">\frac{\dfrac{dy}{d\alpha}}{\dfrac{dx}{d\alpha}} = -\frac{\dfrac{\partial\phi}{\partial x}}{\dfrac{\partial\phi}{\partial y}}.</mrow>
             </md>
-            Now, by Art. 54<!-- XREF: ch3, Art. 54 -->, the left-hand side of this equality is the value of <m>dy/dx</m> for the envelope; and the right-hand side is, by Art. 62 (10)<!-- XREF: ch3, Art. 62, equation (10) -->, the value of <m>dy/dx</m> for the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref>. Hence at the point of ultimate intersection the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref> and the envelope have a common tangent line.
+            Now, by <xref ref="ch3-art-54" text="custom">Art. 54</xref>, the left-hand side of this equality is the value of <m>dy/dx</m> for the envelope; and the right-hand side is, by <xref ref="ch3-art-62" text="custom">Art. 62</xref> (10), the value of <m>dy/dx</m> for the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref>. Hence at the point of ultimate intersection the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref> and the envelope have a common tangent line.
         </p>
         <p>
             The geometrical basis of the theorem may be indicated as follows:
@@ -1422,12 +1422,12 @@
                 <!-- Original: (7) -->
                 <mrow xml:id="ch10-eq-158-7" number="yes">\frac{\partial\phi}{\partial x} = 0, \quad \frac{\partial\phi}{\partial y} = 0,</mrow>
             </md>
-            simultaneously; <ie/> when the value of <m>dy/dx</m> for the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref> is not uniquely determinate. This peculiarity occurs at a <sq>singular point,</sq> whether it be of the nature of a node, a cusp, or an isolated point (see Art. 133<!-- XREF: ch9, Art. 133 -->). It appears that the locus of the singular points of the given family, when such a locus exists, is included in the result of eliminating <m>\alpha</m> between <xref ref="ch10-eq-158-1" text="custom">(1)</xref> and <xref ref="ch10-eq-158-2" text="custom">(2)</xref>, but this locus does not in general <sq>touch</sq> the given curves, in any proper sense of the word. The full investigation of this matter is beyond our limits<!-- Original: footnote * --><fn xml:id="ch10-fn-420">It is usually given in books on Differential Equations, under the head of <sq>Singular Solutions.</sq></fn>, but a simple example may be given. Consider the family
+            simultaneously; <ie/> when the value of <m>dy/dx</m> for the curve <xref ref="ch10-eq-158-1" text="custom">(1)</xref> is not uniquely determinate. This peculiarity occurs at a <sq>singular point,</sq> whether it be of the nature of a node, a cusp, or an isolated point (see <xref ref="ch9-art-133" text="custom">Art. 133</xref>). It appears that the locus of the singular points of the given family, when such a locus exists, is included in the result of eliminating <m>\alpha</m> between <xref ref="ch10-eq-158-1" text="custom">(1)</xref> and <xref ref="ch10-eq-158-2" text="custom">(2)</xref>, but this locus does not in general <sq>touch</sq> the given curves, in any proper sense of the word. The full investigation of this matter is beyond our limits<!-- Original: footnote * --><fn xml:id="ch10-fn-420">It is usually given in books on Differential Equations, under the head of <sq>Singular Solutions.</sq></fn>, but a simple example may be given. Consider the family
             <md>
                 <!-- Original: (8) -->
                 <mrow xml:id="ch10-eq-158-8" number="yes">a(y - \alpha)^2 = x^2(x + b).</mrow>
             </md>
-            It appears from Art. 133<!-- XREF: ch9, Art. 133 --> that there is a node, a cusp, or an isolated point at (<m>0</m>, <m>\alpha</m>), according as <m>b</m> is positive, zero, or negative. The process for finding the envelope gives <m>y - \alpha = 0</m> and therefore
+            It appears from <xref ref="ch9-art-133" text="custom">Art. 133</xref> that there is a node, a cusp, or an isolated point at (<m>0</m>, <m>\alpha</m>), according as <m>b</m> is positive, zero, or negative. The process for finding the envelope gives <m>y - \alpha = 0</m> and therefore
             <md>
                 <!-- Original: (9) -->
                 <mrow xml:id="ch10-eq-158-9" number="yes">x^2(x + b) = 0.</mrow>
@@ -1570,7 +1570,7 @@
                 Let the axis <m>AB</m> be produced to <m>D'</m>, so that <m>BD' = AB</m>; and produce <m>TI</m> to meet a parallel to <m>BI</m>, drawn through <m>D'</m>, in <m>I'</m>. If a circle be described on <m>II'</m> as diameter, and <m>PI</m> be produced to meet the circumference in <m>P'</m>, we have <m>P'I = PI</m>, so that <m>P'</m> is the centre of curvature of the cycloid at <m>P</m>. And since the arc <m>P'I'</m> is equal to the arc <m>TP</m>, and therefore to <m>BI</m> or <m>D'I'</m>, the locus of <m>P'</m> is evidently the cycloid generated by the circle <m>IP'I'</m>, supposed to roll on the under side of <m>D'I'</m>, the tracing point starting from <m>D'</m>. That is, the evolute is a cycloid equal to the original cycloid, and having a cusp at <m>D'</m>.
             </p>
             <p>
-                It appears, further, from Art. 136 (4)<!-- XREF: ch9, Art. 136, equation (4) -->, that the cycloidal arc <m>P'D</m> is equal to <m>2IP'</m>, or <m>P'P</m>. Hence
+                It appears, further, from <xref ref="ch9-art-136" text="custom">Art. 136</xref> (4), that the cycloidal arc <m>P'D</m> is equal to <m>2IP'</m>, or <m>P'P</m>. Hence
                 <md>
                     <!-- Original: (15) -->
                     <mrow xml:id="ch10-eq-159-15" number="yes">\text{arc } D'P' + P'P = \text{const.}.</mrow>
@@ -1608,7 +1608,7 @@
                 To find the evolute of an epi- or hypo-cycloid.
             </p>
             <p>
-                If in Fig. 86, p. 351<!-- XREF: page 351 (PDF 371), ch9, Fig. 86 (epicycloid) -->, a perpendicular <m>p</m> be drawn from <m>O</m> to <m>TP</m>, the tangent to the epicycloid at <m>P</m>, we have
+                If in <xref ref="ch9-fig-86" text="custom">Fig. 86</xref>, p. 351, a perpendicular <m>p</m> be drawn from <m>O</m> to <m>TP</m>, the tangent to the epicycloid at <m>P</m>, we have
                 <md>
                     <mrow>p = OT\cos PIO = (a + 2b)\cos\tfrac{1}{2}\phi,</mrow>
                 </md>
@@ -1628,7 +1628,7 @@
                 which can be brought to the same form as <xref ref="ch10-eq-159-18" text="custom">(18)</xref> by an adjustment of the origin of <m>\psi</m>. The evolute is therefore a similar epicycloid in which the dimensions are reduced in the ratio <m>a/(a + 2b)</m>.
             </p>
             <p>
-                For a hypocycloid we have merely to change the sign of <m>b</m><!-- Original: footnote * --><fn xml:id="ch10-fn-425">It appears on examination that the equation <m>p = c\cos m\psi</m>, or <m>p = c\sin m\psi</m>, represents an epi- or a hypo-cycloid according as <m>m \lessgtr 1</m>, provided we include the pericycloids among the epicycloids, in accordance with the definition of Art. 137<!-- XREF: ch9, Art. 137 -->. The pedal of an epi- or a hypo-cycloid with respect to its centre is therefore an epicyclic of the special type referred to in Art. 139, Ex. 2<!-- XREF: ch9, Art. 139, Ex. 2 -->. Thus Fig. 97<!-- XREF: ch9, Fig. 97 --> represents the pedal of a four-cusped epicycloid, and Fig. 99<!-- XREF: ch9, Fig. 99 --> that of a four-cusped hypocycloid.</fn>.
+                For a hypocycloid we have merely to change the sign of <m>b</m><!-- Original: footnote * --><fn xml:id="ch10-fn-425">It appears on examination that the equation <m>p = c\cos m\psi</m>, or <m>p = c\sin m\psi</m>, represents an epi- or a hypo-cycloid according as <m>m \lessgtr 1</m>, provided we include the pericycloids among the epicycloids, in accordance with the definition of <xref ref="ch9-art-137" text="custom">Art. 137</xref>. The pedal of an epi- or a hypo-cycloid with respect to its centre is therefore an epicyclic of the special type referred to in <xref ref="ch9-art-139" text="custom">Art. 139</xref>, Ex. 2. Thus <xref ref="ch9-fig-97" text="custom">Fig. 97</xref> represents the pedal of a four-cusped epicycloid, and <xref ref="ch9-fig-99" text="custom">Fig. 99</xref> that of a four-cusped hypocycloid.</fn>.
             </p>
         </example>
     </section>
@@ -1733,7 +1733,7 @@
         <!-- Original: Art. 161, Ex. 1 -->
         <example xml:id="ch10-ex-161-1">
             <p>
-                The tractrix is an involute of the catenary; see Art. 134<!-- XREF: ch9, Art. 134 (catenary and tractrix) -->.
+                The tractrix is an involute of the catenary; see <xref ref="ch9-art-134" text="custom">Art. 134</xref>.
             </p>
         </example>
         <!-- Original: Art. 161, Ex. 2 -->
@@ -2025,14 +2025,14 @@
         <!-- Original: Ex. 24 -->
         <exercise xml:id="ch10-xlv-24">
             <p>
-                Prove that the problem of negative pedals (Art. 147<!-- XREF: ch9, Art. 147 (pedal curves) -->) is equivalent to finding the envelope of the straight line
+                Prove that the problem of negative pedals (<xref ref="ch9-art-147" text="custom">Art. 147</xref>) is equivalent to finding the envelope of the straight line
                 <md>
                     <mrow>x\cos\psi + y\sin\psi = p,</mrow>
                 </md>
                 where <m>p</m> is a given function of the parameter <m>\psi</m>.
             </p>
             <p>
-                Verify that this leads to the formulæ (12) of Art. 147<!-- XREF: ch9, Art. 147, equations (12) -->.
+                Verify that this leads to the formulæ (12) of <xref ref="ch9-art-147" text="custom">Art. 147</xref>.
             </p>
         </exercise>
         <!-- Original: Ex. 25 -->
@@ -2145,7 +2145,7 @@
             Suppose that we have two plane figures, each of invariable form, and that a curve fixed in one rolls without sliding on a curve fixed in the other. Any point of either figure will then describe a curve relatively to the other; a curve so described is called a <sq>roulette.</sq>
         </p>
         <p>
-            The cases where the rolling curves are circles have been considered in Arts. 136<ndash/>138<!-- XREF: ch9, Arts. 136-138 (cycloid, epicycloids, special cases) -->.
+            The cases where the rolling curves are circles have been considered in <xref ref="ch9-art-136" text="custom">Arts. 136</xref><ndash/><xref ref="ch9-art-138" text="custom">138</xref>.
         </p>
         <p>
             The general theory of roulettes is of some importance in Geometry and in Kinematics, owing to the fact that any continuous motion whatever of a figure in its own plane may be regarded as consisting in the rolling of a certain curve fixed relatively to the figure on a certain curve fixed in space. This theorem will be proved in Art. <xref ref="ch10-art-167" text="custom">167</xref>; but it is necessary, as a preliminary, to recall one or two propositions of elementary Kinematics, which are, moreover, of independent interest.
@@ -2281,7 +2281,7 @@
                     <!-- Original: (4) -->
                     <mrow xml:id="ch10-eq-163-4" number="yes">x^{\frac{2}{3}} + y^{\frac{2}{3}} = k^{\frac{2}{3}};</mrow>
                 </md>
-                see <xref ref="ch10-fig-134" text="custom">Fig. 134</xref>. Cf. Art. 138, Ex. 4<!-- XREF: ch9, Art. 138, Ex. 4 -->.
+                see <xref ref="ch10-fig-134" text="custom">Fig. 134</xref>. Cf. <xref ref="ch9-art-138" text="custom">Art. 138</xref>, Ex. 4.
             </p>
             <!-- page 437 (PDF 457): Fig. 133 stands after "with its extremities on the axes" -->
             <!-- Original: Fig. 133 -->
@@ -2340,7 +2340,7 @@
             </image>
         </figure>
         <p>
-            It follows that when a curve rolls upon a fixed curve, the normals to the paths of all points connected with the moving curve pass through the point of contact. We have already had instances of this result in the cycloidal and trochoidal curves discussed in Arts. 136, 137<!-- XREF: ch9, Arts. 136, 137 -->. Again if a straight line roll on a curve, it is normal to the path traced out by any of its points (Art. <xref ref="ch10-art-161" text="custom">161</xref>).
+            It follows that when a curve rolls upon a fixed curve, the normals to the paths of all points connected with the moving curve pass through the point of contact. We have already had instances of this result in the cycloidal and trochoidal curves discussed in <xref ref="ch9-art-136" text="custom">Arts. 136</xref>, <xref ref="ch9-art-137" text="custom">137</xref>. Again if a straight line roll on a curve, it is normal to the path traced out by any of its points (Art. <xref ref="ch10-art-161" text="custom">161</xref>).
         </p>
         <p>
             Further, if we consider any line (straight or curved) which is carried with the rolling curve, the points of ultimate
@@ -2446,7 +2446,7 @@
         <!-- Original: Art. 165, Ex. 2 -->
         <example xml:id="ch10-ex-165-2">
             <p>
-                In the epicycloid (Art. 137<!-- XREF: ch9, Art. 137 (epicycloids) -->) we have
+                In the epicycloid (<xref ref="ch9-art-137" text="custom">Art. 137</xref>) we have
                 <md>
                     <!-- Original: (9) -->
                     <mrow xml:id="ch10-eq-165-9" number="yes">R = a, \quad R' = b, \quad IP = 2b\cos\phi,</mrow>
@@ -2460,7 +2460,7 @@
                 </md>
             </p>
             <p>
-                We note that if <m>b = -\frac{1}{2}a</m>, we have <m>\rho = \infty</m>; cf. Art. 138, Ex. 2<!-- XREF: ch9, Art. 138, Ex. 2 -->.
+                We note that if <m>b = -\frac{1}{2}a</m>, we have <m>\rho = \infty</m>; cf. <xref ref="ch9-art-138" text="custom">Art. 138</xref>, Ex. 2.
             </p>
         </example>
         <p>
@@ -2499,7 +2499,7 @@
             The latter result shews that <m>\rho</m> changes sign with <m>QP</m>; that is, the paths of the various points of the moving figure are concave or convex to <m>I</m>, according to the side of the circle of inflexions on which they lie. In the standard case represented in the figures, the paths are concave or convex according as <m>P</m> is outside or inside the circle.
         </p>
         <p>
-            An example is furnished by the trochoidal curves figured on p. 349<!-- XREF: page 349 (PDF 369), ch9, Fig. 85 (trochoids) -->. The circle of inflexions has in this case half the size of the rolling circle.
+            An example is furnished by the trochoidal curves figured on <xref ref="ch9-fig-85" text="custom">p. 349</xref>. The circle of inflexions has in this case half the size of the rolling circle.
         </p>
         <p>
             The preceding theory has an important application to the problem of <sq>rocking stones</sq> in Statics. When one rough body rests on another, with a single point of contact, its centre of gravity must be vertically above this point. And for stability of equilibrium it is necessary that the path of the centre of gravity, in any possible rolling displacement, should be concave upwards.
@@ -2556,7 +2556,7 @@
         <!-- Original: Art. 166, Ex. 2 -->
         <example xml:id="ch10-ex-166-2">
             <p>
-                If an epicycloid be generated as the envelope of the diameter of a circle rolling on a fixed circle, then, to conform with the notation of Art. 137<!-- XREF: ch9, Art. 137 -->, we must write <m>R = a</m>, <m>R' = 2b</m>, and therefore, from <xref ref="ch10-eq-166-2" text="custom">(2)</xref>,
+                If an epicycloid be generated as the envelope of the diameter of a circle rolling on a fixed circle, then, to conform with the notation of <xref ref="ch9-art-137" text="custom">Art. 137</xref>, we must write <m>R = a</m>, <m>R' = 2b</m>, and therefore, from <xref ref="ch10-eq-166-2" text="custom">(2)</xref>,
                 <md>
                     <mrow>CI = \frac{2ab}{a + 2b}\cos\phi = \frac{a}{a + 2b} \cdot IZ,</mrow>
                 </md>
@@ -2615,7 +2615,7 @@
                 </image>
             </figure>
             <p>
-                The instantaneous centre <m>I</m> is at the intersection of perpendiculars to <m>OX</m>, <m>OY</m> at the points <m>A</m>, <m>B</m> respectively. The points <m>A</m>, <m>B</m> lie on the circle described on <m>OI</m> as diameter; and since in this circle the chord <m>AB</m>, of given length, subtends a constant angle <m>AOB</m> at the circumference, the diameter is determinate. Hence the space-locus of <m>I</m> is a circle with centre <m>O</m>. Again, since the angle <m>AIB</m> is constant, the locus of <m>I</m> relative to <m>AB</m> is a circle whose diameter is equal to the constant value of <m>OI</m>. Hence the motion is equivalent to the rolling of a circle on the inside of a fixed circle of twice its size. This kind of motion has been considered in Art. 138, Ex. 2<!-- XREF: ch9, Art. 138, Ex. 2 -->, and it has been shewn that any point <m>P</m> fixed relatively to <m>AB</m> will describe an ellipse, which in certain cases, viz. when <m>P</m> is on the circumference of the rolling circle, degenerates into a straight line.
+                The instantaneous centre <m>I</m> is at the intersection of perpendiculars to <m>OX</m>, <m>OY</m> at the points <m>A</m>, <m>B</m> respectively. The points <m>A</m>, <m>B</m> lie on the circle described on <m>OI</m> as diameter; and since in this circle the chord <m>AB</m>, of given length, subtends a constant angle <m>AOB</m> at the circumference, the diameter is determinate. Hence the space-locus of <m>I</m> is a circle with centre <m>O</m>. Again, since the angle <m>AIB</m> is constant, the locus of <m>I</m> relative to <m>AB</m> is a circle whose diameter is equal to the constant value of <m>OI</m>. Hence the motion is equivalent to the rolling of a circle on the inside of a fixed circle of twice its size. This kind of motion has been considered in <xref ref="ch9-art-138" text="custom">Art. 138</xref>, Ex. 2, and it has been shewn that any point <m>P</m> fixed relatively to <m>AB</m> will describe an ellipse, which in certain cases, viz. when <m>P</m> is on the circumference of the rolling circle, degenerates into a straight line.
             </p>
         </example>
         <!-- Original: Art. 167, Ex. 2 -->
@@ -2648,7 +2648,7 @@
     <section xml:id="ch10-art-168">
         <title>Double Generation of Epicyclics as Roulettes</title>
         <p>
-            As a further example we return to the mechanical method of compounding uniform circular motions, by means of a jointed parallelogram <m>OQPQ'</m>, referred to in Art. 139<!-- XREF: ch9, Art. 139 (superposition of circular motions) -->.
+            As a further example we return to the mechanical method of compounding uniform circular motions, by means of a jointed parallelogram <m>OQPQ'</m>, referred to in <xref ref="ch9-art-139" text="custom">Art. 139</xref>.
         </p>
         <p>
             We will suppose for definiteness that the angular velocities <m>n</m>, <m>n'</m>, of the bars <m>OQ</m>, <m>OQ'</m>, have the same sign.
@@ -2706,7 +2706,7 @@
             </image>
         </figure>
         <p>
-            As an instance, we have the double generation of the cardioid explained in Art. 138, Exs. 1, 3<!-- XREF: ch9, Art. 138, Exs. 1, 3 -->.
+            As an instance, we have the double generation of the cardioid explained in <xref ref="ch9-art-138" text="custom">Art. 138</xref>, Exs. 1, 3.
         </p>
         <p>
             The case where the angular velocities <m>n</m>, <m>n'</m> have opposite signs may be left to the reader to examine. It will appear that any retrograde epicyclic can be generated in two distinct ways as a hypotrochoid. And, in particular, any hypocycloid can be generated in two ways by the rolling of either of two determinate circles on the inside of the same fixed circle<!-- Original: second mark * of the one footnote on p. 450 --><xref ref="ch10-fn-450" text="custom">*</xref>.
@@ -2771,7 +2771,7 @@
             In the second method of solving the kinematical problem, we imagine that as the circle <m>C'</m> rolls on <m>C</m> another curve (<m>\Sigma</m>), chosen at will, also rolls on <m>C</m>, but so as to have always the same point of contact <m>I</m>. Any point <m>P</m> carried by <m>\Sigma</m> will then trace out a fixed curve, which may be taken as the contour of the cylinder <m>\Omega</m>, and also another curve relatively to the pitch-circle <m>C'</m>, which may be taken as the contour of the cylinder <m>\Omega'</m>. The two curves are in fact roulettes obtained by rolling <m>\Sigma</m> on <m>C</m> and <m>C'</m> respectively; and to see that they touch at <m>P</m> we need only remark that the absolute motion of <m>P</m>, and the motion of that point of the second figure which instantaneously coincides with <m>P</m>, are both at right angles to <m>IP</m>, so that the motion of <m>P</m> relatively to the circle <m>C'</m> is also at right angles to <m>IP</m>.
         </p>
         <p>
-            In practice, the auxiliary curve <m>\Sigma</m> is usually a circle, and the tracing point <m>P</m> is taken on its circumference. The roulettes are then (in the standard case) an epicycloid, and a hypocycloid, respectively. As a particular case, <m>\Sigma</m> may be a circle passing always through <m>O</m>, and having its diameter therefore equal to <m>OI</m>. The hypocycloid then reduces to a straight line (Art. 138, Ex. 2<!-- XREF: ch9, Art. 138, Ex. 2 -->), and we fall back on the case of radial flanks obtained above by the envelope method.
+            In practice, the auxiliary curve <m>\Sigma</m> is usually a circle, and the tracing point <m>P</m> is taken on its circumference. The roulettes are then (in the standard case) an epicycloid, and a hypocycloid, respectively. As a particular case, <m>\Sigma</m> may be a circle passing always through <m>O</m>, and having its diameter therefore equal to <m>OI</m>. The hypocycloid then reduces to a straight line (<xref ref="ch9-art-138" text="custom">Art. 138</xref>, Ex. 2), and we fall back on the case of radial flanks obtained above by the envelope method.
         </p>
         <!-- page 454 (PDF 474) -->
         <p>

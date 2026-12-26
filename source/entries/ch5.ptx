@@ -42,7 +42,7 @@
                 <!-- Original: (3) -->
                 <mrow xml:id="ch5-eq-71-3" number="yes">\frac{dy}{dx} = \frac{d}{dx}\psi(x).</mrow>
             </md>
-            Hence if, as is the case in most practical applications of the subject, <m>y</m> be restricted to be continuous, we have, by Art. 56<!-- XREF: ch3, Art. 56 -->,
+            Hence if, as is the case in most practical applications of the subject, <m>y</m> be restricted to be continuous, we have, by <xref ref="ch3-art-56" text="custom">Art. 56</xref>,
             <md>
                 <!-- Original: (4) -->
                 <mrow xml:id="ch5-eq-71-4" number="yes">y = \psi(x) + C,</mrow>
@@ -84,7 +84,7 @@
             </p>
         </example>
         <p>
-            If, as in Art. 31<!-- XREF: ch2, Art. 31 -->, we use the symbol <m>D</m> for the operator <m>d/dx</m>,
+            If, as in <xref ref="ch2-art-31" text="custom">Art. 31</xref>, we use the symbol <m>D</m> for the operator <m>d/dx</m>,
             the equation <xref ref="ch5-eq-71-1" text="custom">(1)</xref> may be written
             <md>
                 <!-- Original: (9) -->
@@ -119,7 +119,7 @@
             The distinction between <sq>direct</sq> and <sq>inverse</sq> operations is one that occurs in many branches of Mathematics.
             A direct operation is one which can always be performed on any given function, according to definite rules, with an unambiguous result.
             An inverse operation is of the nature of a question: what function, operated on in a certain way, will produce an assigned result?
-            To this question there may or may not be an answer, or there may be more than one answer (cf. Art. 20<!-- XREF: ch1, Art. 20 -->).
+            To this question there may or may not be an answer, or there may be more than one answer (cf. <xref ref="ch1-art-20" text="custom">Art. 20</xref>).
             In the case of the operator <m>D^{-1}</m>, we have seen that if there is one answer, there are an infinite number,
             owing to the indeterminateness of the additive constant <m>C</m>.
             Whether there is, in every case, an answer is a matter yet to be investigated;
@@ -188,8 +188,8 @@
                 <mrow>\amp \frac{d}{dx}\cdot \coth^{-1}\frac{x}{a} = -\frac{a}{x^2 - a^2}, \amp \int\frac{dx}{x^2 - a^2} \amp = -\frac{1}{a}\coth^{-1}\frac{x}{a}</mrow>
                 <mrow xml:id="ch5-eq-72-Q">\amp \qquad [x^2 \gt a^2] \amp \amp = \frac{1}{2a}\log\frac{x - a}{x + a}. \tag{Q}</mrow>
             </md>
-            <!-- Original: footnote * to (H), p. 168 --><fn xml:id="ch5-fn-168">As to the question of sign, see Art. 41<!-- XREF: ch2, Art. 41 -->.</fn>
-            <!-- Original: footnote * to (N) and (O), p. 169; the page prints the mark twice, once after each formula, with one footnote. --><fn xml:id="ch5-fn-169">As to the sign, see Art. 44<!-- XREF: ch2, Art. 44 -->.</fn>
+            <!-- Original: footnote * to (H), p. 168 --><fn xml:id="ch5-fn-168">As to the question of sign, see <xref ref="ch2-art-41" text="custom">Art. 41</xref>.</fn>
+            <!-- Original: footnote * to (N) and (O), p. 169; the page prints the mark twice, once after each formula, with one footnote. --><fn xml:id="ch5-fn-169">As to the sign, see <xref ref="ch2-art-44" text="custom">Art. 44</xref>.</fn>
         </p>
     </section>
 
@@ -237,7 +237,7 @@
                 <mrow xml:id="ch5-eq-73-7" number="yes">\int(u + v + w + \ldots)\,dx = \int u\,dx + \int v\,dx + \int w\,dx + \ldots;</mrow>
             </md>
             since, if we perform the operation <m>d/dx</m> on both sides we get in each case an identity,
-            by Arts. 36, 37<!-- XREF: ch2, Arts. 36, 37 -->.
+            by <xref ref="ch2-art-36" text="custom">Arts. 36</xref>, <xref ref="ch2-art-37" text="custom">37</xref>.
         </p>
         <p>
             Thus the indefinite integral of a rational integral function
@@ -796,7 +796,7 @@
                 <!-- Original: (5) -->
                 <mrow xml:id="ch5-eq-75-5" number="yes">\text{or} \amp \log\frac{x - \alpha + \sqrt{(x^2 + px + q)}}{\beta};</mrow>
             </md>
-            cf. Art. 23<!-- XREF: ch1, Art. 23 -->.
+            cf. <xref ref="ch1-art-23" text="custom">Art. 23</xref>.
         </p>
         <p>
             In the more general case <xref ref="ch5-eq-75-1" text="custom">(1)</xref>, we assume
@@ -988,7 +988,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch5-eq-76-1" number="yes">u = \int\phi(x)\,dx</mrow>
             </md>
-            from <m>x</m> to <m>t</m>, where <m>x</m> is a given function of <m>t</m>, we have, by Art. 39<!-- XREF: ch2, Art. 39 -->,
+            from <m>x</m> to <m>t</m>, where <m>x</m> is a given function of <m>t</m>, we have, by <xref ref="ch2-art-39" text="custom">Art. 39</xref>,
             <md>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch5-eq-76-2" number="yes">\frac{du}{dt} = \frac{du}{dx}\,\frac{dx}{dt} = \phi(x)\frac{dx}{dt},</mrow>
@@ -1535,7 +1535,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch5-eq-79-1" number="yes">\frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx},</mrow>
             </md>
-            given in Art. 37<!-- XREF: ch2, Art. 37 -->.
+            given in <xref ref="ch2-art-37" text="custom">Art. 37</xref>.
             Integrating both sides, we find
             <md>
                 <mrow>uv = \int u\frac{dv}{dx}\,dx + \int v\frac{du}{dx}\,dx,</mrow>
@@ -1880,7 +1880,7 @@
         </p>
         <p>
             The investigations of this section are important as leading to some simple and practically very useful results in definite integrals.
-            See Art. 95<!-- XREF: ch6, Art. 95 -->.
+            See <xref ref="ch6-art-95" text="custom">Art. 95</xref>.
         </p>
     </section>
 
