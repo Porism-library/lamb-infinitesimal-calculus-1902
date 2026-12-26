@@ -1,0 +1,18 @@
+entry: ch1
+decisions:
+  - pdf_page: 68
+    where: "Art. 22, footnote * to display (5)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "A direct xref to ch13 from another entry goes against conventions.md; replaced with the printed 'Chapter XIII.' followed by <!-- XREF: ch13, Chapter XIII -->"
+  - pdf_page: 70
+    where: "Examples III, 8"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Checked on the ~400 dpi photograph (zooms ex8-exp-tight, ex8-denom-max; compared with ex8-numerator-exp, ex1-squares, ex12-cosh3-max, ex12-sinh3-max, ex5-sinh2v-b). The denominator's exponent has a rounded upper bowl, a notch at mid-height and a rounded lower bowl with no flat foot. That is the shape of the 3 in cosh^3 u (Ex. 12), and unlike the clear 2s on the page (numerator x^2, tanh^2 x in Ex. 2), which end in a flat horizontal base. But the page also prints worn 2s with a rounded, 3-like foot: sinh^2 v in Ex. 5, line 2, where the identity needs a 2, looks much the same at this size. So the shape points to 3 (x^3 + 1, a misprint) but does not prove it. The text keeps x^2 because the identity needs it (tanh(log x) = (x^2-1)/(x^2+1)), not because the photograph shows a 2. A person must decide: keep x^2, or keep x^3 as printed with a misprint comment and change the reader note. The READING 1 marker sits at the start of the exercise's p, because no words come before the display."
+    reading: 1
+    reader_note: 'In Example 8 the exponent in the denominator looks like a 3 in the scan, which would make it $x^3 + 1$. We read $\tanh^{-1}\frac{x^2-1}{x^2+1} = \log x$, since $\tanh(\log x) = \frac{x^2-1}{x^2+1}$.'
+summary: "One reviewer, two findings. The direct xref into Chapter XIII (p. 68) was replaced with the printed words and an XREF comment. The doubtful exponent in Examples III, 8 (p. 70) is kept as x^2 and left as a meaning question with a reader note: in the 400 dpi photograph the glyph looks like a 3, but worn 2s elsewhere on the page look the same, so the photograph does not settle it."
