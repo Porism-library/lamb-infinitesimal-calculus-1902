@@ -22,13 +22,13 @@
         </p>
 
         <p>
-            Thus, in the case of a circle, if, in <xref ref="ch1-fig-4" text="custom">Fig. 4</xref>, p. 7, <m>PQ</m> be the side of an inscribed polygon, the area of the polygon will be <m>\tfrac{1}{2}\Sigma(ON \cdotPQ)</m>.
+            Thus, in the case of a circle, if, in <xref ref="ch1-fig-4" text="custom">Fig. 4</xref>, p. 7, <m>PQ</m> be the side of an inscribed polygon, the area of the polygon will be <m>\tfrac{1}{2}\Sigma(ON \cdot PQ)</m>.
             Now <m>ON</m> is less than the radius, and <m>\Sigma(PQ)</m> is less than the perimeter, of the circle.
             Hence the upper limit to the area of an inscribed polygon cannot exceed
             <!-- page 242 (PDF 262) -->
             <m>\tfrac{1}{2}a \times 2\pi a</m>, or <m>\pi a^2</m>, where <m>a</m> is the radius.
             Similarly we may shew that the lower limit to the area of a circumscribed polygon cannot be less than <m>\pi a^2</m>.
-            Moreover, the difference between the area of an inscribed polygon, and that of the corresponding circumscribed polygon, is represented by <m>\Sigma(PN \cdotNT)</m>, and is therefore less than <m>\Sigma(PN) \cdot\epsilon</m>, where <m>\epsilon</m> is the greatest value of <m>NT</m>.
+            Moreover, the difference between the area of an inscribed polygon, and that of the corresponding circumscribed polygon, is represented by <m>\Sigma(PN \cdot NT)</m>, and is therefore less than <m>\Sigma(PN) \cdot\epsilon</m>, where <m>\epsilon</m> is the greatest value of <m>NT</m>.
             Since this can be made as small as we please, the upper and lower limits aforesaid must be equal, and each is therefore equal to <m>\pi a^2</m>.
         </p>
 
@@ -162,7 +162,7 @@
                 Hence the area of the hyperbolic sector <m>AOP</m> is
                 <md>
                     <!-- Original: Art. 98 (10) -->
-                    <mrow xml:id="ch7-eq-98-10" number="yes">\tfrac{1}{2}PN \cdotON - \text{area } PAN = \tfrac{1}{2}u.</mrow>
+                    <mrow xml:id="ch7-eq-98-10" number="yes">\tfrac{1}{2}PN \cdot ON - \text{area } PAN = \tfrac{1}{2}u.</mrow>
                 </md>
             </p>
 
@@ -454,7 +454,7 @@
                 <mrow>\text{area } PQQ'P' \amp = \triangle QCQ' - \triangle PCP'</mrow>
                 <mrow>\amp = \tfrac{1}{2}CQ^2 \cdot\delta\theta - \tfrac{1}{2}CP^2 \cdot\delta\theta</mrow>
                 <mrow>\amp = PQ \cdot\tfrac{1}{2}(CP + CQ)\,\delta\theta</mrow>
-                <mrow>\amp = PQ \cdotCR \cdot\delta\theta = PQ \cdotRS.</mrow>
+                <mrow>\amp = PQ \cdot CR \cdot\delta\theta = PQ \cdot RS.</mrow>
             </md>
         </p>
 
@@ -857,7 +857,7 @@
                 <p>
                     If <m>S_A</m>, <m>S_B</m>, <m>S_C</m> be the areas of the closed curves described by three points <m>A</m>, <m>B</m>, <m>C</m> on a bar which moves in one plane, and returns to its original position without performing a complete revolution, prove that
                     <md>
-                        <mrow>BC \cdotS_A + CA \cdotS_B + AB \cdotS_C = 0,</mrow>
+                        <mrow>BC \cdot S_A + CA \cdot S_B + AB \cdot S_C = 0,</mrow>
                     </md>
                     <!-- page 255 (PDF 275) -->
                     where the lines <m>BC</m>, <m>CA</m>, <m>AB</m> have signs attributed to them according to their directions, and the signs of <m>S_A</m>, <m>S_B</m>, <m>S_C</m> are determined by the rule of <xref ref="ch7-art-99" text="custom">Art. 99</xref>.
@@ -888,7 +888,7 @@
         <exercise xml:id="ch7-examples-32-22">
             <statement>
                 <p>
-                    If a straight line <m>AB</m> of constant length move with its extremities on two fixed intersecting straight lines, any point <m>P</m> on it describes an ellipse of area <m>\pi \cdotAP \cdotPB</m>.
+                    If a straight line <m>AB</m> of constant length move with its extremities on two fixed intersecting straight lines, any point <m>P</m> on it describes an ellipse of area <m>\pi \cdot AP \cdot PB</m>.
                 </p>
             </statement>
         </exercise>
@@ -964,7 +964,7 @@
                 If <m>A</m> be the area of the base, and <m>h</m> the altitude, the area of a section at a distance <m>x</m> from <m>O</m> will be
                 <md>
                     <!-- Original: Art. 104 (3) -->
-                    <mrow xml:id="ch7-eq-104-3" number="yes">f(x) = \left(\frac{x}{h}\right)^2 \cdotA,</mrow>
+                    <mrow xml:id="ch7-eq-104-3" number="yes">f(x) = \left(\frac{x}{h}\right)^2 \cdot A,</mrow>
                 </md>
                 since similar areas are proportional to the squares on corresponding lines.
                 Hence the volume, being equal to
@@ -991,7 +991,7 @@
                 Divide the tetrahedron into laminæ by planes parallel to the edges <m>a</m>, <m>a'</m>, and therefore perpendicular to the shortest distance <m>h</m>.
                 It is evident, on reference to <xref ref="ch7-fig-65" text="custom">Fig. 65</xref>, that the section made by a plane of the system at a distance <m>x</m> from the edge <m>a</m> is a parallelogram whose sides are
                 <md>
-                    <mrow>\frac{x}{h} \cdota' \quad\text{and}\quad \frac{h - x}{h}a,</mrow>
+                    <mrow>\frac{x}{h} \cdot a' \quad\text{and}\quad \frac{h - x}{h}a,</mrow>
                 </md>
                 and whose area is therefore
                 <md>
@@ -1077,7 +1077,7 @@
                     <mrow xml:id="ch7-eq-105-6" number="yes">\pi\int_0^h y^2 dx = 4\pi a\left[\tfrac{1}{2}x^2\right]_0^h = 2\pi ah^2.</mrow>
                 </md>
                 If <m>b</m> be the radius of the base, we have <m>b^2 = 4ah</m>.
-                Hence the volume is <m>\tfrac{1}{2}\pi b^2 \cdoth</m>, or one-half that of the cylinder of the same height on the same base.
+                Hence the volume is <m>\tfrac{1}{2}\pi b^2 \cdot h</m>, or one-half that of the cylinder of the same height on the same base.
             </p>
         </example>
 
@@ -1825,7 +1825,7 @@
             </md>
             about the axis of <m>x</m>.
             Taking any number of points in this arc, and joining them by straight lines, we obtain an open polygon; the curved surface is then defined as the limiting value to which the sum of the areas described by the sides of the polygon tends, when the lengths of the sides are indefinitely diminished.
-            Hence if <m>PQ</m> be the chord of any element <m>\delta s</m> of the generating curve, and <m>y</m> the ordinate of the middle point of <m>PQ</m>, the curved surface is the limiting value of the sum <m>\Sigma(2\pi y \cdotPQ)</m>.
+            Hence if <m>PQ</m> be the chord of any element <m>\delta s</m> of the generating curve, and <m>y</m> the ordinate of the middle point of <m>PQ</m>, the curved surface is the limiting value of the sum <m>\Sigma(2\pi y \cdot PQ)</m>.
             Ultimately, <m>PQ</m> is in a ratio of equality to <m>\delta s</m>, and <m>y</m> may be taken to be the ordinate of
             <!-- page 272 (PDF 292) -->
             the curve; the surface is then equal to the limiting value of <m>2\pi\Sigma(y \cdot\delta s)</m>, that is, to
