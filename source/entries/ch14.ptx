@@ -210,8 +210,8 @@
                     <mrow>\amp = 16\tan x + 40\tan^3 x + 24\tan^5 x,</mrow>
                     <mrow>f^{\text{v}}(x) \amp = (16 + 120\tan^2 x + 120\tan^4 x)\sec^2 x</mrow>
                     <mrow>\amp = 16 + 136\tan^2 x + 240\tan^4 x + 120\tan^6 x,</mrow>
-                    <mrow>f^{\text{vi}}(x) \amp = 272\tan x\sec^2 x + \text{\amp c.},</mrow>
-                    <mrow>f^{\text{vii}}(x) \amp = 272\sec^4 x + \text{\amp c.},</mrow>
+                    <mrow>f^{\text{vi}}(x) \amp = 272\tan x\sec^2 x + \text{\&amp;c.},</mrow>
+                    <mrow>f^{\text{vii}}(x) \amp = 272\sec^4 x + \text{\&amp;c.},</mrow>
                 </md>
                 where, in the last two lines, terms have been omitted which will contribute nothing to the value of <m>f^{\text{vii}}(0)</m>. Hence
                 <md>
