@@ -29,7 +29,7 @@
         </p>
 
         <p>
-            Again, writing <m>D</m> for <m>d/dx</m>, as in Art. 31,<!-- XREF: ch2, Art. 31 --> we have the forms
+            Again, writing <m>D</m> for <m>d/dx</m>, as in <xref ref="ch2-art-31" text="custom">Art. 31</xref>, we have the forms
             <md>
                 <mrow>Dy, \quad D^2y, \quad D^3y, \ldots D^ny.</mrow>
             </md>
@@ -258,7 +258,7 @@
         <title>Successive Derivatives of a Product. Leibnitz' Theorem</title>
 
         <p>
-            If <m>u</m>, <m>v</m> be functions of <m>x</m>, we have by Art. 38 (20),<!-- XREF: ch2, Art. 38 (20) -->
+            If <m>u</m>, <m>v</m> be functions of <m>x</m>, we have by <xref ref="ch2-art-38" text="custom">Art. 38</xref> (20),
             <md>
                 <!-- Original: Art. 64 (1) -->
                 <mrow xml:id="ch4-eq-64-1" number="yes">D(uv) = Du \cdot v + u \cdot Dv.</mrow>
@@ -422,7 +422,7 @@
 
         <p>
             Thus, in the case of rectilinear motion, if <m>s</m> be the distance from a fixed origin,
-            we have seen (Art. 33)<!-- XREF: ch2, Art. 33 --> that the velocity (<m>v</m>) and the acceleration (<m>\alpha</m>) are given by the formulæ
+            we have seen (<xref ref="ch2-art-33" text="custom">Art. 33</xref>) that the velocity (<m>v</m>) and the acceleration (<m>\alpha</m>) are given by the formulæ
             <md>
                 <!-- Original: Art. 65 (1) -->
                 <mrow xml:id="ch4-eq-65-1" number="yes">v = \frac{ds}{dt}, \qquad \alpha = \frac{dv}{dt}.</mrow>
@@ -440,7 +440,7 @@
 
         <!-- page 149 (PDF 169) -->
         <p>
-            So also the angular acceleration of a body about a fixed axis is given, in the notation of Art. 33,<!-- XREF: ch2, Art. 33 --> by
+            So also the angular acceleration of a body about a fixed axis is given, in the notation of <xref ref="ch2-art-33" text="custom">Art. 33</xref>, by
             <md>
                 <!-- Original: Art. 65 (3) -->
                 <mrow xml:id="ch4-eq-65-3" number="yes">\frac{d\omega}{dt} = \frac{d^2\theta}{dt^2}.</mrow>
@@ -769,7 +769,7 @@
 
         <p>
             <!-- Original: footnote * on the heading "66*."; PreTeXt allows no footnote in a title, so it hangs on the first words of the article. -->
-            <fn xml:id="ch4-fn-151">Arts. <xref ref="ch4-art-66" text="custom">66</xref>, <xref ref="ch4-art-67" text="custom">67</xref> can be postponed.</fn>In Art. 56<!-- XREF: ch3, Art. 56 --> an important property of the derived function was obtained by a process which consisted virtually in a comparison of the curve
+            <fn xml:id="ch4-fn-151">Arts. <xref ref="ch4-art-66" text="custom">66</xref>, <xref ref="ch4-art-67" text="custom">67</xref> can be postponed.</fn>In <xref ref="ch3-art-56" text="custom">Art. 56</xref> an important property of the derived function was obtained by a process which consisted virtually in a comparison of the curve
             <md>
                 <!-- Original: Art. 66 (1) -->
                 <mrow xml:id="ch4-eq-66-1" number="yes">y = \phi(x)</mrow>
@@ -810,7 +810,7 @@
             </md>
             <ie/> <m>F(x)</m> denotes the difference of the ordinates of the curves <xref ref="ch4-eq-66-1" text="custom">(1)</xref> and <xref ref="ch4-eq-66-3" text="custom">(3)</xref>.
             By hypothesis, <m>F(x)</m> vanishes for <m>x = a - h</m>, and for <m>x = a</m>;
-            hence, by Art. 48,<!-- XREF: ch3, Art. 48 --> the derived function <m>F'(x)</m> will vanish for some intermediate value of <m>x</m>, that is
+            hence, by <xref ref="ch3-art-48" text="custom">Art. 48</xref>, the derived function <m>F'(x)</m> will vanish for some intermediate value of <m>x</m>, that is
             <md>
                 <!-- Original: Art. 66 (6) -->
                 <mrow xml:id="ch4-eq-66-6" number="yes">F'(a - \theta_1h) = 0,</mrow>
@@ -1109,7 +1109,7 @@
         </p>
 
         <p>
-            The maximum value of <m>z(1 - z)</m> is <m>\tfrac{1}{4}</m>, by Art. 50, Ex. 2.<!-- XREF: ch3, Art. 50, Ex. 2 -->
+            The maximum value of <m>z(1 - z)</m> is <m>\tfrac{1}{4}</m>, by <xref ref="ch3-art-50" text="custom">Art. 50</xref>, Ex. 2.
             Hence if <m>R</m> denote the greatest value which <m>\phi''(x)</m> assumes in the interval from <m>x = a</m> to <m>x = a + h</m>,
             the formula <xref ref="ch4-eq-67-4" text="custom">(4)</xref> shews that the error
             <md>
@@ -1186,7 +1186,7 @@
         <title>Concavity and Convexity. Points of Inflexion</title>
 
         <p>
-            Just as <m>\phi'(x)</m> measures (Art. 33)<!-- XREF: ch2, Art. 33 --> the rate of increase of <m>\phi(x)</m>,
+            Just as <m>\phi'(x)</m> measures (<xref ref="ch2-art-33" text="custom">Art. 33</xref>) the rate of increase of <m>\phi(x)</m>,
             so <m>\phi''(x)</m> measures the rate of increase of <m>\phi'(x)</m>.
             Hence if <m>\phi''(x)</m> be positive the gradient of the curve
             <md>
@@ -1209,9 +1209,9 @@
         </p>
 
         <p>
-            If the curve, to the right of <m>P</m>, lie above the tangent at <m>P</m>, it is easily seen from Art. 56<!-- XREF: ch3, Art. 56 -->
+            If the curve, to the right of <m>P</m>, lie above the tangent at <m>P</m>, it is easily seen from <xref ref="ch3-art-56" text="custom">Art. 56</xref>
             that within any range (however short) extending to the right of <m>P</m> there will be points at which <m>\phi'(x)</m> is greater than at <m>P</m>.
-            Hence, by Art. 47,<!-- XREF: ch3, Art. 47 --> the value of <m>\phi''(x)</m> at <m>P</m> cannot be negative.
+            Hence, by <xref ref="ch3-art-47" text="custom">Art. 47</xref>, the value of <m>\phi''(x)</m> at <m>P</m> cannot be negative.
             The same conclusion holds if the curve, to the left of <m>P</m>, lie above the tangent at <m>P</m>.
         </p>
 
@@ -1251,9 +1251,9 @@
             <!-- The mark after "tangent at P" is a comma with a speck above it; read as a comma. -->
             Suppose, for instance, that to the left of <m>P</m> the curve lies below the tangent at <m>P</m>,
             and that to the right of <m>P</m> it lies above it.
-            It appears then from Art. 56<!-- XREF: ch3, Art. 56 --> that there will be points of the curve both to the right and to the left,
+            It appears then from <xref ref="ch3-art-56" text="custom">Art. 56</xref> that there will be points of the curve both to the right and to the left,
             in the immediate neighbourhood of <m>P</m>, at which the gradient is greater than at <m>P</m>,
-            <ie/> the gradient is a minimum at <m>P</m>, and <m>\phi''(x)</m> must therefore change (Art. 50)<!-- XREF: ch3, Art. 50 --> from negative to positive.
+            <ie/> the gradient is a minimum at <m>P</m>, and <m>\phi''(x)</m> must therefore change (<xref ref="ch3-art-50" text="custom">Art. 50</xref>) from negative to positive.
         </p>
 
         <!-- Original: Fig. 45 -->
@@ -1289,7 +1289,7 @@
                     <mrow>y'' = 6x.</mrow>
                 </md>
                 This changes from <m>-</m> to <m>+</m> as <m>x</m> increases through 0.
-                Hence we have a point of inflexion; see Fig. 34, p. 110.<!-- XREF: ch3, Fig. 34, page 110 (PDF 130) -->
+                Hence we have a point of inflexion; see <xref ref="ch3-fig-34" text="custom">Fig. 34</xref>, p. 110.
             </p>
         </example>
 
@@ -1306,7 +1306,7 @@
                 </md>
                 <!-- page 160 (PDF 180) -->
                 Hence there are three points of inflexion, viz. when <m>x = 0</m> and when <m>x = \pm\sqrt{3}</m>.
-                See Fig. 17, p. 31.<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->
+                See <xref ref="ch1-fig-17" text="custom">Fig. 17</xref>, p. 31.
             </p>
         </example>
 
@@ -1323,7 +1323,7 @@
                     <mrow>y'' = -\frac{b}{a^2}\sin\frac{x}{a} = -\frac{y}{a^2}.</mrow>
                 </md>
                 Hence <m>y''</m> changes sign, and there is a point of inflexion, whenever the curve crosses the axis of <m>x</m>.
-                See Fig. 18, p. 34.<!-- XREF: ch1, Fig. 18, page 34 (PDF 54) -->
+                See <xref ref="ch1-fig-18" text="custom">Fig. 18</xref>, p. 34.
             </p>
         </example>
 
@@ -1351,7 +1351,7 @@
         <title>Application to Maxima and Minima</title>
 
         <p>
-            The criterion of Art. 50<!-- XREF: ch3, Art. 50 --> for distinguishing maxima and minima values of a function <m>\phi(x)</m>
+            The criterion of <xref ref="ch3-art-50" text="custom">Art. 50</xref> for distinguishing maxima and minima values of a function <m>\phi(x)</m>
             can also be expressed in general in terms of the second derivative <m>\phi''(x)</m>.
         </p>
 
@@ -1387,20 +1387,20 @@
                     <mrow>\phi(x) = \frac{2x}{1 + x^2}.</mrow>
                 </md>
                 <!-- page 161 (PDF 181) -->
-                We have seen, Art. 50, Ex. 4,<!-- XREF: ch3, Art. 50, Ex. 4 --> that <m>\phi'(x)</m> vanishes for <m>x = 1</m> and <m>x = -1</m>.
+                We have seen, <xref ref="ch3-art-50" text="custom">Art. 50</xref>, Ex. 4, that <m>\phi'(x)</m> vanishes for <m>x = 1</m> and <m>x = -1</m>.
                 Also from the value of <m>\phi''(x)</m> given in <xref ref="ch4-art-68-ex-2" text="custom">Art. 68, Ex. 2</xref>, it appears that
                 <md>
                     <mrow>\phi''(1) = -1, \quad \phi''(-1) = 1.</mrow>
                 </md>
                 Hence the former value of <m>x</m> gives a maximum, and the latter a minimum, value of <m>\phi(x)</m>.
-                See Fig. 17, p. 31.<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->
+                See <xref ref="ch1-fig-17" text="custom">Fig. 17</xref>, p. 31.
             </p>
         </example>
 
         <p>
             It may happen, however, that a value of <m>x</m> which makes <m>\phi'(x) = 0</m> also makes <m>\phi''(x) = 0</m>.
             It is easily shewn that in this case <m>\phi(x)</m> is in general neither a maximum nor a minimum
-            (cf. Fig. 34, p. 110),<!-- XREF: ch3, Fig. 34, page 110 (PDF 130) --> but it is hardly worth while to continue the discussion here.
+            (cf. <xref ref="ch3-fig-34" text="custom">Fig. 34</xref>, p. 110), but it is hardly worth while to continue the discussion here.
             The complete rule will be given later (Chap. <xref ref="ch14" text="custom">XIV</xref>.) as a deduction from Taylor's Theorem.
         </p>
     </section>
@@ -1415,7 +1415,7 @@
 
         <p>
             <!-- A speck stands before "of" in "two roots of"; not transcribed. -->
-            We have seen (Art. 49)<!-- XREF: ch3, Art. 49 --> that, if <m>\phi(x)</m> be a rational integral function,
+            We have seen (<xref ref="ch3-art-49" text="custom">Art. 49</xref>) that, if <m>\phi(x)</m> be a rational integral function,
             at least one root of <m>\phi'(x) = 0</m> will occur between any two roots of <m>\phi(x) = 0</m>.
             Similarly, at least one root of <m>\phi''(x) = 0</m> will occur between any two roots of <m>\phi'(x) = 0</m>, and so on.
         </p>
@@ -1729,7 +1729,7 @@
                     <md>
                         <mrow>\phi(a + h) = \phi(a) + h\phi'(a + \theta h)</mrow>
                     </md>
-                    of Art. 56,<!-- XREF: ch3, Art. 56 --> the limiting value of <m>\theta</m>, when <m>h</m> is infinitely small, is in general <m>\tfrac{1}{2}</m>.
+                    of <xref ref="ch3-art-56" text="custom">Art. 56</xref>, the limiting value of <m>\theta</m>, when <m>h</m> is infinitely small, is in general <m>\tfrac{1}{2}</m>.
                 </p>
                 <p>
                     What is the geometrical meaning of this result?

@@ -115,17 +115,17 @@
                 </md>
             </p>
             <p>
-                The details of the work are given in Art. 206<!-- XREF: ch14, Art. 206 -->.
+                The details of the work are given in <xref ref="ch14-art-206" text="custom">Art. 206</xref>.
             </p>
         </example>
         <p>
             The above processes admit of a geometrical interpretation. The equations obtained by varying the arbitrary constants in the primitive represent a certain system or family of curves; the differential equation (in which these constants do not appear) expresses some property common to all these curves.
         </p>
         <p>
-            Thus in <xref ref="ch11-ex-170-2" text="custom">Ex. 2</xref>, above, the primitive represents a system of equal parabolas having their axes coincident with the axis of <m>x</m>, but their vertices at different points of it. The differential equation <xref ref="ch11-eq-170-4" text="custom">(4)</xref> expresses a property common to all these curves, viz. that the subnormal (Art. 53<!-- XREF: ch3, Art. 53 -->) has a given constant value <m>2a</m>.
+            Thus in <xref ref="ch11-ex-170-2" text="custom">Ex. 2</xref>, above, the primitive represents a system of equal parabolas having their axes coincident with the axis of <m>x</m>, but their vertices at different points of it. The differential equation <xref ref="ch11-eq-170-4" text="custom">(4)</xref> expresses a property common to all these curves, viz. that the subnormal (<xref ref="ch3-art-53" text="custom">Art. 53</xref>) has a given constant value <m>2a</m>.
         </p>
         <p>
-            Again in <xref ref="ch11-ex-170-5" text="custom">Ex. 5</xref>, if we vary <m>\alpha</m>, <m>\beta</m> in the primitive we get a doubly-infinite system of circles of given radius <m>a</m>, having their centres anywhere in the plane <m>xy</m>. The differential equation expresses that the radius of curvature has everywhere the constant value <m>a</m>. See Art. 152<!-- XREF: ch10, Art. 152 -->.
+            Again in <xref ref="ch11-ex-170-5" text="custom">Ex. 5</xref>, if we vary <m>\alpha</m>, <m>\beta</m> in the primitive we get a doubly-infinite system of circles of given radius <m>a</m>, having their centres anywhere in the plane <m>xy</m>. The differential equation expresses that the radius of curvature has everywhere the constant value <m>a</m>. See <xref ref="ch10-art-152" text="custom">Art. 152</xref>.
         </p>
         <p>
             Other illustrations may be taken from Dynamics.
@@ -160,7 +160,7 @@
                     <mrow xml:id="ch11-eq-170-14" number="yes">\frac{d^2x}{dt^2} = -n^2x.</mrow>
                 </md>
                 <!-- page 459 (PDF 479) -->
-                This asserts that in the whole group of motions represented by the primitive the acceleration is towards the origin of <m>x</m>, and varies (in a given ratio <m>n^2</m>) as the distance from this origin. See also Art. 65, Ex. 2<!-- XREF: ch4, Art. 65, Ex. 2 -->.
+                This asserts that in the whole group of motions represented by the primitive the acceleration is towards the origin of <m>x</m>, and varies (in a given ratio <m>n^2</m>) as the distance from this origin. See also <xref ref="ch4-art-65" text="custom">Art. 65</xref>, Ex. 2.
             </p>
         </example>
         <p>
@@ -550,7 +550,7 @@
         <!-- Original: Art. 172, Ex. -->
         <example xml:id="ch11-ex-172">
             <p>
-                To find the curves whose subtangent has a given constant value <m>a</m>. We have (Art. 53<!-- XREF: ch3, Art. 53 -->)
+                To find the curves whose subtangent has a given constant value <m>a</m>. We have (<xref ref="ch3-art-53" text="custom">Art. 53</xref>)
                 <md>
                     <mrow>y \div \frac{dy}{dx} = a,</mrow>
                 </md>
@@ -614,7 +614,7 @@
                     <!-- Original: (5) -->
                     <mrow xml:id="ch11-eq-173-5" number="yes">x^2 + y^2 = C.</mrow>
                 </md>
-                The required curves are therefore circles described with the origin as centre. Cf. Art. 56, Ex. 2<!-- XREF: ch3, Art. 56, Ex. 2 -->.
+                The required curves are therefore circles described with the origin as centre. Cf. <xref ref="ch3-art-56" text="custom">Art. 56</xref>, Ex. 2.
             </p>
         </example>
         <!-- Original: Art. 173, Ex. 2 -->
@@ -623,7 +623,7 @@
                 To find a curve such that the tangents drawn to it from any point are equal.
             </p>
             <p>
-                If we take a fixed tangent as initial line, and its point of contact as origin, then if the two tangents drawn from any point on the initial line be equal, we must have, in the notation of Art. 55<!-- XREF: ch3, Art. 55 -->,
+                If we take a fixed tangent as initial line, and its point of contact as origin, then if the two tangents drawn from any point on the initial line be equal, we must have, in the notation of <xref ref="ch3-art-55" text="custom">Art. 55</xref>,
                 <md>
                     <mrow>\phi = \theta,</mrow>
                 </md>
@@ -725,7 +725,7 @@
                 <!-- Original: (4) -->
                 <mrow xml:id="ch11-eq-174-4" number="yes">u = C,</mrow>
             </md>
-            where <m>C</m> is the arbitrary constant<!-- Original: footnote * --><fn xml:id="ch11-fn-466">The rule for ascertaining whether a proposed equation of the first degree is exact will be given in Art. 210<!-- XREF: ch14, Art. 210 -->.</fn>.
+            where <m>C</m> is the arbitrary constant<!-- Original: footnote * --><fn xml:id="ch11-fn-466">The rule for ascertaining whether a proposed equation of the first degree is exact will be given in <xref ref="ch14-art-210" text="custom">Art. 210</xref>.</fn>.
         </p>
         <p>
             It may be shewn that every equation of the type <xref ref="ch11-eq-174-1" text="custom">(1)</xref> is either exact, or can be rendered exact by a suitable <sq>integrating factor.</sq> The number of such factors is unlimited; for if we suppose the equation <xref ref="ch11-eq-174-1" text="custom">(1)</xref> to have been brought to the
@@ -818,7 +818,7 @@
                 be at a distance from this section equal to <m>1/n</m>th of the length of the axis.
             </p>
             <p>
-                If the axis of <m>x</m> be that of symmetry, and <m>y</m> be the ordinate of the generating curve, we must have (Art. 121<!-- XREF: ch8, Art. 121 -->)
+                If the axis of <m>x</m> be that of symmetry, and <m>y</m> be the ordinate of the generating curve, we must have (<xref ref="ch8-art-121" text="custom">Art. 121</xref>)
                 <md>
                     <mrow>\frac{\displaystyle\int_0^\xi xy^2dx}{\displaystyle\int_0^\xi y^2dx} = \left(1 - \frac{1}{n}\right)\xi,</mrow>
                 </md>
@@ -827,7 +827,7 @@
                     <!-- Original: (18) -->
                     <mrow xml:id="ch11-eq-174-18" number="yes">\int_0^\xi xy^2dx = \frac{n - 1}{n}\xi\int_0^\xi y^2dx,</mrow>
                 </md>
-                where <m>\xi</m> is the abscissa of the bounding section. Hence, if <m>\eta</m> denote the radius of this section, we find, on differentiating with respect to <m>\xi</m> according to the rule of Art. 90<!-- XREF: ch6, Art. 90 -->,
+                where <m>\xi</m> is the abscissa of the bounding section. Hence, if <m>\eta</m> denote the radius of this section, we find, on differentiating with respect to <m>\xi</m> according to the rule of <xref ref="ch6-art-90" text="custom">Art. 90</xref>,
                 <md>
                     <mrow>\xi\eta^2 = \frac{n - 1}{n}\xi\eta^2 + \frac{n - 1}{n}\int_0^\xi y^2dx,</mrow>
                 </md>
@@ -862,7 +862,7 @@
                 Since we have differentiated twice with respect to <m>\xi</m>, the differential equation actually solved is somewhat more general than the original problem. In fact the same differential equation would have been obtained if, instead of zero, we had had other (and distinct) constants as the lower limits of the two definite integrals in <xref ref="ch11-eq-174-18" text="custom">(18)</xref>. It is therefore necessary to examine <em>à posteriori</em> whether the solution finally obtained satisfies the original equation with the actual lower limits. This is easily verified to be the case if <m>n \gt 2</m>.
             </p>
             <p>
-                We note that if <m>n = 3</m>, the solid is a paraboloid of revolution, and that if <m>n = 4</m> it is a cone; cf. Art. 121, Exs. 1, 2<!-- XREF: ch8, Art. 121, Exs. 1, 2 -->.
+                We note that if <m>n = 3</m>, the solid is a paraboloid of revolution, and that if <m>n = 4</m> it is a cone; cf. <xref ref="ch8-art-121" text="custom">Art. 121</xref>, Exs. 1, 2.
             </p>
         </example>
     </section>
@@ -1343,7 +1343,7 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="ch11-eq-176-6" number="yes">y = e^{ax}\int Qe^{-ax}dx + Ce^{ax}.</mrow>
             </md>
-            In accordance with a general usage (see Art. 185<!-- XREF: ch12, Art. 185 -->), the first term on the right-hand of <xref ref="ch11-eq-176-6" text="custom">(6)</xref> may be called the <sq>particular integral,</sq> and the second the <sq>complementary function.</sq>
+            In accordance with a general usage (see <xref ref="ch12-art-185" text="custom">Art. 185</xref>), the first term on the right-hand of <xref ref="ch11-eq-176-6" text="custom">(6)</xref> may be called the <sq>particular integral,</sq> and the second the <sq>complementary function.</sq>
         </p>
         <p>
             The following cases are important:
@@ -1483,7 +1483,7 @@
                 <!-- Original: (22) -->
                 <mrow xml:id="ch11-eq-176-22" number="yes">\amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{R^2 + p^2L^2}\{R\cos(pt + \epsilon) + pL\sin(pt + \epsilon)\};</mrow>
             </md>
-            see Art. 79 (14)<!-- XREF: ch5, Art. 79, equation (14) -->. Hence as <m>t</m> increases, the current settles down into the steady oscillation
+            see <xref ref="ch5-art-79" text="custom">Art. 79</xref> (14). Hence as <m>t</m> increases, the current settles down into the steady oscillation
             <md>
                 <!-- Original: (23) -->
                 <mrow xml:id="ch11-eq-176-23" number="yes">x = \frac{E_0}{\sqrt{(R^2 + p^2L^2)}}\cos(pt + \epsilon - \epsilon_1),</mrow>
@@ -2051,7 +2051,7 @@
         <!-- Original: Ex. 19 -->
         <exercise xml:id="ch11-xlix-19">
             <p>
-                If in bipolar coordinates (Art. 149<!-- XREF: ch9, Art. 149 -->) the equation of a family of curves be
+                If in bipolar coordinates (<xref ref="ch9-art-149" text="custom">Art. 149</xref>) the equation of a family of curves be
                 <md>
                     <mrow>f(r, r') = C,</mrow>
                 </md>
@@ -2182,7 +2182,7 @@
             </md>
         </p>
         <p>
-            It was proved in Art. 53<!-- XREF: ch3, Art. 53 --> that the intercepts <m>(\alpha, \beta)</m> made by the tangent to a curve on the axes of <m>x</m> and <m>y</m> are given by
+            It was proved in <xref ref="ch3-art-53" text="custom">Art. 53</xref> that the intercepts <m>(\alpha, \beta)</m> made by the tangent to a curve on the axes of <m>x</m> and <m>y</m> are given by
             <md>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch11-eq-180-2" number="yes">\alpha = (xp - y)/p, \quad \beta = y - xp,</mrow>
@@ -2207,7 +2207,7 @@
                 <!-- Original: (5) -->
                 <mrow xml:id="ch11-eq-180-5" number="yes">x + f'(C) = 0;</mrow>
             </md>
-            see Art. 156<!-- XREF: ch10, Art. 156 -->.
+            see <xref ref="ch10-art-156" text="custom">Art. 156</xref>.
         </p>
         <!-- Original: Art. 180, Ex. -->
         <example xml:id="ch11-ex-180">
@@ -2234,7 +2234,7 @@
                     <!-- Original: (8) -->
                     <mrow xml:id="ch11-eq-180-8" number="yes">y^2 = 4ax;</mrow>
                 </md>
-                see Art. 157, Ex. 2<!-- XREF: ch10, Art. 157, Ex. 2 -->.
+                see <xref ref="ch10-art-157" text="custom">Art. 157</xref>, Ex. 2.
             </p>
         </example>
         <p>

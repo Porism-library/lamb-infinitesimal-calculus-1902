@@ -14,7 +14,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch9-eq-133-1" number="yes">y = f(x),</mrow>
             </md>
-            where <m>f(x)</m> is a rational function, including the determination of asymptotes, maximum and minimum ordinates, and points of inflexion, has been illustrated in various parts of this book; see Arts. 14, 15<!-- XREF: ch1, Arts. 14, 15 -->, 50<!-- XREF: ch3, Art. 50 -->, 68<!-- XREF: ch4, Art. 68 -->.
+            where <m>f(x)</m> is a rational function, including the determination of asymptotes, maximum and minimum ordinates, and points of inflexion, has been illustrated in various parts of this book; see <xref ref="ch1-art-14" text="custom">Arts. 14</xref>, <xref ref="ch1-art-15" text="custom">15</xref>, <xref ref="ch3-art-50" text="custom">50</xref>, <xref ref="ch4-art-68" text="custom">68</xref>.
         </p>
         <p>
             The study of algebraic curves in general is beyond our limits, but a little space may be devoted to the discussion of curves of the type
@@ -124,7 +124,7 @@
             <p>
                 All these cases are illustrated in <xref ref="ch9-fig-74" text="custom">Fig. 74</xref>. Beginning on the right we have a curve of the type <xref ref="ch9-eq-133-9" text="custom">(9)</xref>, consisting of a single infinite branch. Next to it comes the case of an infinite branch associated with an isolated point (at <m>O</m>), the equation being of the type <xref ref="ch9-eq-133-11" text="custom">(11)</xref>. Next in order comes an infinite branch, and with
                 <!-- page 335 (PDF 355) -->
-                it an oval surrounding the point <m>O</m>; the equation is now of the type <xref ref="ch9-eq-133-8" text="custom">(8)</xref>. In the next stage, the oval and the infinite branch have united to form a node with a loop, the corresponding type of equation being <xref ref="ch9-eq-133-10" text="custom">(10)</xref>. Finally, we have a single branch passing outside the loop in the last case; the equation is again of the type <xref ref="ch9-eq-133-9" text="custom">(9)</xref><!-- Original: footnote * --><fn xml:id="ch9-fn-335">The curves in the figure have been traced from the equation <m>y^2 = \frac{1}{4}(x^3 - 3x^2 + C)</m>, where <m>C = -2, 0, 2, 4, 6</m>. The relation between them is most easily conceived by regarding them as successive contour-lines of a surface (Art. 45<!-- XREF: ch2, Art. 45 -->), as in the neighbourhood of a pinnacle on a mountain side.<!-- The equation is a display in the original; a footnote cannot hold one. --></fn>.
+                it an oval surrounding the point <m>O</m>; the equation is now of the type <xref ref="ch9-eq-133-8" text="custom">(8)</xref>. In the next stage, the oval and the infinite branch have united to form a node with a loop, the corresponding type of equation being <xref ref="ch9-eq-133-10" text="custom">(10)</xref>. Finally, we have a single branch passing outside the loop in the last case; the equation is again of the type <xref ref="ch9-eq-133-9" text="custom">(9)</xref><!-- Original: footnote * --><fn xml:id="ch9-fn-335">The curves in the figure have been traced from the equation <m>y^2 = \frac{1}{4}(x^3 - 3x^2 + C)</m>, where <m>C = -2, 0, 2, 4, 6</m>. The relation between them is most easily conceived by regarding them as successive contour-lines of a surface (<xref ref="ch2-art-45" text="custom">Art. 45</xref>), as in the neighbourhood of a pinnacle on a mountain side.<!-- The equation is a display in the original; a footnote cannot hold one. --></fn>.
             </p>
             <!-- Original: Fig. 74 -->
             <figure xml:id="ch9-fig-74">
@@ -486,7 +486,7 @@
     <section xml:id="ch9-art-134">
         <title>Transcendental Curves; Catenary, Tractrix</title>
         <p>
-            We proceed to the discussion of some important curves, mainly transcendental, which are most conveniently defined by equations of the type already referred to in Art. 54<!-- XREF: ch3, Art. 54 -->, viz.
+            We proceed to the discussion of some important curves, mainly transcendental, which are most conveniently defined by equations of the type already referred to in <xref ref="ch3-art-54" text="custom">Art. 54</xref>, viz.
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch9-eq-134-1" number="yes">x = \phi(t), \quad y = \chi(t),</mrow>
@@ -701,14 +701,14 @@
                 <!-- Original: (2) -->
                 <mrow xml:id="ch9-eq-136-2" number="yes">\psi = \tfrac{1}{2}\theta.</mrow>
             </md>
-            Since the angle <m>TIP</m> is one-half of <m>TCP</m>, it follows that <m>IP</m> is the normal, and <m>PT</m> the tangent, to the curve at <m>P</m>. Cf. Art. 164<!-- XREF: ch10, Art. 164 -->, below.
+            Since the angle <m>TIP</m> is one-half of <m>TCP</m>, it follows that <m>IP</m> is the normal, and <m>PT</m> the tangent, to the curve at <m>P</m>. Cf. <xref ref="ch10-art-164" text="custom">Art. 164</xref>, below.
         </p>
         <p>
             Again, to find the arc (<m>s</m>) of the curve, we have
             <md>
                 <mrow>\left(\frac{dx}{d\theta}\right)^2 + \left(\frac{dy}{d\theta}\right)^2 = a^2\{(1 + \cos\theta)^2 + \sin^2\theta\} = 4a^2\cos^2\tfrac{1}{2}\theta,</mrow>
             </md>
-            whence, by Art. 109<!-- XREF: ch7, Art. 109 -->,
+            whence, by <xref ref="ch7-art-109" text="custom">Art. 109</xref>,
             <md>
                 <mrow>s = 2a\int\cos\tfrac{1}{2}\theta\,d\theta = 4a\sin\tfrac{1}{2}\theta,</mrow>
             </md>
@@ -764,7 +764,7 @@
             When <m>k \gt a</m> we have loops, which in the particular case (<m>k = a</m>) of the cycloid degenerate into cusps. When <m>k \lt a</m>, the curve does not meet the base. <xref ref="ch9-fig-85" text="custom">Fig. 85</xref> shews the cases <m>k = \frac{1}{2}a</m>, <m>k = a</m>, <m>k = \frac{3}{2}a</m>.
         </p>
         <p>
-            It is readily proved from <xref ref="ch9-eq-136-6" text="custom">(6)</xref> that the normal at any point of the trochoid passes through the corresponding position of the point of contact of the rolling circle. Cf. Art. 164<!-- XREF: ch10, Art. 164 -->.
+            It is readily proved from <xref ref="ch9-eq-136-6" text="custom">(6)</xref> that the normal at any point of the trochoid passes through the corresponding position of the point of contact of the rolling circle. Cf. <xref ref="ch10-art-164" text="custom">Art. 164</xref>.
         </p>
     </section>
 
@@ -845,7 +845,7 @@
                 <!-- Original: (7) -->
                 <mrow xml:id="ch9-eq-137-7" number="yes">\frac{dy}{dx} = -\frac{\cos\theta + \cos(\theta + \phi)}{\sin\theta + \sin(\theta + \phi)} = -\cot(\theta + \tfrac{1}{2}\phi).</mrow>
             </md>
-            On reference to <xref ref="ch9-fig-86" text="custom">Fig. 86</xref>, we see that <m>\theta + \frac{1}{2}\phi</m> is the inclination of <m>IP</m> to <m>OA</m>. Hence <m>IP</m> is normal to the epicycloid at <m>P</m>. A similar result can be deduced, of course, for the pericycloids and hypocycloids, from the equations <xref ref="ch9-eq-137-5" text="custom">(5)</xref>. Cf. Art. 164<!-- XREF: ch10, Art. 164 -->.
+            On reference to <xref ref="ch9-fig-86" text="custom">Fig. 86</xref>, we see that <m>\theta + \frac{1}{2}\phi</m> is the inclination of <m>IP</m> to <m>OA</m>. Hence <m>IP</m> is normal to the epicycloid at <m>P</m>. A similar result can be deduced, of course, for the pericycloids and hypocycloids, from the equations <xref ref="ch9-eq-137-5" text="custom">(5)</xref>. Cf. <xref ref="ch10-art-164" text="custom">Art. 164</xref>.
         </p>
         <p>
             Again, from <xref ref="ch9-eq-137-1" text="custom">(1)</xref>,
@@ -902,7 +902,7 @@
             1<degree/>. If the radius of the <em>fixed</em> circle be infinitely great we fall back on the case of the cycloid. The corresponding equations are easily deduced from <xref ref="ch9-eq-137-1" text="custom">Art. 137 (1)</xref>, writing <m>x + a</m> for <m>x</m>, <m>a\theta = b\phi</m>, and (finally) <m>\theta = 0</m>.
         </p>
         <p>
-            2<degree/>. Again, making the radius of the <em>rolling</em> circle infinite, we get the path described by a point of a straight line which rolls on a fixed circle. The curve thus defined is called the <sq>involute of the circle</sq>; see Art. 161<!-- XREF: ch10, Art. 161 -->. The equations may be obtained as limiting forms of <xref ref="ch9-eq-137-4" text="custom">Art. 137 (4)</xref>, or they may be written down at once from a figure. We find
+            2<degree/>. Again, making the radius of the <em>rolling</em> circle infinite, we get the path described by a point of a straight line which rolls on a fixed circle. The curve thus defined is called the <sq>involute of the circle</sq>; see <xref ref="ch10-art-161" text="custom">Art. 161</xref>. The equations may be obtained as limiting forms of <xref ref="ch9-eq-137-4" text="custom">Art. 137 (4)</xref>, or they may be written down at once from a figure. We find
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch9-eq-138-1" number="yes">\left.\begin{aligned} x \amp = a\cos\theta + a\theta\sin\theta, \\ y \amp = a\sin\theta - a\theta\cos\theta \end{aligned}\right\}.</mrow>
@@ -1045,7 +1045,7 @@
             <!-- page 358 (PDF 378) -->
             <!-- The next paragraph is set in small type. -->
             <p>
-                These results also follow easily from geometrical considerations. The rolling circle passes always through the centre <m>O</m> of the fixed circle; also, if <m>P</m> be the point of the rolling circle which initially coincides with <m>A</m>, the arc <m>IP</m> is equal to the arc <m>IA</m>. Hence, since the radii are as <m>1 : 2</m>, the angle which the arc <m>IP</m> subtends at the circumference of its circle must be equal to the angle which the arc <m>IA</m> subtends at the centre of <em>its</em> circle; that is, <m>OP</m> and <m>OA</m> coincide in direction, and <m>P</m> describes the fixed diameter <m>OA</m>. Again, since the angle <m>POP'</m> is a right angle, the other extremity of the diameter <m>PP'</m> of the rolling circle describes the diameter of the fixed circle which is perpendicular to <m>OA</m>. Hence <m>PP'</m> is a line of constant length whose extremities move on two fixed straight lines at right angles to one another. It is known that under these circumstances any other point on <m>PP'</m> describes an ellipse. Cf. Art. 163, Ex. 1<!-- XREF: ch10, Art. 163, Ex. 1 -->.
+                These results also follow easily from geometrical considerations. The rolling circle passes always through the centre <m>O</m> of the fixed circle; also, if <m>P</m> be the point of the rolling circle which initially coincides with <m>A</m>, the arc <m>IP</m> is equal to the arc <m>IA</m>. Hence, since the radii are as <m>1 : 2</m>, the angle which the arc <m>IP</m> subtends at the circumference of its circle must be equal to the angle which the arc <m>IA</m> subtends at the centre of <em>its</em> circle; that is, <m>OP</m> and <m>OA</m> coincide in direction, and <m>P</m> describes the fixed diameter <m>OA</m>. Again, since the angle <m>POP'</m> is a right angle, the other extremity of the diameter <m>PP'</m> of the rolling circle describes the diameter of the fixed circle which is perpendicular to <m>OA</m>. Hence <m>PP'</m> is a line of constant length whose extremities move on two fixed straight lines at right angles to one another. It is known that under these circumstances any other point on <m>PP'</m> describes an ellipse. Cf. <xref ref="ch10-art-163" text="custom">Art. 163</xref>, Ex. 1.
             </p>
         </example>
         <!-- Original: Art. 138, Ex. 3 -->
@@ -1076,7 +1076,7 @@
             </p>
             <!-- The next paragraph is set in small type. -->
             <p>
-                The connection between this result and that of <xref ref="ch9-ex-138-1" text="custom">Ex. 1</xref>, above, will appear in Art. 168<!-- XREF: ch10, Art. 168 -->.
+                The connection between this result and that of <xref ref="ch9-ex-138-1" text="custom">Ex. 1</xref>, above, will appear in <xref ref="ch10-art-168" text="custom">Art. 168</xref>.
             </p>
         </example>
         <!-- Original: Art. 138, Ex. 4 -->
@@ -1097,7 +1097,7 @@
             </p>
             <!-- page 359 (PDF 379) -->
             <p>
-                This curve is sometimes called the <sq>astroid.</sq> It possesses the property that the length of the tangent intercepted between the coordinate axes is constant. If, in <xref ref="ch9-fig-94" text="custom">Fig. 94</xref>, <m>P</m> be the tracing-point, <m>TP</m> is the tangent, and it is easily seen that the angle <m>CTP</m> is double the angle <m>AOC</m>. Hence <m>HK = 2OT = a</m>. See also Fig. 134, p. 438<!-- XREF: ch10, Fig. 134, page 438 (PDF 458) -->.
+                This curve is sometimes called the <sq>astroid.</sq> It possesses the property that the length of the tangent intercepted between the coordinate axes is constant. If, in <xref ref="ch9-fig-94" text="custom">Fig. 94</xref>, <m>P</m> be the tracing-point, <m>TP</m> is the tangent, and it is easily seen that the angle <m>CTP</m> is double the angle <m>AOC</m>. Hence <m>HK = 2OT = a</m>. See also <xref ref="ch10-fig-134" text="custom">Fig. 134</xref>, p. 438.
             </p>
             <!-- Original: Fig. 94 (PDF 379) -->
             <figure xml:id="ch9-fig-94">
@@ -1222,7 +1222,7 @@
             if the rolling circle has a constant angular velocity its centre <m>C</m> will describe a circle uniformly about <m>O</m>, the centre of the fixed circle, whilst the radius <m>CP</m> which contains the tracing point <m>P</m> has a uniform rotation about <m>C</m>. See Figs. <xref ref="ch9-fig-86" text="custom">86</xref>, <xref ref="ch9-fig-87" text="custom">87</xref>.
         </p>
         <p>
-            Conversely, it may be proved that every epicyclic is either an epi- or a hypo-trochoid; more particularly that every direct epicyclic is an epitrochoid, and every retrograde epicyclic is a hypotrochoid. This may be shewn by a comparison of <xref ref="ch9-eq-139-3" text="custom">(3)</xref>, above, with the results of Art. <xref ref="ch9-art-137" text="custom">137</xref>. A simple geometrical proof will be given later (Art. 168<!-- XREF: ch10, Art. 168 -->), in connection with the theory of the <sq>instantaneous centre.</sq>
+            Conversely, it may be proved that every epicyclic is either an epi- or a hypo-trochoid; more particularly that every direct epicyclic is an epitrochoid, and every retrograde epicyclic is a hypotrochoid. This may be shewn by a comparison of <xref ref="ch9-eq-139-3" text="custom">(3)</xref>, above, with the results of Art. <xref ref="ch9-art-137" text="custom">137</xref>. A simple geometrical proof will be given later (<xref ref="ch10-art-168" text="custom">Art. 168</xref>), in connection with the theory of the <sq>instantaneous centre.</sq>
         </p>
         <!-- The rest of the article, to the end of Ex. 2, is set in small type. -->
         <p>
@@ -1509,7 +1509,7 @@
             1<degree/>. The <sq>equiangular spiral</sq> is defined by the property that the curve makes a constant angle with the radius vector.
         </p>
         <p>
-            Denoting this angle by <m>\alpha</m>, we have, by Art. 55<!-- XREF: ch3, Art. 55 -->,
+            Denoting this angle by <m>\alpha</m>, we have, by <xref ref="ch3-art-55" text="custom">Art. 55</xref>,
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch9-eq-140-1" number="yes">\frac{1}{r}\frac{dr}{d\theta} = \cot\alpha,</mrow>
@@ -1538,7 +1538,7 @@
         </p>
         <!-- page 367 (PDF 387) -->
         <p>
-            Since, by Art. 110<!-- XREF: ch7, Art. 110 -->, we have <m>dr/ds = \cos\alpha</m>, it appears that the length of the curve, between the radii <m>r_1</m>, <m>r_2</m>, is
+            Since, by <xref ref="ch7-art-110" text="custom">Art. 110</xref>, we have <m>dr/ds = \cos\alpha</m>, it appears that the length of the curve, between the radii <m>r_1</m>, <m>r_2</m>, is
             <md>
                 <!-- Original: (3) -->
                 <mrow xml:id="ch9-eq-140-3" number="yes">\int_{r_1}^{r_2}\frac{ds}{dr}\,dr = (r_2 - r_1)\sec\alpha.</mrow>
@@ -1735,7 +1735,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch9-eq-143-1" number="yes">p = r\sin\phi, \quad \frac{1}{r}\frac{dr}{d\theta} = \cot\phi</mrow>
             </md>
-            (for which see Art. 55<!-- XREF: ch3, Art. 55 -->) and the given equation.
+            (for which see <xref ref="ch3-art-55" text="custom">Art. 55</xref>) and the given equation.
         </p>
         <p>
             From <xref ref="ch9-eq-143-1" text="custom">(1)</xref> we obtain
@@ -1774,7 +1774,7 @@
                     <!-- Original: (6) -->
                     <mrow xml:id="ch9-eq-143-6" number="yes">r = 2a\sin\theta</mrow>
                 </md>
-                we have, as in Art. 55<!-- XREF: ch3, Art. 55 -->, <m>\phi = \theta</m>, and therefore <m>p/r = r/2a</m>, or
+                we have, as in <xref ref="ch3-art-55" text="custom">Art. 55</xref>, <m>\phi = \theta</m>, and therefore <m>p/r = r/2a</m>, or
                 <md>
                     <!-- Original: (7) -->
                     <mrow xml:id="ch9-eq-143-7" number="yes">p = r^2/2a.</mrow>
@@ -2043,7 +2043,7 @@
                 <md>
                     <mrow>2a\int_0^{\frac{1}{4}\pi}\frac{d\theta}{\sqrt{(1 - 2\sin^2\theta)}}.</mrow>
                 </md>
-                Prove that, in the notation of elliptic integrals (Art. 109<!-- XREF: ch7, Art. 109 -->), this is equal to
+                Prove that, in the notation of elliptic integrals (<xref ref="ch7-art-109" text="custom">Art. 109</xref>), this is equal to
                 <md>
                     <mrow>\sqrt{2}aF_1\left(\frac{1}{\sqrt{2}}\right)</mrow>
                 </md>
@@ -2687,7 +2687,7 @@
             </md>
         </p>
         <p>
-            If we denote the angles <m>PSS'</m>, <m>PS'S</m> by <m>\theta</m>, <m>\theta'</m>, respectively, and the angles which the radii <m>r</m>, <m>r'</m> make with the tangent by <m>\phi</m>, <m>\phi'</m>, we have, as in Art. 110<!-- XREF: ch7, Art. 110 -->,
+            If we denote the angles <m>PSS'</m>, <m>PS'S</m> by <m>\theta</m>, <m>\theta'</m>, respectively, and the angles which the radii <m>r</m>, <m>r'</m> make with the tangent by <m>\phi</m>, <m>\phi'</m>, we have, as in <xref ref="ch7-art-110" text="custom">Art. 110</xref>,
             <md>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch9-eq-149-2" number="yes">\left.\begin{aligned} \frac{dr}{ds} \amp = \cos\phi, \amp \frac{dr'}{ds} \amp = \cos\phi', \\ r\frac{d\theta}{ds} \amp = \sin\phi, \amp r'\frac{d\theta'}{ds} \amp = \sin\phi' \end{aligned}\right\}.</mrow>

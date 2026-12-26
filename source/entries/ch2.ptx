@@ -152,7 +152,7 @@
         </p>
 
         <p>
-            It appears then that the assemblage of points (Art. 11)<!-- XREF: Art. 11, in ch1 -->
+            It appears then that the assemblage of points (<xref ref="ch1-art-11" text="custom">Art. 11</xref>)
             which represents any differentiable function has at each
             <!-- page 67 (PDF 87) -->
             of its points a definite direction, or a definite <sq>tangent-line.</sq>
@@ -161,7 +161,7 @@
 
         <p>
             The question as to whether a continuous function can be represented by a curve depends,
-            as already stated (Art. 11),<!-- XREF: Art. 11, in ch1 -->
+            as already stated (<xref ref="ch1-art-11" text="custom">Art. 11</xref>),
             on the meaning which we attribute to the term <sq>curve.</sq>
             In its ordinary acceptation, the word implies not merely the idea of a connected assemblage of points,
             but also the existence of a definite tangent-line at every point,
@@ -227,7 +227,7 @@
             will be a function of the time <m>t</m> reckoned from some fixed epoch.
             The relation between these variables is often exhibited graphically by a <sq>curve of positions,</sq>
             in which the abscissæ are proportional to <m>t</m> and the ordinates to <m>s</m>;
-            see Fig. 7, p. 14.<!-- XREF: Fig. 7, page 14 (PDF 34), in ch1 -->
+            see <xref ref="ch1-fig-7" text="custom">Fig. 7</xref>, p. 14.
             If in the interval <m>\delta t</m> the space <m>\delta s</m> is described,
             the ratio <m>\delta s/\delta t</m> is called the <sq>mean velocity</sq> during the interval <m>\delta t</m>;
             <em>i.e.</em> a point moving with a constant velocity equal to this would accomplish
@@ -531,7 +531,7 @@
             <md>
                 <mrow>\frac{\delta y}{\delta x} = \frac{(x + \delta x)^m - x^m}{(x + \delta x) - x}.</mrow>
             </md>
-            It has been shewn in Art. 29, 1<degree/>,<!-- XREF: Art. 29, 1°, in ch1 --> that, for all rational values of <m>m</m>,
+            It has been shewn in <xref ref="ch1-art-29" text="custom">Art. 29</xref>, <xref ref="ch1-art-1" text="custom">1</xref><degree/>, that, for all rational values of <m>m</m>,
             the limiting value of this fraction when <m>\delta x = 0</m> is <m>mx^{m-1}</m>.
             Hence
             <md>
@@ -566,7 +566,7 @@
             <md>
                 <mrow>\lim_{h=0} \left(\frac{\sin\frac{1}{2}h}{\frac{1}{2}h}\right) = 1,</mrow>
             </md>
-            by Art. 29, 2<degree/>;<!-- XREF: Art. 29, 2°, in ch1 -->
+            by <xref ref="ch1-art-29" text="custom">Art. 29</xref>, <xref ref="ch1-art-2" text="custom">2</xref><degree/>;
             and the limiting value of the second factor is <m>\cos x</m>.
             Hence
             <md>
@@ -576,7 +576,7 @@
         </p>
 
         <p>
-            The student should refer to the graph of <m>\sin x</m> on p. 34,<!-- XREF: page 34 (PDF 54), Fig. 18, in ch1 -->
+            The student should refer to the graph of <m>\sin x</m> on <xref ref="ch1-fig-18" text="custom">p. 34</xref>,
             and notice how the gradient of the curve varies in accordance with this formula.
         </p>
 
@@ -618,7 +618,7 @@
 
         <p>
             This shews that the gradient of the curve <m>y = \tan x</m>, between the points of discontinuity,
-            is always positive; see Fig. 19, p. 34.<!-- XREF: Fig. 19, page 34 (PDF 54), in ch1 -->
+            is always positive; see <xref ref="ch1-fig-19" text="custom">Fig. 19</xref>, p. 34.
         </p>
 
         <p>
@@ -632,7 +632,7 @@
                 <mrow>\frac{\delta y}{\delta x} = \frac{e^{x+h} - e^x}{h} = \frac{e^h - 1}{h}\, e^x.</mrow>
             </md>
             <!-- page 73 (PDF 93) -->
-            It was shewn in Art. 29, 3<degree/><!-- XREF: Art. 29, 3°, in ch1 --> that
+            It was shewn in <xref ref="ch1-art-29" text="custom">Art. 29</xref>, <xref ref="ch1-art-3" text="custom">3</xref><degree/> that
             <md>
                 <mrow>\lim_{h=0} \frac{e^h - 1}{h} = 1.</mrow>
             </md>
@@ -668,7 +668,7 @@
         </p>
 
         <p>
-            Again, if <m>a</m> be any positive quantity, we have by the definition of Art. 22 (2),<!-- XREF: Art. 22 (2), in ch1 -->
+            Again, if <m>a</m> be any positive quantity, we have by the definition of <xref ref="ch1-art-22" text="custom">Art. 22</xref> (2),
             <md>
                 <mrow>a^x = e^{x\log a}.</mrow>
             </md>
@@ -722,7 +722,7 @@
                 <mrow xml:id="ch2-eq-36-3" number="yes">y = u + v</mrow>
             </md>,
             where <m>u</m>, <m>v</m> are given functions of <m>x</m>.
-            As in Art. 13,<!-- XREF: Art. 13, in ch1 --> we find
+            As in <xref ref="ch1-art-13" text="custom">Art. 13</xref>, we find
             <md>
                 <mrow>\delta y \amp = \delta u + \delta v,</mrow>
                 <intertext>and therefore</intertext>
@@ -797,7 +797,7 @@
         <p>
             The geometrical meaning of this result is that if all the ordinates of a curve be altered in a given ratio,
             the gradient is altered in the same ratio.
-            Cf. Fig. 24, p. 47.<!-- XREF: Fig. 24, page 47 (PDF 67), in ch1 -->
+            Cf. <xref ref="ch1-fig-24" text="custom">Fig. 24</xref>, p. 47.
         </p>
 
         <p>
@@ -807,7 +807,7 @@
                 <mrow xml:id="ch2-eq-37-3" number="yes">y = uv</mrow>
             </md>,
             where <m>u</m>, <m>v</m> are both functions of <m>x</m>.
-            As in Art. 13,<!-- XREF: Art. 13, in ch1 --> we find
+            As in <xref ref="ch1-art-13" text="custom">Art. 13</xref>, we find
             <md>
                 <mrow>\delta y \amp = (u + \delta u)(v + \delta v) - uv</mrow>
                 <mrow>\amp = v\delta u + u\delta v + \delta u\delta v,</mrow>
@@ -922,7 +922,7 @@
                 <mrow xml:id="ch2-eq-38-1" number="yes">y = \frac{u}{v}</mrow>
             </md>,
             where <m>u</m>, <m>v</m> are given functions of <m>x</m>.
-            As in Art. 13,<!-- XREF: Art. 13, in ch1 --> we find
+            As in <xref ref="ch1-art-13" text="custom">Art. 13</xref>, we find
             <md>
                 <mrow>\delta y \amp = \frac{u + \delta u}{v + \delta v} - \frac{u}{v} = \frac{v\delta u - u\delta v}{v(v + \delta v)},</mrow>
                 <intertext>whence</intertext>
@@ -1748,7 +1748,7 @@
                 <!-- Original: Art. 40 (6) -->
                 <mrow xml:id="ch2-eq-40-6" number="yes">\amp = \frac{\cosh^2 x - \sinh^2 x}{\cosh^2 x} = \operatorname{sech}^2 x</mrow>
             </md>,
-            by Art. 19 (4).<!-- XREF: Art. 19 (4), in ch1 -->
+            by <xref ref="ch1-art-19" text="custom">Art. 19</xref> (4).
         </p>
 
         <p>
@@ -1864,7 +1864,7 @@
         <title>Differentiation of Inverse Functions</title>
 
         <p>
-            If <m>y</m> be a continuous function of <m>x</m>, then under a certain condition (see Art. 20),<!-- XREF: Art. 20, in ch1 -->
+            If <m>y</m> be a continuous function of <m>x</m>, then under a certain condition (see <xref ref="ch1-art-20" text="custom">Art. 20</xref>),
             which is fulfilled in the case of most ordinary mathematical functions,
             <m>x</m> will be a continuous function of <m>y</m>.
         </p>
@@ -2101,7 +2101,7 @@
 
         <p>
             This diminishes as <m>x</m> increases, so that the representative curve becomes less and less inclined to the axis of <m>x</m>.
-            See Fig. 24, p. 47.<!-- XREF: Fig. 24, page 47 (PDF 67), in ch1 -->
+            See <xref ref="ch1-fig-24" text="custom">Fig. 24</xref>, p. 47.
         </p>
 
         <p>
@@ -2133,7 +2133,7 @@
                 <!-- Original: Art. 42 (6) -->
                 <mrow xml:id="ch2-eq-42-6" number="yes">\frac{dy}{dx} = \frac{\mu}{x}</mrow>
             </md>,
-            where <m>\mu = .43429\dots</m> as in Art. 22.<!-- XREF: Art. 22, in ch1 -->
+            where <m>\mu = .43429\dots</m> as in <xref ref="ch1-art-22" text="custom">Art. 22</xref>.
         </p>
 
         <p>
@@ -2602,7 +2602,7 @@
         <p>
             This agrees with <xref ref="ch2-art-42-ex-3" text="custom">Art. 42, Ex. 3</xref>.
             It is to be noticed that <m>y</m> is real only when <m>x \lt 1</m>.
-            See Fig. 22.<!-- XREF: Fig. 22, in ch1 -->
+            See <xref ref="ch1-fig-22" text="custom">Fig. 22</xref>.
         </p>
 
         <p>

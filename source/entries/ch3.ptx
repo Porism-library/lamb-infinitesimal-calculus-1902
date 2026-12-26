@@ -102,7 +102,7 @@
         </p>
 
         <p>
-            If the independent variable be represented geometrically as in Fig. 1, Art. 1,<!-- XREF: ch1, Fig. 1, Art. 1 -->
+            If the independent variable be represented geometrically as in <xref ref="ch1-fig-1" text="custom">Fig. 1</xref>, <xref ref="ch1-art-1" text="custom">Art. 1</xref>,
             and if <m>x = OM</m>, where <m>M</m> is a point within the range considered,
             we may say that if <m>\phi'(x)</m> be positive there is a certain interval to the right of <m>M</m>
             for every point of which the value of the function <m>\phi(x)</m> is greater than its value at <m>M</m>,
@@ -122,7 +122,7 @@
                 <mrow>\phi(x_2) \gt \phi(x_1).</mrow>
             </md>
             For <m>\phi(x)</m>, being by hypothesis differentiable, and therefore continuous,
-            must have (Art. 25)<!-- XREF: ch1, Art. 25 --> a greatest and a least value in the interval from <m>x_1</m> to <m>x_2</m> (inclusive).
+            must have (<xref ref="ch1-art-25" text="custom">Art. 25</xref>) a greatest and a least value in the interval from <m>x_1</m> to <m>x_2</m> (inclusive).
             And the preceding argument shews that the <em>greatest</em> value cannot occur at the beginning of the interval,
             or in the interior; it must therefore occur at the end.
             Similarly the <em>least</em> value of <m>\phi(x)</m> must occur at the beginning of the interval.
@@ -246,7 +246,7 @@
 
         <p>
             For, either <m>\phi(x)</m> is constantly zero throughout the interval from <m>a</m> to <m>b</m>,
-            or it will have (Art. 25)<!-- XREF: ch1, Art. 25 --> a greatest or a least value for some value (<m>x_1</m>) of <m>x</m> within this interval.
+            or it will have (<xref ref="ch1-art-25" text="custom">Art. 25</xref>) a greatest or a least value for some value (<m>x_1</m>) of <m>x</m> within this interval.
             In the former case we shall have <m>\phi'(x) = 0</m> throughout the interval;
             in the latter case <m>\phi'(x_1)</m> cannot be either positive or negative
             (<xref ref="ch3-art-47" text="custom">Art. 47</xref>)
@@ -257,8 +257,8 @@
             The geometrical statement of this theorem is that if a curve meets the axis of <m>x</m> at two points,
             and if the gradient is everywhere finite, there must be at least one intervening point
             at which the tangent is parallel to the axis of <m>x</m>.
-            See, for example, the graph of <m>\sin x</m> on p. 34;<!-- XREF: ch1, Fig. 18, page 34 (PDF 54), the graph of sin x -->
-            also Fig. 13, p. 27.<!-- XREF: ch1, Fig. 13, page 27 (PDF 47) -->
+            See, for example, the graph of <m>\sin x</m> on <xref ref="ch1-fig-18" text="custom">p. 34</xref>;
+            also <xref ref="ch1-fig-13" text="custom">Fig. 13</xref>, p. 27.
         </p>
 
         <!-- page 104 (PDF 124) -->
@@ -376,7 +376,7 @@
                     <!-- On the page this line begins with the words "the signs of φ(x) are", the signs set under the values above. -->
                     <mrow>-, \quad +, \quad -, \quad +,</mrow>
                 </md>
-                respectively, so that <m>\phi(x)</m> must in fact vanish once (by Art. 10)<!-- XREF: ch1, Art. 10 -->
+                respectively, so that <m>\phi(x)</m> must in fact vanish once (by <xref ref="ch1-art-10" text="custom">Art. 10</xref>)
                 in each of the above intervals.
                 Hence there are three real roots.
                 The figure shews the graph of <m>\phi(x)</m>.
@@ -544,7 +544,7 @@
             In geometrical language, when the ordinate of a curve is a maximum the gradient must change from positive to negative;
             when the ordinate is a minimum the gradient must change from negative to positive.
             This is abundantly illustrated in our diagrams; see, for example,
-            Figs. 13, 17, 18,<!-- XREF: ch1, Figs. 13, 17, 18 --> <xref ref="ch3-fig-33" text="custom">33</xref>.
+            <xref ref="ch1-fig-13" text="custom">Figs. 13</xref>, <xref ref="ch1-fig-17" text="custom">17</xref>, <xref ref="ch1-fig-18" text="custom">18</xref>, <xref ref="ch3-fig-33" text="custom">33</xref>.
         </p>
 
         <!-- Original: Art. 50, Ex. 1 -->
@@ -584,7 +584,7 @@
             </p>
 
             <p>
-                The graph of the function <xref ref="ch3-eq-50-1"/> has been given in Fig. 13, p. 27.<!-- XREF: ch1, Fig. 13, page 27 (PDF 47) -->
+                The graph of the function <xref ref="ch3-eq-50-1"/> has been given in <xref ref="ch1-fig-13" text="custom">Fig. 13</xref>, p. 27.
             </p>
         </example>
 
@@ -632,7 +632,7 @@
                 As <m>x</m> increases (algebraically) through the value <m>-1</m>, <m>1 - x^2</m> changes sign from <m>-</m> to <m>+</m>.
                 As <m>x</m> increases through <m>+1</m>, <m>1 - x^2</m> changes sign from <m>+</m> to <m>-</m>.
                 Hence for <m>x = -1</m> we have a minimum value <m>-1</m> of <m>\phi(x)</m>, and for <m>x = 1</m> a maximum value 1.
-                See Fig. 17, p. 31.<!-- XREF: ch1, Fig. 17, page 31 (PDF 51) -->
+                See <xref ref="ch1-fig-17" text="custom">Fig. 17</xref>, p. 31.
             </p>
         </example>
 
@@ -650,7 +650,7 @@
                     <mrow xml:id="ch3-eq-50-7" number="yes">\phi'(x) = \frac{2(1 + x^2)}{(1 - x^2)^2}.</mrow>
                 </md>
                 Here <m>\phi'(x)</m> is always positive, and the function <m>\phi(x)</m> has no finite maxima or minima.
-                See Fig. 16, p. 31.<!-- XREF: ch1, Fig. 16, page 31 (PDF 51) -->
+                See <xref ref="ch1-fig-16" text="custom">Fig. 16</xref>, p. 31.
             </p>
         </example>
 
@@ -689,7 +689,7 @@
 
         <!-- page 110 (PDF 130) -->
         <p>
-            Whenever the derived function <m>\phi'(x)</m> vanishes, the rate of increase (Art. 33)<!-- XREF: ch2, Art. 33 -->
+            Whenever the derived function <m>\phi'(x)</m> vanishes, the rate of increase (<xref ref="ch2-art-33" text="custom">Art. 33</xref>)
             of the original function <m>\phi(x)</m> is momentarily zero, and the value of <m>\phi(x)</m> is said to be <sq>stationary.</sq>
             As already stated, a stationary value is not necessarily a maximum or minimum,
             for cases may of course occur in which <m>\phi'(x)</m> vanishes without changing sign.
@@ -729,10 +729,10 @@
             <!-- page 111 (PDF 131) -->
             continuous as well as determinate (and finite).
             It can then only change sign by passing through the value zero;
-            and it is further evident from Art. 10<!-- XREF: ch1, Art. 10 --> that the changes (if there are more than one)
+            and it is further evident from <xref ref="ch1-art-10" text="custom">Art. 10</xref> that the changes (if there are more than one)
             will take place from <m>+</m> to <m>-</m>, and from <m>-</m> to <m>+</m>, alternately.
             The maxima and minima will therefore occur alternately.
-            See Fig. 18, p. 34.<!-- XREF: ch1, Fig. 18, page 34 (PDF 54) -->
+            See <xref ref="ch1-fig-18" text="custom">Fig. 18</xref>, p. 34.
         </p>
     </section>
 
@@ -1777,7 +1777,7 @@
         <title>Geometrical Applications of the Derived Function. Cartesian Coordinates</title>
 
         <p>
-            We have seen (Art. 32)<!-- XREF: ch2, Art. 32 --> that if <m>\psi</m> denotes the angle which the tangent,
+            We have seen (<xref ref="ch2-art-32" text="custom">Art. 32</xref>) that if <m>\psi</m> denotes the angle which the tangent,
             drawn to the right, at any point of the curve
             <md>
                 <!-- Original: Art. 53 (1) -->
@@ -2104,7 +2104,7 @@
                 <!-- Original: Art. 55 (2), followed on the page by the footnote mark "*" -->
                 <mrow xml:id="ch3-eq-55-2" number="yes">\tan\phi = r\frac{d\theta}{dr}.</mrow>
             </md>
-            <!-- Original: footnote *, its mark printed after the equation number "(2)*"; PreTeXt allows no fn inside display mathematics, and an fn holds no display, so the footnote's formula is set inline. --><fn xml:id="ch3-fn-2">The argument, which is an application of a principle stated in Art. 30,<!-- XREF: ch1, Art. 30 --> may be amplified as follows. We have, exactly, <m>\tan PP'O = \dfrac{r\sin\delta\theta}{\delta r + 2r\sin^2\frac{1}{2}\delta\theta} = r\dfrac{\delta\theta}{\delta r} \cdot \dfrac{\sin\delta\theta}{\delta\theta} \cdot \dfrac{1}{1 + \dfrac{r\delta\theta}{\delta r} \cdot \dfrac{\sin\frac{1}{2}\delta\theta}{\frac{1}{2}\delta\theta} \cdot \sin\frac{1}{2}\delta\theta}</m>, and the limiting value of this is evidently <m>rd\theta/dr</m>.</fn>
+            <!-- Original: footnote *, its mark printed after the equation number "(2)*"; PreTeXt allows no fn inside display mathematics, and an fn holds no display, so the footnote's formula is set inline. --><fn xml:id="ch3-fn-2">The argument, which is an application of a principle stated in <xref ref="ch1-art-30" text="custom">Art. 30</xref>, may be amplified as follows. We have, exactly, <m>\tan PP'O = \dfrac{r\sin\delta\theta}{\delta r + 2r\sin^2\frac{1}{2}\delta\theta} = r\dfrac{\delta\theta}{\delta r} \cdot \dfrac{\sin\delta\theta}{\delta\theta} \cdot \dfrac{1}{1 + \dfrac{r\delta\theta}{\delta r} \cdot \dfrac{\sin\frac{1}{2}\delta\theta}{\frac{1}{2}\delta\theta} \cdot \sin\frac{1}{2}\delta\theta}</m>, and the limiting value of this is evidently <m>rd\theta/dr</m>.</fn>
             Here <m>\theta</m> is regarded as a function of <m>r</m>.
             If <m>r</m> be regarded as a function of <m>\theta</m>, the formula is
             <md>
@@ -2236,7 +2236,7 @@
         <exercise xml:id="ch3-examples-16-4">
             <statement>
                 <p>
-                    In the exponential curve (Fig. 20, p. 38)<!-- XREF: ch1, Fig. 20, page 38 (PDF 58) -->
+                    In the exponential curve (<xref ref="ch1-fig-20" text="custom">Fig. 20</xref>, p. 38)
                     <md>
                         <mrow>y = be^{x/a},</mrow>
                     </md>
@@ -2770,7 +2770,7 @@
                 <!-- Original: Art. 59 (2) -->
                 <mrow xml:id="ch3-eq-59-2" number="yes">\frac{\partial\phi}{\partial x} = 0, \qquad \frac{\partial\phi}{\partial y} = 0,</mrow>
             </md>
-            where the differential coefficients are <sq>partial,</sq> as in Art. 45.<!-- XREF: ch2, Art. 45 -->
+            where the differential coefficients are <sq>partial,</sq> as in <xref ref="ch2-art-45" text="custom">Art. 45</xref>.
             For if <m>u</m> be greater (or less) than any other value of the function obtained by varying <m>x</m>, <m>y</m>
             within certain limits, <m>u</m> will
             <!-- The page sets the accented "à" upright and "fortiori" in italic. -->
@@ -2874,7 +2874,7 @@
         </p>
 
         <p>
-            In the geometrical representation (Art. 45),<!-- XREF: ch2, Art. 45 --> <m>\delta u</m> is the difference of altitude
+            In the geometrical representation (<xref ref="ch2-art-45" text="custom">Art. 45</xref>), <m>\delta u</m> is the difference of altitude
             of the two points of a surface which correspond to two points (<m>x</m>, <m>y</m>) and
             (<m>x + \delta x</m>, <m>y + \delta y</m>) of the horizontal plane <m>xy</m>.
         </p>
@@ -3109,7 +3109,7 @@
                 <!-- Original: Art. 62 (6) -->
                 <mrow xml:id="ch3-eq-62-6" number="yes">\frac{d(uv)}{dx} = v\frac{du}{dx} + u\frac{dv}{dx},</mrow>
             </md>
-            in agreement with Art. 37.<!-- XREF: ch2, Art. 37 -->
+            in agreement with <xref ref="ch2-art-37" text="custom">Art. 37</xref>.
         </p>
 
         <p>
@@ -3122,7 +3122,7 @@
             <md>
                 <mrow>\partial\phi/\partial u = vu^{v-1}, \quad \partial\phi/\partial v = u^v \cdot \log u,</mrow>
             </md>
-            by Art. 35.<!-- XREF: ch2, Art. 35 -->
+            by <xref ref="ch2-art-35" text="custom">Art. 35</xref>.
             Hence
             <md>
                 <!-- Original: Art. 62 (8) -->
@@ -3143,7 +3143,7 @@
                 <!-- Original: Art. 62 (10) -->
                 <mrow xml:id="ch3-eq-62-10" number="yes">\frac{\partial\phi}{\partial x} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0.</mrow>
             </md>
-            This is an extension of a result given in Art. 46.<!-- XREF: ch2, Art. 46 -->
+            This is an extension of a result given in <xref ref="ch2-art-46" text="custom">Art. 46</xref>.
         </p>
     </section>
 

@@ -9,7 +9,7 @@
     <section xml:id="ch14-art-201">
         <title>Form of the Expansion</title>
         <p>
-            Let <m>f(x)</m> be any function of <m>x</m> which admits of expansion in a convergent power-series for all values of <m>x</m> within certain limits <m>\pm\alpha</m>. It has been proved, in Art. 198<!-- XREF: ch13, Art. 198 -->, that the derived function <m>f'(x)</m> will be given by a similar series, obtained by differentiating the original series term by term, for all values of <m>x</m> between <m>\pm\alpha</m>. By a second application of the theorem cited,<!-- The page shows a speck above the comma after "cited" (it could be read as a semicolon); the comma is the sensible reading. --> the value of <m>f''(x)</m> will be obtained, for values of <m>x</m> between the above limits, by differentiating the series for <m>f'(x)</m> term by term. And so on. Hence, writing
+            Let <m>f(x)</m> be any function of <m>x</m> which admits of expansion in a convergent power-series for all values of <m>x</m> within certain limits <m>\pm\alpha</m>. It has been proved, in <xref ref="ch13-art-198" text="custom">Art. 198</xref>, that the derived function <m>f'(x)</m> will be given by a similar series, obtained by differentiating the original series term by term, for all values of <m>x</m> between <m>\pm\alpha</m>. By a second application of the theorem cited,<!-- The page shows a speck above the comma after "cited" (it could be read as a semicolon); the comma is the sensible reading. --> the value of <m>f''(x)</m> will be obtained, for values of <m>x</m> between the above limits, by differentiating the series for <m>f'(x)</m> term by term. And so on. Hence, writing
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch14-eq-201-1" number="yes">f(x) = A_0 + A_1x + A_2x^2 + \ldots + A_nx^n + \ldots,</mrow>
@@ -95,7 +95,7 @@
             which is the well-known Binomial Expansion.
         </p>
         <p>
-            That Taylor's Theorem cannot hold in all cases, without qualification, is shewn by the fact that the series on the right-hand is divergent if <m>|x| \gt |a|</m>. For <m>|x| \lt |a|</m> the series is convergent, but it is not legitimate to affirm on the basis of the investigation of Art. <xref ref="ch14-art-201" text="custom">201</xref> that its sum is then equal to <m>(a + x)^m</m><!-- Original: footnote * --><fn xml:id="ch14-fn-574">There are in fact cases where Taylor's expansion is convergent, whilst the sum is <em>not</em> equal to <m>\phi(a + x)</m>.</fn>. A valid proof of the equality has been given in Art. 200<!-- XREF: ch13, Art. 200 -->.
+            That Taylor's Theorem cannot hold in all cases, without qualification, is shewn by the fact that the series on the right-hand is divergent if <m>|x| \gt |a|</m>. For <m>|x| \lt |a|</m> the series is convergent, but it is not legitimate to affirm on the basis of the investigation of Art. <xref ref="ch14-art-201" text="custom">201</xref> that its sum is then equal to <m>(a + x)^m</m><!-- Original: footnote * --><fn xml:id="ch14-fn-574">There are in fact cases where Taylor's expansion is convergent, whilst the sum is <em>not</em> equal to <m>\phi(a + x)</m>.</fn>. A valid proof of the equality has been given in <xref ref="ch13-art-200" text="custom">Art. 200</xref>.
         </p>
         <p xml:id="ch14-art-202-2">
             2<degree/>. If
@@ -116,7 +116,7 @@
                 <!-- Original: (5) -->
                 <mrow xml:id="ch14-eq-202-5" number="yes">e^x = 1 + x + \frac{x^2}{1\,.\,2} + \frac{x^3}{1\,.\,2\,.\,3} + \ldots + \frac{x^n}{n!} + \ldots.</mrow>
             </md>
-            This is in any case a mere verification, as the series on the right-hand was adopted in Art. 17<!-- XREF: ch1, Art. 17 --> as the definition of <m>e^x</m>.
+            This is in any case a mere verification, as the series on the right-hand was adopted in <xref ref="ch1-art-17" text="custom">Art. 17</xref> as the definition of <m>e^x</m>.
         </p>
         <p xml:id="ch14-art-202-3">
             <!-- page 575 (PDF 595) -->
@@ -125,7 +125,7 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="ch14-eq-202-6" number="yes">f(x) = \cos x.</mrow>
             </md>
-            It was shewn in Art. 63<!-- XREF: ch4, Art. 63 --> that this makes
+            It was shewn in <xref ref="ch4-art-63" text="custom">Art. 63</xref> that this makes
             <md>
                 <mrow>f^{(n)}(x) = \cos(x + \tfrac{1}{2}n\pi),</mrow>
             </md>
@@ -254,7 +254,7 @@
                 <!-- Original: (3) -->
                 <mrow xml:id="ch14-eq-203-3" number="yes">A_0 + A_1x + A_2x^2 + \ldots + A_{n-1}x^{n-1},</mrow>
             </md>
-            has already been utilized in Art. 112<!-- XREF: ch7, Art. 112 -->. The plan there adopted was to determine the <m>n</m> coefficients <m>A_0</m>, <m>A_1</m>, <m>A_2</m>, <m>\ldots</m> <m>A_{n-1}</m> so that the function <xref ref="ch14-eq-203-3" text="custom">(3)</xref> should be equal to <m>f(x)</m> for <m>n</m> assigned values of <m>x</m>, which were distributed at equal intervals over a certain range. In the present case, the <m>n</m> values of <m>x</m> are taken to be ultimately coincident with <m>0</m>; in other words, the coefficients are chosen so as to make the function <xref ref="ch14-eq-203-3" text="custom">(3)</xref> and its first <m>n - 1</m> derivatives coincide respectively with <m>f(x)</m> and its first <m>n - 1</m> derivatives for the particular value <m>x = 0</m>. The result of this determination is, by Art. <xref ref="ch14-art-201" text="custom">201</xref>, the function <m>\Phi_n(x)</m>.
+            has already been utilized in <xref ref="ch7-art-112" text="custom">Art. 112</xref>. The plan there adopted was to determine the <m>n</m> coefficients <m>A_0</m>, <m>A_1</m>, <m>A_2</m>, <m>\ldots</m> <m>A_{n-1}</m> so that the function <xref ref="ch14-eq-203-3" text="custom">(3)</xref> should be equal to <m>f(x)</m> for <m>n</m> assigned values of <m>x</m>, which were distributed at equal intervals over a certain range. In the present case, the <m>n</m> values of <m>x</m> are taken to be ultimately coincident with <m>0</m>; in other words, the coefficients are chosen so as to make the function <xref ref="ch14-eq-203-3" text="custom">(3)</xref> and its first <m>n - 1</m> derivatives coincide respectively with <m>f(x)</m> and its first <m>n - 1</m> derivatives for the particular value <m>x = 0</m>. The result of this determination is, by Art. <xref ref="ch14-art-201" text="custom">201</xref>, the function <m>\Phi_n(x)</m>.
         </p>
         <p>
             In the graphical representation, the parabolic curve <m>y = \Phi_n(x)</m> is determined so as to have contact of the <m>(n - 1)</m>th order (see Art. <xref ref="ch14-art-206" text="custom">206</xref>) with a given curve <m>y = f(x)</m> at the point <m>x = 0</m>; and the problem is, to find limits to the possible deviation of one curve from the other, as measured by the difference of the ordinates, for values of <m>x</m> lying within a certain range. This is illustrated by <xref ref="ch14-fig-152" text="custom">Fig. 149</xref><!-- As printed: "Fig. 149"; the figure meant (y = log(1 + x) and its approximation-curves) is the one labelled Fig. 152 on p. 578. -->, which shews the curve
@@ -336,7 +336,7 @@
             where <m>C</m> is some quantity between <m>A</m> and <m>B</m>.
         </p>
         <p>
-            In the present application, since <m>\Phi_n(x)</m> is a rational integral function of degree <m>n - 1</m>, its <m>n</m>th derivative is zero (Art. 63<!-- XREF: ch4, Art. 63 -->); and the <m>n</m>th derivative of <m>R_n(x)</m> is therefore, by <xref ref="ch14-eq-203-1" text="custom">(1)</xref>, equal to <m>f^{(n)}(x)</m>, if this latter derivative exist. We infer, then, that
+            In the present application, since <m>\Phi_n(x)</m> is a rational integral function of degree <m>n - 1</m>, its <m>n</m>th derivative is zero (<xref ref="ch4-art-63" text="custom">Art. 63</xref>); and the <m>n</m>th derivative of <m>R_n(x)</m> is therefore, by <xref ref="ch14-eq-203-1" text="custom">(1)</xref>, equal to <m>f^{(n)}(x)</m>, if this latter derivative exist. We infer, then, that
             <md>
                 <!-- Original: (13) -->
                 <mrow xml:id="ch14-eq-203-13" number="yes">R_n(x) = C\frac{x^n}{n\,!},</mrow>
@@ -390,7 +390,7 @@
                 <!-- Original: (19) -->
                 <mrow xml:id="ch14-eq-203-19" number="yes">\phi(a + h) = \phi(a) + h\phi'(a) + \tfrac{1}{2}h^2\phi''(a + \theta h).</mrow>
             </md>
-            These agree with Art. 56 (9)<!-- XREF: ch3, Art. 56 (9) --> and Art. 66 (23)<!-- XREF: ch4, Art. 66 (23) -->, respectively.
+            These agree with <xref ref="ch3-art-56" text="custom">Art. 56</xref> (9) and Art. 66 (23)<!-- XREF: ch4, Art. 66 (23) -->, respectively.
         </p>
         <p>
             Another form of remainder may be investigated as follows. If <m>F(x)</m> be subject to the conditions stated in <xref ref="ch14-eq-203-6" text="custom">(6)</xref>, we find by an integration by parts
@@ -625,7 +625,7 @@
             instance is the contact of a curve with its tangent line. And whenever two curves have contact of the first order, they have a common tangent line.
         </p>
         <p>
-            Again, if two curves intersect in <em>three</em> points, and if by continuous modification of one curve these three points are made to coalesce into a single point <m>P</m>, then the two curves are said ultimately to have contact <sq>of the second order</sq> at <m>P</m>. An instance is the contact of a curve with its osculating circle (Art. 154<!-- XREF: ch10, Art. 154 -->).
+            Again, if two curves intersect in <em>three</em> points, and if by continuous modification of one curve these three points are made to coalesce into a single point <m>P</m>, then the two curves are said ultimately to have contact <sq>of the second order</sq> at <m>P</m>. An instance is the contact of a curve with its osculating circle (<xref ref="ch10-art-154" text="custom">Art. 154</xref>).
         </p>
         <p>
             Let us suppose that the two curves
@@ -638,7 +638,7 @@
                 <!-- Original: (2) -->
                 <mrow xml:id="ch14-eq-206-2" number="yes">F(x) \equiv \phi(x) - \psi(x),</mrow>
             </md>
-            which represents the difference of the ordinates of the two curves, will vanish for <m>x = x_0</m>, <m>x_1</m>, <m>x_2</m>. Hence, on the usual assumptions as to the continuity of <m>F(x)</m> and <m>F'(x)</m>, the derived function <m>F'(x)</m> will, by the theorem of Art. 48<!-- XREF: ch3, Art. 48 -->, vanish for some value of <m>x</m> between <m>x_0</m> and <m>x_1</m>, say for <m>x = x_0'</m>, and again for some value of <m>x</m> between <m>x_1</m> and <m>x_2</m>, say for <m>x = x_1'</m>. Hence, by another application of the theorem referred to, if <m>F''(x)</m> be continuous in the interval from <m>x_0'</m> to <m>x_1'</m>, it will vanish for some value of <m>x</m> between <m>x_0'</m> and <m>x_1'</m>, say for <m>x = x_0''</m>. Hence if, by continuous modification of one of the curves <xref ref="ch14-eq-206-1" text="custom">(1)</xref>, the three points <m>x = x_0</m>, <m>x_1</m>, <m>x_2</m> be made to coalesce into the one point <m>x = x_0</m>, the values of <m>F(x_0)</m>, <m>F'(x_0)</m>, <m>F''(x_0)</m> will all be zero; <em>i.e.</em> we shall have
+            which represents the difference of the ordinates of the two curves, will vanish for <m>x = x_0</m>, <m>x_1</m>, <m>x_2</m>. Hence, on the usual assumptions as to the continuity of <m>F(x)</m> and <m>F'(x)</m>, the derived function <m>F'(x)</m> will, by the theorem of <xref ref="ch3-art-48" text="custom">Art. 48</xref>, vanish for some value of <m>x</m> between <m>x_0</m> and <m>x_1</m>, say for <m>x = x_0'</m>, and again for some value of <m>x</m> between <m>x_1</m> and <m>x_2</m>, say for <m>x = x_1'</m>. Hence, by another application of the theorem referred to, if <m>F''(x)</m> be continuous in the interval from <m>x_0'</m> to <m>x_1'</m>, it will vanish for some value of <m>x</m> between <m>x_0'</m> and <m>x_1'</m>, say for <m>x = x_0''</m>. Hence if, by continuous modification of one of the curves <xref ref="ch14-eq-206-1" text="custom">(1)</xref>, the three points <m>x = x_0</m>, <m>x_1</m>, <m>x_2</m> be made to coalesce into the one point <m>x = x_0</m>, the values of <m>F(x_0)</m>, <m>F'(x_0)</m>, <m>F''(x_0)</m> will all be zero; <em>i.e.</em> we shall have
             <md>
                 <!-- Original: (3) -->
                 <mrow xml:id="ch14-eq-206-3" number="yes">\phi(x) = \psi(x),\ \phi'(x) = \psi'(x),\ \phi''(x) = \psi''(x),</mrow>
@@ -686,7 +686,7 @@
                     <!-- Original: (9) -->
                     <mrow xml:id="ch14-eq-206-9" number="yes">\rho = \frac{\left\{1 + \left(\dfrac{dy}{dx}\right)^2\right\}^{\frac{3}{2}}}{\dfrac{d^2y}{dx^2}};</mrow>
                 </md>
-                cf. Art. 152<!-- XREF: ch10, Art. 152 -->.
+                cf. <xref ref="ch10-art-152" text="custom">Art. 152</xref>.
             </p>
         </example>
         <p>
@@ -717,7 +717,7 @@
             where <m>1 \gt \theta \gt 0</m>. Hence, if <m>h</m> be infinitely small, the difference of the ordinates is in general a small quantity of the order <m>n + 1</m>. Moreover, it will or will not change sign with <m>h</m>, according as <m>n</m> is even or odd.
         </p>
         <p>
-            For example, the deviation of a curve from a tangent line, in the neighbourhood of the point of contact, is in general a small quantity of the second order, and the curve does not in general cross the tangent at the point. Again, the deviation of a curve from the osculating circle is a small quantity of the third order, and the curve in general crosses the circle. See Fig. 123, p. 422<!-- XREF: ch10, Fig. 123, page 422 (PDF 442) -->. But if the contact with the circle be of the fourth order, as at the vertex of a conic, the curve does not cross the circle. The same thing is further illustrated in <xref ref="ch14-fig-152" text="custom">Fig. 149, p. 572</xref><!-- As printed: "Fig. 149, p. 572"; the figure meant (the curves numbered 1 to 6 about y = log(1 + x)) is Fig. 152, on p. 578. -->, where the curves numbered 1, 3, 5 do not cross the curve <m>y = \log(1 + x)</m> at the origin, whilst the curves numbered 2, 4, 6 do cross it.
+            For example, the deviation of a curve from a tangent line, in the neighbourhood of the point of contact, is in general a small quantity of the second order, and the curve does not in general cross the tangent at the point. Again, the deviation of a curve from the osculating circle is a small quantity of the third order, and the curve in general crosses the circle. See <xref ref="ch10-fig-123" text="custom">Fig. 123</xref>, p. 422. But if the contact with the circle be of the fourth order, as at the vertex of a conic, the curve does not cross the circle. The same thing is further illustrated in <xref ref="ch14-fig-152" text="custom">Fig. 149, p. 572</xref><!-- As printed: "Fig. 149, p. 572"; the figure meant (the curves numbered 1 to 6 about y = log(1 + x)) is Fig. 152, on p. 578. -->, where the curves numbered 1, 3, 5 do not cross the curve <m>y = \log(1 + x)</m> at the origin, whilst the curves numbered 2, 4, 6 do cross it.
         </p>
     </section>
 
@@ -795,7 +795,7 @@
             Let the tangent and normal at any point <m>O</m> of a plane curve be taken as axes of coordinates; it is required to express the coordinates of a neighbouring point <m>P</m> of the curve in terms of the arc <m>OP</m>, <m>= s</m>, say.
         </p>
         <p>
-            If, for brevity, we use accents to denote differentiations with respect to <m>s</m>, we have, as in Art. 109<!-- XREF: ch7, Art. 109 -->,
+            If, for brevity, we use accents to denote differentiations with respect to <m>s</m>, we have, as in <xref ref="ch7-art-109" text="custom">Art. 109</xref>,
             <md>
                 <!-- Original: (1) -->
                 <mrow xml:id="ch14-eq-208-1" number="yes">x' = \cos\psi, \quad y' = \sin\psi,</mrow>
@@ -1037,7 +1037,7 @@
         <!-- Original: Ex. 20 -->
         <exercise xml:id="ch14-liv-20">
             <p>
-                Prove that when <m>h</m> is sufficiently small the error in Simpson's formula (Art. 112 (8)<!-- XREF: ch7, Art. 112 (8) -->) of approximate integration is equal to
+                Prove that when <m>h</m> is sufficiently small the error in Simpson's formula (<xref ref="ch7-art-112" text="custom">Art. 112</xref> (8)) of approximate integration is equal to
                 <md>
                     <mrow>\tfrac{1}{90}h^5\frac{d^4y}{dx^4},</mrow>
                 </md>
@@ -1298,7 +1298,7 @@
                 <!-- Original: (5) -->
                 <mrow xml:id="ch14-eq-210-5" number="yes">F(x) = \phi(x, y + k) - \phi(x, y).</mrow>
             </md>
-            By the mean-value theorem of Art. 56 (8)<!-- XREF: ch3, Art. 56 (8) -->, we have
+            By the mean-value theorem of <xref ref="ch3-art-56" text="custom">Art. 56</xref> (8), we have
             <md>
                 <!-- Original: (6) -->
                 <mrow xml:id="ch14-eq-210-6" number="yes">F(x + h) - F(x) = hF'(x + \theta_1h),</mrow>
@@ -1391,7 +1391,7 @@
                     <!-- Original: (18) -->
                     <mrow xml:id="ch14-eq-210-18" number="yes">M\,dx + N\,dy</mrow>
                 </md>
-                should be an exact differential (Art. 174<!-- XREF: ch11, Art. 174 -->) is
+                should be an exact differential (<xref ref="ch11-art-174" text="custom">Art. 174</xref>) is
                 <md>
                     <!-- Original: (19) -->
                     <mrow xml:id="ch14-eq-210-19" number="yes">\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}.</mrow>
@@ -1421,7 +1421,7 @@
                     <!-- Original: (22) -->
                     <mrow xml:id="ch14-eq-210-22" number="yes">\frac{\partial}{\partial x}\left(N - \frac{\partial v}{\partial y}\right) = 0.</mrow>
                 </md>
-                This shews (Art. 56<!-- XREF: ch3, Art. 56 -->) that the function <m>N - \partial v/\partial y</m> is constant so far as <m>x</m> is concerned. Denoting its value by <m>f'(y)</m>, we have
+                This shews (<xref ref="ch3-art-56" text="custom">Art. 56</xref>) that the function <m>N - \partial v/\partial y</m> is constant so far as <m>x</m> is concerned. Denoting its value by <m>f'(y)</m>, we have
                 <md>
                     <!-- Original: (23) -->
                     <mrow xml:id="ch14-eq-210-23" number="yes">N = \frac{\partial v}{\partial y} + f'(y).</mrow>
@@ -1526,7 +1526,7 @@
             </md>
         </p>
         <p>
-            Again, if <m>u</m> be any function of the independent variables <m>x</m>, <m>y</m>, and if, as in Art. 60<!-- XREF: ch3, Art. 60 -->, <m>\delta u</m> denote the increment of <m>u</m> due to given increments <m>\delta x</m>, <m>\delta y</m> of these variables, the formula is equivalent to
+            Again, if <m>u</m> be any function of the independent variables <m>x</m>, <m>y</m>, and if, as in <xref ref="ch3-art-60" text="custom">Art. 60</xref>, <m>\delta u</m> denote the increment of <m>u</m> due to given increments <m>\delta x</m>, <m>\delta y</m> of these variables, the formula is equivalent to
             <md>
                 <!-- Original: (9) -->
                 <mrow xml:id="ch14-eq-211-9" number="yes">\delta u = \frac{\partial u}{\partial x}\delta x + \frac{\partial u}{\partial y}\delta y + \tfrac{1}{2}\left\{\frac{\partial^2u}{\partial x^2}(\delta x)^2 + 2\frac{\partial^2u}{\partial x\,\partial y}\delta x\,\delta y + \frac{\partial^2u}{\partial y^2}(\delta y)^2\right\} + \ldots.</mrow>
@@ -1619,7 +1619,7 @@
     <section xml:id="ch14-art-212">
         <title>Maxima and Minima of a Function of Two Variables. Geometrical Interpretation</title>
         <p>
-            We may utilize the generalized form of Taylor's Theorem to carry a step further the discussion (see Art. 59<!-- XREF: ch3, Art. 59 -->) of the maxima and minima of a function (<m>u</m>) of two independent variables (<m>x</m>, <m>y</m>).
+            We may utilize the generalized form of Taylor's Theorem to carry a step further the discussion (see <xref ref="ch3-art-59" text="custom">Art. 59</xref>) of the maxima and minima of a function (<m>u</m>) of two independent variables (<m>x</m>, <m>y</m>).
         </p>
         <p>
             It appears from Art. <xref ref="ch14-eq-211-9" text="custom">211 (9)</xref> that when <m>\delta x</m>, <m>\delta y</m> are continually diminished in absolute value, preserving any given ratio to one another, the sign of <m>\delta u</m> is ultimately that of
@@ -1632,7 +1632,7 @@
                 <!-- Original: (2) -->
                 <mrow xml:id="ch14-eq-212-2" number="yes">\frac{\partial u}{\partial x} = 0, \quad \frac{\partial u}{\partial y} = 0</mrow>
             </md>
-            <!-- Original: footnote * ; the page prints the mark after the equation number, "(2)*"; PreTeXt allows no fn inside display mathematics. --><fn xml:id="ch14-fn-603">It is assumed in the investigation of Art. <xref ref="ch14-art-211" text="custom">211</xref> that these derivatives are continuous and therefore finite. That is, we exclude <em>ab initio</em> the two-dimensional analogues of the cases considered in Art. 51<!-- XREF: ch3, Art. 51 -->.</fn>
+            <!-- Original: footnote * ; the page prints the mark after the equation number, "(2)*"; PreTeXt allows no fn inside display mathematics. --><fn xml:id="ch14-fn-603">It is assumed in the investigation of Art. <xref ref="ch14-art-211" text="custom">211</xref> that these derivatives are continuous and therefore finite. That is, we exclude <em>ab initio</em> the two-dimensional analogues of the cases considered in <xref ref="ch3-art-51" text="custom">Art. 51</xref>.</fn>
             simultaneously.
         </p>
         <p>
@@ -1665,7 +1665,7 @@
                 <!-- Original: (7) -->
                 <mrow xml:id="ch14-eq-212-7" number="yes">\frac{\partial^2u}{\partial x^2}\,\frac{\partial^2u}{\partial y^2} \lt \left(\frac{\partial^2u}{\partial x\,\partial y}\right)^2,</mrow>
             </md>
-            then for some values of the ratio <m>\delta y/\delta x</m> the increment of <m>u</m> will be positive, for others negative, and the value of <m>u</m>, though <sq>stationary</sq> (cf. Art. 50<!-- XREF: ch3, Art. 50 -->) is neither a maximum nor a minimum.
+            then for some values of the ratio <m>\delta y/\delta x</m> the increment of <m>u</m> will be positive, for others negative, and the value of <m>u</m>, though <sq>stationary</sq> (cf. <xref ref="ch3-art-50" text="custom">Art. 50</xref>) is neither a maximum nor a minimum.
         </p>
         <p>
             If
@@ -1676,7 +1676,7 @@
             the terms which appear on the right-hand side of <xref ref="ch14-eq-212-3" text="custom">(3)</xref> are equal to <m>\pm</m> the square of a linear function of <m>\delta x</m> and <m>\delta y</m>, and therefore vanish for a particular value of the ratio <m>\delta y/\delta x</m>. Since <m>\delta u</m> is then of the third order it appears that there is in general neither a maximum nor a minimum, but the question cannot be absolutely decided without continuing the expansion further. The same remark applies when the second derivatives <m>\partial^2u/\partial x^2</m>, <m>\partial^2u/\partial x\,\partial y</m>, <m>\partial^2u/\partial y^2</m> all vanish.
         </p>
         <p>
-            The preceding investigation has an interesting geometrical interpretation. If, as in Art. 45<!-- XREF: ch2, Art. 45 -->, <m>z</m> be the vertical ordinate of a surface, and <m>x</m>, <m>y</m> rectangular coordinates in a horizontal plane, the first condition for a point of maximum or minimum altitude is that
+            The preceding investigation has an interesting geometrical interpretation. If, as in <xref ref="ch2-art-45" text="custom">Art. 45</xref>, <m>z</m> be the vertical ordinate of a surface, and <m>x</m>, <m>y</m> rectangular coordinates in a horizontal plane, the first condition for a point of maximum or minimum altitude is that
             <md>
                 <!-- Original: (9) -->
                 <mrow xml:id="ch14-eq-212-9" number="yes">\frac{\partial z}{\partial x} = 0, \quad \frac{\partial z}{\partial y} = 0</mrow>
@@ -1697,7 +1697,7 @@
                 <!-- Original: (11) -->
                 <mrow xml:id="ch14-eq-212-11" number="yes">\frac{\partial^2z}{\partial x^2}\,\frac{\partial^2z}{\partial y^2} \gt \left(\frac{\partial^2z}{\partial x\,\partial y}\right)^2;</mrow>
             </md>
-            the surface then, in the immediate neighbourhood of <m>P</m>, will lie wholly on one side of the tangent plane, and the contour-line at <m>P</m> reduces to a point. Hence <m>P</m> will be a point of maximum or minimum altitude according as <m>\partial^2z/\partial x^2</m> and <m>\partial^2z/\partial y^2</m> are negative or positive, <em>i.e.</em> (Art. 68<!-- XREF: ch4, Art. 68 -->) according as the vertical sections parallel to the planes <m>zx</m> and <m>zy</m> are convex or concave upwards. If we imagine the axes of <m>x</m>, <m>y</m> to be rotated in their own plane, we can infer that <em>every</em> vertical section through <m>P</m> is in this case convex upwards, or concave upwards, respectively.
+            the surface then, in the immediate neighbourhood of <m>P</m>, will lie wholly on one side of the tangent plane, and the contour-line at <m>P</m> reduces to a point. Hence <m>P</m> will be a point of maximum or minimum altitude according as <m>\partial^2z/\partial x^2</m> and <m>\partial^2z/\partial y^2</m> are negative or positive, <em>i.e.</em> (<xref ref="ch4-art-68" text="custom">Art. 68</xref>) according as the vertical sections parallel to the planes <m>zx</m> and <m>zy</m> are convex or concave upwards. If we imagine the axes of <m>x</m>, <m>y</m> to be rotated in their own plane, we can infer that <em>every</em> vertical section through <m>P</m> is in this case convex upwards, or concave upwards, respectively.
         </p>
         <p>
             But if
@@ -1732,7 +1732,7 @@
                 </md>
                 The conditions <xref ref="ch14-eq-212-9" text="custom">(9)</xref> are satisfied by <m>x = 0</m>, <m>y = 0</m>, and also by <m>x = a</m>, <m>y = 0</m>. The former solution satisfies the inequality <xref ref="ch14-eq-212-11" text="custom">(11)</xref>,
                 <!-- page 606 (PDF 626) -->
-                and since <m>\partial^2z/\partial y^2</m> is negative, <m>z</m> is a <em>maximum</em>. The latter solution comes under <xref ref="ch14-eq-212-12" text="custom">(12)</xref>; <m>z</m> is then neither a maximum nor a minimum. The contour-lines for this case are shewn in Fig. 74, p. 335<!-- XREF: ch9, Fig. 74, page 335 (PDF 355) -->.
+                and since <m>\partial^2z/\partial y^2</m> is negative, <m>z</m> is a <em>maximum</em>. The latter solution comes under <xref ref="ch14-eq-212-12" text="custom">(12)</xref>; <m>z</m> is then neither a maximum nor a minimum. The contour-lines for this case are shewn in <xref ref="ch9-fig-74" text="custom">Fig. 74</xref>, p. 335.
             </p>
         </example>
         <!-- Original: Art. 212, Ex. 2 -->
@@ -1752,7 +1752,7 @@
                 </md>
             </p>
             <p>
-                The real solutions of <xref ref="ch14-eq-212-9" text="custom">(9)</xref> are, in this case, <m>x = 0</m>, <m>y = 0</m>, and <m>x = \pm a</m>, <m>y = 0</m>. The former values fulfil the relation <xref ref="ch14-eq-212-12" text="custom">(12)</xref>, so that <m>z</m> is neither a maximum nor a minimum. The solutions <m>x = \pm a</m>, <m>y = 0</m> satisfy <xref ref="ch14-eq-212-11" text="custom">(11)</xref>, and, since they make <m>\partial^2z/\partial x^2</m> positive, <m>z</m> is then a <em>minimum</em>. The contour-lines of the surface <xref ref="ch14-eq-212-17" text="custom">(17)</xref> are shewn in Fig. 113, p. 389<!-- XREF: ch9, Fig. 113, page 389 (PDF 409) -->. The surface has two symmetrical hollows with the <sq>bar</sq> between them. If we reverse the sign of the right-hand side of <xref ref="ch14-eq-212-17" text="custom">(17)</xref>, we get two peaks, with the <sq>pass</sq> between them.
+                The real solutions of <xref ref="ch14-eq-212-9" text="custom">(9)</xref> are, in this case, <m>x = 0</m>, <m>y = 0</m>, and <m>x = \pm a</m>, <m>y = 0</m>. The former values fulfil the relation <xref ref="ch14-eq-212-12" text="custom">(12)</xref>, so that <m>z</m> is neither a maximum nor a minimum. The solutions <m>x = \pm a</m>, <m>y = 0</m> satisfy <xref ref="ch14-eq-212-11" text="custom">(11)</xref>, and, since they make <m>\partial^2z/\partial x^2</m> positive, <m>z</m> is then a <em>minimum</em>. The contour-lines of the surface <xref ref="ch14-eq-212-17" text="custom">(17)</xref> are shewn in <xref ref="ch9-fig-113" text="custom">Fig. 113</xref>, p. 389. The surface has two symmetrical hollows with the <sq>bar</sq> between them. If we reverse the sign of the right-hand side of <xref ref="ch14-eq-212-17" text="custom">(17)</xref>, we get two peaks, with the <sq>pass</sq> between them.
             </p>
         </example>
     </section>
@@ -1772,7 +1772,7 @@
             where <m>v</m> is a function of the independent variables <m>x</m>, <m>y</m>; and let it be required to form the successive partial derivatives of <m>u</m> with respect to these variables.
         </p>
         <p>
-            By Art. 39<!-- XREF: ch2, Art. 39 --> we have
+            By <xref ref="ch2-art-39" text="custom">Art. 39</xref> we have
             <md>
                 <!-- Original: (2) -->
                 <mrow xml:id="ch14-eq-213-2" number="yes">\frac{\partial u}{\partial x} = \phi'(v)\frac{\partial v}{\partial x}, \quad \frac{\partial u}{\partial y} = \phi'(v)\frac{\partial v}{\partial y}.</mrow>
@@ -1870,7 +1870,7 @@
             it is required to calculate the successive derivatives of <m>y</m> with respect to <m>x</m>.
         </p>
         <p>
-            We have, as in Art. 62<!-- XREF: ch3, Art. 62 -->,
+            We have, as in <xref ref="ch3-art-62" text="custom">Art. 62</xref>,
             <md>
                 <!-- Original: (15) -->
                 <mrow xml:id="ch14-eq-213-15" number="yes">\frac{\partial\phi}{\partial x} + \frac{\partial\phi}{\partial y}\frac{dy}{dx} = 0.</mrow>
@@ -1880,7 +1880,7 @@
                 <!-- Original: (16) -->
                 <mrow xml:id="ch14-eq-213-16" number="yes">\frac{d}{dx}\left(\frac{\partial\phi}{\partial x}\right) + \frac{d}{dx}\left(\frac{\partial\phi}{\partial y}\right)\frac{dy}{dx} + \frac{\partial\phi}{\partial y}\frac{d^2y}{dx^2} = 0.</mrow>
             </md>
-            Now, by Art. 62<!-- XREF: ch3, Art. 62 -->,
+            Now, by <xref ref="ch3-art-62" text="custom">Art. 62</xref>,
             <md>
                 <mrow>\frac{d}{dx}\left(\frac{\partial\phi}{\partial x}\right) \amp = \frac{\partial}{\partial x}\left(\frac{\partial\phi}{\partial x}\right) + \frac{\partial}{\partial y}\left(\frac{\partial\phi}{\partial x}\right)\frac{dy}{dx},</mrow>
                 <!-- As printed: the first inner derivative of the second line is "∂φ/dy", with an italic d in the denominator (confirmed at 600 dpi). -->

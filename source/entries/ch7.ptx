@@ -22,7 +22,7 @@
         </p>
 
         <p>
-            Thus, in the case of a circle, if, in Fig. 4, p. 7<!-- XREF: ch1, Fig. 4, page 7 (PDF 27) -->, <m>PQ</m> be the side of an inscribed polygon, the area of the polygon will be <m>\tfrac{1}{2}\Sigma(ON \cdotPQ)</m>.
+            Thus, in the case of a circle, if, in <xref ref="ch1-fig-4" text="custom">Fig. 4</xref>, p. 7, <m>PQ</m> be the side of an inscribed polygon, the area of the polygon will be <m>\tfrac{1}{2}\Sigma(ON \cdotPQ)</m>.
             Now <m>ON</m> is less than the radius, and <m>\Sigma(PQ)</m> is less than the perimeter, of the circle.
             Hence the upper limit to the area of an inscribed polygon cannot exceed
             <!-- page 242 (PDF 262) -->
@@ -52,11 +52,11 @@
                 <!-- Original: Art. 98 (2) -->
                 <mrow xml:id="ch7-eq-98-2" number="yes">\int_a^b \phi(x)\, dx \quad\text{or}\quad \int_a^b y\, dx,</mrow>
             </md>
-            it being assumed that <m>\phi(x)</m> is a function of the type contemplated in Art. 87.<!-- XREF: ch6, Art. 87 -->
+            it being assumed that <m>\phi(x)</m> is a function of the type contemplated in <xref ref="ch6-art-87" text="custom">Art. 87</xref>.
         </p>
 
         <p>
-            This follows at once from the definition of the preceding Art. and the investigations of Art. 87.<!-- XREF: ch6, Art. 87 --><!-- A speck in the right margin after this line is not a mark of the text. -->
+            This follows at once from the definition of the preceding Art. and the investigations of <xref ref="ch6-art-87" text="custom">Art. 87</xref>.<!-- A speck in the right margin after this line is not a mark of the text. -->
         </p>
 
         <!-- Original: Art. 98, Ex. 1 -->
@@ -101,7 +101,7 @@
                 <md>
                     <mrow>\int_0^a y\, dx = \frac{b}{a}\int_0^a \sqrt{(a^2 - x^2)}\, dx.</mrow>
                 </md>
-                The value of the definite integral was found in Art. 94<!-- XREF: ch6, Art. 94 --> to be <m>\tfrac{1}{4}\pi a^2</m>.
+                The value of the definite integral was found in <xref ref="ch6-art-94" text="custom">Art. 94</xref> to be <m>\tfrac{1}{4}\pi a^2</m>.
                 Hence the whole area of the ellipse is <m>\pi ab</m>.
             </p>
         </example>
@@ -410,7 +410,7 @@
                     <!-- Original: Art. 100 (6) -->
                     <mrow xml:id="ch7-eq-100-6" number="yes">r = 2a\sin\theta</mrow>
                 </md>
-                (see Fig. 39, p. 126<!-- XREF: ch3, Fig. 39, page 126 (PDF 146) -->) is given by
+                (see <xref ref="ch3-fig-39" text="custom">Fig. 39</xref>, p. 126) is given by
                 <md>
                     <!-- Original: Art. 100 (7); the "a" of "πa²" is damaged in the print. -->
                     <mrow xml:id="ch7-eq-100-7" number="yes">\tfrac{1}{2}\int_0^\pi r^2 d\theta = 2a^2\int_0^\pi \sin^2\theta\, d\theta = \pi a^2.</mrow>
@@ -432,7 +432,7 @@
                     <mrow xml:id="ch7-eq-100-9" number="yes">\tfrac{1}{2}\int_0^{2\pi} \frac{a^2b^2}{a^2\sin^2\theta + b^2\cos^2\theta}\, d\theta = 2a^2b^2\int_0^{\frac{1}{2}\pi} \frac{d\theta}{a^2\sin^2\theta + b^2\cos^2\theta}.</mrow>
                 </md>
                 <!-- page 249 (PDF 269) -->
-                The value of the latter integral has been found in Art. 94<!-- XREF: ch6, Art. 94 --> to be <m>\tfrac{1}{2}\pi/(ab)</m>.
+                The value of the latter integral has been found in <xref ref="ch6-art-94" text="custom">Art. 94</xref> to be <m>\tfrac{1}{2}\pi/(ab)</m>.
                 Hence the required area is <m>\pi ab</m>.
             </p>
         </example>
@@ -690,7 +690,7 @@
                         <mrow>y = b\tanh x/a,</mrow>
                     </md>
                     its asymptote, and the axis of <m>y</m>, is <m>ab\log 2</m>.
-                    (See Fig. 22, p. 43.<!-- XREF: ch1, Fig. 22, page 43 (PDF 63) -->)
+                    (See <xref ref="ch1-fig-22" text="custom">Fig. 22</xref>, p. 43.)
                 </p>
             </statement>
         </exercise>
@@ -757,7 +757,7 @@
         <exercise xml:id="ch7-examples-32-12">
             <statement>
                 <p>
-                    The formula (Art. 79 (2)<!-- XREF: ch5, Art. 79 (2) -->) for integration by parts may be written
+                    The formula (<xref ref="ch5-art-79" text="custom">Art. 79</xref> (2)) for integration by parts may be written
                     <md>
                         <mrow>\int u\, dv = uv - \int v\, du;</mrow>
                     </md>
@@ -1109,7 +1109,7 @@
                     <!-- Original: Art. 105 (10) -->
                     <mrow xml:id="ch7-eq-105-10" number="yes">4\pi a\int_{-b}^b \sqrt{(b^2 - x^2)}\, dx = 2\pi^2ab^2;</mrow>
                 </md>
-                by Art. 94, Ex. 5.<!-- XREF: ch6, Art. 94, Ex. 5 -->
+                by <xref ref="ch6-art-94" text="custom">Art. 94</xref>, Ex. 5.
             </p>
 
             <p>
@@ -1440,7 +1440,7 @@
             <md>
                 <mrow>\sqrt{\{(\delta x)^2 + (\delta y)^2\}}.</mrow>
             </md>
-            It has been shewn, in Art. 56,<!-- XREF: ch3, Art. 56 --> that if <m>y</m> and <m>dy/dx</m> be finite and continuous, the ratio <m>\delta y/\delta x</m> is equal to the value of the derived function <m>dy/dx</m> for <em>some</em> point of the curve between <m>P</m> and <m>Q</m>.
+            It has been shewn, in <xref ref="ch3-art-56" text="custom">Art. 56</xref>, that if <m>y</m> and <m>dy/dx</m> be finite and continuous, the ratio <m>\delta y/\delta x</m> is equal to the value of the derived function <m>dy/dx</m> for <em>some</em> point of the curve between <m>P</m> and <m>Q</m>.
             Hence, with a properly chosen value of <m>dy/dx</m>, we have
             <md>
                 <mrow>PQ = \sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\,\delta x.</mrow>
@@ -1452,7 +1452,7 @@
                 <mrow xml:id="ch7-eq-108-1" number="yes">\int\sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\, dx,</mrow>
             </md>
             taken between proper limits of <m>x</m>.
-            The fact that this limiting value is unique has been established in Art. 87.<!-- XREF: ch6, Art. 87 -->
+            The fact that this limiting value is unique has been established in <xref ref="ch6-art-87" text="custom">Art. 87</xref>.
         </p>
 
         <p>
@@ -1464,7 +1464,7 @@
         </p>
 
         <p>
-            If we denote by <m>s</m> the arc of the curve measured from some arbitrary point (<m>x_0</m>), and if as in Art. 53,<!-- XREF: ch3, Art. 53 --> we put <m>dy/dx = \tan\psi</m>, the formula <xref ref="ch7-eq-108-1"/> becomes
+            If we denote by <m>s</m> the arc of the curve measured from some arbitrary point (<m>x_0</m>), and if as in <xref ref="ch3-art-53" text="custom">Art. 53</xref>, we put <m>dy/dx = \tan\psi</m>, the formula <xref ref="ch7-eq-108-1"/> becomes
             <md>
                 <!-- Original: Art. 108 (3) -->
                 <mrow xml:id="ch7-eq-108-3" number="yes">s = \int_{x_0}^x \sec\psi\, dx.</mrow>
@@ -1506,7 +1506,7 @@
                     <!-- Original: Art. 108 (7) -->
                     <mrow xml:id="ch7-eq-108-7" number="yes">\int\sqrt{\left\{1 + \left(\frac{dy}{dx}\right)^2\right\}}\, dx = \int\sqrt{\left(\frac{x + a}{x}\right)}\, dx.</mrow>
                 </md>
-                This may be integrated by the method of Art. 75,<!-- XREF: ch5, Art. 75 --> first rationalizing the numerator, or we may put
+                This may be integrated by the method of <xref ref="ch5-art-75" text="custom">Art. 75</xref>, first rationalizing the numerator, or we may put
                 <md>
                     <mrow>x = a\sinh^2 u,</mrow>
                 </md>
@@ -1557,7 +1557,7 @@
 
         <p>
             This leads to several important formulæ.
-            In the first place, if the coordinates <m>x</m>, <m>y</m> of any point <m>P</m> on the curve be regarded as functions of the arc <m>s</m>, we have, in Fig. 26, p. 66,<!-- XREF: ch2, Fig. 26, page 66 (PDF 86) -->
+            In the first place, if the coordinates <m>x</m>, <m>y</m> of any point <m>P</m> on the curve be regarded as functions of the arc <m>s</m>, we have, in <xref ref="ch2-fig-26" text="custom">Fig. 26</xref>, p. 66,
             <md>
                 <mrow>\cos QPR = \frac{PR}{PQ} = \frac{\delta x}{\delta s} \cdot \frac{\delta s}{PQ}, \quad \sin QPR = \frac{QR}{PQ} = \frac{\delta y}{\delta s} \cdot \frac{\delta s}{PQ},</mrow>
             </md>
@@ -1676,7 +1676,7 @@
             <md>
                 <mrow>OP = r, \quad OP' = r + \delta r, \quad \angle POP' = \delta\theta,</mrow>
             </md>
-            then, as in Art. 55,<!-- XREF: ch3, Art. 55 --> <m>PN</m> will differ from <m>r\,\delta\theta</m>, and <m>NP'</m> from <m>\delta r</m>, by quantities which are infinitely small in comparison with <m>PN</m>, <m>NP'</m> respectively.
+            then, as in <xref ref="ch3-art-55" text="custom">Art. 55</xref>, <m>PN</m> will differ from <m>r\,\delta\theta</m>, and <m>NP'</m> from <m>\delta r</m>, by quantities which are infinitely small in comparison with <m>PN</m>, <m>NP'</m> respectively.
             Hence <m>PP'</m>, or <m>\sqrt{(PN^2 + NP'^2)}</m>, is ultimately in a ratio of equality to
             <md>
                 <mrow>\sqrt{\{r^2(\delta\theta)^2 + (\delta r)^2\}}.</mrow>
@@ -1740,7 +1740,7 @@
                     <mrow xml:id="ch7-eq-110-6" number="yes">\frac{ds}{d\theta} = 2a, \quad s = 2a\theta + \text{const.},</mrow>
                 </md>
                 as is otherwise obvious.
-                See Fig. 39, p. 126.<!-- XREF: ch3, Fig. 39, page 126 (PDF 146) -->
+                See <xref ref="ch3-fig-39" text="custom">Fig. 39</xref>, p. 126.
             </p>
         </example>
 
@@ -2269,7 +2269,7 @@
 
         <p>
             In the geometrical representation the mean value is the altitude of the rectangle on base <m>b - a</m> whose area is equal to that included between the curve <m>y = \phi(x)</m>, the extreme ordinates, and the axis of <m>x</m>.
-            See Fig. 52, p. 218.<!-- XREF: ch6, Fig. 52, page 218 (PDF 238) -->
+            See <xref ref="ch6-fig-52" text="custom">Fig. 52</xref>, p. 218.
         </p>
 
         <!-- Small type from here to the end of the article. -->
@@ -2525,7 +2525,7 @@
             <!-- Original: footnote * on the heading "*114."; PreTeXt allows no footnote in a title, so it hangs on the first words of the article. -->
             <fn xml:id="ch7-fn-14">This Art. may be postponed.</fn>This book deals mainly with functions of a single variable, and therefore, as regards the Integral Calculus, with problems which depend, or can be made to depend, upon a single integration.
             Multiple integrals occur however so frequently, as a matter of notation, in the physical applications of the subject, that it may be useful to give here a few explanations concerning them.
-            We shall pass very lightly over theoretical points; what is wanting in this respect may be supplied by a proper adaptation of the method of Art. 87.<!-- XREF: ch6, Art. 87 -->
+            We shall pass very lightly over theoretical points; what is wanting in this respect may be supplied by a proper adaptation of the method of <xref ref="ch6-art-87" text="custom">Art. 87</xref>.
         </p>
 
         <!-- page 283 (PDF 303) -->
@@ -2535,7 +2535,7 @@
                 <!-- Original: Art. 114 (1) -->
                 <mrow xml:id="ch7-eq-114-1" number="yes">z = \phi(x, y).</mrow>
             </md>
-            This may be interpreted, geometrically, as the equation of a surface (Art. 45<!-- XREF: ch2, Art. 45 -->).
+            This may be interpreted, geometrically, as the equation of a surface (<xref ref="ch2-art-45" text="custom">Art. 45</xref>).
             Take any finite region <m>S</m> in the plane <m>xy</m>, and let a cylindrical surface be generated by a straight line which meets always the perimeter of <m>S</m>, and is parallel to the axis of <m>z</m>.
             We consider the volume (<m>V</m>) included between this cylinder, the plane <m>xy</m>, and the surface <xref ref="ch7-eq-114-1"/>.
             See <xref ref="ch7-fig-72" text="custom">Fig. 72</xref>.
@@ -2563,7 +2563,7 @@
             </md>
             will give us the total volume of a system of cylinders, of altitudes <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, <m>\ldots</m>, standing on the bases <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m>.
             <!-- page 284 (PDF 304) -->
-            And if the function <m>\phi(x, y)</m> be subject to certain generally satisfied conditions<!-- Original: footnote * --><fn xml:id="ch7-fn-15">The already stipulated condition of continuity is sufficient, but the proof is simplified if we introduce the additional condition that <m>\phi(x, y)</m> shall have only a finite number of maxima and minima within any finite area of the plane <m>xy</m>. Cf. Art. 87.<!-- XREF: ch6, Art. 87 --></fn>, the above sum will, when the dimensions of <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m> are taken infinitely small, tend to a unique limiting value, viz. the aforesaid volume <m>V</m>.
+            And if the function <m>\phi(x, y)</m> be subject to certain generally satisfied conditions<!-- Original: footnote * --><fn xml:id="ch7-fn-15">The already stipulated condition of continuity is sufficient, but the proof is simplified if we introduce the additional condition that <m>\phi(x, y)</m> shall have only a finite number of maxima and minima within any finite area of the plane <m>xy</m>. Cf. <xref ref="ch6-art-87" text="custom">Art. 87</xref>.</fn>, the above sum will, when the dimensions of <m>\delta A_1</m>, <m>\delta A_2</m>, <m>\delta A_3</m>, <m>\ldots</m> are taken infinitely small, tend to a unique limiting value, viz. the aforesaid volume <m>V</m>.
         </p>
 
         <p>
@@ -2629,7 +2629,7 @@
         </p>
 
         <p>
-            This is illustrated by Fig. 30, p. 96.<!-- XREF: ch2, Fig. 30, page 96 (PDF 116) -->
+            This is illustrated by <xref ref="ch2-fig-30" text="custom">Fig. 30</xref>, p. 96.
             In other cases the limits of the respective integrations require to be adjusted when we invert the order.
         </p>
 

@@ -1016,7 +1016,7 @@
         <p>
             The question whether any connected assemblage of points is to be regarded as lying on a curve
             is to some extent a verbal one, the answer depending upon what properties are held to be connoted by the term <sq>curve.</sq>
-            We shall have occasion (in Art. 32<!-- XREF: ch2, Art. 32 -->) to return to this question;
+            We shall have occasion (in <xref ref="ch2-art-32" text="custom">Art. 32</xref>) to return to this question;
             but in the meantime it is obvious that a good representation of the general course or <sq>march</sq>
             of any given continuous function can be obtained by actually plotting on paper the positions
             of a sufficient number of points belonging to the assemblage, and drawing a line through them with a free hand.
@@ -1490,7 +1490,7 @@
                 </md>
                 which shews that the curve is symmetrical with respect to the line <m>x = \frac{1}{2}</m>;
                 and also that the greatest value of <m>y</m> is <m>\frac{1}{4}</m>.<!-- A speck follows the full stop on the page. -->
-                Any other quadratic function may be treated in a similar manner (cf. Art. 52<!-- XREF: ch3, Art. 52 -->).
+                Any other quadratic function may be treated in a similar manner (cf. <xref ref="ch3-art-52" text="custom">Art. 52</xref>).
             </p>
         </example>
     </section>
@@ -2130,7 +2130,7 @@
             There are certain combinations of exponential functions whose properties have a close formal analogy
             with those of the ordinary trigonometrical functions.
             They are called the hyperbolic sine, cosine, tangent,
-            &amp;c.<!-- Original: footnote * --><fn>They have in some respects the same relation to the rectangular hyperbola that the circular functions have to the circle. See Art. 98, Ex. 4.<!-- XREF: ch7, Art. 98, Ex. 4 --></fn>,
+            &amp;c.<!-- Original: footnote * --><fn>They have in some respects the same relation to the rectangular hyperbola that the circular functions have to the circle. See <xref ref="ch7-art-98" text="custom">Art. 98</xref>, Ex. 4.</fn>,
             and are defined and denoted as follows:
             <md>
                 <!-- Original: Art. 19 (1); the footnote mark † printed after the number is attached after the display -->
@@ -2377,7 +2377,7 @@
 
         <p>
             The graph of any inverse function is derived from that of the direct function by a mere transposition of <m>x</m> and <m>y</m>.
-            The curves for <m>\sin^{-1} x</m> and <m>\tan^{-1} x</m> are shewn in Art. 41.<!-- XREF: ch2, Art. 41 -->
+            The curves for <m>\sin^{-1} x</m> and <m>\tan^{-1} x</m> are shewn in <xref ref="ch2-art-41" text="custom">Art. 41</xref>.
         </p>
     </section>
 
@@ -2463,7 +2463,7 @@
                 <mrow xml:id="ch1-eq-22-4" number="yes">\text{Hence} \amp \amp y\log_e 10 = \log_e x, \quad \text{or} \quad \log_{10} x \amp = \mu\log_e x,</mrow>
                 <!-- Original: Art. 22 (5) -->
                 <mrow xml:id="ch1-eq-22-5" number="yes">\text{where} \amp \amp \mu \amp = \frac{1}{\log_e 10} = .43429\dots.</mrow>
-            </md><!-- Original: footnote *, its mark printed after ".43429..." in display (5) --><fn>The mode of calculating this quantity will be indicated in Chapter XIII.<!-- XREF: ch13, Chapter XIII --></fn>
+            </md><!-- Original: footnote *, its mark printed after ".43429..." in display (5) --><fn>The mode of calculating this quantity will be indicated in <xref ref="ch13" text="custom">Chapter XIII</xref>.</fn>
             Hence the graph of the function <m>\log_{10} x</m> is obtained from that of <m>\log_e x</m>
             by diminishing the ordinates in the constant ratio <m>\mu</m>.
             See the dotted line in the figure.
@@ -2865,7 +2865,7 @@
             The functions ordinarily met with in the applications of the subject are, as a matter of fact,
             found to be all of this character, but the general tests by which in any given case we ascertain this
             are established by reasoning which assumes the truth of the theorem of the present Art.
-            See Art. 47.<!-- XREF: ch3, Art. 47 -->
+            See <xref ref="ch3-art-47" text="custom">Art. 47</xref>.
             It is therefore desirable as a matter of logic to have a proof which shall assume nothing concerning the function considered
             except that it is continuous, according to the definition of <xref ref="ch1-art-9" text="custom">Art. 9</xref>.
         </p>
