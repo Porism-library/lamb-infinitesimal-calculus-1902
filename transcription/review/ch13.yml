@@ -7,4 +7,59 @@ decisions:
     verdict: fixed
     cause: punctuation
     note: "The page prints 'A_0, ...(5).': the three dots are a short leader running into the equation number, and the full stop after (5) ends the sentence. The leader had been kept as a mathematical \\ldots and the full stop lost; now 'A_0.', as leaders are dropped elsewhere in the entry (e.g. Art. 199 (4)), with a comment recording the printed form."
+  - pdf_page: 569
+    where: 'p. 549, (2)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A_0x + \tfrac{1}{2}A_1x +'
+    corrected: 'A_0x + \tfrac{1}{2}A_1x^2 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 571
+    where: 'p. 551, (16)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-nx}'
+    corrected: 'e^{-nx^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 578
+    where: 'p. 558, (7)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^\xi f(x) \amp ='
+    corrected: '\int_0^\xi f(x)\,dx \amp ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 581
+    where: 'p. 561, (12)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\frac{1}{2n(2n + 1)} ='
+    corrected: '-\frac{1}{2n(2n + 1)}A_{2n-1} ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 585
+    where: 'p. 565, (22)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{144}{100000}\right)^3'
+    corrected: '\left(\frac{144}{100000}\right)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 588
+    where: 'p. 568, Ex. 15'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'positive qualities'
+    corrected: 'positive quantities'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding, confirmed on the scan: the leader after equation (5) of Art. 200 had been set as \\ldots and the closing full stop dropped; corrected to end in 'A_0.'."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

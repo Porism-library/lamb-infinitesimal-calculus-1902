@@ -162,4 +162,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "Float placement is an accepted difference. The figure interrupts a sentence on the page."
+  - pdf_page: 428
+    where: 'p. 408, Ex. 10'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\div \left(\frac{ds}{dt}\right).'
+    corrected: '\div \left(\frac{ds}{dt}\right)^4.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Nine findings were real and are fixed: a footnote mark before a comma, the printed misprint 'taugential' (now kept with a comment), the full stops in the Examples headings, two in-entry 'preceding Art.' references made into xrefs, an italic 'straight line', sentence stops after 'const.' in two displays, and the φ angle in the Fig. 139 description. Float placement and the footnote displays/paragraphs are rejected, since PreTeXt cannot express them. One question remains: the convention's wording on punctuation after the last numbered row disagrees with the book's uniform practice."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -15,4 +15,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The right-hand side is a zero cast in a wrong or damaged fount (upright, crossed, unlike the book's italic theta); the equation and its printed solution need 0. The transcription already reads 0 and carries a comment saying what the page shows, which is how a mark that does not change the sense is to be kept. Printing a Θ would give a meaningless equation."
+  - pdf_page: 512
+    where: 'p. 492'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(3)</xref> with respect to <m>y</m>, we have'
+    corrected: '(4)</xref> with respect to <m>y</m>, we have'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 508, Ex. 36'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x\left(\frac{dy}{dx}\right) ='
+    corrected: 'x\left(\frac{dy}{dx}\right)^2 ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 540
+    where: 'p. 520, (13)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(B_0 + B_1 + B_2x^2'
+    corrected: '(B_0 + B_1x + B_2x^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 553
+    where: 'p. 533'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>-B/b</m>'
+    corrected: '<m>-b/B</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 554
+    where: 'p. 534, (26)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'G_2''\sin p_1t'
+    corrected: 'G_1''\sin p_1t'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 554
+    where: 'p. 534, (26)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'G_2''\cos p_2t'
+    corrected: 'G_2''\sin p_2t'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 554
+    where: 'p. 534, (29)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'G''\cos pt,'
+    corrected: 'G''\sin pt,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Five numbered paragraphs in Arts. 184–185 lacked the space after '1°.' etc.; fixed. The wrong-fount zero in Ex. 14 of LII is rightly read as 0 with its existing comment."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

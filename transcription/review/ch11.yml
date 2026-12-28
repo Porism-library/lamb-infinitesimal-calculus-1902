@@ -1,3 +1,22 @@
 entry: ch11
-decisions: []
+decisions:
+  - pdf_page: 494
+    where: 'p. 474'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int Qe^{-ax} ='
+    corrected: '\int Qe^{-ax}\,dx ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 496
+    where: 'p. 476, (22)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int e^{-\frac{R}{L}t}\cos'
+    corrected: '\int e^{\frac{R}{L}t}\cos'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 34 pages (PDF 476-509) and reported no findings, and I have nothing to add, so the transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

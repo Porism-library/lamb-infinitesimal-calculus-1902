@@ -705,8 +705,7 @@
         <!-- Original: Examples XXI, 7 -->
         <exercise xml:id="ch5-examples-21-7">
             <statement>
-                <!-- As printed: no dx after the integrand. -->
-                <p><md><mrow>\int\frac{2x - 1}{x^2 + 2x + 3} = \log(x^2 + 2x + 3) - \frac{3}{\sqrt{2}}\tan^{-1}\frac{x + 1}{\sqrt{2}}.</mrow></md></p>
+                <p><fn xml:id="ch5-corrected-1">The original prints the integral without <m>dx</m>, an apparent misprint.</fn><md><mrow>\int\frac{2x - 1}{x^2 + 2x + 3}\,dx = \log(x^2 + 2x + 3) - \frac{3}{\sqrt{2}}\tan^{-1}\frac{x + 1}{\sqrt{2}}.</mrow></md></p>
             </statement>
         </exercise>
         <!-- Original: Examples XXI, 8 -->
@@ -1839,15 +1838,14 @@
             </md>
         </p>
         <p>
-            We have
+            We have<fn xml:id="ch5-corrected-2">The original prints <m>\sin^{m+1}</m> without <m>\theta</m>, an apparent misprint.</fn>
             <md>
                 <mrow>u_{m,n} \amp = \int\sin^m\theta\cos^{n-1}\theta\,d(\sin\theta)</mrow>
                 <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\theta\cos^{n-1}\theta</mrow>
                 <mrow>\amp \qquad - \frac{1}{m+1}\int\sin^{m+1}\theta \cdot (n - 1)\cos^{n-2}\theta \cdot (-\sin\theta)\,d\theta</mrow>
                 <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\theta\cos^{n-1}\theta</mrow>
                 <mrow>\amp \qquad + \frac{n - 1}{m+1}\int\sin^m\theta\cos^{n-2}\theta(1 - \cos^2\theta)\,d\theta</mrow>
-                <!-- As printed: no θ after sin^{m+1} in this line (checked at high magnification). -->
-                <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\cos^{n-1}\theta + \frac{n - 1}{m+1}(u_{m,n-2} - u_{m,n}).</mrow>
+                <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\theta\cos^{n-1}\theta + \frac{n - 1}{m+1}(u_{m,n-2} - u_{m,n}).</mrow>
             </md>
             <!-- page 192 (PDF 212) -->
             Clearing of fractions, transposing, and dividing by <m>m + n</m>, we obtain

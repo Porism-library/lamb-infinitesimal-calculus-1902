@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: structure
     note: "The remark is set in the larger body type, not the small type of the examples; moved out of example ch4-art-67-ex-1 to stand as a paragraph of Art. 67 between Ex. 1 and Ex. 2."
+  - pdf_page: 173
+    where: 'p. 153'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\tfrac{1}{2}(P''H + PH)'
+    corrected: '\tfrac{1}{2}(P''H'' + PH)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the scan: a body-type remark of Art. 67 (PDF 177) was nested inside Ex. 1 and has been moved out as a section paragraph. No other changes."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

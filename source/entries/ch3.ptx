@@ -2048,10 +2048,9 @@
                     <!-- Original: Art. 54 (5) -->
                     <mrow xml:id="ch3-eq-54-5" number="yes">x = a + u_0 t, \quad y = b + v_0 t - \tfrac{1}{2}gt^2,</mrow>
                 </md>
-                whence
+                whence<fn xml:id="ch3-corrected-1">The original prints <m>v</m>, an apparent misprint. Equation (5) has <m>v_0</m>.</fn>
                 <md>
-                    <!-- As printed: the numerator is "v - gt", the v without the subscript 0 of (5) (zoom p145-v). -->
-                    <mrow>\tan\psi = \frac{dy}{dt}\left/\frac{dx}{dt}\right. = \frac{v - gt}{u_0}.</mrow>
+                    <mrow>\tan\psi = \frac{dy}{dt}\left/\frac{dx}{dt}\right. = \frac{v_0 - gt}{u_0}.</mrow>
                 </md>
             </p>
         </example>

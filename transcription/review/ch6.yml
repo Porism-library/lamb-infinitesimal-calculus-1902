@@ -7,4 +7,41 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi, the closed glyph in the denominators 'α² + β²' and 'α sin² θ' has the same shape as the α in the exponents e^{-αx}, e^{-αω}, in √(αβ) and in √(α/β) in the running text. It is the book's own alpha, not a wrong-font Latin a, and the sense needs α. The transcription's α throughout is right and needs no change. The existing XML comments are left as they are."
+  - pdf_page: 235
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y_2 = a + 2h'
+    corrected: 'y_3 = a + 2h'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 235
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \{a + (n - 1)h\}^2</mrow>'
+    corrected: '+ \{a + (n - 1)h\}^2h</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 237
+    where: 'p. 217, (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_b^a \phi(x) ='
+    corrected: '\int_b^a \phi(x)\,dx ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 252
+    where: 'p. 232'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(1 - x^2)^{\frac{3}{2}} \amp ='
+    corrected: '(1 - x^2)^{\frac{3}{2}}\,dx \amp ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one low-confidence finding, the α/a glyph in Art. 94, and it is rejected: the zoomed glyphs are the book's alpha, the same shape as the α in the exponents. No change was made to ch6.ptx."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

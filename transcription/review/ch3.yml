@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed: the page prints 'negative*' with no full stop before 'Now if'. The supplied full stop was removed and a sic comment added, since the misprint stays as printed."
+  - pdf_page: 145
+    where: 'p. 125'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{v - gt}'
+    corrected: '\frac{v_0 - gt}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding: a full stop the transcription had added after the footnote mark on p. 107 (PDF 127). The scan confirms the page prints none, so it was removed and a sic comment added. The reviewer found nothing else."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

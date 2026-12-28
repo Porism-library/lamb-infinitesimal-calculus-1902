@@ -1,3 +1,112 @@
 entry: ch14
-decisions: []
+decisions:
+  - pdf_page: 594
+    where: 'p. 574, (3)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1\,.\,2\ldots m}'
+    corrected: '1\,.\,2\ldots n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 597
+    where: 'p. 577'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'is illustrated by <xref ref="ch14-fig-152" text="custom">Fig. 149</xref>'
+    corrected: 'is illustrated by <xref ref="ch14-fig-152" text="custom">Fig. 152</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 600
+    where: 'p. 580, (15)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f^{(n-1)}(h) \\'
+    corrected: 'f^{(n-1)}(0) \\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 605
+    where: 'p. 585'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Cf. <xref ref="ch14-fig-152" text="custom">Fig. 149</xref>'
+    corrected: 'Cf. <xref ref="ch14-fig-152" text="custom">Fig. 152</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 608
+    where: 'p. 588'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Fig. 149, p. 572</xref>'
+    corrected: 'Fig. 152, p. 578</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 614
+    where: 'p. 594, Ex. 25'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^2\rho}{d\psi^2}\psi^3 + \ldots.'
+    corrected: '\frac{d^2\rho}{d\psi^2}\psi^2 + \ldots.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 616
+    where: 'p. 596, (10)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Ax^{m-2}y,'
+    corrected: 'Ax^{m-2}y^n,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 622
+    where: 'p. 602'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(18)</xref> and <xref ref="ch14-eq-211-18" text="custom">(19)</xref>'
+    corrected: '(17)</xref> and <xref ref="ch14-eq-211-18" text="custom">(18)</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 626
+    where: 'p. 606, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\phi''''(v)\frac{\partial v}{\partial x}\frac{\partial v}{\partial x}'
+    corrected: '\phi''''(v)\frac{\partial v}{\partial x}\frac{\partial v}{\partial y}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 627
+    where: 'p. 607, (5)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\phi''''(v)\frac{\partial^2v}{\partial y^2}'
+    corrected: '\phi''(v)\frac{\partial^2v}{\partial y^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 628
+    where: 'p. 608'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial\phi}{dy}'
+    corrected: '\frac{\partial\phi}{\partial y}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 631
+    where: 'p. 611, Ex. 8'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial\psi}{r\,d\theta}'
+    corrected: '\frac{\partial\psi}{r\,\partial\theta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) reported no findings for pages 592-635, and there was nothing to add, so source/entries/ch14.ptx is unchanged."
+corrections: "2026-12-28: 12 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
