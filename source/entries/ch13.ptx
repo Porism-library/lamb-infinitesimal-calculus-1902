@@ -351,10 +351,10 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch13-eq-196-1" number="yes">\int_0^x S(x)\,dx</mrow>
             </md>
-            will be determinate and equal to the sum of the series
+            will be determinate and equal to the sum of the series<fn xml:id="ch13-corrected-1">The original prints <m>\tfrac{1}{2}A_1x</m>, an apparent misprint. It is the integral of the second term.</fn>
             <md>
                 <!-- Original: (2); the second term is printed "½A₁x", without the square (checked at 600 dpi). -->
-                <mrow xml:id="ch13-eq-196-2" number="yes">A_0x + \tfrac{1}{2}A_1x + \tfrac{1}{3}A_2x^3 + \ldots + \frac{1}{n+1}A_nx^{n+1} + \ldots,</mrow>
+                <mrow xml:id="ch13-eq-196-2" number="yes">A_0x + \tfrac{1}{2}A_1x^2 + \tfrac{1}{3}A_2x^3 + \ldots + \frac{1}{n+1}A_nx^{n+1} + \ldots,</mrow>
             </md>
             obtained by integrating the series <m>S(x)</m> term by term. That this latter series is convergent follows from the fact that its terms are respectively less in absolute value than those of the series
             <md>
@@ -456,10 +456,9 @@
                 </md>
             </p>
             <p>
-                On the other hand the sum of the integrals of the several terms is
+                On the other hand the sum of the integrals of the several terms is<fn xml:id="ch13-corrected-2">The original prints the exponent <m>-nx</m>, an apparent misprint. It is the integral of (14).</fn>
                 <md>
-                    <!-- The exponent inside the square bracket is printed "-nx", without the square (checked at 1200 dpi). -->
-                    <mrow>\lim_{n=\infty} \int_0^\omega S_n(x)\,dx \amp = \lim_{n=\infty} \left[-\tfrac{1}{2}e^{-nx}\right]_0^\omega</mrow>
+                    <mrow>\lim_{n=\infty} \int_0^\omega S_n(x)\,dx \amp = \lim_{n=\infty} \left[-\tfrac{1}{2}e^{-nx^2}\right]_0^\omega</mrow>
                     <!-- Original: (16) -->
                     <mrow xml:id="ch13-eq-196-16" number="yes">\amp = \lim_{n=\infty} \tfrac{1}{2}(1 - e^{-n\omega^2}) = \tfrac{1}{2}.</mrow>
                 </md>
@@ -779,10 +778,9 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="ch13-eq-198-6" number="yes">f(x) = A_1 + 2A_2x + 3A_3x^2 + \ldots + nA_nx^{n-1} + \ldots,</mrow>
             </md>
-            we have, by the theorem of Art. <xref ref="ch13-art-196" text="custom">196</xref>,
+            we have, by the theorem of Art. <xref ref="ch13-art-196" text="custom">196</xref>,<fn xml:id="ch13-corrected-3">The original prints the integral without <m>dx</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the integral has no dx (checked at 900 dpi). -->
-                <mrow>\int_0^\xi f(x) \amp = A_1\xi + A_2\xi^2 + A_3\xi^3 + \ldots + A_n\xi^n + \ldots</mrow>
+                <mrow>\int_0^\xi f(x)\,dx \amp = A_1\xi + A_2\xi^2 + A_3\xi^3 + \ldots + A_n\xi^n + \ldots</mrow>
                 <!-- Original: (7) -->
                 <mrow xml:id="ch13-eq-198-7" number="yes">\amp = S(\xi) - A_0,</mrow>
             </md>
@@ -929,10 +927,10 @@
                 <mrow>A_2 \amp = -\frac{1}{1.2}A_0, \amp A_3 \amp = -\frac{1}{2.3}A_1,</mrow>
                 <mrow>A_4 \amp = -\frac{1}{3.4}A_2 = \frac{1}{4!}A_0, \amp A_5 \amp = -\frac{1}{4.5}A_3 = \frac{1}{5!}A_1,</mrow>
             </md>
-            and, generally,
+            and, generally,<fn xml:id="ch13-corrected-4">The original prints the second line without <m>A_{2n-1}</m>, an apparent misprint. The first line has the like factor.</fn>
             <md>
                 <!-- Original: (12); the two lines are joined by a brace at the right. "2n !" as printed, meaning (2n)!. As printed: the second line has no A_{2n-1} after its first fraction (checked at 600 dpi). -->
-                <mrow xml:id="ch13-eq-199-12" number="yes">\left.\begin{aligned} A_{2n} \amp = -\frac{1}{(2n - 1)2n}A_{2n-2} = (-)^n\frac{1}{2n!}A_0, \\ A_{2n+1} \amp = -\frac{1}{2n(2n + 1)} = (-)^n\frac{1}{(2n + 1)!}A_1, \end{aligned}\right\}.</mrow>
+                <mrow xml:id="ch13-eq-199-12" number="yes">\left.\begin{aligned} A_{2n} \amp = -\frac{1}{(2n - 1)2n}A_{2n-2} = (-)^n\frac{1}{2n!}A_0, \\ A_{2n+1} \amp = -\frac{1}{2n(2n + 1)}A_{2n-1} = (-)^n\frac{1}{(2n + 1)!}A_1, \end{aligned}\right\}.</mrow>
             </md>
             We thus obtain the solution
             <md>
@@ -1142,11 +1140,11 @@
             <md>
                 <mrow>\tfrac{1}{4}\pi = 5\tan^{-1}\tfrac{1}{7} + 2\tan^{-1}\tfrac{3}{79},</mrow>
             </md>
-            whence
+            whence<fn xml:id="ch13-corrected-5">The original prints the last exponent <m>3</m>, an apparent misprint. Series (21) has it so.</fn>
             <md>
                 <mrow>\pi \amp = \frac{28}{10}\left\{1 + \frac{2}{3}\left(\frac{2}{100}\right) + \frac{2.4}{3.5}\left(\frac{2}{100}\right)^2 + \ldots\right\}</mrow>
                 <!-- Original: (22); the last exponent is printed 3, where the first line has 2 (checked at 1200 dpi). -->
-                <mrow xml:id="ch13-eq-200-22" number="yes">\amp \qquad + \frac{30336}{100000}\left\{1 + \frac{2}{3}\left(\frac{144}{100000}\right) + \frac{2.4}{3.5}\left(\frac{144}{100000}\right)^3 + \ldots\right\}.</mrow>
+                <mrow xml:id="ch13-eq-200-22" number="yes">\amp \qquad + \frac{30336}{100000}\left\{1 + \frac{2}{3}\left(\frac{144}{100000}\right) + \frac{2.4}{3.5}\left(\frac{144}{100000}\right)^2 + \ldots\right\}.</mrow>
             </md>
             <!-- page 566 (PDF 586) -->
             These series are rapidly convergent, and are otherwise very convenient for computation, owing to the powers of 10 in the denominators<!-- Original: footnote * --><fn xml:id="ch13-fn-566">For the history of these series, see Glaisher, <pubtitle>Mess. of Math.</pubtitle>, t. ii., p. 119 (1873).</fn>.
@@ -1343,7 +1341,7 @@
         <!-- Original: Ex. 15 -->
         <exercise xml:id="ch13-liii-15">
             <p>
-                If <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>, <m>\ldots</m> be a descending sequence of positive qualities<!-- As printed: "qualities" (for "quantities"; checked at 600 dpi). --> whose lower limit is <m>0</m>, prove that the series
+                If <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>, <m>\ldots</m> be a descending sequence of positive quantities<fn xml:id="ch13-corrected-6">The original prints <q>qualities</q>, an apparent typo.</fn> whose lower limit is <m>0</m>, prove that the series
                 <md>
                     <mrow>a_0 + a_1\cos x + a_2\cos 2x + \ldots + a_n\cos nx + \ldots</mrow>
                 </md>

@@ -893,10 +893,9 @@
             </md>
             and let <m>AQ</m>, <m>HP</m>, <m>H'P'</m> be the corresponding ordinates of the curve <xref ref="ch4-eq-66-1" text="custom">(1)</xref>.
             Join <m>PP'</m>, and let <m>AQ</m> meet <m>PP'</m> in <m>V</m>.
-            Then
+            Then<fn xml:id="ch4-corrected-1">The original prints <m>P'H</m>, an apparent misprint. The ordinate is <m>H'P'</m>.</fn>
             <md>
-                <!-- As printed: "P'H" (not P'H'). -->
-                <mrow>VA \amp = \tfrac{1}{2}(P'H + PH)</mrow>
+                <mrow>VA \amp = \tfrac{1}{2}(P'H' + PH)</mrow>
                 <mrow>\amp = \tfrac{1}{2}\{\phi(a + h) + \phi(a - h)\},</mrow>
             </md>
         </p>

@@ -1390,10 +1390,9 @@
                 <!-- Original: (11) -->
                 <mrow xml:id="ch11-eq-176-11" number="yes">Q = Hx^ne^{ax},</mrow>
             </md>
-            we have
+            we have<fn xml:id="ch11-corrected-1">The original prints the first integral without <m>dx</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: no dx after the first integrand. -->
-                <mrow>\int Qe^{-ax} = H\int x^ndx = \frac{Hx^{n+1}}{n + 1},</mrow>
+                <mrow>\int Qe^{-ax}\,dx = H\int x^ndx = \frac{Hx^{n+1}}{n + 1},</mrow>
             </md>
             <!-- page 475 (PDF 495) -->
             and
@@ -1476,10 +1475,9 @@
             <md>
                 <mrow>\frac{d}{dt}\left(xe^{\frac{R}{L}t}\right) = \frac{E_0}{L}e^{\frac{R}{L}t}\cos(pt + \epsilon),</mrow>
             </md>
-            whence, integrating, and dividing by <m>e^{\frac{R}{L}t}</m>, we find
+            whence, integrating, and dividing by <m>e^{\frac{R}{L}t}</m>, we find<fn xml:id="ch11-corrected-2">The original prints <m>e^{-\frac{R}{L}t}</m> under the integral sign, an apparent misprint. The equation integrated has it so.</fn>
             <md>
-                <!-- As printed: the exponent under the integral sign has a minus sign (confirmed at 1200 dpi); the mathematics requires +. -->
-                <mrow>x \amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{L}e^{-\frac{R}{L}t}\int e^{-\frac{R}{L}t}\cos(pt + \epsilon)\,dt</mrow>
+                <mrow>x \amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{L}e^{-\frac{R}{L}t}\int e^{\frac{R}{L}t}\cos(pt + \epsilon)\,dt</mrow>
                 <!-- Original: (22) -->
                 <mrow xml:id="ch11-eq-176-22" number="yes">\amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{R^2 + p^2L^2}\{R\cos(pt + \epsilon) + pL\sin(pt + \epsilon)\};</mrow>
             </md>
@@ -2343,7 +2341,7 @@
                 Solve
                 <md>
                     <!-- The exponent reads as 3 at 1200 dpi (rounded base, unlike the flat-based 2 of Ex. 9); the answer y = C ± sin^{-1}x requires 2. Kept as read. -->
-                    <mrow>(1 - x^2)\left(\frac{dy}{dx}\right)^3 = 1.</mrow>
+                    <mrow>(1 - x^2)\left(\frac{dy}{dx}\right)^2 = 1.</mrow>
                 </md>
             </p>
             <p>

@@ -3182,10 +3182,9 @@
             <md>
                 <mrow>\frac{x^m - a^m}{x - a} = \frac{y^{mq} - b^{mq}}{y^q - b^q} = \frac{y^p - b^p}{y^q - b^q}.</mrow>
             </md>
-            This fraction is equal to
+            This fraction is equal to<fn xml:id="ch1-corrected-1">The original prints <m>b^q</m> in the upper numerator, an apparent misprint. The line above has it.</fn>
             <md>
-                <!-- The page prints b^q (not b^p) in the upper numerator; kept as printed. -->
-                <mrow>\cfrac{\cfrac{y^p - b^q}{y - b}}{\cfrac{y^q - b^q}{y - b}}.</mrow>
+                <mrow>\cfrac{\cfrac{y^p - b^p}{y - b}}{\cfrac{y^q - b^q}{y - b}}.</mrow>
             </md>
             The limiting value of the numerator is <m>pb^{p-1}</m>, and that of the denominator is <m>qb^{q-1}</m>,
             by the preceding case.

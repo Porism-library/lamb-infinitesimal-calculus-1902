@@ -1990,7 +1990,7 @@
 
         <p>
             There is here no ambiguity of sign.
-            For each value of <m>x</m> there is an intinite series of values of <m>y</m>,
+            For each value of <m>x</m> there is an infinite series of values of <m>y</m>,
             but the value of <m>dy/dx</m> is the
             <!-- page 88 (PDF 108) -->
             same for all, the tangent lines at the corresponding points of the curve <m>y = \tan^{-1} x</m> being parallel.

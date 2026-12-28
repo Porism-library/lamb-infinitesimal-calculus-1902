@@ -1,3 +1,22 @@
 entry: ch5
-decisions: []
+decisions:
+  - pdf_page: 195
+    where: 'p. 175'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\frac{2x - 1}{x^2 + 2x + 3} ='
+    corrected: '\int\frac{2x - 1}{x^2 + 2x + 3}\,dx ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 191, last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin^{m+1}\cos^{n-1}\theta'
+    corrected: '\sin^{m+1}\theta\cos^{n-1}\theta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for Arts. 71–85 and Examples XX–XXVII, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

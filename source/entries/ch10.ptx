@@ -395,7 +395,7 @@
                 <!-- Original: (10) -->
                 <mrow xml:id="ch10-eq-152-10" number="yes">\rho = r\frac{dr}{dp},</mrow>
             </md>
-            a form which is very convenient of application when the <!-- Misprint kept as printed: "taugential" (turned n) for "tangential" -->taugential-polar equation (<xref ref="ch9-art-143" text="custom">Art. 143</xref>) is given.
+            a form which is very convenient of application when the tangential-polar equation (<xref ref="ch9-art-143" text="custom">Art. 143</xref>) is given.
         </p>
         <!-- Original: Art. 152, Ex. 2 -->
         <example xml:id="ch10-ex-152-2">
@@ -740,9 +740,9 @@
                 and give the kinematical interpretation of these results.
             </p>
             <p>
-                Hence shew that
+                Hence shew that<fn xml:id="ch10-corrected-1">The original prints <m>\frac{ds}{dt}</m> without an exponent, an apparent misprint. It follows from the two equations of this example.</fn>
                 <md>
-                    <mrow>\frac{1}{\rho^2} = \left\{\left(\frac{d^2x}{dt^2}\right)^2 + \left(\frac{d^2y}{dt^2}\right)^2 - \left(\frac{d^2s}{dt^2}\right)^2\right\} \div \left(\frac{ds}{dt}\right).</mrow>
+                    <mrow>\frac{1}{\rho^2} = \left\{\left(\frac{d^2x}{dt^2}\right)^2 + \left(\frac{d^2y}{dt^2}\right)^2 - \left(\frac{d^2s}{dt^2}\right)^2\right\} \div \left(\frac{ds}{dt}\right)^4.</mrow>
                 </md>
             </p>
         </exercise>

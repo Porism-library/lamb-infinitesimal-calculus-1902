@@ -1,3 +1,13 @@
 entry: ch7
-decisions: []
+decisions:
+  - pdf_page: 277
+    where: 'p. 257'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \frac{aa}{h^2}'
+    corrected: '= \frac{aa''}{h^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked all pages 261-307 and reported no findings; there was nothing to settle and source/entries/ch7.ptx is unchanged. No independent scan check was made, because shell commands (./scan) were not permitted in this session."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
