@@ -124,7 +124,7 @@
                 <!-- Original: (4) -->
                 <mrow xml:id="ch12-eq-182-4" number="yes">p\frac{dp}{dy} = f(y),</mrow>
             </md>
-            which may be regarded as an equation of the first order, with <m>p</m> as dependent, and <m>y</m> as independent, variable. Integrating <xref ref="ch12-eq-182-4" text="custom">(4)</xref> with respect to <m>y</m>, we have<fn xml:id="ch12-corrected-1">The original prints <q>(3)</q>, an apparent typo.</fn>
+            which may be regarded as an equation of the first order, with <m>p</m> as dependent, and <m>y</m> as independent, variable. Integrating <xref ref="ch12-eq-182-4" text="custom">(4)</xref> with respect to <m>y</m>, we have<fn xml:id="ch12-corrected-1">The original prints <q>(3)</q>, an apparent typo for <q>(4)</q>.</fn>
             <md>
                 <!-- Original: (5) -->
                 <mrow xml:id="ch12-eq-182-5" number="yes">\tfrac{1}{2}p^2 = \int f(y)\,dy + A,</mrow>
@@ -1182,7 +1182,7 @@
         </exercise>
         <!-- Original: Ex. 36 -->
         <exercise xml:id="ch12-li-36">
-            <p><fn xml:id="ch12-corrected-2">The original prints <m>\frac{dy}{dx}</m> without an exponent, an apparent misprint. The answer given requires it.</fn>
+            <p><fn xml:id="ch12-corrected-2">The original prints <m>\frac{dy}{dx}</m> without an exponent, an apparent misprint: <m>2</m> is missing. The answer given requires it.</fn>
                 <md>
                     <mrow>(1 + x)\frac{d^2y}{dx^2} + x\left(\frac{dy}{dx}\right)^2 = \frac{dy}{dx}.</mrow>
                     <mrow>\left[y = \beta + \log(x^2 - \alpha^2) - \frac{1}{\alpha}\log\frac{x + \alpha}{x - \alpha}.\right]</mrow>
@@ -1993,7 +1993,7 @@
             <md>
                 <mrow>z = B_0 + B_1x + B_2x^2 + \dots + B_{r-1}x^{r-1},</mrow>
             </md>
-            whence<fn xml:id="ch12-corrected-3">The original prints <m>B_1</m>, an apparent misprint. The display above has it.</fn>
+            whence<fn xml:id="ch12-corrected-3">The original prints <m>B_1</m>, an apparent misprint for <m>B_1x</m>. The display above has it.</fn>
             <md>
                 <!-- Original: (13) -->
                 <mrow xml:id="ch12-eq-189-13" number="yes">y = (B_0 + B_1x + B_2x^2 + \dots + B_{r-1}x^{r-1})e^{\lambda x}.</mrow>
@@ -2797,7 +2797,7 @@
                 represent the kinetic and potential energies of the system. The former is essentially positive; hence <m>A</m>, <m>B</m> are positive and <m>AB \gt H^2</m>. It follows that the left-hand side of <xref ref="ch12-eq-192-20" text="custom">(20)</xref> or <xref ref="ch12-eq-192-21" text="custom">(21)</xref> will be positive both for <m>\lambda^2 = +\infty</m> and for <m>\lambda^2 = -\infty</m>, whilst for <m>\lambda^2 = 0</m> the sign is that of <m>ab - h^2</m>. Also, from <xref ref="ch12-eq-192-20" text="custom">(20)</xref>, it appears that the left-hand member is negative for <m>\lambda^2 = -a/A</m> and for <m>\lambda^2 = -b/B</m>.
             </p>
             <p>
-                Hence if the expression <xref ref="ch12-eq-192-23" text="custom">(23)</xref> be essentially negative, so that <m>a</m>, <m>b</m> are negative, whilst <m>ab - h^2</m> is positive, the equation <xref ref="ch12-eq-192-21" text="custom">(21)</xref> is satisfied by two positive values of <m>\lambda^2</m>, one of which is greater, and the other less, than either of the quantities <m>-a/A</m>, <m>-b/B</m><fn xml:id="ch12-corrected-4">The original prints <m>-B/b</m>, an apparent misprint. The next page has it so.</fn>. Denoting these roots by <m>\lambda_1^2</m>, <m>\lambda_2^2</m>, we have the solutions
+                Hence if the expression <xref ref="ch12-eq-192-23" text="custom">(23)</xref> be essentially negative, so that <m>a</m>, <m>b</m> are negative, whilst <m>ab - h^2</m> is positive, the equation <xref ref="ch12-eq-192-21" text="custom">(21)</xref> is satisfied by two positive values of <m>\lambda^2</m>, one of which is greater, and the other less, than either of the quantities <m>-a/A</m>, <m>-b/B</m><fn xml:id="ch12-corrected-4">The original prints <m>-B/b</m>, an apparent misprint for <m>-b/B</m>. The next page has it so.</fn>. Denoting these roots by <m>\lambda_1^2</m>, <m>\lambda_2^2</m>, we have the solutions
                 <md>
                     <!-- Original: (24) -->
                     <mrow xml:id="ch12-eq-192-24" number="yes">\left.\begin{array}{l} x = F_1e^{\lambda_1t} + F_1'e^{-\lambda_1t} + F_2e^{\lambda_2t} + F_2'e^{-\lambda_2t}, \\ y = G_1e^{\lambda_1t} + G_1'e^{-\lambda_1t} + G_2e^{\lambda_2t} + G_2'e^{-\lambda_2t} \end{array}\right\}.</mrow>
@@ -2812,7 +2812,7 @@
                     <!-- Original: (25) -->
                     <mrow xml:id="ch12-eq-192-25" number="yes">x = F\cos pt + F'\sin pt, \quad y = G\cos pt + G'\sin pt.</mrow>
                 </md>
-                This leads to equations of the forms <xref ref="ch12-eq-192-19" text="custom">(19)</xref> and <xref ref="ch12-eq-192-21" text="custom">(21)</xref>, with <m>-p^2</m> written for <m>\lambda^2</m>. It follows that the two roots of the quadratic in <m>p^2</m> will be real and positive; denoting them by <m>p_1^2</m> and <m>p_2^2</m>, we get the solutions<fn xml:id="ch12-corrected-5">The original prints <m>\cos p_2t</m> in the last term, an apparent misprint. The first row has the same order.</fn><fn xml:id="ch12-corrected-6">The original prints <m>G_2'</m> in the second term, an apparent misprint. The first row has the same order.</fn>
+                This leads to equations of the forms <xref ref="ch12-eq-192-19" text="custom">(19)</xref> and <xref ref="ch12-eq-192-21" text="custom">(21)</xref>, with <m>-p^2</m> written for <m>\lambda^2</m>. It follows that the two roots of the quadratic in <m>p^2</m> will be real and positive; denoting them by <m>p_1^2</m> and <m>p_2^2</m>, we get the solutions<fn xml:id="ch12-corrected-5">The original prints <m>\cos p_2t</m> in the last term, an apparent misprint for <m>\sin p_2t</m>. The first row has the same order.</fn><fn xml:id="ch12-corrected-6">The original prints <m>G_2'</m> in the second term, an apparent misprint for <m>G_1'</m>. The first row has the same order.</fn>
                 <md>
                     <!-- Original: (26) -->
                     <mrow xml:id="ch12-eq-192-26" number="yes">\left.\begin{array}{l} x = F_1\cos p_1t + F_1'\sin p_1t + F_2\cos p_2t + F_2'\sin p_2t, \\ y = G_1\cos p_1t + G_1'\sin p_1t + G_2\cos p_2t + G_2'\sin p_2t \end{array}\right\},</mrow>
@@ -2825,7 +2825,7 @@
                 where <m>F_1/G_1</m> and <m>F_2/G_2</m> are determinate. Hence when the potential energy in the equilibrium position is less than in any neighbouring position, a slight disturbance will merely cause the system to oscillate about the equilibrium position, which is therefore stable.
             </p>
             <p>
-                The two roots of the quadratic in <m>\lambda^2</m> (or in <m>p^2</m>) have been assumed to be distinct. It may be proved that they cannot be equal unless <m>a/A = b/B = h/H</m>; and that if these conditions be fulfilled the solution is of one or other of the two types:<fn xml:id="ch12-corrected-7">The original prints <m>G'\cos pt</m>, an apparent misprint. Equation (25) has it so.</fn>
+                The two roots of the quadratic in <m>\lambda^2</m> (or in <m>p^2</m>) have been assumed to be distinct. It may be proved that they cannot be equal unless <m>a/A = b/B = h/H</m>; and that if these conditions be fulfilled the solution is of one or other of the two types:<fn xml:id="ch12-corrected-7">The original prints <m>G'\cos pt</m>, an apparent misprint for <m>G'\sin pt</m>. Equation (25) has it so.</fn>
                 <md>
                     <!-- Original: (28) -->
                     <mrow xml:id="ch12-eq-192-28" number="yes">x = Fe^{\lambda t} + F'e^{-\lambda t}, \quad y = Ge^{\lambda t} + G'e^{-\lambda t},</mrow>

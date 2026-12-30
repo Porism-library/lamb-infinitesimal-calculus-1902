@@ -998,7 +998,7 @@
                     <!-- The final letter is broken in the print; read as α, the angle of (5). -->
                     <mrow>\frac{aa'}{h^2}x(h - x)\sin\alpha.</mrow>
                 </md>
-                Hence the volume<fn xml:id="ch7-corrected-1">The original prints <m>aa</m>, an apparent misprint. The line above has <m>aa'</m>.</fn>
+                Hence the volume<fn xml:id="ch7-corrected-1">The original prints <m>aa</m>, an apparent misprint for <m>aa'</m>. The line above has <m>aa'</m>.</fn>
                 <md>
                     <mrow>= \frac{aa'}{h^2}\sin\alpha\int_0^h x(h - x)\, dx,</mrow>
                 </md>

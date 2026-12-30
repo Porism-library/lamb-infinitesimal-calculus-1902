@@ -3182,7 +3182,7 @@
             <md>
                 <mrow>\frac{x^m - a^m}{x - a} = \frac{y^{mq} - b^{mq}}{y^q - b^q} = \frac{y^p - b^p}{y^q - b^q}.</mrow>
             </md>
-            This fraction is equal to<fn xml:id="ch1-corrected-1">The original prints <m>b^q</m> in the upper numerator, an apparent misprint. The line above has it.</fn>
+            This fraction is equal to<fn xml:id="ch1-corrected-1">The original prints <m>b^q</m> in the upper numerator, an apparent misprint for <m>b^p</m>. The line above has it.</fn>
             <md>
                 <mrow>\cfrac{\cfrac{y^p - b^p}{y - b}}{\cfrac{y^q - b^q}{y - b}}.</mrow>
             </md>

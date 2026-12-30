@@ -279,7 +279,7 @@
             <md>
                 <mrow>nh = b - a,</mrow>
             </md>
-            and let <m>y_1, y_2, \ldots\ldots y_n</m>, be the values which the function to be integrated has at the beginnings of the successive intervals, viz.<fn xml:id="ch6-corrected-1">The original prints <m>y_2</m>, an apparent misprint. It is the third value.</fn>
+            and let <m>y_1, y_2, \ldots\ldots y_n</m>, be the values which the function to be integrated has at the beginnings of the successive intervals, viz.<fn xml:id="ch6-corrected-1">The original prints <m>y_2</m>, an apparent misprint for <m>y_3</m>. It is the third value.</fn>
             <md>
                 <mrow>y_1 = a, \quad y_2 = a + h, \quad y_3 = a + 2h, \quad \ldots\ldots\ y_n = a + (n - 1)h.</mrow>
             </md>
