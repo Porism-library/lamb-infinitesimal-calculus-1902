@@ -1475,7 +1475,7 @@
             <md>
                 <mrow>\frac{d}{dt}\left(xe^{\frac{R}{L}t}\right) = \frac{E_0}{L}e^{\frac{R}{L}t}\cos(pt + \epsilon),</mrow>
             </md>
-            whence, integrating, and dividing by <m>e^{\frac{R}{L}t}</m>, we find<fn xml:id="ch11-corrected-2">The original prints <m>e^{-\frac{R}{L}t}</m> under the integral sign, an apparent misprint. The equation integrated has it so.</fn>
+            whence, integrating, and dividing by <m>e^{\frac{R}{L}t}</m>, we find<fn xml:id="ch11-corrected-2">The original prints <m>e^{-\frac{R}{L}t}</m> under the integral sign, an apparent misprint for <m>e^{\frac{R}{L}t}</m>. The equation integrated has it so.</fn>
             <md>
                 <mrow>x \amp = Ce^{-\frac{R}{L}t} + \frac{E_0}{L}e^{-\frac{R}{L}t}\int e^{\frac{R}{L}t}\cos(pt + \epsilon)\,dt</mrow>
                 <!-- Original: (22) -->

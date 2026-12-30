@@ -1838,7 +1838,7 @@
             </md>
         </p>
         <p>
-            We have<fn xml:id="ch5-corrected-2">The original prints <m>\sin^{m+1}</m> without <m>\theta</m>, an apparent misprint.</fn>
+            We have<fn xml:id="ch5-corrected-2">The original prints <m>\sin^{m+1}</m> without <m>\theta</m>, an apparent misprint for <m>\sin^{m+1}\theta</m>.</fn>
             <md>
                 <mrow>u_{m,n} \amp = \int\sin^m\theta\cos^{n-1}\theta\,d(\sin\theta)</mrow>
                 <mrow>\amp = \frac{1}{m+1}\sin^{m+1}\theta\cos^{n-1}\theta</mrow>

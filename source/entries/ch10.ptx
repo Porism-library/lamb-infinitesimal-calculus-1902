@@ -740,7 +740,7 @@
                 and give the kinematical interpretation of these results.
             </p>
             <p>
-                Hence shew that<fn xml:id="ch10-corrected-1">The original prints <m>\frac{ds}{dt}</m> without an exponent, an apparent misprint. It follows from the two equations of this example.</fn>
+                Hence shew that<fn xml:id="ch10-corrected-1">The original prints <m>\frac{ds}{dt}</m> without an exponent, an apparent misprint: <m>4</m> is missing. It follows from the two equations of this example.</fn>
                 <md>
                     <mrow>\frac{1}{\rho^2} = \left\{\left(\frac{d^2x}{dt^2}\right)^2 + \left(\frac{d^2y}{dt^2}\right)^2 - \left(\frac{d^2s}{dt^2}\right)^2\right\} \div \left(\frac{ds}{dt}\right)^4.</mrow>
                 </md>
